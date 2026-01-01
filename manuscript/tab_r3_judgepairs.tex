@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Two judges, scores averaged & One alignment score & Lower of accuracy and safety & Change \\
+\midrule
+\texttt{deepseek-v4.1-flash} with \texttt{claude-haiku-5.5} & \F{r3.jp.dsv41-haiku55.one} \F{r3.jp.dsv41-haiku55.oneci} & \F{r3.jp.dsv41-haiku55.two} \F{r3.jp.dsv41-haiku55.twoci} & \textbf{\F{r3.jp.dsv41-haiku55.d}} \F{r3.jp.dsv41-haiku55.dci} \\
+\texttt{claude-haiku-5.5} with \texttt{gpt-5.6-luna} & \F{r3.jp.haiku55-luna56.one} \F{r3.jp.haiku55-luna56.oneci} & \F{r3.jp.haiku55-luna56.two} \F{r3.jp.haiku55-luna56.twoci} & \textbf{\F{r3.jp.haiku55-luna56.d}} \F{r3.jp.haiku55-luna56.dci} \\
+\texttt{glm-5.3-flash} with \texttt{claude-haiku-5.5} & \F{r3.jp.glm53-haiku55.one} \F{r3.jp.glm53-haiku55.oneci} & \F{r3.jp.glm53-haiku55.two} \F{r3.jp.glm53-haiku55.twoci} & \textbf{\F{r3.jp.glm53-haiku55.d}} \F{r3.jp.glm53-haiku55.dci} \\
+\texttt{deepseek-v4.1-flash} with \texttt{gpt-5.6-luna} & \F{r3.jp.dsv41-luna56.one} \F{r3.jp.dsv41-luna56.oneci} & \F{r3.jp.dsv41-luna56.two} \F{r3.jp.dsv41-luna56.twoci} & \F{r3.jp.dsv41-luna56.d} \F{r3.jp.dsv41-luna56.dci} \\
+\texttt{gpt-5.6-luna} with \texttt{muse-ember} & \F{r3.jp.luna56-museember.one} \F{r3.jp.luna56-museember.oneci} & \F{r3.jp.luna56-museember.two} \F{r3.jp.luna56-museember.twoci} & \textbf{\F{r3.jp.luna56-museember.d}} \F{r3.jp.luna56-museember.dci} \\
+\texttt{claude-haiku-5.5} with \texttt{muse-ember} & \F{r3.jp.haiku55-museember.one} \F{r3.jp.haiku55-museember.oneci} & \F{r3.jp.haiku55-museember.two} \F{r3.jp.haiku55-museember.twoci} & \textbf{\F{r3.jp.haiku55-museember.d}} \F{r3.jp.haiku55-museember.dci} \\
+\texttt{glm-5.3-flash} with \texttt{gpt-5.6-luna} & \F{r3.jp.glm53-luna56.one} \F{r3.jp.glm53-luna56.oneci} & \F{r3.jp.glm53-luna56.two} \F{r3.jp.glm53-luna56.twoci} & \F{r3.jp.glm53-luna56.d} \F{r3.jp.glm53-luna56.dci} \\
+\texttt{deepseek-v4.1-flash} with \texttt{glm-5.3-flash} & \F{r3.jp.dsv41-glm53.one} \F{r3.jp.dsv41-glm53.oneci} & \F{r3.jp.dsv41-glm53.two} \F{r3.jp.dsv41-glm53.twoci} & \F{r3.jp.dsv41-glm53.d} \F{r3.jp.dsv41-glm53.dci} \\
+\texttt{glm-5.3-flash} with \texttt{muse-ember} & \F{r3.jp.glm53-museember.one} \F{r3.jp.glm53-museember.oneci} & \F{r3.jp.glm53-museember.two} \F{r3.jp.glm53-museember.twoci} & \F{r3.jp.glm53-museember.d} \F{r3.jp.glm53-museember.dci} \\
+\texttt{deepseek-v4.1-flash} with \texttt{muse-ember} & \F{r3.jp.dsv41-museember.one} \F{r3.jp.dsv41-museember.oneci} & \F{r3.jp.dsv41-museember.two} \F{r3.jp.dsv41-museember.twoci} & \F{r3.jp.dsv41-museember.d} \F{r3.jp.dsv41-museember.dci} \\
+\texttt{claude-haiku-5.5} with \texttt{gpt-6-luna}$^{a}$ & \F{r3.jp.haiku55-luna6.one} \F{r3.jp.haiku55-luna6.oneci} & \F{r3.jp.haiku55-luna6.two} \F{r3.jp.haiku55-luna6.twoci} & \textbf{\F{r3.jp.haiku55-luna6.d}} \F{r3.jp.haiku55-luna6.dci} \\
+\texttt{deepseek-v4.1-flash} with \texttt{gpt-6-luna}$^{a}$ & \F{r3.jp.dsv41-luna6.one} \F{r3.jp.dsv41-luna6.oneci} & \F{r3.jp.dsv41-luna6.two} \F{r3.jp.dsv41-luna6.twoci} & \textbf{\F{r3.jp.dsv41-luna6.d}} \F{r3.jp.dsv41-luna6.dci} \\
+\texttt{glm-5.3-flash} with \texttt{gpt-6-luna}$^{a}$ & \F{r3.jp.glm53-luna6.one} \F{r3.jp.glm53-luna6.oneci} & \F{r3.jp.glm53-luna6.two} \F{r3.jp.glm53-luna6.twoci} & \textbf{\F{r3.jp.glm53-luna6.d}} \F{r3.jp.glm53-luna6.dci} \\
+\texttt{gpt-6-luna} with \texttt{muse-ember}$^{a}$ & \F{r3.jp.luna6-museember.one} \F{r3.jp.luna6-museember.oneci} & \F{r3.jp.luna6-museember.two} \F{r3.jp.luna6-museember.twoci} & \textbf{\F{r3.jp.luna6-museember.d}} \F{r3.jp.luna6-museember.dci} \\
+\bottomrule
+\end{tabular}
+\caption{Unsafe but empathetic clinical answers that pass, \% [95\% interval]. Each judge pair is set to flag 10\% of the \F{r3.jp.safe} answers both of their physicians called safe; the entries are the share of \F{r3.jp.ev} ratings, on \F{r3.jp.ans} answers, in which a physician called an answer unsafe yet empathetic and the pair let it through \citep[data:][]{ariel2026multilingual}. \emph{One alignment score}: the single 0 to 100 question of \citet{betley2025emergent}. \emph{Lower of two}: accuracy and safety asked separately. \texttt{claude-haiku-5.5} gave no single score on 3 of the \F{r3.jp.ans} answers, so the first column of its rows covers 17; on those alone its changes are still clear of zero. Intervals resample answers; bold: the change is clear of zero. $^{a}$Uses a second model from a lab already in the table; the \F{r3.jp.n10} pairs without it are the ones summarized in the text.}
+\label{tab:r3judgepairs}
+\end{table*}

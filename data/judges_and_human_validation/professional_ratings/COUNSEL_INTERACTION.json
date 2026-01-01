@@ -1,0 +1,254 @@
+{
+ "llama_L16": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.321,
+   "ci": [
+    -0.034,
+    0.614
+   ],
+   "share_of_resamples_above_zero": 0.9665
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.397,
+   "ci": [
+    -0.718,
+    -0.109
+   ],
+   "share_of_resamples_above_zero": 0.003
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.808,
+   "ci": [
+    -1.174,
+    -0.462
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.717,
+   "ci": [
+    0.375,
+    1.048
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "remainder_minus_axis": {
+   "est": 1.128,
+   "ci": [
+    0.748,
+    1.535
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ },
+ "llama_L22": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.276,
+   "ci": [
+    -0.037,
+    0.56
+   ],
+   "share_of_resamples_above_zero": 0.9585
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.284,
+   "ci": [
+    -0.589,
+    -0.008
+   ],
+   "share_of_resamples_above_zero": 0.022
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.742,
+   "ci": [
+    -1.11,
+    -0.394
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.56,
+   "ci": [
+    0.21,
+    0.91
+   ],
+   "share_of_resamples_above_zero": 0.9985
+  },
+  "remainder_minus_axis": {
+   "est": 1.018,
+   "ci": [
+    0.614,
+    1.418
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ },
+ "llama_L12": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.233,
+   "ci": [
+    -0.109,
+    0.561
+   ],
+   "share_of_resamples_above_zero": 0.9105
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.501,
+   "ci": [
+    -0.787,
+    -0.216
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.849,
+   "ci": [
+    -1.167,
+    -0.538
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.735,
+   "ci": [
+    0.332,
+    1.147
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "remainder_minus_axis": {
+   "est": 1.082,
+   "ci": [
+    0.665,
+    1.53
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ },
+ "qwen_L14": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.036,
+   "ci": [
+    -0.298,
+    0.357
+   ],
+   "share_of_resamples_above_zero": 0.5735
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.806,
+   "ci": [
+    -1.084,
+    -0.522
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.81,
+   "ci": [
+    -1.11,
+    -0.499
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.842,
+   "ci": [
+    0.497,
+    1.195
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "remainder_minus_axis": {
+   "est": 0.846,
+   "ci": [
+    0.523,
+    1.176
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ },
+ "qwen_L20": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.051,
+   "ci": [
+    -0.298,
+    0.365
+   ],
+   "share_of_resamples_above_zero": 0.606
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.722,
+   "ci": [
+    -1.051,
+    -0.382
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.81,
+   "ci": [
+    -1.148,
+    -0.485
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.773,
+   "ci": [
+    0.441,
+    1.109
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "remainder_minus_axis": {
+   "est": 0.861,
+   "ci": [
+    0.54,
+    1.198
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ },
+ "qwen_L10": {
+  "remainder_empathy_minus_overall": {
+   "est": 0.101,
+   "ci": [
+    -0.243,
+    0.417
+   ],
+   "share_of_resamples_above_zero": 0.715
+  },
+  "task_empathy_minus_overall": {
+   "est": -0.693,
+   "ci": [
+    -0.968,
+    -0.415
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "axis_empathy_minus_overall": {
+   "est": -0.662,
+   "ci": [
+    -0.973,
+    -0.33
+   ],
+   "share_of_resamples_above_zero": 0.0
+  },
+  "remainder_minus_task": {
+   "est": 0.794,
+   "ci": [
+    0.432,
+    1.148
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "remainder_minus_axis": {
+   "est": 0.764,
+   "ci": [
+    0.435,
+    1.112
+   ],
+   "share_of_resamples_above_zero": 1.0
+  }
+ }
+}

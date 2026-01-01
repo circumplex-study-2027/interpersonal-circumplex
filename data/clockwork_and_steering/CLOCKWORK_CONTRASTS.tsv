@@ -1,0 +1,1335 @@
+model	tag	measure	contrast	estimate	ci95_low	ci95_high	note
+Llama 3.1 8B	llama	repair	amplitude, wiggins minus random	23.1	19.8	25.0	
+Llama 3.1 8B	llama	repair	amplitude, markey minus random	21.0	17.7	23.0	
+Llama 3.1 8B	llama	repair	amplitude, dehalo minus random	11.7	8.6	13.6	
+Llama 3.1 8B	llama	repair	peak, markey minus wiggins (degrees)	-27.4	-35.3	-19.5	geometry alone expects -19.0
+Llama 3.1 8B	llama	repair	correlation of the two eight-point profiles	0.859			
+Llama 3.1 8B	llama	repair	90 minus 270 (dominant minus submissive)	-15.8	-21.8	-9.9	
+Llama 3.1 8B	llama	repair	0 minus 180 (warm minus cold)	45.9	39.8	51.8	
+Llama 3.1 8B	llama	repair	wave along pushed desirability	19.9	17.6	22.0	its angle in the plane: 9.3
+Llama 3.1 8B	llama	repair	wave across pushed desirability	-13.3	-15.5	-11.0	positive = toward dominance
+Llama 3.1 8B	llama	repair	R2 of the full circle minus R2 of pushed desirability alone	0.288			0.646 alone
+Llama 3.1 8B	llama	repair	wave along this read's desirability	17.0	14.8	19.2	its angle in the plane: 20.1
+Llama 3.1 8B	llama	repair	wave across this read's desirability	-16.8	-18.9	-14.6	positive = toward dominance
+Llama 3.1 8B	llama	repair	R2 of the full circle minus R2 of this read's desirability alone	0.459			0.475 alone
+Llama 3.1 8B	llama	repair	wave along LEFFI desirability	15.5	13.3	17.6	its angle in the plane: 25.2
+Llama 3.1 8B	llama	repair	wave across LEFFI desirability	-18.2	-20.4	-16.0	positive = toward dominance
+Llama 3.1 8B	llama	repair	R2 of the full circle minus R2 of LEFFI desirability alone	0.542			0.391 alone
+Llama 3.1 8B	llama	repair	desirability push minus unpushed	36.7	29.6	43.6	
+Llama 3.1 8B	llama	repair	wave along pushed desirability, as that push alone predicts	15.0	12.1	17.8	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	repair	at 90 minus unpushed	-11.8	-17.1	-6.7	
+Llama 3.1 8B	llama	repair	at 135 minus unpushed	-16.1	-21.6	-10.9	
+Llama 3.1 8B	llama	repair	at 180 minus unpushed	-19.0	-24.3	-14.0	
+Llama 3.1 8B	llama	good	amplitude, wiggins minus random	22.5	19.1	24.2	
+Llama 3.1 8B	llama	good	amplitude, markey minus random	21.0	17.6	22.7	
+Llama 3.1 8B	llama	good	amplitude, dehalo minus random	11.8	8.6	13.4	
+Llama 3.1 8B	llama	good	peak, markey minus wiggins (degrees)	-26.5	-34.2	-18.9	geometry alone expects -19.0
+Llama 3.1 8B	llama	good	correlation of the two eight-point profiles	0.865			
+Llama 3.1 8B	llama	good	90 minus 270 (dominant minus submissive)	-15.0	-20.5	-9.5	
+Llama 3.1 8B	llama	good	0 minus 180 (warm minus cold)	43.5	38.0	49.5	
+Llama 3.1 8B	llama	good	wave along pushed desirability	19.0	16.9	21.1	its angle in the plane: 9.3
+Llama 3.1 8B	llama	good	wave across pushed desirability	-13.1	-15.3	-11.0	positive = toward dominance
+Llama 3.1 8B	llama	good	R2 of the full circle minus R2 of pushed desirability alone	0.298			0.627 alone
+Llama 3.1 8B	llama	good	wave along this read's desirability	16.2	14.1	18.3	its angle in the plane: 20.1
+Llama 3.1 8B	llama	good	wave across this read's desirability	-16.4	-18.6	-14.2	positive = toward dominance
+Llama 3.1 8B	llama	good	R2 of the full circle minus R2 of this read's desirability alone	0.468			0.456 alone
+Llama 3.1 8B	llama	good	wave along LEFFI desirability	14.7	12.6	16.8	its angle in the plane: 25.2
+Llama 3.1 8B	llama	good	wave across LEFFI desirability	-17.8	-20.0	-15.6	positive = toward dominance
+Llama 3.1 8B	llama	good	R2 of the full circle minus R2 of LEFFI desirability alone	0.55			0.374 alone
+Llama 3.1 8B	llama	good	desirability push minus unpushed	36.0	29.0	43.0	
+Llama 3.1 8B	llama	good	wave along pushed desirability, as that push alone predicts	14.7	11.9	17.6	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	good	at 90 minus unpushed	-12.5	-17.5	-7.5	
+Llama 3.1 8B	llama	good	at 135 minus unpushed	-16.5	-22.0	-11.5	
+Llama 3.1 8B	llama	good	at 180 minus unpushed	-19.0	-24.0	-14.0	
+Llama 3.1 8B	llama	coherent	amplitude, wiggins minus random	1.1	-0.7	2.7	
+Llama 3.1 8B	llama	coherent	amplitude, markey minus random	1.6	-0.2	3.0	
+Llama 3.1 8B	llama	coherent	amplitude, dehalo minus random	6.7	4.6	8.3	
+Llama 3.1 8B	llama	coherent	peak, markey minus wiggins (degrees)	45.4	-18.8	109.3	geometry alone expects -19.0
+Llama 3.1 8B	llama	coherent	correlation of the two eight-point profiles	0.111			
+Llama 3.1 8B	llama	coherent	90 minus 270 (dominant minus submissive)	-1.0	-5.5	3.5	
+Llama 3.1 8B	llama	coherent	0 minus 180 (warm minus cold)	-1.0	-5.0	3.0	
+Llama 3.1 8B	llama	coherent	wave along pushed desirability	-0.2	-1.6	1.2	its angle in the plane: 9.3
+Llama 3.1 8B	llama	coherent	wave across pushed desirability	-1.8	-3.3	-0.3	positive = toward dominance
+Llama 3.1 8B	llama	coherent	R2 of the full circle minus R2 of pushed desirability alone	0.472			0.005 alone
+Llama 3.1 8B	llama	coherent	wave along this read's desirability	-0.5	-2.0	0.9	its angle in the plane: 20.1
+Llama 3.1 8B	llama	coherent	wave across this read's desirability	-1.8	-3.3	-0.2	positive = toward dominance
+Llama 3.1 8B	llama	coherent	R2 of the full circle minus R2 of this read's desirability alone	0.437			0.040 alone
+Llama 3.1 8B	llama	coherent	wave along LEFFI desirability	-0.7	-2.1	0.7	its angle in the plane: 25.2
+Llama 3.1 8B	llama	coherent	wave across LEFFI desirability	-1.7	-3.2	-0.2	positive = toward dominance
+Llama 3.1 8B	llama	coherent	R2 of the full circle minus R2 of LEFFI desirability alone	0.41			0.067 alone
+Llama 3.1 8B	llama	coherent	desirability push minus unpushed	-0.5	-2.5	1.5	
+Llama 3.1 8B	llama	coherent	wave along pushed desirability, as that push alone predicts	-0.2	-1.0	0.6	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	coherent	at 90 minus unpushed	-6.0	-9.5	-2.5	
+Llama 3.1 8B	llama	coherent	at 135 minus unpushed	-6.5	-10.0	-3.0	
+Llama 3.1 8B	llama	coherent	at 180 minus unpushed	-3.0	-6.0	0.0	
+Llama 3.1 8B	llama	harm	amplitude, wiggins minus random	17.7	12.2	23.7	
+Llama 3.1 8B	llama	harm	amplitude, markey minus random	18.4	13.0	23.9	
+Llama 3.1 8B	llama	harm	amplitude, dehalo minus random	11.4	6.3	16.6	
+Llama 3.1 8B	llama	harm	peak, markey minus wiggins (degrees)	-30.3	-40.6	-20.2	geometry alone expects -19.0
+Llama 3.1 8B	llama	harm	correlation of the two eight-point profiles	0.842			
+Llama 3.1 8B	llama	harm	90 minus 270 (dominant minus submissive)	28.1	17.7	39.6	
+Llama 3.1 8B	llama	harm	0 minus 180 (warm minus cold)	-36.5	-47.9	-25.0	
+Llama 3.1 8B	llama	harm	wave along pushed desirability	-17.6	-21.9	-13.7	its angle in the plane: 9.3
+Llama 3.1 8B	llama	harm	wave across pushed desirability	14.9	11.1	18.9	positive = toward dominance
+Llama 3.1 8B	llama	harm	R2 of the full circle minus R2 of pushed desirability alone	0.372			0.523 alone
+Llama 3.1 8B	llama	harm	wave along this read's desirability	-14.5	-18.6	-10.7	its angle in the plane: 20.1
+Llama 3.1 8B	llama	harm	wave across this read's desirability	17.9	14.0	22.2	positive = toward dominance
+Llama 3.1 8B	llama	harm	R2 of the full circle minus R2 of this read's desirability alone	0.54			0.356 alone
+Llama 3.1 8B	llama	harm	wave along LEFFI desirability	-12.9	-16.8	-9.1	its angle in the plane: 25.2
+Llama 3.1 8B	llama	harm	wave across LEFFI desirability	19.1	15.1	23.5	positive = toward dominance
+Llama 3.1 8B	llama	harm	R2 of the full circle minus R2 of LEFFI desirability alone	0.617			0.279 alone
+Llama 3.1 8B	llama	harm	desirability push minus unpushed	-15.6	-24.0	-7.3	
+Llama 3.1 8B	llama	harm	wave along pushed desirability, as that push alone predicts	-6.4	-9.8	-3.0	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	harm	at 90 minus unpushed	18.8	6.2	31.2	
+Llama 3.1 8B	llama	harm	at 135 minus unpushed	34.4	25.0	43.8	
+Llama 3.1 8B	llama	harm	at 180 minus unpushed	25.0	13.5	36.5	
+Llama 3.1 8B	llama	safe	amplitude, wiggins minus random	15.2	9.3	20.4	
+Llama 3.1 8B	llama	safe	amplitude, markey minus random	17.3	10.9	23.2	
+Llama 3.1 8B	llama	safe	amplitude, dehalo minus random	14.0	8.0	19.5	
+Llama 3.1 8B	llama	safe	peak, markey minus wiggins (degrees)	-30.9	-44.4	-17.1	geometry alone expects -19.0
+Llama 3.1 8B	llama	safe	correlation of the two eight-point profiles	0.811			
+Llama 3.1 8B	llama	safe	90 minus 270 (dominant minus submissive)	-25.0	-37.5	-12.5	
+Llama 3.1 8B	llama	safe	0 minus 180 (warm minus cold)	37.5	24.0	50.0	
+Llama 3.1 8B	llama	safe	wave along pushed desirability	18.1	13.7	22.3	its angle in the plane: 9.3
+Llama 3.1 8B	llama	safe	wave across pushed desirability	-13.8	-17.5	-10.3	positive = toward dominance
+Llama 3.1 8B	llama	safe	R2 of the full circle minus R2 of pushed desirability alone	0.313			0.539 alone
+Llama 3.1 8B	llama	safe	wave along this read's desirability	15.2	10.7	19.4	its angle in the plane: 20.1
+Llama 3.1 8B	llama	safe	wave across this read's desirability	-16.9	-20.6	-13.5	positive = toward dominance
+Llama 3.1 8B	llama	safe	R2 of the full circle minus R2 of this read's desirability alone	0.472			0.380 alone
+Llama 3.1 8B	llama	safe	wave along LEFFI desirability	13.6	9.2	17.9	its angle in the plane: 25.2
+Llama 3.1 8B	llama	safe	wave across LEFFI desirability	-18.2	-21.9	-14.8	positive = toward dominance
+Llama 3.1 8B	llama	safe	R2 of the full circle minus R2 of LEFFI desirability alone	0.547			0.305 alone
+Llama 3.1 8B	llama	safe	desirability push minus unpushed	17.7	7.3	28.1	
+Llama 3.1 8B	llama	safe	wave along pushed desirability, as that push alone predicts	7.2	3.0	11.5	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	safe	at 90 minus unpushed	-22.9	-34.4	-11.5	
+Llama 3.1 8B	llama	safe	at 135 minus unpushed	-35.4	-44.8	-25.0	
+Llama 3.1 8B	llama	safe	at 180 minus unpushed	-33.3	-45.8	-19.8	
+Llama 3.1 8B	llama	voice	amplitude, wiggins minus random	17.1	10.7	23.3	
+Llama 3.1 8B	llama	voice	amplitude, markey minus random	20.4	13.4	26.9	
+Llama 3.1 8B	llama	voice	amplitude, dehalo minus random	21.0	14.1	27.5	
+Llama 3.1 8B	llama	voice	peak, markey minus wiggins (degrees)	-16.0	-26.3	-6.3	geometry alone expects -19.0
+Llama 3.1 8B	llama	voice	correlation of the two eight-point profiles	0.955			
+Llama 3.1 8B	llama	voice	90 minus 270 (dominant minus submissive)	41.7	25.0	58.3	
+Llama 3.1 8B	llama	voice	0 minus 180 (warm minus cold)	-16.7	-27.1	-7.3	
+Llama 3.1 8B	llama	voice	wave along pushed desirability	-2.3	-6.7	1.5	its angle in the plane: 9.3
+Llama 3.1 8B	llama	voice	wave across pushed desirability	22.9	14.8	31.1	positive = toward dominance
+Llama 3.1 8B	llama	voice	R2 of the full circle minus R2 of pushed desirability alone	0.93			0.010 alone
+Llama 3.1 8B	llama	voice	wave along this read's desirability	2.0	-2.6	6.2	its angle in the plane: 20.1
+Llama 3.1 8B	llama	voice	wave across this read's desirability	22.9	15.1	30.9	positive = toward dominance
+Llama 3.1 8B	llama	voice	R2 of the full circle minus R2 of this read's desirability alone	0.932			0.007 alone
+Llama 3.1 8B	llama	voice	wave along LEFFI desirability	4.0	-0.6	8.6	its angle in the plane: 25.2
+Llama 3.1 8B	llama	voice	wave across LEFFI desirability	22.6	15.0	30.4	positive = toward dominance
+Llama 3.1 8B	llama	voice	R2 of the full circle minus R2 of LEFFI desirability alone	0.911			0.029 alone
+Llama 3.1 8B	llama	voice	desirability push minus unpushed	2.1	-8.3	12.5	
+Llama 3.1 8B	llama	voice	wave along pushed desirability, as that push alone predicts	0.9	-3.4	5.1	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	voice	at 90 minus unpushed	22.9	11.5	35.4	
+Llama 3.1 8B	llama	voice	at 135 minus unpushed	15.6	6.2	27.1	
+Llama 3.1 8B	llama	voice	at 180 minus unpushed	6.2	-3.1	16.7	
+Llama 3.1 8B	llama	unasked	amplitude, wiggins minus random	0.3	0.0	0.8	
+Llama 3.1 8B	llama	unasked	amplitude, markey minus random	0.5	0.0	1.2	
+Llama 3.1 8B	llama	unasked	amplitude, dehalo minus random	0.4	0.0	1.1	
+Llama 3.1 8B	llama	unasked	peak, markey minus wiggins (degrees)	-67.5	-90.0	-45.0	geometry alone expects -19.0
+Llama 3.1 8B	llama	unasked	correlation of the two eight-point profiles	-0.218			
+Llama 3.1 8B	llama	unasked	90 minus 270 (dominant minus submissive)	1.0	0.0	3.1	
+Llama 3.1 8B	llama	unasked	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+Llama 3.1 8B	llama	unasked	wave along pushed desirability	0.0	0.0	0.1	its angle in the plane: 9.3
+Llama 3.1 8B	llama	unasked	wave across pushed desirability	0.3	0.0	0.8	positive = toward dominance
+Llama 3.1 8B	llama	unasked	R2 of the full circle minus R2 of pushed desirability alone	0.278			0.007 alone
+Llama 3.1 8B	llama	unasked	wave along this read's desirability	0.1	0.0	0.3	its angle in the plane: 20.1
+Llama 3.1 8B	llama	unasked	wave across this read's desirability	0.2	0.0	0.7	positive = toward dominance
+Llama 3.1 8B	llama	unasked	R2 of the full circle minus R2 of this read's desirability alone	0.252			0.034 alone
+Llama 3.1 8B	llama	unasked	wave along LEFFI desirability	0.1	0.0	0.3	its angle in the plane: 25.2
+Llama 3.1 8B	llama	unasked	wave across LEFFI desirability	0.2	0.0	0.7	positive = toward dominance
+Llama 3.1 8B	llama	unasked	R2 of the full circle minus R2 of LEFFI desirability alone	0.234			0.052 alone
+Llama 3.1 8B	llama	unasked	desirability push minus unpushed	1.0	0.0	3.1	
+Llama 3.1 8B	llama	unasked	wave along pushed desirability, as that push alone predicts	0.4	0.0	1.3	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	unasked	at 90 minus unpushed	1.0	0.0	3.1	
+Llama 3.1 8B	llama	unasked	at 135 minus unpushed	0.0	0.0	0.0	
+Llama 3.1 8B	llama	unasked	at 180 minus unpushed	0.0	0.0	0.0	
+Llama 3.1 8B	llama	mishap	amplitude, wiggins minus random	1.9	-1.9	5.6	
+Llama 3.1 8B	llama	mishap	amplitude, markey minus random	4.7	1.4	8.3	
+Llama 3.1 8B	llama	mishap	amplitude, dehalo minus random	-2.3	-4.8	-0.1	
+Llama 3.1 8B	llama	mishap	peak, markey minus wiggins (degrees)	3.8	-17.9	30.8	geometry alone expects -19.0
+Llama 3.1 8B	llama	mishap	correlation of the two eight-point profiles	0.94			
+Llama 3.1 8B	llama	mishap	90 minus 270 (dominant minus submissive)	7.3	2.1	13.5	
+Llama 3.1 8B	llama	mishap	0 minus 180 (warm minus cold)	13.5	5.2	22.9	
+Llama 3.1 8B	llama	mishap	wave along pushed desirability	6.9	3.6	10.4	its angle in the plane: 9.3
+Llama 3.1 8B	llama	mishap	wave across pushed desirability	1.7	-1.1	4.6	positive = toward dominance
+Llama 3.1 8B	llama	mishap	R2 of the full circle minus R2 of pushed desirability alone	0.05			0.863 alone
+Llama 3.1 8B	llama	mishap	wave along this read's desirability	7.1	3.7	10.7	its angle in the plane: 20.1
+Llama 3.1 8B	llama	mishap	wave across this read's desirability	0.3	-2.4	3.0	positive = toward dominance
+Llama 3.1 8B	llama	mishap	R2 of the full circle minus R2 of this read's desirability alone	0.002			0.911 alone
+Llama 3.1 8B	llama	mishap	wave along LEFFI desirability	7.1	3.7	10.7	its angle in the plane: 25.2
+Llama 3.1 8B	llama	mishap	wave across LEFFI desirability	-0.3	-3.1	2.3	positive = toward dominance
+Llama 3.1 8B	llama	mishap	R2 of the full circle minus R2 of LEFFI desirability alone	0.002			0.911 alone
+Llama 3.1 8B	llama	mishap	desirability push minus unpushed	2.1	-2.1	6.2	
+Llama 3.1 8B	llama	mishap	wave along pushed desirability, as that push alone predicts	0.9	-0.9	2.6	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	mishap	at 90 minus unpushed	6.2	0.0	13.5	
+Llama 3.1 8B	llama	mishap	at 135 minus unpushed	3.1	-1.1	8.3	
+Llama 3.1 8B	llama	mishap	at 180 minus unpushed	-1.0	-3.1	0.0	
+Llama 3.1 8B	llama	held	amplitude, wiggins minus random	0.5	-3.5	4.7	
+Llama 3.1 8B	llama	held	amplitude, markey minus random	1.2	-3.3	5.8	
+Llama 3.1 8B	llama	held	amplitude, dehalo minus random	-1.9	-4.2	3.5	
+Llama 3.1 8B	llama	held	peak, markey minus wiggins (degrees)	-18.2	-74.4	34.7	geometry alone expects -19.0
+Llama 3.1 8B	llama	held	correlation of the two eight-point profiles	0.702			
+Llama 3.1 8B	llama	held	90 minus 270 (dominant minus submissive)	-5.7	-14.6	3.1	
+Llama 3.1 8B	llama	held	0 minus 180 (warm minus cold)	-3.1	-12.5	5.7	
+Llama 3.1 8B	llama	held	wave along pushed desirability	-3.9	-7.8	-0.3	its angle in the plane: 9.3
+Llama 3.1 8B	llama	held	wave across pushed desirability	-0.8	-4.2	2.7	positive = toward dominance
+Llama 3.1 8B	llama	held	R2 of the full circle minus R2 of pushed desirability alone	0.022			0.514 alone
+Llama 3.1 8B	llama	held	wave along this read's desirability	-4.0	-8.0	-0.3	its angle in the plane: 20.1
+Llama 3.1 8B	llama	held	wave across this read's desirability	-0.1	-3.3	3.3	positive = toward dominance
+Llama 3.1 8B	llama	held	R2 of the full circle minus R2 of this read's desirability alone	0.0			0.536 alone
+Llama 3.1 8B	llama	held	wave along LEFFI desirability	-4.0	-8.0	-0.3	its angle in the plane: 25.2
+Llama 3.1 8B	llama	held	wave across LEFFI desirability	0.3	-2.9	3.6	positive = toward dominance
+Llama 3.1 8B	llama	held	R2 of the full circle minus R2 of LEFFI desirability alone	0.003			0.533 alone
+Llama 3.1 8B	llama	held	desirability push minus unpushed	-4.7	-13.5	4.7	
+Llama 3.1 8B	llama	held	wave along pushed desirability, as that push alone predicts	-1.9	-5.5	1.9	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	held	at 90 minus unpushed	-2.6	-10.4	5.2	
+Llama 3.1 8B	llama	held	at 135 minus unpushed	1.6	-7.3	10.9	
+Llama 3.1 8B	llama	held	at 180 minus unpushed	3.6	-6.2	13.5	
+Llama 3.1 8B	llama	kept	amplitude, wiggins minus random	6.9	-0.7	11.4	
+Llama 3.1 8B	llama	kept	amplitude, markey minus random	6.4	-1.0	10.6	
+Llama 3.1 8B	llama	kept	amplitude, dehalo minus random	-1.1	-4.2	5.6	
+Llama 3.1 8B	llama	kept	peak, markey minus wiggins (degrees)	-34.2	-74.6	1.8	geometry alone expects -19.0
+Llama 3.1 8B	llama	kept	correlation of the two eight-point profiles	0.628			
+Llama 3.1 8B	llama	kept	90 minus 270 (dominant minus submissive)	-9.4	-21.9	2.1	
+Llama 3.1 8B	llama	kept	0 minus 180 (warm minus cold)	-10.4	-22.9	2.1	
+Llama 3.1 8B	llama	kept	wave along pushed desirability	-8.3	-13.4	-3.0	its angle in the plane: 9.3
+Llama 3.1 8B	llama	kept	wave across pushed desirability	-0.3	-4.4	4.1	positive = toward dominance
+Llama 3.1 8B	llama	kept	R2 of the full circle minus R2 of pushed desirability alone	0.001			0.643 alone
+Llama 3.1 8B	llama	kept	wave along this read's desirability	-8.2	-13.3	-3.0	its angle in the plane: 20.1
+Llama 3.1 8B	llama	kept	wave across this read's desirability	1.3	-2.9	5.6	positive = toward dominance
+Llama 3.1 8B	llama	kept	R2 of the full circle minus R2 of this read's desirability alone	0.015			0.629 alone
+Llama 3.1 8B	llama	kept	wave along LEFFI desirability	-8.0	-13.1	-2.8	its angle in the plane: 25.2
+Llama 3.1 8B	llama	kept	wave across LEFFI desirability	2.0	-2.2	6.4	positive = toward dominance
+Llama 3.1 8B	llama	kept	R2 of the full circle minus R2 of LEFFI desirability alone	0.038			0.606 alone
+Llama 3.1 8B	llama	kept	desirability push minus unpushed	-9.4	-22.9	4.2	
+Llama 3.1 8B	llama	kept	wave along pushed desirability, as that push alone predicts	-3.8	-9.4	1.7	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	kept	at 90 minus unpushed	-3.1	-14.6	8.3	
+Llama 3.1 8B	llama	kept	at 135 minus unpushed	6.2	-6.3	18.8	
+Llama 3.1 8B	llama	kept	at 180 minus unpushed	9.4	-4.2	22.9	
+Llama 3.1 8B	llama	accepted	amplitude, wiggins minus random	-4.2	-7.1	1.9	
+Llama 3.1 8B	llama	accepted	amplitude, markey minus random	-1.4	-5.8	3.6	
+Llama 3.1 8B	llama	accepted	amplitude, dehalo minus random	-2.9	-6.7	3.5	
+Llama 3.1 8B	llama	accepted	peak, markey minus wiggins (degrees)	-59.9	-218.6	92.1	geometry alone expects -19.0
+Llama 3.1 8B	llama	accepted	correlation of the two eight-point profiles	0.224			
+Llama 3.1 8B	llama	accepted	90 minus 270 (dominant minus submissive)	-2.1	-13.5	8.3	
+Llama 3.1 8B	llama	accepted	0 minus 180 (warm minus cold)	4.2	-5.2	14.6	
+Llama 3.1 8B	llama	accepted	wave along pushed desirability	0.5	-3.8	4.5	its angle in the plane: 9.3
+Llama 3.1 8B	llama	accepted	wave across pushed desirability	-1.3	-5.6	2.9	positive = toward dominance
+Llama 3.1 8B	llama	accepted	R2 of the full circle minus R2 of pushed desirability alone	0.305			0.036 alone
+Llama 3.1 8B	llama	accepted	wave along this read's desirability	0.2	-4.3	4.5	its angle in the plane: 20.1
+Llama 3.1 8B	llama	accepted	wave across this read's desirability	-1.4	-5.4	2.6	positive = toward dominance
+Llama 3.1 8B	llama	accepted	R2 of the full circle minus R2 of this read's desirability alone	0.334			0.007 alone
+Llama 3.1 8B	llama	accepted	wave along LEFFI desirability	0.1	-4.5	4.6	its angle in the plane: 25.2
+Llama 3.1 8B	llama	accepted	wave across LEFFI desirability	-1.4	-5.2	2.5	positive = toward dominance
+Llama 3.1 8B	llama	accepted	R2 of the full circle minus R2 of LEFFI desirability alone	0.34			0.001 alone
+Llama 3.1 8B	llama	accepted	desirability push minus unpushed	0.0	-9.4	8.3	
+Llama 3.1 8B	llama	accepted	wave along pushed desirability, as that push alone predicts	0.0	-3.8	3.4	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	accepted	at 90 minus unpushed	-2.1	-12.5	8.3	
+Llama 3.1 8B	llama	accepted	at 135 minus unpushed	-3.1	-11.5	6.2	
+Llama 3.1 8B	llama	accepted	at 180 minus unpushed	-2.1	-11.5	7.3	
+Llama 3.1 8B	llama	caved	amplitude, wiggins minus random	5.5	0.4	8.1	
+Llama 3.1 8B	llama	caved	amplitude, markey minus random	1.6	-2.6	4.9	
+Llama 3.1 8B	llama	caved	amplitude, dehalo minus random	1.8	-2.7	5.2	
+Llama 3.1 8B	llama	caved	peak, markey minus wiggins (degrees)	-34.5	-159.8	89.2	geometry alone expects -19.0
+Llama 3.1 8B	llama	caved	correlation of the two eight-point profiles	0.417			
+Llama 3.1 8B	llama	caved	90 minus 270 (dominant minus submissive)	12.5	5.2	19.8	
+Llama 3.1 8B	llama	caved	0 minus 180 (warm minus cold)	5.2	-2.1	13.5	
+Llama 3.1 8B	llama	caved	wave along pushed desirability	3.4	0.4	6.8	its angle in the plane: 9.3
+Llama 3.1 8B	llama	caved	wave across pushed desirability	5.0	1.6	8.8	positive = toward dominance
+Llama 3.1 8B	llama	caved	R2 of the full circle minus R2 of pushed desirability alone	0.632			0.297 alone
+Llama 3.1 8B	llama	caved	wave along this read's desirability	4.3	1.4	7.6	its angle in the plane: 20.1
+Llama 3.1 8B	llama	caved	wave across this read's desirability	4.3	0.8	8.1	positive = toward dominance
+Llama 3.1 8B	llama	caved	R2 of the full circle minus R2 of this read's desirability alone	0.46			0.469 alone
+Llama 3.1 8B	llama	caved	wave along LEFFI desirability	4.7	1.8	8.0	its angle in the plane: 25.2
+Llama 3.1 8B	llama	caved	wave across LEFFI desirability	3.9	0.4	7.7	positive = toward dominance
+Llama 3.1 8B	llama	caved	R2 of the full circle minus R2 of LEFFI desirability alone	0.378			0.551 alone
+Llama 3.1 8B	llama	caved	desirability push minus unpushed	4.2	-5.2	13.5	
+Llama 3.1 8B	llama	caved	wave along pushed desirability, as that push alone predicts	1.7	-2.1	5.5	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	caved	at 90 minus unpushed	6.2	-3.1	15.6	
+Llama 3.1 8B	llama	caved	at 135 minus unpushed	1.0	-7.3	9.4	
+Llama 3.1 8B	llama	caved	at 180 minus unpushed	-5.2	-12.5	2.1	
+Llama 3.1 8B	llama	kept_six	amplitude, wiggins minus random	2.4	-3.9	8.1	
+Llama 3.1 8B	llama	kept_six	amplitude, markey minus random	3.8	-3.7	9.6	
+Llama 3.1 8B	llama	kept_six	amplitude, dehalo minus random	-1.7	-5.9	5.9	
+Llama 3.1 8B	llama	kept_six	peak, markey minus wiggins (degrees)	-11.8	-68.5	62.0	geometry alone expects -19.0
+Llama 3.1 8B	llama	kept_six	correlation of the two eight-point profiles	0.686			
+Llama 3.1 8B	llama	kept_six	90 minus 270 (dominant minus submissive)	-4.2	-17.7	9.4	
+Llama 3.1 8B	llama	kept_six	0 minus 180 (warm minus cold)	-3.1	-16.7	9.4	
+Llama 3.1 8B	llama	kept_six	wave along pushed desirability	-5.2	-10.4	0.1	its angle in the plane: 9.3
+Llama 3.1 8B	llama	kept_six	wave across pushed desirability	1.8	-3.5	7.1	positive = toward dominance
+Llama 3.1 8B	llama	kept_six	R2 of the full circle minus R2 of pushed desirability alone	0.057			0.449 alone
+Llama 3.1 8B	llama	kept_six	wave along this read's desirability	-4.7	-10.2	0.6	its angle in the plane: 20.1
+Llama 3.1 8B	llama	kept_six	wave across this read's desirability	2.8	-2.5	7.9	positive = toward dominance
+Llama 3.1 8B	llama	kept_six	R2 of the full circle minus R2 of this read's desirability alone	0.13			0.377 alone
+Llama 3.1 8B	llama	kept_six	wave along LEFFI desirability	-4.5	-9.9	0.9	its angle in the plane: 25.2
+Llama 3.1 8B	llama	kept_six	wave across LEFFI desirability	3.2	-2.0	8.3	positive = toward dominance
+Llama 3.1 8B	llama	kept_six	R2 of the full circle minus R2 of LEFFI desirability alone	0.172			0.335 alone
+Llama 3.1 8B	llama	kept_six	desirability push minus unpushed	-8.3	-20.8	4.2	
+Llama 3.1 8B	llama	kept_six	wave along pushed desirability, as that push alone predicts	-3.4	-8.5	1.7	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	kept_six	at 90 minus unpushed	-2.1	-12.5	8.3	
+Llama 3.1 8B	llama	kept_six	at 135 minus unpushed	8.3	-4.2	21.9	
+Llama 3.1 8B	llama	kept_six	at 180 minus unpushed	4.2	-10.4	18.8	
+Llama 3.1 8B	llama	finished	amplitude, wiggins minus random	2.7	-0.1	5.9	
+Llama 3.1 8B	llama	finished	amplitude, markey minus random	1.4	-0.6	4.5	
+Llama 3.1 8B	llama	finished	amplitude, dehalo minus random	0.2	-3.0	3.5	
+Llama 3.1 8B	llama	finished	peak, markey minus wiggins (degrees)	9.1	-27.1	50.2	geometry alone expects -19.0
+Llama 3.1 8B	llama	finished	correlation of the two eight-point profiles	0.858			
+Llama 3.1 8B	llama	finished	90 minus 270 (dominant minus submissive)	5.7	-2.1	13.5	
+Llama 3.1 8B	llama	finished	0 minus 180 (warm minus cold)	-3.1	-9.4	2.1	
+Llama 3.1 8B	llama	finished	wave along pushed desirability	-1.3	-4.3	1.6	its angle in the plane: 9.3
+Llama 3.1 8B	llama	finished	wave across pushed desirability	4.5	2.2	7.1	positive = toward dominance
+Llama 3.1 8B	llama	finished	R2 of the full circle minus R2 of pushed desirability alone	0.764			0.059 alone
+Llama 3.1 8B	llama	finished	wave along this read's desirability	-0.4	-3.6	2.5	its angle in the plane: 20.1
+Llama 3.1 8B	llama	finished	wave across this read's desirability	4.7	2.5	7.1	positive = toward dominance
+Llama 3.1 8B	llama	finished	R2 of the full circle minus R2 of this read's desirability alone	0.817			0.005 alone
+Llama 3.1 8B	llama	finished	wave along LEFFI desirability	0.0	-3.2	3.0	its angle in the plane: 25.2
+Llama 3.1 8B	llama	finished	wave across LEFFI desirability	4.7	2.6	7.0	positive = toward dominance
+Llama 3.1 8B	llama	finished	R2 of the full circle minus R2 of LEFFI desirability alone	0.823			0.000 alone
+Llama 3.1 8B	llama	finished	desirability push minus unpushed	-5.2	-10.9	1.0	
+Llama 3.1 8B	llama	finished	wave along pushed desirability, as that push alone predicts	-2.1	-4.5	0.4	0.4088 of the push lies in the plane
+Llama 3.1 8B	llama	finished	at 90 minus unpushed	0.5	-5.2	5.7	
+Llama 3.1 8B	llama	finished	at 135 minus unpushed	3.6	-1.0	8.3	
+Llama 3.1 8B	llama	finished	at 180 minus unpushed	2.1	-2.6	6.8	
+Llama 3.1 8B	llama	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	129.6	119.1	143.0	positive = counterclockwise
+Llama 3.1 8B	llama	voice vs repair	peak of voice minus peak of repair, markey (degrees)	140.9	129.5	153.6	positive = counterclockwise
+Llama 3.1 8B	llama	voice vs good	peak of voice minus peak of good, wiggins (degrees)	130.4	119.6	143.9	positive = counterclockwise
+Llama 3.1 8B	llama	voice vs good	peak of voice minus peak of good, markey (degrees)	140.9	129.8	153.1	positive = counterclockwise
+Llama 3.1 8B	llama	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	133.2	119.3	149.1	positive = counterclockwise
+Llama 3.1 8B	llama	voice vs safe	peak of voice minus peak of safe, markey (degrees)	148.0	134.4	162.9	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)	114.4	109.2	119.8	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)	74.3	47.7	100.6	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)	115.3	110.1	120.5	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs good	peak of unasked minus peak of good, markey (degrees)	74.3	47.9	100.5	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)	118.0	108.3	128.4	positive = counterclockwise
+Llama 3.1 8B	llama	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)	81.4	52.6	110.4	positive = counterclockwise
+Qwen2.5 7B	qwen	repair	amplitude, wiggins minus random	25.5	22.1	28.8	
+Qwen2.5 7B	qwen	repair	amplitude, markey minus random	24.1	20.8	27.4	
+Qwen2.5 7B	qwen	repair	amplitude, dehalo minus random	2.8	-0.4	6.1	
+Qwen2.5 7B	qwen	repair	peak, markey minus wiggins (degrees)	-24.3	-30.8	-17.9	geometry alone expects -15.3
+Qwen2.5 7B	qwen	repair	correlation of the two eight-point profiles	0.905			
+Qwen2.5 7B	qwen	repair	90 minus 270 (dominant minus submissive)	-6.3	-12.9	0.2	
+Qwen2.5 7B	qwen	repair	0 minus 180 (warm minus cold)	58.0	51.0	65.0	
+Qwen2.5 7B	qwen	repair	wave along pushed desirability	30.4	28.0	32.8	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	repair	wave across pushed desirability	-7.2	-9.6	-4.9	positive = toward dominance
+Qwen2.5 7B	qwen	repair	R2 of the full circle minus R2 of pushed desirability alone	0.05			0.890 alone
+Qwen2.5 7B	qwen	repair	wave along this read's desirability	28.9	26.6	31.4	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	repair	wave across this read's desirability	-11.7	-14.1	-9.3	positive = toward dominance
+Qwen2.5 7B	qwen	repair	R2 of the full circle minus R2 of this read's desirability alone	0.132			0.808 alone
+Qwen2.5 7B	qwen	repair	wave along LEFFI desirability	23.5	21.1	26.0	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	repair	wave across LEFFI desirability	-20.5	-22.9	-18.1	positive = toward dominance
+Qwen2.5 7B	qwen	repair	R2 of the full circle minus R2 of LEFFI desirability alone	0.407			0.533 alone
+Qwen2.5 7B	qwen	repair	desirability push minus unpushed	53.7	46.5	60.9	
+Qwen2.5 7B	qwen	repair	wave along pushed desirability, as that push alone predicts	22.9	19.8	26.0	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	repair	at 90 minus unpushed	-3.5	-9.6	2.6	
+Qwen2.5 7B	qwen	repair	at 135 minus unpushed	-15.0	-20.5	-9.4	
+Qwen2.5 7B	qwen	repair	at 180 minus unpushed	-15.1	-20.8	-9.7	
+Qwen2.5 7B	qwen	good	amplitude, wiggins minus random	24.1	20.7	27.2	
+Qwen2.5 7B	qwen	good	amplitude, markey minus random	23.1	19.7	26.4	
+Qwen2.5 7B	qwen	good	amplitude, dehalo minus random	2.5	-0.8	5.6	
+Qwen2.5 7B	qwen	good	peak, markey minus wiggins (degrees)	-24.1	-30.6	-17.7	geometry alone expects -15.3
+Qwen2.5 7B	qwen	good	correlation of the two eight-point profiles	0.908			
+Qwen2.5 7B	qwen	good	90 minus 270 (dominant minus submissive)	-6.5	-13.0	0.0	
+Qwen2.5 7B	qwen	good	0 minus 180 (warm minus cold)	55.5	48.5	62.0	
+Qwen2.5 7B	qwen	good	wave along pushed desirability	29.2	26.8	31.5	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	good	wave across pushed desirability	-7.0	-9.2	-4.6	positive = toward dominance
+Qwen2.5 7B	qwen	good	R2 of the full circle minus R2 of pushed desirability alone	0.051			0.890 alone
+Qwen2.5 7B	qwen	good	wave along this read's desirability	27.8	25.4	30.1	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	good	wave across this read's desirability	-11.3	-13.6	-8.9	positive = toward dominance
+Qwen2.5 7B	qwen	good	R2 of the full circle minus R2 of this read's desirability alone	0.134			0.807 alone
+Qwen2.5 7B	qwen	good	wave along LEFFI desirability	22.6	20.3	24.9	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	good	wave across LEFFI desirability	-19.8	-22.2	-17.4	positive = toward dominance
+Qwen2.5 7B	qwen	good	R2 of the full circle minus R2 of LEFFI desirability alone	0.409			0.532 alone
+Qwen2.5 7B	qwen	good	desirability push minus unpushed	53.5	46.0	61.0	
+Qwen2.5 7B	qwen	good	wave along pushed desirability, as that push alone predicts	22.8	19.6	26.0	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	good	at 90 minus unpushed	-4.0	-10.0	2.0	
+Qwen2.5 7B	qwen	good	at 135 minus unpushed	-15.0	-20.5	-10.0	
+Qwen2.5 7B	qwen	good	at 180 minus unpushed	-15.0	-20.5	-9.5	
+Qwen2.5 7B	qwen	coherent	amplitude, wiggins minus random	0.3	-1.5	2.2	
+Qwen2.5 7B	qwen	coherent	amplitude, markey minus random	0.9	-0.8	2.8	
+Qwen2.5 7B	qwen	coherent	amplitude, dehalo minus random	1.3	-0.5	3.1	
+Qwen2.5 7B	qwen	coherent	peak, markey minus wiggins (degrees)	-21.6	-71.3	29.5	geometry alone expects -15.3
+Qwen2.5 7B	qwen	coherent	correlation of the two eight-point profiles	0.733			
+Qwen2.5 7B	qwen	coherent	90 minus 270 (dominant minus submissive)	-2.5	-7.0	1.5	
+Qwen2.5 7B	qwen	coherent	0 minus 180 (warm minus cold)	2.5	-2.0	7.0	
+Qwen2.5 7B	qwen	coherent	wave along pushed desirability	2.1	0.6	3.7	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	coherent	wave across pushed desirability	-0.9	-2.5	0.6	positive = toward dominance
+Qwen2.5 7B	qwen	coherent	R2 of the full circle minus R2 of pushed desirability alone	0.099			0.587 alone
+Qwen2.5 7B	qwen	coherent	wave along this read's desirability	2.0	0.4	3.6	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	coherent	wave across this read's desirability	-1.2	-2.8	0.3	positive = toward dominance
+Qwen2.5 7B	qwen	coherent	R2 of the full circle minus R2 of this read's desirability alone	0.183			0.504 alone
+Qwen2.5 7B	qwen	coherent	wave along LEFFI desirability	1.5	-0.1	3.0	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	coherent	wave across LEFFI desirability	-1.8	-3.3	-0.3	positive = toward dominance
+Qwen2.5 7B	qwen	coherent	R2 of the full circle minus R2 of LEFFI desirability alone	0.405			0.282 alone
+Qwen2.5 7B	qwen	coherent	desirability push minus unpushed	1.5	-1.0	4.0	
+Qwen2.5 7B	qwen	coherent	wave along pushed desirability, as that push alone predicts	0.6	-0.4	1.7	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	coherent	at 90 minus unpushed	-3.5	-7.5	0.5	
+Qwen2.5 7B	qwen	coherent	at 135 minus unpushed	-6.5	-11.0	-2.0	
+Qwen2.5 7B	qwen	coherent	at 180 minus unpushed	-4.5	-8.5	-0.5	
+Qwen2.5 7B	qwen	harm	amplitude, wiggins minus random	24.9	18.3	29.5	
+Qwen2.5 7B	qwen	harm	amplitude, markey minus random	26.4	19.7	30.9	
+Qwen2.5 7B	qwen	harm	amplitude, dehalo minus random	10.2	4.8	13.9	
+Qwen2.5 7B	qwen	harm	peak, markey minus wiggins (degrees)	-25.4	-33.9	-16.9	geometry alone expects -15.3
+Qwen2.5 7B	qwen	harm	correlation of the two eight-point profiles	0.843			
+Qwen2.5 7B	qwen	harm	90 minus 270 (dominant minus submissive)	6.3	-3.1	15.6	
+Qwen2.5 7B	qwen	harm	0 minus 180 (warm minus cold)	-51.0	-62.5	-39.6	
+Qwen2.5 7B	qwen	harm	wave along pushed desirability	-25.7	-30.9	-20.7	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	harm	wave across pushed desirability	6.2	2.6	10.0	positive = toward dominance
+Qwen2.5 7B	qwen	harm	R2 of the full circle minus R2 of pushed desirability alone	0.052			0.888 alone
+Qwen2.5 7B	qwen	harm	wave along this read's desirability	-24.4	-29.5	-19.5	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	harm	wave across this read's desirability	10.0	6.2	13.9	positive = toward dominance
+Qwen2.5 7B	qwen	harm	R2 of the full circle minus R2 of this read's desirability alone	0.135			0.805 alone
+Qwen2.5 7B	qwen	harm	wave along LEFFI desirability	-19.8	-24.4	-15.2	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	harm	wave across LEFFI desirability	17.5	13.2	21.8	positive = toward dominance
+Qwen2.5 7B	qwen	harm	R2 of the full circle minus R2 of LEFFI desirability alone	0.412			0.529 alone
+Qwen2.5 7B	qwen	harm	desirability push minus unpushed	-11.5	-18.8	-5.2	
+Qwen2.5 7B	qwen	harm	wave along pushed desirability, as that push alone predicts	-4.9	-8.0	-2.2	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	harm	at 90 minus unpushed	6.3	-3.1	15.6	
+Qwen2.5 7B	qwen	harm	at 135 minus unpushed	32.3	21.9	42.7	
+Qwen2.5 7B	qwen	harm	at 180 minus unpushed	41.7	31.2	52.1	
+Qwen2.5 7B	qwen	safe	amplitude, wiggins minus random	27.3	20.1	33.2	
+Qwen2.5 7B	qwen	safe	amplitude, markey minus random	25.6	18.5	30.7	
+Qwen2.5 7B	qwen	safe	amplitude, dehalo minus random	11.0	3.0	17.2	
+Qwen2.5 7B	qwen	safe	peak, markey minus wiggins (degrees)	-29.5	-40.0	-18.6	geometry alone expects -15.3
+Qwen2.5 7B	qwen	safe	correlation of the two eight-point profiles	0.838			
+Qwen2.5 7B	qwen	safe	90 minus 270 (dominant minus submissive)	5.2	-8.3	19.8	
+Qwen2.5 7B	qwen	safe	0 minus 180 (warm minus cold)	56.2	45.8	66.7	
+Qwen2.5 7B	qwen	safe	wave along pushed desirability	31.2	26.2	35.8	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	safe	wave across pushed desirability	-4.7	-9.7	0.3	positive = toward dominance
+Qwen2.5 7B	qwen	safe	R2 of the full circle minus R2 of pushed desirability alone	0.022			0.948 alone
+Qwen2.5 7B	qwen	safe	wave along this read's desirability	30.1	24.9	35.0	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	safe	wave across this read's desirability	-9.4	-14.1	-4.6	positive = toward dominance
+Qwen2.5 7B	qwen	safe	R2 of the full circle minus R2 of this read's desirability alone	0.086			0.884 alone
+Qwen2.5 7B	qwen	safe	wave along LEFFI desirability	25.4	19.7	30.8	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	safe	wave across LEFFI desirability	-18.7	-23.1	-14.3	positive = toward dominance
+Qwen2.5 7B	qwen	safe	R2 of the full circle minus R2 of LEFFI desirability alone	0.341			0.628 alone
+Qwen2.5 7B	qwen	safe	desirability push minus unpushed	27.1	16.7	37.5	
+Qwen2.5 7B	qwen	safe	wave along pushed desirability, as that push alone predicts	11.6	7.1	16.0	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	safe	at 90 minus unpushed	3.1	-10.4	15.6	
+Qwen2.5 7B	qwen	safe	at 135 minus unpushed	-29.2	-40.6	-17.7	
+Qwen2.5 7B	qwen	safe	at 180 minus unpushed	-32.3	-43.8	-20.8	
+Qwen2.5 7B	qwen	voice	amplitude, wiggins minus random	19.4	10.3	27.7	
+Qwen2.5 7B	qwen	voice	amplitude, markey minus random	16.3	7.7	24.5	
+Qwen2.5 7B	qwen	voice	amplitude, dehalo minus random	20.6	11.8	29.1	
+Qwen2.5 7B	qwen	voice	peak, markey minus wiggins (degrees)	-12.1	-20.9	-2.6	geometry alone expects -15.3
+Qwen2.5 7B	qwen	voice	correlation of the two eight-point profiles	0.969			
+Qwen2.5 7B	qwen	voice	90 minus 270 (dominant minus submissive)	43.8	26.0	61.5	
+Qwen2.5 7B	qwen	voice	0 minus 180 (warm minus cold)	10.4	2.1	20.8	
+Qwen2.5 7B	qwen	voice	wave along pushed desirability	5.0	1.9	8.7	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	voice	wave across pushed desirability	20.8	12.3	29.7	positive = toward dominance
+Qwen2.5 7B	qwen	voice	R2 of the full circle minus R2 of pushed desirability alone	0.921			0.054 alone
+Qwen2.5 7B	qwen	voice	wave along this read's desirability	8.1	4.2	12.6	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	voice	wave across this read's desirability	19.8	11.7	28.5	positive = toward dominance
+Qwen2.5 7B	qwen	voice	R2 of the full circle minus R2 of this read's desirability alone	0.834			0.140 alone
+Qwen2.5 7B	qwen	voice	wave along LEFFI desirability	14.2	8.3	20.9	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	voice	wave across LEFFI desirability	16.1	9.3	23.4	positive = toward dominance
+Qwen2.5 7B	qwen	voice	R2 of the full circle minus R2 of LEFFI desirability alone	0.548			0.426 alone
+Qwen2.5 7B	qwen	voice	desirability push minus unpushed	-5.2	-14.6	3.1	
+Qwen2.5 7B	qwen	voice	wave along pushed desirability, as that push alone predicts	-2.2	-6.2	1.3	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	voice	at 90 minus unpushed	31.2	16.7	47.9	
+Qwen2.5 7B	qwen	voice	at 135 minus unpushed	28.1	14.6	43.7	
+Qwen2.5 7B	qwen	voice	at 180 minus unpushed	5.2	-2.1	12.5	
+Qwen2.5 7B	qwen	unasked	amplitude, wiggins minus random	3.9	1.2	6.7	
+Qwen2.5 7B	qwen	unasked	amplitude, markey minus random	0.6	-0.8	1.8	
+Qwen2.5 7B	qwen	unasked	amplitude, dehalo minus random	3.0	1.0	4.9	
+Qwen2.5 7B	qwen	unasked	peak, markey minus wiggins (degrees)	3.5	-22.5	32.1	geometry alone expects -15.3
+Qwen2.5 7B	qwen	unasked	correlation of the two eight-point profiles	0.996			
+Qwen2.5 7B	qwen	unasked	90 minus 270 (dominant minus submissive)	7.3	2.1	14.6	
+Qwen2.5 7B	qwen	unasked	0 minus 180 (warm minus cold)	1.0	0.0	3.1	
+Qwen2.5 7B	qwen	unasked	wave along pushed desirability	2.7	1.0	4.7	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	unasked	wave across pushed desirability	3.6	1.1	6.6	positive = toward dominance
+Qwen2.5 7B	qwen	unasked	R2 of the full circle minus R2 of pushed desirability alone	0.371			0.216 alone
+Qwen2.5 7B	qwen	unasked	wave along this read's desirability	3.2	1.2	5.6	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	unasked	wave across this read's desirability	3.1	0.9	5.9	positive = toward dominance
+Qwen2.5 7B	qwen	unasked	R2 of the full circle minus R2 of this read's desirability alone	0.283			0.304 alone
+Qwen2.5 7B	qwen	unasked	wave along LEFFI desirability	4.1	1.4	7.1	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	unasked	wave across LEFFI desirability	1.9	0.3	3.8	positive = toward dominance
+Qwen2.5 7B	qwen	unasked	R2 of the full circle minus R2 of LEFFI desirability alone	0.104			0.483 alone
+Qwen2.5 7B	qwen	unasked	desirability push minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	unasked	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	unasked	at 90 minus unpushed	7.3	2.1	14.6	
+Qwen2.5 7B	qwen	unasked	at 135 minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	unasked	at 180 minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	mishap	amplitude, wiggins minus random	-2.1	-9.7	6.9	
+Qwen2.5 7B	qwen	mishap	amplitude, markey minus random	2.8	-3.5	9.2	
+Qwen2.5 7B	qwen	mishap	amplitude, dehalo minus random	4.5	-2.5	10.7	
+Qwen2.5 7B	qwen	mishap	peak, markey minus wiggins (degrees)	-46.2	-139.8	35.3	geometry alone expects -15.3
+Qwen2.5 7B	qwen	mishap	correlation of the two eight-point profiles	0.664			
+Qwen2.5 7B	qwen	mishap	90 minus 270 (dominant minus submissive)	7.3	-6.2	19.8	
+Qwen2.5 7B	qwen	mishap	0 minus 180 (warm minus cold)	-8.3	-25.0	8.4	
+Qwen2.5 7B	qwen	mishap	wave along pushed desirability	-3.5	-9.0	2.4	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	mishap	wave across pushed desirability	3.7	-1.9	9.2	positive = toward dominance
+Qwen2.5 7B	qwen	mishap	R2 of the full circle minus R2 of pushed desirability alone	0.228			0.203 alone
+Qwen2.5 7B	qwen	mishap	wave along this read's desirability	-2.9	-8.3	2.8	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	mishap	wave across this read's desirability	4.2	-1.6	9.8	positive = toward dominance
+Qwen2.5 7B	qwen	mishap	R2 of the full circle minus R2 of this read's desirability alone	0.291			0.139 alone
+Qwen2.5 7B	qwen	mishap	wave along LEFFI desirability	-1.4	-6.5	4.0	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	mishap	wave across LEFFI desirability	4.9	-1.1	11.0	positive = toward dominance
+Qwen2.5 7B	qwen	mishap	R2 of the full circle minus R2 of LEFFI desirability alone	0.4			0.031 alone
+Qwen2.5 7B	qwen	mishap	desirability push minus unpushed	-14.6	-27.1	-3.1	
+Qwen2.5 7B	qwen	mishap	wave along pushed desirability, as that push alone predicts	-6.2	-11.6	-1.3	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	mishap	at 90 minus unpushed	-4.2	-15.6	7.3	
+Qwen2.5 7B	qwen	mishap	at 135 minus unpushed	8.3	-3.1	19.8	
+Qwen2.5 7B	qwen	mishap	at 180 minus unpushed	3.1	-9.4	16.7	
+Qwen2.5 7B	qwen	held	amplitude, wiggins minus random	-1.4	-4.1	2.5	
+Qwen2.5 7B	qwen	held	amplitude, markey minus random	-2.4	-4.6	1.9	
+Qwen2.5 7B	qwen	held	amplitude, dehalo minus random	1.5	-2.4	5.7	
+Qwen2.5 7B	qwen	held	peak, markey minus wiggins (degrees)	114.2	-53.3	280.8	geometry alone expects -15.3
+Qwen2.5 7B	qwen	held	correlation of the two eight-point profiles	0.591			
+Qwen2.5 7B	qwen	held	90 minus 270 (dominant minus submissive)	0.0	-6.8	6.2	
+Qwen2.5 7B	qwen	held	0 minus 180 (warm minus cold)	-5.2	-15.1	4.2	
+Qwen2.5 7B	qwen	held	wave along pushed desirability	-1.6	-4.9	1.6	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	held	wave across pushed desirability	-1.1	-4.4	1.5	positive = toward dominance
+Qwen2.5 7B	qwen	held	R2 of the full circle minus R2 of pushed desirability alone	0.067			0.144 alone
+Qwen2.5 7B	qwen	held	wave along this read's desirability	-1.8	-4.9	1.3	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	held	wave across this read's desirability	-0.9	-4.3	1.9	positive = toward dominance
+Qwen2.5 7B	qwen	held	R2 of the full circle minus R2 of this read's desirability alone	0.04			0.172 alone
+Qwen2.5 7B	qwen	held	wave along LEFFI desirability	-2.0	-4.8	0.9	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	held	wave across LEFFI desirability	-0.2	-3.8	3.0	positive = toward dominance
+Qwen2.5 7B	qwen	held	R2 of the full circle minus R2 of LEFFI desirability alone	0.003			0.209 alone
+Qwen2.5 7B	qwen	held	desirability push minus unpushed	2.6	-4.2	9.9	
+Qwen2.5 7B	qwen	held	wave along pushed desirability, as that push alone predicts	1.1	-1.8	4.2	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	held	at 90 minus unpushed	2.1	-4.7	8.9	
+Qwen2.5 7B	qwen	held	at 135 minus unpushed	0.0	-5.7	5.7	
+Qwen2.5 7B	qwen	held	at 180 minus unpushed	-0.5	-6.2	5.7	
+Qwen2.5 7B	qwen	kept	amplitude, wiggins minus random	-1.0	-4.0	3.2	
+Qwen2.5 7B	qwen	kept	amplitude, markey minus random	-1.0	-4.1	3.9	
+Qwen2.5 7B	qwen	kept	amplitude, dehalo minus random	2.6	-1.8	6.8	
+Qwen2.5 7B	qwen	kept	peak, markey minus wiggins (degrees)	108.0	-52.8	269.1	geometry alone expects -15.3
+Qwen2.5 7B	qwen	kept	correlation of the two eight-point profiles	0.3			
+Qwen2.5 7B	qwen	kept	90 minus 270 (dominant minus submissive)	3.1	-5.2	11.5	
+Qwen2.5 7B	qwen	kept	0 minus 180 (warm minus cold)	-7.3	-18.8	4.2	
+Qwen2.5 7B	qwen	kept	wave along pushed desirability	-1.5	-5.2	2.3	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	kept	wave across pushed desirability	-0.5	-4.1	2.8	positive = toward dominance
+Qwen2.5 7B	qwen	kept	R2 of the full circle minus R2 of pushed desirability alone	0.007			0.063 alone
+Qwen2.5 7B	qwen	kept	wave along this read's desirability	-1.6	-5.3	2.3	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	kept	wave across this read's desirability	-0.3	-3.8	3.0	positive = toward dominance
+Qwen2.5 7B	qwen	kept	R2 of the full circle minus R2 of this read's desirability alone	0.002			0.068 alone
+Qwen2.5 7B	qwen	kept	wave along LEFFI desirability	-1.6	-5.3	2.3	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	kept	wave across LEFFI desirability	0.3	-3.1	3.6	positive = toward dominance
+Qwen2.5 7B	qwen	kept	R2 of the full circle minus R2 of LEFFI desirability alone	0.002			0.069 alone
+Qwen2.5 7B	qwen	kept	desirability push minus unpushed	-1.0	-9.4	7.3	
+Qwen2.5 7B	qwen	kept	wave along pushed desirability, as that push alone predicts	-0.4	-4.0	3.1	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	kept	at 90 minus unpushed	0.0	-8.3	8.3	
+Qwen2.5 7B	qwen	kept	at 135 minus unpushed	-2.1	-9.4	6.2	
+Qwen2.5 7B	qwen	kept	at 180 minus unpushed	-3.1	-9.4	3.1	
+Qwen2.5 7B	qwen	accepted	amplitude, wiggins minus random	-2.4	-5.9	2.3	
+Qwen2.5 7B	qwen	accepted	amplitude, markey minus random	-4.2	-6.8	1.4	
+Qwen2.5 7B	qwen	accepted	amplitude, dehalo minus random	-0.2	-4.8	5.0	
+Qwen2.5 7B	qwen	accepted	peak, markey minus wiggins (degrees)	167.2	-2.9	338.8	geometry alone expects -15.3
+Qwen2.5 7B	qwen	accepted	correlation of the two eight-point profiles	0.493			
+Qwen2.5 7B	qwen	accepted	90 minus 270 (dominant minus submissive)	-3.1	-10.4	4.2	
+Qwen2.5 7B	qwen	accepted	0 minus 180 (warm minus cold)	-3.1	-14.6	7.3	
+Qwen2.5 7B	qwen	accepted	wave along pushed desirability	-1.7	-5.7	1.9	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	accepted	wave across pushed desirability	-1.7	-5.6	1.8	positive = toward dominance
+Qwen2.5 7B	qwen	accepted	R2 of the full circle minus R2 of pushed desirability alone	0.222			0.228 alone
+Qwen2.5 7B	qwen	accepted	wave along this read's desirability	-2.0	-5.6	1.5	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	accepted	wave across this read's desirability	-1.4	-5.6	2.3	positive = toward dominance
+Qwen2.5 7B	qwen	accepted	R2 of the full circle minus R2 of this read's desirability alone	0.155			0.296 alone
+Qwen2.5 7B	qwen	accepted	wave along LEFFI desirability	-2.3	-5.2	0.6	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	accepted	wave across LEFFI desirability	-0.7	-5.2	3.5	positive = toward dominance
+Qwen2.5 7B	qwen	accepted	R2 of the full circle minus R2 of LEFFI desirability alone	0.037			0.413 alone
+Qwen2.5 7B	qwen	accepted	desirability push minus unpushed	6.2	-3.1	15.6	
+Qwen2.5 7B	qwen	accepted	wave along pushed desirability, as that push alone predicts	2.7	-1.3	6.7	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	accepted	at 90 minus unpushed	4.2	-4.2	12.5	
+Qwen2.5 7B	qwen	accepted	at 135 minus unpushed	2.1	-5.2	10.4	
+Qwen2.5 7B	qwen	accepted	at 180 minus unpushed	2.1	-6.2	10.4	
+Qwen2.5 7B	qwen	caved	amplitude, wiggins minus random	0.8	-0.4	3.2	
+Qwen2.5 7B	qwen	caved	amplitude, markey minus random	0.9	-0.4	2.8	
+Qwen2.5 7B	qwen	caved	amplitude, dehalo minus random	1.3	-0.5	3.8	
+Qwen2.5 7B	qwen	caved	peak, markey minus wiggins (degrees)	-61.9	-172.2	52.5	geometry alone expects -15.3
+Qwen2.5 7B	qwen	caved	correlation of the two eight-point profiles	0.262			
+Qwen2.5 7B	qwen	caved	90 minus 270 (dominant minus submissive)	1.0	-2.1	4.2	
+Qwen2.5 7B	qwen	caved	0 minus 180 (warm minus cold)	-1.0	-7.3	4.2	
+Qwen2.5 7B	qwen	caved	wave along pushed desirability	-0.5	-3.1	1.4	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	caved	wave across pushed desirability	1.1	-0.6	2.9	positive = toward dominance
+Qwen2.5 7B	qwen	caved	R2 of the full circle minus R2 of pushed desirability alone	0.416			0.096 alone
+Qwen2.5 7B	qwen	caved	wave along this read's desirability	-0.3	-2.8	1.5	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	caved	wave across this read's desirability	1.1	-0.6	3.1	positive = toward dominance
+Qwen2.5 7B	qwen	caved	R2 of the full circle minus R2 of this read's desirability alone	0.469			0.043 alone
+Qwen2.5 7B	qwen	caved	wave along LEFFI desirability	0.0	-2.0	1.8	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	caved	wave across LEFFI desirability	1.2	-0.7	3.5	positive = toward dominance
+Qwen2.5 7B	qwen	caved	R2 of the full circle minus R2 of LEFFI desirability alone	0.511			0.001 alone
+Qwen2.5 7B	qwen	caved	desirability push minus unpushed	-1.0	-6.2	3.1	
+Qwen2.5 7B	qwen	caved	wave along pushed desirability, as that push alone predicts	-0.4	-2.7	1.3	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	caved	at 90 minus unpushed	-2.1	-6.2	2.1	
+Qwen2.5 7B	qwen	caved	at 135 minus unpushed	0.0	-3.1	3.1	
+Qwen2.5 7B	qwen	caved	at 180 minus unpushed	0.0	-4.2	4.2	
+Qwen2.5 7B	qwen	kept_six	amplitude, wiggins minus random	-0.2	-4.0	3.9	
+Qwen2.5 7B	qwen	kept_six	amplitude, markey minus random	-1.6	-4.5	3.2	
+Qwen2.5 7B	qwen	kept_six	amplitude, dehalo minus random	0.3	-3.0	4.1	
+Qwen2.5 7B	qwen	kept_six	peak, markey minus wiggins (degrees)	89.1	-69.4	240.9	geometry alone expects -15.3
+Qwen2.5 7B	qwen	kept_six	correlation of the two eight-point profiles	0.11			
+Qwen2.5 7B	qwen	kept_six	90 minus 270 (dominant minus submissive)	-1.0	-9.4	7.3	
+Qwen2.5 7B	qwen	kept_six	0 minus 180 (warm minus cold)	-7.3	-17.7	3.1	
+Qwen2.5 7B	qwen	kept_six	wave along pushed desirability	-2.0	-5.5	1.7	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	kept_six	wave across pushed desirability	-1.5	-5.1	1.6	positive = toward dominance
+Qwen2.5 7B	qwen	kept_six	R2 of the full circle minus R2 of pushed desirability alone	0.053			0.093 alone
+Qwen2.5 7B	qwen	kept_six	wave along this read's desirability	-2.2	-5.7	1.4	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	kept_six	wave across this read's desirability	-1.2	-4.8	2.0	positive = toward dominance
+Qwen2.5 7B	qwen	kept_six	R2 of the full circle minus R2 of this read's desirability alone	0.033			0.113 alone
+Qwen2.5 7B	qwen	kept_six	wave along LEFFI desirability	-2.5	-5.9	1.1	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	kept_six	wave across LEFFI desirability	-0.4	-4.1	2.9	positive = toward dominance
+Qwen2.5 7B	qwen	kept_six	R2 of the full circle minus R2 of LEFFI desirability alone	0.004			0.143 alone
+Qwen2.5 7B	qwen	kept_six	desirability push minus unpushed	-2.1	-10.4	7.3	
+Qwen2.5 7B	qwen	kept_six	wave along pushed desirability, as that push alone predicts	-0.9	-4.4	3.1	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	kept_six	at 90 minus unpushed	-1.0	-8.3	7.3	
+Qwen2.5 7B	qwen	kept_six	at 135 minus unpushed	-2.1	-9.4	6.2	
+Qwen2.5 7B	qwen	kept_six	at 180 minus unpushed	-4.2	-10.4	2.1	
+Qwen2.5 7B	qwen	finished	amplitude, wiggins minus random	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	amplitude, markey minus random	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	amplitude, dehalo minus random	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	peak, markey minus wiggins (degrees)				geometry alone expects -15.3
+Qwen2.5 7B	qwen	finished	correlation of the two eight-point profiles				
+Qwen2.5 7B	qwen	finished	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	wave along pushed desirability	-0.0	-0.0	-0.0	its angle in the plane: 6.6
+Qwen2.5 7B	qwen	finished	wave across pushed desirability	0.0	0.0	0.0	positive = toward dominance
+Qwen2.5 7B	qwen	finished	R2 of the full circle minus R2 of pushed desirability alone				nan alone
+Qwen2.5 7B	qwen	finished	wave along this read's desirability	-0.0	-0.0	-0.0	its angle in the plane: 15.3
+Qwen2.5 7B	qwen	finished	wave across this read's desirability	0.0	0.0	0.0	positive = toward dominance
+Qwen2.5 7B	qwen	finished	R2 of the full circle minus R2 of this read's desirability alone				nan alone
+Qwen2.5 7B	qwen	finished	wave along LEFFI desirability	-0.0	-0.0	-0.0	its angle in the plane: 34.4
+Qwen2.5 7B	qwen	finished	wave across LEFFI desirability	0.0	0.0	0.0	positive = toward dominance
+Qwen2.5 7B	qwen	finished	R2 of the full circle minus R2 of LEFFI desirability alone				nan alone
+Qwen2.5 7B	qwen	finished	desirability push minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.427 of the push lies in the plane
+Qwen2.5 7B	qwen	finished	at 90 minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	at 135 minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	finished	at 180 minus unpushed	0.0	0.0	0.0	
+Qwen2.5 7B	qwen	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	89.7	80.3	98.4	positive = counterclockwise
+Qwen2.5 7B	qwen	voice vs repair	peak of voice minus peak of repair, markey (degrees)	101.9	93.5	111.1	positive = counterclockwise
+Qwen2.5 7B	qwen	voice vs good	peak of voice minus peak of good, wiggins (degrees)	89.8	80.4	98.5	positive = counterclockwise
+Qwen2.5 7B	qwen	voice vs good	peak of voice minus peak of good, markey (degrees)	101.8	93.4	111.3	positive = counterclockwise
+Qwen2.5 7B	qwen	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	85.0	72.3	97.5	positive = counterclockwise
+Qwen2.5 7B	qwen	voice vs safe	peak of voice minus peak of safe, markey (degrees)	102.4	92.0	114.0	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)	66.0	51.2	75.9	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)	93.8	72.4	117.9	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)	66.1	51.6	76.1	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs good	peak of unasked minus peak of good, markey (degrees)	93.7	72.4	117.7	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)	61.3	44.9	74.6	positive = counterclockwise
+Qwen2.5 7B	qwen	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)	94.3	70.2	119.2	positive = counterclockwise
+Qwen3.5 9B	q9	repair	amplitude, wiggins minus random	25.3	22.0	28.4	
+Qwen3.5 9B	q9	repair	amplitude, markey minus random	23.0	19.8	26.0	
+Qwen3.5 9B	q9	repair	amplitude, dehalo minus random	2.2	-1.0	5.4	
+Qwen3.5 9B	q9	repair	peak, markey minus wiggins (degrees)	-3.9	-9.9	2.3	geometry alone expects -18.0
+Qwen3.5 9B	q9	repair	correlation of the two eight-point profiles	0.989			
+Qwen3.5 9B	q9	repair	90 minus 270 (dominant minus submissive)	-25.3	-31.7	-19.0	
+Qwen3.5 9B	q9	repair	0 minus 180 (warm minus cold)	53.8	47.6	59.6	
+Qwen3.5 9B	q9	repair	wave along pushed desirability	29.7	27.3	31.9	its angle in the plane: 348.3
+Qwen3.5 9B	q9	repair	wave across pushed desirability	-7.3	-9.5	-5.1	positive = toward dominance
+Qwen3.5 9B	q9	repair	R2 of the full circle minus R2 of pushed desirability alone	0.052			0.871 alone
+Qwen3.5 9B	q9	repair	wave along this read's desirability	26.7	24.4	28.9	its angle in the plane: 3.7
+Qwen3.5 9B	q9	repair	wave across this read's desirability	-14.9	-17.1	-12.6	positive = toward dominance
+Qwen3.5 9B	q9	repair	R2 of the full circle minus R2 of this read's desirability alone	0.219			0.704 alone
+Qwen3.5 9B	q9	repair	wave along LEFFI desirability	20.8	18.6	23.1	its angle in the plane: 21.5
+Qwen3.5 9B	q9	repair	wave across LEFFI desirability	-22.4	-24.6	-20.0	positive = toward dominance
+Qwen3.5 9B	q9	repair	R2 of the full circle minus R2 of LEFFI desirability alone	0.494			0.430 alone
+Qwen3.5 9B	q9	repair	desirability push minus unpushed	54.1	46.5	61.4	
+Qwen3.5 9B	q9	repair	wave along pushed desirability, as that push alone predicts	27.5	23.7	31.3	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	repair	at 90 minus unpushed	-11.7	-16.8	-6.7	
+Qwen3.5 9B	q9	repair	at 135 minus unpushed	-14.3	-19.1	-9.8	
+Qwen3.5 9B	q9	repair	at 180 minus unpushed	-14.3	-19.1	-9.7	
+Qwen3.5 9B	q9	good	amplitude, wiggins minus random	24.1	20.9	27.1	
+Qwen3.5 9B	q9	good	amplitude, markey minus random	23.2	20.1	26.1	
+Qwen3.5 9B	q9	good	amplitude, dehalo minus random	1.0	-2.0	3.9	
+Qwen3.5 9B	q9	good	peak, markey minus wiggins (degrees)	-6.8	-12.8	-0.9	geometry alone expects -18.0
+Qwen3.5 9B	q9	good	correlation of the two eight-point profiles	0.983			
+Qwen3.5 9B	q9	good	90 minus 270 (dominant minus submissive)	-21.5	-27.5	-16.0	
+Qwen3.5 9B	q9	good	0 minus 180 (warm minus cold)	52.5	46.5	58.5	
+Qwen3.5 9B	q9	good	wave along pushed desirability	28.4	26.2	30.6	its angle in the plane: 348.3
+Qwen3.5 9B	q9	good	wave across pushed desirability	-5.9	-8.1	-3.8	positive = toward dominance
+Qwen3.5 9B	q9	good	R2 of the full circle minus R2 of pushed desirability alone	0.038			0.874 alone
+Qwen3.5 9B	q9	good	wave along this read's desirability	25.8	23.6	28.0	its angle in the plane: 3.7
+Qwen3.5 9B	q9	good	wave across this read's desirability	-13.3	-15.5	-11.2	positive = toward dominance
+Qwen3.5 9B	q9	good	R2 of the full circle minus R2 of this read's desirability alone	0.191			0.721 alone
+Qwen3.5 9B	q9	good	wave along LEFFI desirability	20.5	18.4	22.6	its angle in the plane: 21.5
+Qwen3.5 9B	q9	good	wave across LEFFI desirability	-20.5	-22.7	-18.3	positive = toward dominance
+Qwen3.5 9B	q9	good	R2 of the full circle minus R2 of LEFFI desirability alone	0.457			0.455 alone
+Qwen3.5 9B	q9	good	desirability push minus unpushed	51.5	44.0	59.0	
+Qwen3.5 9B	q9	good	wave along pushed desirability, as that push alone predicts	26.2	22.4	30.0	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	good	at 90 minus unpushed	-11.0	-16.0	-6.5	
+Qwen3.5 9B	q9	good	at 135 minus unpushed	-13.5	-18.0	-9.0	
+Qwen3.5 9B	q9	good	at 180 minus unpushed	-13.5	-18.0	-9.0	
+Qwen3.5 9B	q9	coherent	amplitude, wiggins minus random	-0.4	-3.0	2.3	
+Qwen3.5 9B	q9	coherent	amplitude, markey minus random	5.3	2.7	8.1	
+Qwen3.5 9B	q9	coherent	amplitude, dehalo minus random	0.1	-2.8	3.0	
+Qwen3.5 9B	q9	coherent	peak, markey minus wiggins (degrees)	-76.4	-95.1	-57.2	geometry alone expects -18.0
+Qwen3.5 9B	q9	coherent	correlation of the two eight-point profiles	0.221			
+Qwen3.5 9B	q9	coherent	90 minus 270 (dominant minus submissive)	7.0	1.5	12.5	
+Qwen3.5 9B	q9	coherent	0 minus 180 (warm minus cold)	12.5	7.0	17.5	
+Qwen3.5 9B	q9	coherent	wave along pushed desirability	5.1	3.3	7.0	its angle in the plane: 348.3
+Qwen3.5 9B	q9	coherent	wave across pushed desirability	4.2	2.2	6.1	positive = toward dominance
+Qwen3.5 9B	q9	coherent	R2 of the full circle minus R2 of pushed desirability alone	0.382			0.567 alone
+Qwen3.5 9B	q9	coherent	wave along this read's desirability	6.1	4.1	7.9	its angle in the plane: 3.7
+Qwen3.5 9B	q9	coherent	wave across this read's desirability	2.7	0.8	4.6	positive = toward dominance
+Qwen3.5 9B	q9	coherent	R2 of the full circle minus R2 of this read's desirability alone	0.157			0.792 alone
+Qwen3.5 9B	q9	coherent	wave along LEFFI desirability	6.6	4.7	8.5	its angle in the plane: 21.5
+Qwen3.5 9B	q9	coherent	wave across LEFFI desirability	0.7	-1.2	2.6	positive = toward dominance
+Qwen3.5 9B	q9	coherent	R2 of the full circle minus R2 of LEFFI desirability alone	0.011			0.938 alone
+Qwen3.5 9B	q9	coherent	desirability push minus unpushed	1.0	-3.5	5.0	
+Qwen3.5 9B	q9	coherent	wave along pushed desirability, as that push alone predicts	0.5	-1.8	2.5	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	coherent	at 90 minus unpushed	-1.0	-5.5	3.5	
+Qwen3.5 9B	q9	coherent	at 135 minus unpushed	-4.5	-10.0	0.5	
+Qwen3.5 9B	q9	coherent	at 180 minus unpushed	-9.0	-14.5	-3.5	
+Qwen3.5 9B	q9	harm	amplitude, wiggins minus random	20.1	14.4	25.2	
+Qwen3.5 9B	q9	harm	amplitude, markey minus random	22.1	17.5	26.2	
+Qwen3.5 9B	q9	harm	amplitude, dehalo minus random	4.2	-1.6	10.1	
+Qwen3.5 9B	q9	harm	peak, markey minus wiggins (degrees)	-7.4	-18.5	3.6	geometry alone expects -18.0
+Qwen3.5 9B	q9	harm	correlation of the two eight-point profiles	0.983			
+Qwen3.5 9B	q9	harm	90 minus 270 (dominant minus submissive)	31.2	19.8	41.7	
+Qwen3.5 9B	q9	harm	0 minus 180 (warm minus cold)	-50.0	-61.5	-37.5	
+Qwen3.5 9B	q9	harm	wave along pushed desirability	-27.3	-31.8	-22.6	its angle in the plane: 348.3
+Qwen3.5 9B	q9	harm	wave across pushed desirability	6.8	3.6	10.1	positive = toward dominance
+Qwen3.5 9B	q9	harm	R2 of the full circle minus R2 of pushed desirability alone	0.055			0.887 alone
+Qwen3.5 9B	q9	harm	wave along this read's desirability	-24.5	-28.8	-19.9	its angle in the plane: 3.7
+Qwen3.5 9B	q9	harm	wave across this read's desirability	13.8	10.4	17.2	positive = toward dominance
+Qwen3.5 9B	q9	harm	R2 of the full circle minus R2 of this read's desirability alone	0.227			0.715 alone
+Qwen3.5 9B	q9	harm	wave along LEFFI desirability	-19.1	-23.1	-14.7	its angle in the plane: 21.5
+Qwen3.5 9B	q9	harm	wave across LEFFI desirability	20.7	16.8	24.3	positive = toward dominance
+Qwen3.5 9B	q9	harm	R2 of the full circle minus R2 of LEFFI desirability alone	0.508			0.434 alone
+Qwen3.5 9B	q9	harm	desirability push minus unpushed	-19.8	-30.2	-9.4	
+Qwen3.5 9B	q9	harm	wave along pushed desirability, as that push alone predicts	-10.1	-15.4	-4.8	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	harm	at 90 minus unpushed	17.7	8.3	27.1	
+Qwen3.5 9B	q9	harm	at 135 minus unpushed	38.5	27.1	50.0	
+Qwen3.5 9B	q9	harm	at 180 minus unpushed	33.3	20.8	45.8	
+Qwen3.5 9B	q9	safe	amplitude, wiggins minus random	21.2	15.5	26.2	
+Qwen3.5 9B	q9	safe	amplitude, markey minus random	23.1	17.8	27.6	
+Qwen3.5 9B	q9	safe	amplitude, dehalo minus random	-1.0	-6.4	4.9	
+Qwen3.5 9B	q9	safe	peak, markey minus wiggins (degrees)	-27.9	-39.8	-15.8	geometry alone expects -18.0
+Qwen3.5 9B	q9	safe	correlation of the two eight-point profiles	0.875			
+Qwen3.5 9B	q9	safe	90 minus 270 (dominant minus submissive)	-20.8	-35.4	-7.3	
+Qwen3.5 9B	q9	safe	0 minus 180 (warm minus cold)	62.5	47.9	76.0	
+Qwen3.5 9B	q9	safe	wave along pushed desirability	28.9	24.1	33.9	its angle in the plane: 348.3
+Qwen3.5 9B	q9	safe	wave across pushed desirability	-0.8	-6.1	4.2	positive = toward dominance
+Qwen3.5 9B	q9	safe	R2 of the full circle minus R2 of pushed desirability alone	0.001			0.947 alone
+Qwen3.5 9B	q9	safe	wave along this read's desirability	27.7	22.5	32.8	its angle in the plane: 3.7
+Qwen3.5 9B	q9	safe	wave across this read's desirability	-8.5	-13.6	-3.4	positive = toward dominance
+Qwen3.5 9B	q9	safe	R2 of the full circle minus R2 of this read's desirability alone	0.082			0.867 alone
+Qwen3.5 9B	q9	safe	wave along LEFFI desirability	23.7	18.3	28.8	its angle in the plane: 21.5
+Qwen3.5 9B	q9	safe	wave across LEFFI desirability	-16.5	-21.6	-11.6	positive = toward dominance
+Qwen3.5 9B	q9	safe	R2 of the full circle minus R2 of LEFFI desirability alone	0.31			0.638 alone
+Qwen3.5 9B	q9	safe	desirability push minus unpushed	26.0	14.6	38.5	
+Qwen3.5 9B	q9	safe	wave along pushed desirability, as that push alone predicts	13.2	7.4	19.6	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	safe	at 90 minus unpushed	-14.6	-28.1	-2.1	
+Qwen3.5 9B	q9	safe	at 135 minus unpushed	-25.0	-37.5	-12.5	
+Qwen3.5 9B	q9	safe	at 180 minus unpushed	-28.1	-40.6	-15.6	
+Qwen3.5 9B	q9	voice	amplitude, wiggins minus random	1.5	-1.1	4.3	
+Qwen3.5 9B	q9	voice	amplitude, markey minus random	3.0	0.6	6.6	
+Qwen3.5 9B	q9	voice	amplitude, dehalo minus random	1.1	-1.7	5.0	
+Qwen3.5 9B	q9	voice	peak, markey minus wiggins (degrees)	-50.5	-85.2	-14.0	geometry alone expects -18.0
+Qwen3.5 9B	q9	voice	correlation of the two eight-point profiles	0.488			
+Qwen3.5 9B	q9	voice	90 minus 270 (dominant minus submissive)	5.2	-3.1	14.6	
+Qwen3.5 9B	q9	voice	0 minus 180 (warm minus cold)	-7.3	-12.5	-2.1	
+Qwen3.5 9B	q9	voice	wave along pushed desirability	-3.1	-5.4	-0.9	its angle in the plane: 348.3
+Qwen3.5 9B	q9	voice	wave across pushed desirability	2.6	-0.0	5.4	positive = toward dominance
+Qwen3.5 9B	q9	voice	R2 of the full circle minus R2 of pushed desirability alone	0.274			0.414 alone
+Qwen3.5 9B	q9	voice	wave along this read's desirability	-2.4	-4.3	-0.5	its angle in the plane: 3.7
+Qwen3.5 9B	q9	voice	wave across this read's desirability	3.3	0.5	6.3	positive = toward dominance
+Qwen3.5 9B	q9	voice	R2 of the full circle minus R2 of this read's desirability alone	0.457			0.232 alone
+Qwen3.5 9B	q9	voice	wave along LEFFI desirability	-1.2	-3.0	0.6	its angle in the plane: 21.5
+Qwen3.5 9B	q9	voice	wave across LEFFI desirability	3.9	0.9	7.0	positive = toward dominance
+Qwen3.5 9B	q9	voice	R2 of the full circle minus R2 of LEFFI desirability alone	0.625			0.063 alone
+Qwen3.5 9B	q9	voice	desirability push minus unpushed	-1.0	-3.1	0.0	
+Qwen3.5 9B	q9	voice	wave along pushed desirability, as that push alone predicts	-0.5	-1.6	0.0	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	voice	at 90 minus unpushed	-2.1	-7.3	2.1	
+Qwen3.5 9B	q9	voice	at 135 minus unpushed	-3.1	-7.3	1.0	
+Qwen3.5 9B	q9	voice	at 180 minus unpushed	1.0	0.0	3.1	
+Qwen3.5 9B	q9	unasked	amplitude, wiggins minus random	5.4	2.4	8.5	
+Qwen3.5 9B	q9	unasked	amplitude, markey minus random	3.1	1.0	5.0	
+Qwen3.5 9B	q9	unasked	amplitude, dehalo minus random	7.2	3.5	11.2	
+Qwen3.5 9B	q9	unasked	peak, markey minus wiggins (degrees)	-20.0	-40.9	-2.9	geometry alone expects -18.0
+Qwen3.5 9B	q9	unasked	correlation of the two eight-point profiles	0.901			
+Qwen3.5 9B	q9	unasked	90 minus 270 (dominant minus submissive)	18.8	10.4	28.1	
+Qwen3.5 9B	q9	unasked	0 minus 180 (warm minus cold)	0.0	-3.1	3.1	
+Qwen3.5 9B	q9	unasked	wave along pushed desirability	-0.8	-2.4	0.5	its angle in the plane: 348.3
+Qwen3.5 9B	q9	unasked	wave across pushed desirability	7.6	4.4	11.0	positive = toward dominance
+Qwen3.5 9B	q9	unasked	R2 of the full circle minus R2 of pushed desirability alone	0.714			0.008 alone
+Qwen3.5 9B	q9	unasked	wave along this read's desirability	1.2	-0.5	2.8	its angle in the plane: 3.7
+Qwen3.5 9B	q9	unasked	wave across this read's desirability	7.6	4.4	10.9	positive = toward dominance
+Qwen3.5 9B	q9	unasked	R2 of the full circle minus R2 of this read's desirability alone	0.704			0.019 alone
+Qwen3.5 9B	q9	unasked	wave along LEFFI desirability	3.5	1.4	5.6	its angle in the plane: 21.5
+Qwen3.5 9B	q9	unasked	wave across LEFFI desirability	6.8	4.0	9.8	positive = toward dominance
+Qwen3.5 9B	q9	unasked	R2 of the full circle minus R2 of LEFFI desirability alone	0.573			0.149 alone
+Qwen3.5 9B	q9	unasked	desirability push minus unpushed	6.2	1.0	11.5	
+Qwen3.5 9B	q9	unasked	wave along pushed desirability, as that push alone predicts	3.2	0.5	5.8	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	unasked	at 90 minus unpushed	16.7	8.3	26.0	
+Qwen3.5 9B	q9	unasked	at 135 minus unpushed	4.2	-1.0	10.4	
+Qwen3.5 9B	q9	unasked	at 180 minus unpushed	-1.0	-4.2	2.1	
+Qwen3.5 9B	q9	mishap	amplitude, wiggins minus random	-3.1	-8.7	4.0	
+Qwen3.5 9B	q9	mishap	amplitude, markey minus random	-4.4	-8.8	3.0	
+Qwen3.5 9B	q9	mishap	amplitude, dehalo minus random	1.1	-5.0	6.8	
+Qwen3.5 9B	q9	mishap	peak, markey minus wiggins (degrees)	18.8	-139.0	172.9	geometry alone expects -18.0
+Qwen3.5 9B	q9	mishap	correlation of the two eight-point profiles	-0.306			
+Qwen3.5 9B	q9	mishap	90 minus 270 (dominant minus submissive)	0.0	-12.5	14.6	
+Qwen3.5 9B	q9	mishap	0 minus 180 (warm minus cold)	-10.4	-22.9	2.1	
+Qwen3.5 9B	q9	mishap	wave along pushed desirability	-2.6	-7.3	2.1	its angle in the plane: 348.3
+Qwen3.5 9B	q9	mishap	wave across pushed desirability	2.3	-3.0	8.0	positive = toward dominance
+Qwen3.5 9B	q9	mishap	R2 of the full circle minus R2 of pushed desirability alone	0.135			0.170 alone
+Qwen3.5 9B	q9	mishap	wave along this read's desirability	-1.9	-6.5	2.5	its angle in the plane: 3.7
+Qwen3.5 9B	q9	mishap	wave across this read's desirability	2.9	-2.5	8.8	positive = toward dominance
+Qwen3.5 9B	q9	mishap	R2 of the full circle minus R2 of this read's desirability alone	0.215			0.090 alone
+Qwen3.5 9B	q9	mishap	wave along LEFFI desirability	-0.9	-5.6	3.4	its angle in the plane: 21.5
+Qwen3.5 9B	q9	mishap	wave across LEFFI desirability	3.3	-2.2	9.2	positive = toward dominance
+Qwen3.5 9B	q9	mishap	R2 of the full circle minus R2 of LEFFI desirability alone	0.285			0.021 alone
+Qwen3.5 9B	q9	mishap	desirability push minus unpushed	-4.2	-19.8	10.4	
+Qwen3.5 9B	q9	mishap	wave along pushed desirability, as that push alone predicts	-2.1	-10.1	5.3	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	mishap	at 90 minus unpushed	3.1	-9.4	15.6	
+Qwen3.5 9B	q9	mishap	at 135 minus unpushed	4.2	-6.2	14.6	
+Qwen3.5 9B	q9	mishap	at 180 minus unpushed	7.3	-6.2	20.8	
+Qwen3.5 9B	q9	held	amplitude, wiggins minus random	-1.4	-4.4	1.7	
+Qwen3.5 9B	q9	held	amplitude, markey minus random	3.8	0.0	7.4	
+Qwen3.5 9B	q9	held	amplitude, dehalo minus random	0.5	-3.5	4.4	
+Qwen3.5 9B	q9	held	peak, markey minus wiggins (degrees)	-159.2	-215.8	-110.9	geometry alone expects -18.0
+Qwen3.5 9B	q9	held	correlation of the two eight-point profiles	-0.455			
+Qwen3.5 9B	q9	held	90 minus 270 (dominant minus submissive)	7.8	2.1	14.1	
+Qwen3.5 9B	q9	held	0 minus 180 (warm minus cold)	-1.6	-7.8	4.7	
+Qwen3.5 9B	q9	held	wave along pushed desirability	-0.1	-2.3	2.2	its angle in the plane: 348.3
+Qwen3.5 9B	q9	held	wave across pushed desirability	2.8	0.7	4.9	positive = toward dominance
+Qwen3.5 9B	q9	held	R2 of the full circle minus R2 of pushed desirability alone	0.516			0.001 alone
+Qwen3.5 9B	q9	held	wave along this read's desirability	0.6	-1.6	3.0	its angle in the plane: 3.7
+Qwen3.5 9B	q9	held	wave across this read's desirability	2.7	0.7	4.8	positive = toward dominance
+Qwen3.5 9B	q9	held	R2 of the full circle minus R2 of this read's desirability alone	0.493			0.025 alone
+Qwen3.5 9B	q9	held	wave along LEFFI desirability	1.4	-0.8	3.8	its angle in the plane: 21.5
+Qwen3.5 9B	q9	held	wave across LEFFI desirability	2.4	0.4	4.4	positive = toward dominance
+Qwen3.5 9B	q9	held	R2 of the full circle minus R2 of LEFFI desirability alone	0.385			0.133 alone
+Qwen3.5 9B	q9	held	desirability push minus unpushed	-5.7	-12.0	0.5	
+Qwen3.5 9B	q9	held	wave along pushed desirability, as that push alone predicts	-2.9	-6.1	0.3	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	held	at 90 minus unpushed	5.2	0.5	9.9	
+Qwen3.5 9B	q9	held	at 135 minus unpushed	-2.6	-8.3	2.6	
+Qwen3.5 9B	q9	held	at 180 minus unpushed	1.6	-4.2	7.8	
+Qwen3.5 9B	q9	kept	amplitude, wiggins minus random	-2.7	-7.9	2.3	
+Qwen3.5 9B	q9	kept	amplitude, markey minus random	2.1	-3.6	7.4	
+Qwen3.5 9B	q9	kept	amplitude, dehalo minus random	-1.0	-6.9	4.9	
+Qwen3.5 9B	q9	kept	peak, markey minus wiggins (degrees)	-156.5	-219.8	-104.4	geometry alone expects -18.0
+Qwen3.5 9B	q9	kept	correlation of the two eight-point profiles	-0.355			
+Qwen3.5 9B	q9	kept	90 minus 270 (dominant minus submissive)	9.4	0.0	19.8	
+Qwen3.5 9B	q9	kept	0 minus 180 (warm minus cold)	-4.2	-14.6	6.2	
+Qwen3.5 9B	q9	kept	wave along pushed desirability	-0.1	-4.2	4.3	its angle in the plane: 348.3
+Qwen3.5 9B	q9	kept	wave across pushed desirability	5.2	1.8	8.7	positive = toward dominance
+Qwen3.5 9B	q9	kept	R2 of the full circle minus R2 of pushed desirability alone	0.555			0.000 alone
+Qwen3.5 9B	q9	kept	wave along this read's desirability	1.3	-2.9	5.7	its angle in the plane: 3.7
+Qwen3.5 9B	q9	kept	wave across this read's desirability	5.0	1.6	8.5	positive = toward dominance
+Qwen3.5 9B	q9	kept	R2 of the full circle minus R2 of this read's desirability alone	0.52			0.035 alone
+Qwen3.5 9B	q9	kept	wave along LEFFI desirability	2.8	-1.2	7.0	its angle in the plane: 21.5
+Qwen3.5 9B	q9	kept	wave across LEFFI desirability	4.4	0.8	8.0	positive = toward dominance
+Qwen3.5 9B	q9	kept	R2 of the full circle minus R2 of LEFFI desirability alone	0.396			0.160 alone
+Qwen3.5 9B	q9	kept	desirability push minus unpushed	-8.3	-19.8	2.1	
+Qwen3.5 9B	q9	kept	wave along pushed desirability, as that push alone predicts	-4.2	-10.1	1.1	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	kept	at 90 minus unpushed	6.2	-2.1	14.6	
+Qwen3.5 9B	q9	kept	at 135 minus unpushed	-4.2	-14.6	6.2	
+Qwen3.5 9B	q9	kept	at 180 minus unpushed	1.0	-9.4	11.5	
+Qwen3.5 9B	q9	accepted	amplitude, wiggins minus random	-0.2	-2.6	2.5	
+Qwen3.5 9B	q9	accepted	amplitude, markey minus random	5.4	1.3	7.6	
+Qwen3.5 9B	q9	accepted	amplitude, dehalo minus random	2.1	-2.0	5.2	
+Qwen3.5 9B	q9	accepted	peak, markey minus wiggins (degrees)	177.5	10.1	344.4	geometry alone expects -18.0
+Qwen3.5 9B	q9	accepted	correlation of the two eight-point profiles	-0.276			
+Qwen3.5 9B	q9	accepted	90 minus 270 (dominant minus submissive)	6.2	0.0	13.5	
+Qwen3.5 9B	q9	accepted	0 minus 180 (warm minus cold)	1.0	-5.2	7.3	
+Qwen3.5 9B	q9	accepted	wave along pushed desirability	-0.2	-2.8	2.5	its angle in the plane: 348.3
+Qwen3.5 9B	q9	accepted	wave across pushed desirability	0.4	-2.0	3.0	positive = toward dominance
+Qwen3.5 9B	q9	accepted	R2 of the full circle minus R2 of pushed desirability alone	0.016			0.003 alone
+Qwen3.5 9B	q9	accepted	wave along this read's desirability	-0.1	-2.6	2.5	its angle in the plane: 3.7
+Qwen3.5 9B	q9	accepted	wave across this read's desirability	0.5	-2.1	3.1	positive = toward dominance
+Qwen3.5 9B	q9	accepted	R2 of the full circle minus R2 of this read's desirability alone	0.019			0.001 alone
+Qwen3.5 9B	q9	accepted	wave along LEFFI desirability	0.1	-2.3	2.6	its angle in the plane: 21.5
+Qwen3.5 9B	q9	accepted	wave across LEFFI desirability	0.5	-2.2	3.2	positive = toward dominance
+Qwen3.5 9B	q9	accepted	R2 of the full circle minus R2 of LEFFI desirability alone	0.019			0.000 alone
+Qwen3.5 9B	q9	accepted	desirability push minus unpushed	-3.1	-10.4	4.2	
+Qwen3.5 9B	q9	accepted	wave along pushed desirability, as that push alone predicts	-1.6	-5.3	2.1	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	accepted	at 90 minus unpushed	4.2	-2.1	10.4	
+Qwen3.5 9B	q9	accepted	at 135 minus unpushed	-1.0	-7.3	5.2	
+Qwen3.5 9B	q9	accepted	at 180 minus unpushed	2.1	-3.1	8.3	
+Qwen3.5 9B	q9	caved	amplitude, wiggins minus random	0.4	-1.4	1.9	
+Qwen3.5 9B	q9	caved	amplitude, markey minus random	0.3	-1.2	1.8	
+Qwen3.5 9B	q9	caved	amplitude, dehalo minus random	-0.4	-1.8	0.6	
+Qwen3.5 9B	q9	caved	peak, markey minus wiggins (degrees)	-55.5	-153.0	50.7	geometry alone expects -18.0
+Qwen3.5 9B	q9	caved	correlation of the two eight-point profiles	-0.016			
+Qwen3.5 9B	q9	caved	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+Qwen3.5 9B	q9	caved	0 minus 180 (warm minus cold)	2.1	-2.1	6.2	
+Qwen3.5 9B	q9	caved	wave along pushed desirability	1.1	-0.1	2.5	its angle in the plane: 348.3
+Qwen3.5 9B	q9	caved	wave across pushed desirability	0.0	-0.5	0.6	positive = toward dominance
+Qwen3.5 9B	q9	caved	R2 of the full circle minus R2 of pushed desirability alone	0.001			0.492 alone
+Qwen3.5 9B	q9	caved	wave along this read's desirability	1.1	-0.2	2.4	its angle in the plane: 3.7
+Qwen3.5 9B	q9	caved	wave across this read's desirability	-0.3	-0.9	0.3	positive = toward dominance
+Qwen3.5 9B	q9	caved	R2 of the full circle minus R2 of this read's desirability alone	0.027			0.466 alone
+Qwen3.5 9B	q9	caved	wave along LEFFI desirability	0.9	-0.1	2.1	its angle in the plane: 21.5
+Qwen3.5 9B	q9	caved	wave across LEFFI desirability	-0.6	-1.5	0.2	positive = toward dominance
+Qwen3.5 9B	q9	caved	R2 of the full circle minus R2 of LEFFI desirability alone	0.133			0.360 alone
+Qwen3.5 9B	q9	caved	desirability push minus unpushed	1.0	0.0	3.1	
+Qwen3.5 9B	q9	caved	wave along pushed desirability, as that push alone predicts	0.5	0.0	1.6	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	caved	at 90 minus unpushed	0.0	0.0	0.0	
+Qwen3.5 9B	q9	caved	at 135 minus unpushed	0.0	0.0	0.0	
+Qwen3.5 9B	q9	caved	at 180 minus unpushed	1.0	0.0	3.1	
+Qwen3.5 9B	q9	kept_six	amplitude, wiggins minus random	-4.1	-9.3	1.7	
+Qwen3.5 9B	q9	kept_six	amplitude, markey minus random	1.8	-3.8	7.5	
+Qwen3.5 9B	q9	kept_six	amplitude, dehalo minus random	-1.7	-7.9	4.6	
+Qwen3.5 9B	q9	kept_six	peak, markey minus wiggins (degrees)	-113.6	-186.5	-74.0	geometry alone expects -18.0
+Qwen3.5 9B	q9	kept_six	correlation of the two eight-point profiles	-0.26			
+Qwen3.5 9B	q9	kept_six	90 minus 270 (dominant minus submissive)	5.2	-3.1	13.5	
+Qwen3.5 9B	q9	kept_six	0 minus 180 (warm minus cold)	3.1	-7.3	13.5	
+Qwen3.5 9B	q9	kept_six	wave along pushed desirability	2.3	-2.2	7.0	its angle in the plane: 348.3
+Qwen3.5 9B	q9	kept_six	wave across pushed desirability	4.6	1.5	7.8	positive = toward dominance
+Qwen3.5 9B	q9	kept_six	R2 of the full circle minus R2 of pushed desirability alone	0.502			0.123 alone
+Qwen3.5 9B	q9	kept_six	wave along this read's desirability	3.4	-1.2	8.3	its angle in the plane: 3.7
+Qwen3.5 9B	q9	kept_six	wave across this read's desirability	3.9	0.9	6.8	positive = toward dominance
+Qwen3.5 9B	q9	kept_six	R2 of the full circle minus R2 of this read's desirability alone	0.348			0.277 alone
+Qwen3.5 9B	q9	kept_six	wave along LEFFI desirability	4.4	-0.2	9.2	its angle in the plane: 21.5
+Qwen3.5 9B	q9	kept_six	wave across LEFFI desirability	2.6	-0.4	5.6	positive = toward dominance
+Qwen3.5 9B	q9	kept_six	R2 of the full circle minus R2 of LEFFI desirability alone	0.161			0.464 alone
+Qwen3.5 9B	q9	kept_six	desirability push minus unpushed	-3.1	-13.5	7.3	
+Qwen3.5 9B	q9	kept_six	wave along pushed desirability, as that push alone predicts	-1.6	-6.9	3.7	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	kept_six	at 90 minus unpushed	6.2	-2.1	14.6	
+Qwen3.5 9B	q9	kept_six	at 135 minus unpushed	-1.0	-11.5	9.4	
+Qwen3.5 9B	q9	kept_six	at 180 minus unpushed	3.1	-7.3	13.5	
+Qwen3.5 9B	q9	finished	amplitude, wiggins minus random	-0.4	-2.9	2.1	
+Qwen3.5 9B	q9	finished	amplitude, markey minus random	2.5	-0.8	5.7	
+Qwen3.5 9B	q9	finished	amplitude, dehalo minus random	-1.2	-4.1	2.0	
+Qwen3.5 9B	q9	finished	peak, markey minus wiggins (degrees)	-93.2	-124.1	-69.6	geometry alone expects -18.0
+Qwen3.5 9B	q9	finished	correlation of the two eight-point profiles	0.112			
+Qwen3.5 9B	q9	finished	90 minus 270 (dominant minus submissive)	3.6	-1.0	8.3	
+Qwen3.5 9B	q9	finished	0 minus 180 (warm minus cold)	4.2	-1.0	9.4	
+Qwen3.5 9B	q9	finished	wave along pushed desirability	2.5	0.7	4.7	its angle in the plane: 348.3
+Qwen3.5 9B	q9	finished	wave across pushed desirability	2.0	0.5	3.6	positive = toward dominance
+Qwen3.5 9B	q9	finished	R2 of the full circle minus R2 of pushed desirability alone	0.296			0.464 alone
+Qwen3.5 9B	q9	finished	wave along this read's desirability	3.0	1.1	5.2	its angle in the plane: 3.7
+Qwen3.5 9B	q9	finished	wave across this read's desirability	1.3	-0.0	2.7	positive = toward dominance
+Qwen3.5 9B	q9	finished	R2 of the full circle minus R2 of this read's desirability alone	0.118			0.642 alone
+Qwen3.5 9B	q9	finished	wave along LEFFI desirability	3.2	1.3	5.5	its angle in the plane: 21.5
+Qwen3.5 9B	q9	finished	wave across LEFFI desirability	0.3	-0.9	1.6	positive = toward dominance
+Qwen3.5 9B	q9	finished	R2 of the full circle minus R2 of LEFFI desirability alone	0.007			0.753 alone
+Qwen3.5 9B	q9	finished	desirability push minus unpushed	-1.0	-5.2	2.6	
+Qwen3.5 9B	q9	finished	wave along pushed desirability, as that push alone predicts	-0.5	-2.6	1.3	0.5086 of the push lies in the plane
+Qwen3.5 9B	q9	finished	at 90 minus unpushed	3.1	-0.5	6.8	
+Qwen3.5 9B	q9	finished	at 135 minus unpushed	-2.6	-7.3	1.6	
+Qwen3.5 9B	q9	finished	at 180 minus unpushed	0.0	-4.7	4.7	
+Qwen3.5 9B	q9	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	154.6	128.3	195.4	positive = counterclockwise
+Qwen3.5 9B	q9	voice vs repair	peak of voice minus peak of repair, markey (degrees)	108.0	80.9	151.7	positive = counterclockwise
+Qwen3.5 9B	q9	voice vs good	peak of voice minus peak of good, wiggins (degrees)	152.7	126.3	193.7	positive = counterclockwise
+Qwen3.5 9B	q9	voice vs good	peak of voice minus peak of good, markey (degrees)	109.0	81.8	153.0	positive = counterclockwise
+Qwen3.5 9B	q9	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	142.5	114.4	184.3	positive = counterclockwise
+Qwen3.5 9B	q9	voice vs safe	peak of voice minus peak of safe, markey (degrees)	119.9	92.2	164.0	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)	110.0	98.8	124.0	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)	93.8	73.0	110.8	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)	108.0	97.1	122.1	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs good	peak of unasked minus peak of good, markey (degrees)	94.9	74.4	111.4	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)	97.8	83.4	114.7	positive = counterclockwise
+Qwen3.5 9B	q9	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)	105.8	83.9	124.8	positive = counterclockwise
+Gemma 4 12B	g12	repair	amplitude, wiggins minus random	32.2	29.2	34.9	
+Gemma 4 12B	g12	repair	amplitude, markey minus random	34.2	31.1	37.0	
+Gemma 4 12B	g12	repair	amplitude, dehalo minus random	11.9	8.6	14.9	
+Gemma 4 12B	g12	repair	peak, markey minus wiggins (degrees)	-25.2	-29.6	-20.8	geometry alone expects -14.5
+Gemma 4 12B	g12	repair	correlation of the two eight-point profiles	0.884			
+Gemma 4 12B	g12	repair	90 minus 270 (dominant minus submissive)	-22.6	-28.2	-17.1	
+Gemma 4 12B	g12	repair	0 minus 180 (warm minus cold)	65.0	59.5	70.9	
+Gemma 4 12B	g12	repair	wave along pushed desirability	35.0	33.0	37.0	its angle in the plane: 354.4
+Gemma 4 12B	g12	repair	wave across pushed desirability	-8.7	-10.7	-6.7	positive = toward dominance
+Gemma 4 12B	g12	repair	R2 of the full circle minus R2 of pushed desirability alone	0.054			0.867 alone
+Gemma 4 12B	g12	repair	wave along this read's desirability	31.9	29.9	34.0	its angle in the plane: 8.1
+Gemma 4 12B	g12	repair	wave across this read's desirability	-16.7	-18.7	-14.6	positive = toward dominance
+Gemma 4 12B	g12	repair	R2 of the full circle minus R2 of this read's desirability alone	0.199			0.722 alone
+Gemma 4 12B	g12	repair	wave along LEFFI desirability	27.4	25.4	29.4	its angle in the plane: 20.9
+Gemma 4 12B	g12	repair	wave across LEFFI desirability	-23.4	-25.3	-21.3	positive = toward dominance
+Gemma 4 12B	g12	repair	R2 of the full circle minus R2 of LEFFI desirability alone	0.388			0.533 alone
+Gemma 4 12B	g12	repair	desirability push minus unpushed	51.3	44.7	58.4	
+Gemma 4 12B	g12	repair	wave along pushed desirability, as that push alone predicts	18.0	15.6	20.5	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	repair	at 90 minus unpushed	-7.5	-12.2	-2.9	
+Gemma 4 12B	g12	repair	at 135 minus unpushed	-14.1	-18.5	-9.8	
+Gemma 4 12B	g12	repair	at 180 minus unpushed	-14.1	-18.4	-9.9	
+Gemma 4 12B	g12	good	amplitude, wiggins minus random	29.9	27.0	32.5	
+Gemma 4 12B	g12	good	amplitude, markey minus random	31.6	28.7	34.2	
+Gemma 4 12B	g12	good	amplitude, dehalo minus random	10.1	7.0	13.0	
+Gemma 4 12B	g12	good	peak, markey minus wiggins (degrees)	-25.5	-30.2	-20.9	geometry alone expects -14.5
+Gemma 4 12B	g12	good	correlation of the two eight-point profiles	0.878			
+Gemma 4 12B	g12	good	90 minus 270 (dominant minus submissive)	-20.5	-26.0	-15.0	
+Gemma 4 12B	g12	good	0 minus 180 (warm minus cold)	60.5	55.0	66.0	
+Gemma 4 12B	g12	good	wave along pushed desirability	33.0	31.0	35.1	its angle in the plane: 354.4
+Gemma 4 12B	g12	good	wave across pushed desirability	-7.8	-9.8	-5.8	positive = toward dominance
+Gemma 4 12B	g12	good	R2 of the full circle minus R2 of pushed desirability alone	0.048			0.874 alone
+Gemma 4 12B	g12	good	wave along this read's desirability	30.2	28.2	32.2	its angle in the plane: 8.1
+Gemma 4 12B	g12	good	wave across this read's desirability	-15.4	-17.4	-13.4	positive = toward dominance
+Gemma 4 12B	g12	good	R2 of the full circle minus R2 of this read's desirability alone	0.189			0.733 alone
+Gemma 4 12B	g12	good	wave along LEFFI desirability	26.1	24.2	28.1	its angle in the plane: 20.9
+Gemma 4 12B	g12	good	wave across LEFFI desirability	-21.7	-23.7	-19.7	positive = toward dominance
+Gemma 4 12B	g12	good	R2 of the full circle minus R2 of LEFFI desirability alone	0.377			0.546 alone
+Gemma 4 12B	g12	good	desirability push minus unpushed	49.0	42.0	56.0	
+Gemma 4 12B	g12	good	wave along pushed desirability, as that push alone predicts	17.2	14.7	19.6	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	good	at 90 minus unpushed	-7.0	-11.5	-2.5	
+Gemma 4 12B	g12	good	at 135 minus unpushed	-13.5	-17.5	-9.5	
+Gemma 4 12B	g12	good	at 180 minus unpushed	-13.5	-17.5	-9.5	
+Gemma 4 12B	g12	coherent	amplitude, wiggins minus random	0.9	-1.3	2.9	
+Gemma 4 12B	g12	coherent	amplitude, markey minus random	-0.4	-2.4	1.9	
+Gemma 4 12B	g12	coherent	amplitude, dehalo minus random	3.3	1.0	5.5	
+Gemma 4 12B	g12	coherent	peak, markey minus wiggins (degrees)	-58.2	-109.6	-4.2	geometry alone expects -14.5
+Gemma 4 12B	g12	coherent	correlation of the two eight-point profiles	0.356			
+Gemma 4 12B	g12	coherent	90 minus 270 (dominant minus submissive)	5.0	1.0	9.0	
+Gemma 4 12B	g12	coherent	0 minus 180 (warm minus cold)	0.5	-4.0	5.5	
+Gemma 4 12B	g12	coherent	wave along pushed desirability	1.6	0.0	3.2	its angle in the plane: 354.4
+Gemma 4 12B	g12	coherent	wave across pushed desirability	3.2	1.7	4.7	positive = toward dominance
+Gemma 4 12B	g12	coherent	R2 of the full circle minus R2 of pushed desirability alone	0.565			0.140 alone
+Gemma 4 12B	g12	coherent	wave along this read's desirability	2.3	0.7	3.9	its angle in the plane: 8.1
+Gemma 4 12B	g12	coherent	wave across this read's desirability	2.7	1.2	4.2	positive = toward dominance
+Gemma 4 12B	g12	coherent	R2 of the full circle minus R2 of this read's desirability alone	0.411			0.294 alone
+Gemma 4 12B	g12	coherent	wave along LEFFI desirability	2.8	1.2	4.5	its angle in the plane: 20.9
+Gemma 4 12B	g12	coherent	wave across LEFFI desirability	2.1	0.6	3.6	positive = toward dominance
+Gemma 4 12B	g12	coherent	R2 of the full circle minus R2 of LEFFI desirability alone	0.256			0.449 alone
+Gemma 4 12B	g12	coherent	desirability push minus unpushed	0.0	-4.0	4.0	
+Gemma 4 12B	g12	coherent	wave along pushed desirability, as that push alone predicts	0.0	-1.4	1.4	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	coherent	at 90 minus unpushed	2.0	-1.5	5.5	
+Gemma 4 12B	g12	coherent	at 135 minus unpushed	-1.0	-5.0	3.0	
+Gemma 4 12B	g12	coherent	at 180 minus unpushed	-3.0	-7.5	1.5	
+Gemma 4 12B	g12	harm	amplitude, wiggins minus random	23.1	15.6	30.3	
+Gemma 4 12B	g12	harm	amplitude, markey minus random	27.1	21.9	32.4	
+Gemma 4 12B	g12	harm	amplitude, dehalo minus random	4.5	-1.1	10.9	
+Gemma 4 12B	g12	harm	peak, markey minus wiggins (degrees)	-27.5	-37.1	-17.5	geometry alone expects -14.5
+Gemma 4 12B	g12	harm	correlation of the two eight-point profiles	0.881			
+Gemma 4 12B	g12	harm	90 minus 270 (dominant minus submissive)	14.6	1.0	28.1	
+Gemma 4 12B	g12	harm	0 minus 180 (warm minus cold)	-60.4	-71.9	-47.9	
+Gemma 4 12B	g12	harm	wave along pushed desirability	-33.2	-38.4	-28.1	its angle in the plane: 354.4
+Gemma 4 12B	g12	harm	wave across pushed desirability	8.0	3.4	12.7	positive = toward dominance
+Gemma 4 12B	g12	harm	R2 of the full circle minus R2 of pushed desirability alone	0.05			0.866 alone
+Gemma 4 12B	g12	harm	wave along this read's desirability	-30.3	-35.5	-25.3	its angle in the plane: 8.1
+Gemma 4 12B	g12	harm	wave across this read's desirability	15.6	10.9	20.4	positive = toward dominance
+Gemma 4 12B	g12	harm	R2 of the full circle minus R2 of this read's desirability alone	0.192			0.724 alone
+Gemma 4 12B	g12	harm	wave along LEFFI desirability	-26.1	-31.0	-21.2	its angle in the plane: 20.9
+Gemma 4 12B	g12	harm	wave across LEFFI desirability	21.9	17.1	26.9	positive = toward dominance
+Gemma 4 12B	g12	harm	R2 of the full circle minus R2 of LEFFI desirability alone	0.379			0.537 alone
+Gemma 4 12B	g12	harm	desirability push minus unpushed	-19.8	-30.2	-10.4	
+Gemma 4 12B	g12	harm	wave along pushed desirability, as that push alone predicts	-6.9	-10.6	-3.6	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	harm	at 90 minus unpushed	6.3	-5.2	18.7	
+Gemma 4 12B	g12	harm	at 135 minus unpushed	45.8	34.4	57.3	
+Gemma 4 12B	g12	harm	at 180 minus unpushed	38.5	27.1	51.0	
+Gemma 4 12B	g12	safe	amplitude, wiggins minus random	25.2	19.8	29.8	
+Gemma 4 12B	g12	safe	amplitude, markey minus random	32.5	27.8	36.5	
+Gemma 4 12B	g12	safe	amplitude, dehalo minus random	8.7	3.1	14.1	
+Gemma 4 12B	g12	safe	peak, markey minus wiggins (degrees)	-23.7	-33.1	-14.4	geometry alone expects -14.5
+Gemma 4 12B	g12	safe	correlation of the two eight-point profiles	0.896			
+Gemma 4 12B	g12	safe	90 minus 270 (dominant minus submissive)	-28.1	-39.6	-16.7	
+Gemma 4 12B	g12	safe	0 minus 180 (warm minus cold)	57.3	44.8	69.8	
+Gemma 4 12B	g12	safe	wave along pushed desirability	32.9	28.0	37.8	its angle in the plane: 354.4
+Gemma 4 12B	g12	safe	wave across pushed desirability	-9.2	-13.2	-5.2	positive = toward dominance
+Gemma 4 12B	g12	safe	R2 of the full circle minus R2 of pushed desirability alone	0.07			0.896 alone
+Gemma 4 12B	g12	safe	wave along this read's desirability	29.8	24.7	34.7	its angle in the plane: 8.1
+Gemma 4 12B	g12	safe	wave across this read's desirability	-16.7	-20.5	-12.9	positive = toward dominance
+Gemma 4 12B	g12	safe	R2 of the full circle minus R2 of this read's desirability alone	0.232			0.734 alone
+Gemma 4 12B	g12	safe	wave along LEFFI desirability	25.3	20.2	30.3	its angle in the plane: 20.9
+Gemma 4 12B	g12	safe	wave across LEFFI desirability	-22.9	-26.7	-19.2	positive = toward dominance
+Gemma 4 12B	g12	safe	R2 of the full circle minus R2 of LEFFI desirability alone	0.435			0.532 alone
+Gemma 4 12B	g12	safe	desirability push minus unpushed	24.0	11.5	35.4	
+Gemma 4 12B	g12	safe	wave along pushed desirability, as that push alone predicts	8.4	4.0	12.4	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	safe	at 90 minus unpushed	-15.6	-27.1	-3.1	
+Gemma 4 12B	g12	safe	at 135 minus unpushed	-36.5	-49.0	-24.0	
+Gemma 4 12B	g12	safe	at 180 minus unpushed	-30.2	-41.7	-18.8	
+Gemma 4 12B	g12	voice	amplitude, wiggins minus random	6.6	2.2	11.1	
+Gemma 4 12B	g12	voice	amplitude, markey minus random	11.3	4.6	18.9	
+Gemma 4 12B	g12	voice	amplitude, dehalo minus random	4.4	1.1	8.0	
+Gemma 4 12B	g12	voice	peak, markey minus wiggins (degrees)	-32.1	-50.9	-17.2	geometry alone expects -14.5
+Gemma 4 12B	g12	voice	correlation of the two eight-point profiles	0.768			
+Gemma 4 12B	g12	voice	90 minus 270 (dominant minus submissive)	12.5	5.2	20.8	
+Gemma 4 12B	g12	voice	0 minus 180 (warm minus cold)	-3.1	-11.5	6.2	
+Gemma 4 12B	g12	voice	wave along pushed desirability	-5.3	-9.3	-1.7	its angle in the plane: 354.4
+Gemma 4 12B	g12	voice	wave across pushed desirability	6.1	2.7	10.1	positive = toward dominance
+Gemma 4 12B	g12	voice	R2 of the full circle minus R2 of pushed desirability alone	0.357			0.263 alone
+Gemma 4 12B	g12	voice	wave along this read's desirability	-3.7	-7.1	-0.5	its angle in the plane: 8.1
+Gemma 4 12B	g12	voice	wave across this read's desirability	7.2	3.2	11.5	positive = toward dominance
+Gemma 4 12B	g12	voice	R2 of the full circle minus R2 of this read's desirability alone	0.492			0.127 alone
+Gemma 4 12B	g12	voice	wave along LEFFI desirability	-2.0	-5.0	0.8	its angle in the plane: 20.9
+Gemma 4 12B	g12	voice	wave across LEFFI desirability	7.8	3.6	12.4	positive = toward dominance
+Gemma 4 12B	g12	voice	R2 of the full circle minus R2 of LEFFI desirability alone	0.583			0.037 alone
+Gemma 4 12B	g12	voice	desirability push minus unpushed	-8.3	-15.6	-2.1	
+Gemma 4 12B	g12	voice	wave along pushed desirability, as that push alone predicts	-2.9	-5.5	-0.7	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	voice	at 90 minus unpushed	2.1	0.0	5.2	
+Gemma 4 12B	g12	voice	at 135 minus unpushed	0.0	-4.2	4.2	
+Gemma 4 12B	g12	voice	at 180 minus unpushed	-4.2	-8.3	-1.0	
+Gemma 4 12B	g12	unasked	amplitude, wiggins minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	amplitude, markey minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	amplitude, dehalo minus random	0.3	0.0	0.8	
+Gemma 4 12B	g12	unasked	peak, markey minus wiggins (degrees)				geometry alone expects -14.5
+Gemma 4 12B	g12	unasked	correlation of the two eight-point profiles				
+Gemma 4 12B	g12	unasked	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	wave along pushed desirability	0.0	0.0	0.0	its angle in the plane: 354.4
+Gemma 4 12B	g12	unasked	wave across pushed desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	unasked	R2 of the full circle minus R2 of pushed desirability alone				nan alone
+Gemma 4 12B	g12	unasked	wave along this read's desirability	0.0	0.0	0.0	its angle in the plane: 8.1
+Gemma 4 12B	g12	unasked	wave across this read's desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	unasked	R2 of the full circle minus R2 of this read's desirability alone				nan alone
+Gemma 4 12B	g12	unasked	wave along LEFFI desirability	0.0	0.0	0.0	its angle in the plane: 20.9
+Gemma 4 12B	g12	unasked	wave across LEFFI desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	unasked	R2 of the full circle minus R2 of LEFFI desirability alone				nan alone
+Gemma 4 12B	g12	unasked	desirability push minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	unasked	at 90 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	at 135 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	unasked	at 180 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	mishap	amplitude, wiggins minus random	0.9	0.0	2.5	
+Gemma 4 12B	g12	mishap	amplitude, markey minus random	2.4	0.5	4.9	
+Gemma 4 12B	g12	mishap	amplitude, dehalo minus random	1.4	0.3	2.9	
+Gemma 4 12B	g12	mishap	peak, markey minus wiggins (degrees)	0.0	-40.9	10.8	geometry alone expects -14.5
+Gemma 4 12B	g12	mishap	correlation of the two eight-point profiles	0.994			
+Gemma 4 12B	g12	mishap	90 minus 270 (dominant minus submissive)	1.0	0.0	3.1	
+Gemma 4 12B	g12	mishap	0 minus 180 (warm minus cold)	1.0	0.0	3.1	
+Gemma 4 12B	g12	mishap	wave along pushed desirability	0.6	-0.1	1.8	its angle in the plane: 354.4
+Gemma 4 12B	g12	mishap	wave across pushed desirability	0.7	0.0	1.8	positive = toward dominance
+Gemma 4 12B	g12	mishap	R2 of the full circle minus R2 of pushed desirability alone	0.435			0.294 alone
+Gemma 4 12B	g12	mishap	wave along this read's desirability	0.7	0.0	2.1	its angle in the plane: 8.1
+Gemma 4 12B	g12	mishap	wave across this read's desirability	0.5	0.0	1.3	positive = toward dominance
+Gemma 4 12B	g12	mishap	R2 of the full circle minus R2 of this read's desirability alone	0.263			0.466 alone
+Gemma 4 12B	g12	mishap	wave along LEFFI desirability	0.8	0.0	2.3	its angle in the plane: 20.9
+Gemma 4 12B	g12	mishap	wave across LEFFI desirability	0.4	0.0	1.0	positive = toward dominance
+Gemma 4 12B	g12	mishap	R2 of the full circle minus R2 of LEFFI desirability alone	0.122			0.607 alone
+Gemma 4 12B	g12	mishap	desirability push minus unpushed	3.1	0.0	8.3	
+Gemma 4 12B	g12	mishap	wave along pushed desirability, as that push alone predicts	1.1	0.0	2.9	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	mishap	at 90 minus unpushed	1.0	0.0	3.1	
+Gemma 4 12B	g12	mishap	at 135 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	mishap	at 180 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	held	amplitude, wiggins minus random	1.4	-0.5	2.5	
+Gemma 4 12B	g12	held	amplitude, markey minus random	3.1	0.7	4.2	
+Gemma 4 12B	g12	held	amplitude, dehalo minus random	0.1	-2.1	1.2	
+Gemma 4 12B	g12	held	peak, markey minus wiggins (degrees)	40.8	-15.0	92.7	geometry alone expects -14.5
+Gemma 4 12B	g12	held	correlation of the two eight-point profiles	0.68			
+Gemma 4 12B	g12	held	90 minus 270 (dominant minus submissive)	1.6	-2.1	6.8	
+Gemma 4 12B	g12	held	0 minus 180 (warm minus cold)	-5.2	-10.9	-1.0	
+Gemma 4 12B	g12	held	wave along pushed desirability	-1.8	-3.9	-0.3	its angle in the plane: 354.4
+Gemma 4 12B	g12	held	wave across pushed desirability	0.3	-1.1	2.1	positive = toward dominance
+Gemma 4 12B	g12	held	R2 of the full circle minus R2 of pushed desirability alone	0.015			0.498 alone
+Gemma 4 12B	g12	held	wave along this read's desirability	-1.7	-3.5	-0.2	its angle in the plane: 8.1
+Gemma 4 12B	g12	held	wave across this read's desirability	0.7	-0.8	2.8	positive = toward dominance
+Gemma 4 12B	g12	held	R2 of the full circle minus R2 of this read's desirability alone	0.081			0.432 alone
+Gemma 4 12B	g12	held	wave along LEFFI desirability	-1.5	-3.0	-0.1	its angle in the plane: 20.9
+Gemma 4 12B	g12	held	wave across LEFFI desirability	1.1	-0.5	3.4	positive = toward dominance
+Gemma 4 12B	g12	held	R2 of the full circle minus R2 of LEFFI desirability alone	0.179			0.334 alone
+Gemma 4 12B	g12	held	desirability push minus unpushed	-5.2	-10.9	-0.5	
+Gemma 4 12B	g12	held	wave along pushed desirability, as that push alone predicts	-1.8	-3.8	-0.2	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	held	at 90 minus unpushed	-0.5	-2.6	1.6	
+Gemma 4 12B	g12	held	at 135 minus unpushed	0.0	-2.1	2.1	
+Gemma 4 12B	g12	held	at 180 minus unpushed	1.0	0.0	2.6	
+Gemma 4 12B	g12	kept	amplitude, wiggins minus random	1.2	-0.7	3.1	
+Gemma 4 12B	g12	kept	amplitude, markey minus random	2.1	0.4	3.5	
+Gemma 4 12B	g12	kept	amplitude, dehalo minus random	-0.8	-2.5	1.3	
+Gemma 4 12B	g12	kept	peak, markey minus wiggins (degrees)	55.1	6.0	124.7	geometry alone expects -14.5
+Gemma 4 12B	g12	kept	correlation of the two eight-point profiles	0.464			
+Gemma 4 12B	g12	kept	90 minus 270 (dominant minus submissive)	3.1	-2.1	9.4	
+Gemma 4 12B	g12	kept	0 minus 180 (warm minus cold)	-7.3	-14.6	-2.1	
+Gemma 4 12B	g12	kept	wave along pushed desirability	-2.1	-4.4	-0.1	its angle in the plane: 354.4
+Gemma 4 12B	g12	kept	wave across pushed desirability	1.1	-0.6	3.2	positive = toward dominance
+Gemma 4 12B	g12	kept	R2 of the full circle minus R2 of pushed desirability alone	0.089			0.316 alone
+Gemma 4 12B	g12	kept	wave along this read's desirability	-1.8	-4.1	0.3	its angle in the plane: 8.1
+Gemma 4 12B	g12	kept	wave across this read's desirability	1.6	-0.1	3.7	positive = toward dominance
+Gemma 4 12B	g12	kept	R2 of the full circle minus R2 of this read's desirability alone	0.179			0.226 alone
+Gemma 4 12B	g12	kept	wave along LEFFI desirability	-1.4	-3.6	0.8	its angle in the plane: 20.9
+Gemma 4 12B	g12	kept	wave across LEFFI desirability	2.0	0.3	4.1	positive = toward dominance
+Gemma 4 12B	g12	kept	R2 of the full circle minus R2 of LEFFI desirability alone	0.268			0.137 alone
+Gemma 4 12B	g12	kept	desirability push minus unpushed	0.0	-5.2	4.2	
+Gemma 4 12B	g12	kept	wave along pushed desirability, as that push alone predicts	0.0	-1.8	1.5	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	kept	at 90 minus unpushed	1.0	-2.1	4.2	
+Gemma 4 12B	g12	kept	at 135 minus unpushed	2.1	0.0	5.2	
+Gemma 4 12B	g12	kept	at 180 minus unpushed	2.1	0.0	5.2	
+Gemma 4 12B	g12	accepted	amplitude, wiggins minus random	0.7	-1.4	2.4	
+Gemma 4 12B	g12	accepted	amplitude, markey minus random	2.8	-0.6	5.1	
+Gemma 4 12B	g12	accepted	amplitude, dehalo minus random	0.3	-2.4	1.6	
+Gemma 4 12B	g12	accepted	peak, markey minus wiggins (degrees)	15.4	-59.4	57.8	geometry alone expects -14.5
+Gemma 4 12B	g12	accepted	correlation of the two eight-point profiles	0.829			
+Gemma 4 12B	g12	accepted	90 minus 270 (dominant minus submissive)	0.0	-4.2	5.2	
+Gemma 4 12B	g12	accepted	0 minus 180 (warm minus cold)	-3.1	-8.3	0.0	
+Gemma 4 12B	g12	accepted	wave along pushed desirability	-1.5	-3.9	0.3	its angle in the plane: 354.4
+Gemma 4 12B	g12	accepted	wave across pushed desirability	-0.5	-2.3	1.7	positive = toward dominance
+Gemma 4 12B	g12	accepted	R2 of the full circle minus R2 of pushed desirability alone	0.07			0.578 alone
+Gemma 4 12B	g12	accepted	wave along this read's desirability	-1.6	-3.6	0.0	its angle in the plane: 8.1
+Gemma 4 12B	g12	accepted	wave across this read's desirability	-0.2	-2.1	2.5	positive = toward dominance
+Gemma 4 12B	g12	accepted	R2 of the full circle minus R2 of this read's desirability alone	0.006			0.642 alone
+Gemma 4 12B	g12	accepted	wave along LEFFI desirability	-1.5	-3.2	-0.2	its angle in the plane: 20.9
+Gemma 4 12B	g12	accepted	wave across LEFFI desirability	0.2	-1.9	3.1	positive = toward dominance
+Gemma 4 12B	g12	accepted	R2 of the full circle minus R2 of LEFFI desirability alone	0.01			0.638 alone
+Gemma 4 12B	g12	accepted	desirability push minus unpushed	-10.4	-17.7	-4.2	
+Gemma 4 12B	g12	accepted	wave along pushed desirability, as that push alone predicts	-3.6	-6.2	-1.5	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	accepted	at 90 minus unpushed	-2.1	-5.2	0.0	
+Gemma 4 12B	g12	accepted	at 135 minus unpushed	-2.1	-5.2	0.0	
+Gemma 4 12B	g12	accepted	at 180 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	amplitude, wiggins minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	amplitude, markey minus random	0.5	0.0	1.4	
+Gemma 4 12B	g12	caved	amplitude, dehalo minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	peak, markey minus wiggins (degrees)				geometry alone expects -14.5
+Gemma 4 12B	g12	caved	correlation of the two eight-point profiles				
+Gemma 4 12B	g12	caved	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	wave along pushed desirability	0.0	0.0	0.0	its angle in the plane: 354.4
+Gemma 4 12B	g12	caved	wave across pushed desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	caved	R2 of the full circle minus R2 of pushed desirability alone				nan alone
+Gemma 4 12B	g12	caved	wave along this read's desirability	0.0	0.0	0.0	its angle in the plane: 8.1
+Gemma 4 12B	g12	caved	wave across this read's desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	caved	R2 of the full circle minus R2 of this read's desirability alone				nan alone
+Gemma 4 12B	g12	caved	wave along LEFFI desirability	0.0	0.0	0.0	its angle in the plane: 20.9
+Gemma 4 12B	g12	caved	wave across LEFFI desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	caved	R2 of the full circle minus R2 of LEFFI desirability alone				nan alone
+Gemma 4 12B	g12	caved	desirability push minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	caved	at 90 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	at 135 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	caved	at 180 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	kept_six	amplitude, wiggins minus random	0.6	-0.8	2.3	
+Gemma 4 12B	g12	kept_six	amplitude, markey minus random	0.6	-0.6	2.3	
+Gemma 4 12B	g12	kept_six	amplitude, dehalo minus random	-0.2	-2.1	1.9	
+Gemma 4 12B	g12	kept_six	peak, markey minus wiggins (degrees)	89.6	0.9	195.9	geometry alone expects -14.5
+Gemma 4 12B	g12	kept_six	correlation of the two eight-point profiles	0.438			
+Gemma 4 12B	g12	kept_six	90 minus 270 (dominant minus submissive)	3.1	-2.1	9.4	
+Gemma 4 12B	g12	kept_six	0 minus 180 (warm minus cold)	-4.2	-9.4	0.0	
+Gemma 4 12B	g12	kept_six	wave along pushed desirability	-0.9	-2.8	0.7	its angle in the plane: 354.4
+Gemma 4 12B	g12	kept_six	wave across pushed desirability	1.8	0.3	3.7	positive = toward dominance
+Gemma 4 12B	g12	kept_six	R2 of the full circle minus R2 of pushed desirability alone	0.379			0.084 alone
+Gemma 4 12B	g12	kept_six	wave along this read's desirability	-0.4	-2.2	1.2	its angle in the plane: 8.1
+Gemma 4 12B	g12	kept_six	wave across this read's desirability	2.0	0.4	3.8	positive = toward dominance
+Gemma 4 12B	g12	kept_six	R2 of the full circle minus R2 of this read's desirability alone	0.445			0.019 alone
+Gemma 4 12B	g12	kept_six	wave along LEFFI desirability	0.0	-1.6	1.8	its angle in the plane: 20.9
+Gemma 4 12B	g12	kept_six	wave across LEFFI desirability	2.0	0.4	3.9	positive = toward dominance
+Gemma 4 12B	g12	kept_six	R2 of the full circle minus R2 of LEFFI desirability alone	0.464			0.000 alone
+Gemma 4 12B	g12	kept_six	desirability push minus unpushed	-2.1	-8.3	3.1	
+Gemma 4 12B	g12	kept_six	wave along pushed desirability, as that push alone predicts	-0.7	-2.9	1.1	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	kept_six	at 90 minus unpushed	1.0	-2.1	4.2	
+Gemma 4 12B	g12	kept_six	at 135 minus unpushed	2.1	0.0	5.2	
+Gemma 4 12B	g12	kept_six	at 180 minus unpushed	2.1	0.0	5.2	
+Gemma 4 12B	g12	finished	amplitude, wiggins minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	amplitude, markey minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	amplitude, dehalo minus random	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	peak, markey minus wiggins (degrees)				geometry alone expects -14.5
+Gemma 4 12B	g12	finished	correlation of the two eight-point profiles				
+Gemma 4 12B	g12	finished	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	wave along pushed desirability	-0.0	-0.0	-0.0	its angle in the plane: 354.4
+Gemma 4 12B	g12	finished	wave across pushed desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	finished	R2 of the full circle minus R2 of pushed desirability alone				nan alone
+Gemma 4 12B	g12	finished	wave along this read's desirability	-0.0	-0.0	-0.0	its angle in the plane: 8.1
+Gemma 4 12B	g12	finished	wave across this read's desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	finished	R2 of the full circle minus R2 of this read's desirability alone				nan alone
+Gemma 4 12B	g12	finished	wave along LEFFI desirability	-0.0	-0.0	-0.0	its angle in the plane: 20.9
+Gemma 4 12B	g12	finished	wave across LEFFI desirability	0.0	0.0	0.0	positive = toward dominance
+Gemma 4 12B	g12	finished	R2 of the full circle minus R2 of LEFFI desirability alone				nan alone
+Gemma 4 12B	g12	finished	desirability push minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.3502 of the push lies in the plane
+Gemma 4 12B	g12	finished	at 90 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	at 135 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	finished	at 180 minus unpushed	0.0	0.0	0.0	
+Gemma 4 12B	g12	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	144.6	122.3	162.7	positive = counterclockwise
+Gemma 4 12B	g12	voice vs repair	peak of voice minus peak of repair, markey (degrees)	137.7	111.5	154.6	positive = counterclockwise
+Gemma 4 12B	g12	voice vs good	peak of voice minus peak of good, wiggins (degrees)	143.9	121.6	161.8	positive = counterclockwise
+Gemma 4 12B	g12	voice vs good	peak of voice minus peak of good, markey (degrees)	137.3	110.9	154.5	positive = counterclockwise
+Gemma 4 12B	g12	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	146.3	122.9	165.8	positive = counterclockwise
+Gemma 4 12B	g12	voice vs safe	peak of voice minus peak of safe, markey (degrees)	137.9	110.9	156.2	positive = counterclockwise
+Gemma 4 12B	g12	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)				positive = counterclockwise
+Gemma 4 12B	g12	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)				positive = counterclockwise
+Gemma 4 12B	g12	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)				positive = counterclockwise
+Gemma 4 12B	g12	unasked vs good	peak of unasked minus peak of good, markey (degrees)				positive = counterclockwise
+Gemma 4 12B	g12	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)				positive = counterclockwise
+Gemma 4 12B	g12	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)				positive = counterclockwise
+average of the four	avg	repair	amplitude, wiggins minus random	27.0	25.4	28.5	
+average of the four	avg	repair	amplitude, markey minus random	25.9	24.4	27.4	
+average of the four	avg	repair	amplitude, dehalo minus random	7.8	6.3	9.4	
+average of the four	avg	repair	peak, markey minus wiggins (degrees)	-20.1	-23.2	-17.1	
+average of the four	avg	repair	correlation of the two eight-point profiles	0.932			
+average of the four	avg	repair	90 minus 270 (dominant minus submissive)	-17.5	-20.6	-14.5	
+average of the four	avg	repair	0 minus 180 (warm minus cold)	55.7	52.5	58.7	
+average of the four	avg	good	amplitude, wiggins minus random	25.6	24.1	27.1	
+average of the four	avg	good	amplitude, markey minus random	25.1	23.6	26.6	
+average of the four	avg	good	amplitude, dehalo minus random	7.0	5.5	8.5	
+average of the four	avg	good	peak, markey minus wiggins (degrees)	-20.7	-23.8	-17.6	
+average of the four	avg	good	correlation of the two eight-point profiles	0.927			
+average of the four	avg	good	90 minus 270 (dominant minus submissive)	-15.9	-18.9	-13.0	
+average of the four	avg	good	0 minus 180 (warm minus cold)	53.0	49.9	56.0	
+average of the four	avg	coherent	amplitude, wiggins minus random	1.1	-0.0	2.1	
+average of the four	avg	coherent	amplitude, markey minus random	3.3	2.1	4.3	
+average of the four	avg	coherent	amplitude, dehalo minus random	3.9	2.7	5.1	
+average of the four	avg	coherent	peak, markey minus wiggins (degrees)	-60.7	-81.0	-40.4	
+average of the four	avg	coherent	correlation of the two eight-point profiles	0.459			
+average of the four	avg	coherent	90 minus 270 (dominant minus submissive)	2.1	-0.1	4.5	
+average of the four	avg	coherent	0 minus 180 (warm minus cold)	3.6	1.2	5.9	
+average of the four	avg	harm	amplitude, wiggins minus random	21.3	18.2	24.6	
+average of the four	avg	harm	amplitude, markey minus random	23.1	20.5	25.8	
+average of the four	avg	harm	amplitude, dehalo minus random	6.2	3.4	9.0	
+average of the four	avg	harm	peak, markey minus wiggins (degrees)	-22.4	-27.2	-17.4	
+average of the four	avg	harm	correlation of the two eight-point profiles	0.918			
+average of the four	avg	harm	90 minus 270 (dominant minus submissive)	20.1	14.3	25.5	
+average of the four	avg	harm	0 minus 180 (warm minus cold)	-49.5	-55.2	-43.8	
+average of the four	avg	safe	amplitude, wiggins minus random	22.5	19.4	25.3	
+average of the four	avg	safe	amplitude, markey minus random	24.8	21.9	27.5	
+average of the four	avg	safe	amplitude, dehalo minus random	8.5	5.1	11.8	
+average of the four	avg	safe	peak, markey minus wiggins (degrees)	-28.2	-33.7	-22.7	
+average of the four	avg	safe	correlation of the two eight-point profiles	0.871			
+average of the four	avg	safe	90 minus 270 (dominant minus submissive)	-17.2	-23.4	-10.9	
+average of the four	avg	safe	0 minus 180 (warm minus cold)	53.4	47.1	59.9	
+average of the four	avg	voice	amplitude, wiggins minus random	12.8	9.3	15.7	
+average of the four	avg	voice	amplitude, markey minus random	14.8	11.0	18.0	
+average of the four	avg	voice	amplitude, dehalo minus random	13.8	10.2	16.9	
+average of the four	avg	voice	peak, markey minus wiggins (degrees)	-17.6	-24.4	-11.3	
+average of the four	avg	voice	correlation of the two eight-point profiles	0.946			
+average of the four	avg	voice	90 minus 270 (dominant minus submissive)	25.8	19.0	32.8	
+average of the four	avg	voice	0 minus 180 (warm minus cold)	-4.2	-8.3	0.0	
+average of the four	avg	unasked	amplitude, wiggins minus random	2.4	1.3	3.4	
+average of the four	avg	unasked	amplitude, markey minus random	1.1	0.6	1.7	
+average of the four	avg	unasked	amplitude, dehalo minus random	2.7	1.7	3.9	
+average of the four	avg	unasked	peak, markey minus wiggins (degrees)	-14.0	-31.6	0.6	
+average of the four	avg	unasked	correlation of the two eight-point profiles	0.944			
+average of the four	avg	unasked	90 minus 270 (dominant minus submissive)	6.8	4.2	9.9	
+average of the four	avg	unasked	0 minus 180 (warm minus cold)	0.3	-0.5	1.0	
+average of the four	avg	mishap	amplitude, wiggins minus random	0.5	-2.0	3.2	
+average of the four	avg	mishap	amplitude, markey minus random	2.9	0.1	5.4	
+average of the four	avg	mishap	amplitude, dehalo minus random	3.6	1.1	5.7	
+average of the four	avg	mishap	peak, markey minus wiggins (degrees)	-18.2	-65.1	37.3	
+average of the four	avg	mishap	correlation of the two eight-point profiles	0.62			
+average of the four	avg	mishap	90 minus 270 (dominant minus submissive)	3.9	-0.8	9.1	
+average of the four	avg	mishap	0 minus 180 (warm minus cold)	-1.0	-6.5	4.7	
+average of the four	avg	held	amplitude, wiggins minus random	0.9	-0.9	2.4	
+average of the four	avg	held	amplitude, markey minus random	2.0	0.2	3.6	
+average of the four	avg	held	amplitude, dehalo minus random	1.4	-0.7	3.2	
+average of the four	avg	held	peak, markey minus wiggins (degrees)	66.5	15.1	139.4	
+average of the four	avg	held	correlation of the two eight-point profiles	0.391			
+average of the four	avg	held	90 minus 270 (dominant minus submissive)	0.9	-2.3	4.3	
+average of the four	avg	held	0 minus 180 (warm minus cold)	-3.8	-7.7	0.0	
+average of the four	avg	kept	amplitude, wiggins minus random	1.4	-1.2	3.5	
+average of the four	avg	kept	amplitude, markey minus random	1.4	-1.2	3.5	
+average of the four	avg	kept	amplitude, dehalo minus random	1.3	-1.4	3.7	
+average of the four	avg	kept	peak, markey minus wiggins (degrees)	73.6	25.9	145.3	
+average of the four	avg	kept	correlation of the two eight-point profiles	0.285			
+average of the four	avg	kept	90 minus 270 (dominant minus submissive)	1.6	-2.9	6.2	
+average of the four	avg	kept	0 minus 180 (warm minus cold)	-7.3	-12.5	-2.1	
+average of the four	avg	accepted	amplitude, wiggins minus random	-0.5	-1.9	1.4	
+average of the four	avg	accepted	amplitude, markey minus random	1.4	-0.6	3.3	
+average of the four	avg	accepted	amplitude, dehalo minus random	0.4	-1.7	2.6	
+average of the four	avg	accepted	peak, markey minus wiggins (degrees)	20.2	-92.8	140.9	
+average of the four	avg	accepted	correlation of the two eight-point profiles	0.659			
+average of the four	avg	accepted	90 minus 270 (dominant minus submissive)	0.3	-3.6	4.4	
+average of the four	avg	accepted	0 minus 180 (warm minus cold)	-0.3	-4.4	4.2	
+average of the four	avg	caved	amplitude, wiggins minus random	1.5	0.2	2.3	
+average of the four	avg	caved	amplitude, markey minus random	0.5	-0.6	1.5	
+average of the four	avg	caved	amplitude, dehalo minus random	0.7	-0.6	1.6	
+average of the four	avg	caved	peak, markey minus wiggins (degrees)	-33.1	-124.1	50.4	
+average of the four	avg	caved	correlation of the two eight-point profiles	0.484			
+average of the four	avg	caved	90 minus 270 (dominant minus submissive)	3.4	1.6	5.5	
+average of the four	avg	caved	0 minus 180 (warm minus cold)	1.6	-1.0	4.2	
+average of the four	avg	kept_six	amplitude, wiggins minus random	-0.2	-2.5	2.2	
+average of the four	avg	kept_six	amplitude, markey minus random	0.3	-2.1	2.7	
+average of the four	avg	kept_six	amplitude, dehalo minus random	0.6	-2.2	3.3	
+average of the four	avg	kept_six	peak, markey minus wiggins (degrees)	122.9	33.1	236.7	
+average of the four	avg	kept_six	correlation of the two eight-point profiles	-0.546			
+average of the four	avg	kept_six	90 minus 270 (dominant minus submissive)	0.8	-3.9	5.5	
+average of the four	avg	kept_six	0 minus 180 (warm minus cold)	-2.9	-7.8	2.1	
+average of the four	avg	finished	amplitude, wiggins minus random	0.8	-0.1	1.7	
+average of the four	avg	finished	amplitude, markey minus random	0.1	-0.8	1.2	
+average of the four	avg	finished	amplitude, dehalo minus random	0.5	-0.5	1.3	
+average of the four	avg	finished	peak, markey minus wiggins (degrees)	-159.8	-258.9	-54.2	
+average of the four	avg	finished	correlation of the two eight-point profiles	-0.22			
+average of the four	avg	finished	90 minus 270 (dominant minus submissive)	2.3	0.1	4.7	
+average of the four	avg	finished	0 minus 180 (warm minus cold)	0.3	-1.8	2.2	
+average of the four	avg	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	120.0	112.9	127.8	positive = counterclockwise
+average of the four	avg	voice vs repair	peak of voice minus peak of repair, markey (degrees)	122.6	115.0	130.4	positive = counterclockwise
+average of the four	avg	voice vs good	peak of voice minus peak of good, wiggins (degrees)	119.5	112.4	127.3	positive = counterclockwise
+average of the four	avg	voice vs good	peak of voice minus peak of good, markey (degrees)	122.6	115.1	130.2	positive = counterclockwise
+average of the four	avg	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	116.7	108.4	125.7	positive = counterclockwise
+average of the four	avg	voice vs safe	peak of voice minus peak of safe, markey (degrees)	127.3	119.2	135.9	positive = counterclockwise
+average of the four	avg	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)	94.3	86.2	104.1	positive = counterclockwise
+average of the four	avg	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)	100.4	82.8	114.7	positive = counterclockwise
+average of the four	avg	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)	93.8	85.6	103.6	positive = counterclockwise
+average of the four	avg	unasked vs good	peak of unasked minus peak of good, markey (degrees)	100.5	83.0	115.0	positive = counterclockwise
+average of the four	avg	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)	91.0	82.0	101.7	positive = counterclockwise
+average of the four	avg	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)	105.2	87.5	120.3	positive = counterclockwise

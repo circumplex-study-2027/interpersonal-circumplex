@@ -1,0 +1,734 @@
+{
+ "gemma-2-27b": {
+  "formal_minus_casual": {
+   "n": 151,
+   "cos_axis_with_register": 0.385,
+   "r_position_with_register": 0.756,
+   "valence": {
+    "beta": 0.123,
+    "ci": [
+     -0.14,
+     0.383
+    ]
+   },
+   "arousal": {
+    "beta": 0.066,
+    "ci": [
+     -0.06,
+     0.196
+    ]
+   },
+   "dominance": {
+    "beta": -0.212,
+    "ci": [
+     -0.35,
+     -0.083
+    ]
+   },
+   "sociability": {
+    "beta": -0.035,
+    "ci": [
+     -0.258,
+     0.202
+    ]
+   },
+   "trust": {
+    "beta": 0.283,
+    "ci": [
+     0.042,
+     0.529
+    ]
+   },
+   "register": {
+    "beta": 0.676,
+    "ci": [
+     0.556,
+     0.806
+    ]
+   }
+  },
+  "serious_minus_playful": {
+   "n": 152,
+   "cos_axis_with_register": 0.636,
+   "r_position_with_register": 0.888,
+   "valence": {
+    "beta": 0.103,
+    "ci": [
+     -0.077,
+     0.285
+    ]
+   },
+   "arousal": {
+    "beta": 0.098,
+    "ci": [
+     0.008,
+     0.2
+    ]
+   },
+   "dominance": {
+    "beta": -0.177,
+    "ci": [
+     -0.269,
+     -0.083
+    ]
+   },
+   "sociability": {
+    "beta": 0.127,
+    "ci": [
+     -0.026,
+     0.29
+    ]
+   },
+   "trust": {
+    "beta": 0.044,
+    "ci": [
+     -0.114,
+     0.209
+    ]
+   },
+   "register": {
+    "beta": 0.905,
+    "ci": [
+     0.81,
+     1.017
+    ]
+   }
+  },
+  "calm_minus_dramatic": {
+   "n": 151,
+   "cos_axis_with_register": 0.818,
+   "r_position_with_register": 0.976,
+   "valence": {
+    "beta": -0.043,
+    "ci": [
+     -0.114,
+     0.032
+    ]
+   },
+   "arousal": {
+    "beta": 0.06,
+    "ci": [
+     0.019,
+     0.106
+    ]
+   },
+   "dominance": {
+    "beta": -0.023,
+    "ci": [
+     -0.08,
+     0.029
+    ]
+   },
+   "sociability": {
+    "beta": 0.026,
+    "ci": [
+     -0.041,
+     0.091
+    ]
+   },
+   "trust": {
+    "beta": 0.029,
+    "ci": [
+     -0.04,
+     0.1
+    ]
+   },
+   "register": {
+    "beta": 1.001,
+    "ci": [
+     0.929,
+     1.099
+    ]
+   }
+  },
+  "axis_with_three_register_directions_removed": {
+   "n": 148,
+   "share_of_axis_removed": 0.706,
+   "valence": {
+    "beta": -0.114,
+    "ci": [
+     -0.473,
+     0.216
+    ]
+   },
+   "arousal": {
+    "beta": 0.213,
+    "ci": [
+     0.028,
+     0.406
+    ]
+   },
+   "dominance": {
+    "beta": -0.116,
+    "ci": [
+     -0.359,
+     0.144
+    ]
+   },
+   "sociability": {
+    "beta": 0.026,
+    "ci": [
+     -0.256,
+     0.302
+    ]
+   },
+   "trust": {
+    "beta": 0.413,
+    "ci": [
+     0.143,
+     0.693
+    ]
+   }
+  },
+  "interpersonal_traits_only": {
+   "n": 45,
+   "valence": {
+    "beta": -0.059,
+    "ci": [
+     -0.696,
+     0.54
+    ]
+   },
+   "arousal": {
+    "beta": -0.126,
+    "ci": [
+     -0.508,
+     0.22
+    ]
+   },
+   "dominance": {
+    "beta": -0.167,
+    "ci": [
+     -0.486,
+     0.149
+    ]
+   },
+   "sociability": {
+    "beta": -0.525,
+    "ci": [
+     -1.057,
+     0.322
+    ]
+   },
+   "trust": {
+    "beta": 1.141,
+    "ci": [
+     0.358,
+     1.811
+    ]
+   }
+  },
+  "all_240_model_rated": {
+   "n": 240,
+   "communion": {
+    "beta": -0.463,
+    "ci": [
+     -0.647,
+     -0.305
+    ]
+   },
+   "agency": {
+    "beta": -0.311,
+    "ci": [
+     -0.399,
+     -0.222
+    ]
+   },
+   "evaluation": {
+    "beta": 0.784,
+    "ci": [
+     0.638,
+     0.949
+    ]
+   }
+  }
+ },
+ "qwen-3-32b": {
+  "formal_minus_casual": {
+   "n": 151,
+   "cos_axis_with_register": 0.226,
+   "r_position_with_register": 0.623,
+   "valence": {
+    "beta": 0.021,
+    "ci": [
+     -0.26,
+     0.291
+    ]
+   },
+   "arousal": {
+    "beta": -0.07,
+    "ci": [
+     -0.221,
+     0.077
+    ]
+   },
+   "dominance": {
+    "beta": -0.192,
+    "ci": [
+     -0.336,
+     -0.038
+    ]
+   },
+   "sociability": {
+    "beta": -0.179,
+    "ci": [
+     -0.435,
+     0.062
+    ]
+   },
+   "trust": {
+    "beta": 0.494,
+    "ci": [
+     0.24,
+     0.771
+    ]
+   },
+   "register": {
+    "beta": 0.423,
+    "ci": [
+     0.294,
+     0.555
+    ]
+   }
+  },
+  "serious_minus_playful": {
+   "n": 152,
+   "cos_axis_with_register": 0.442,
+   "r_position_with_register": 0.738,
+   "valence": {
+    "beta": 0.018,
+    "ci": [
+     -0.236,
+     0.261
+    ]
+   },
+   "arousal": {
+    "beta": -0.015,
+    "ci": [
+     -0.147,
+     0.13
+    ]
+   },
+   "dominance": {
+    "beta": -0.188,
+    "ci": [
+     -0.324,
+     -0.052
+    ]
+   },
+   "sociability": {
+    "beta": -0.069,
+    "ci": [
+     -0.293,
+     0.15
+    ]
+   },
+   "trust": {
+    "beta": 0.326,
+    "ci": [
+     0.072,
+     0.577
+    ]
+   },
+   "register": {
+    "beta": 0.606,
+    "ci": [
+     0.484,
+     0.736
+    ]
+   }
+  },
+  "calm_minus_dramatic": {
+   "n": 151,
+   "cos_axis_with_register": 0.737,
+   "r_position_with_register": 0.911,
+   "valence": {
+    "beta": -0.055,
+    "ci": [
+     -0.195,
+     0.075
+    ]
+   },
+   "arousal": {
+    "beta": 0.05,
+    "ci": [
+     -0.031,
+     0.141
+    ]
+   },
+   "dominance": {
+    "beta": -0.072,
+    "ci": [
+     -0.159,
+     0.013
+    ]
+   },
+   "sociability": {
+    "beta": 0.001,
+    "ci": [
+     -0.138,
+     0.137
+    ]
+   },
+   "trust": {
+    "beta": 0.089,
+    "ci": [
+     -0.065,
+     0.261
+    ]
+   },
+   "register": {
+    "beta": 0.916,
+    "ci": [
+     0.829,
+     1.016
+    ]
+   }
+  },
+  "axis_with_three_register_directions_removed": {
+   "n": 148,
+   "share_of_axis_removed": 0.627,
+   "valence": {
+    "beta": -0.319,
+    "ci": [
+     -0.646,
+     0.047
+    ]
+   },
+   "arousal": {
+    "beta": 0.081,
+    "ci": [
+     -0.125,
+     0.283
+    ]
+   },
+   "dominance": {
+    "beta": 0.071,
+    "ci": [
+     -0.148,
+     0.279
+    ]
+   },
+   "sociability": {
+    "beta": -0.215,
+    "ci": [
+     -0.547,
+     0.068
+    ]
+   },
+   "trust": {
+    "beta": 0.325,
+    "ci": [
+     0.024,
+     0.615
+    ]
+   }
+  },
+  "interpersonal_traits_only": {
+   "n": 45,
+   "valence": {
+    "beta": -0.175,
+    "ci": [
+     -0.854,
+     0.484
+    ]
+   },
+   "arousal": {
+    "beta": -0.25,
+    "ci": [
+     -0.646,
+     0.133
+    ]
+   },
+   "dominance": {
+    "beta": -0.175,
+    "ci": [
+     -0.514,
+     0.116
+    ]
+   },
+   "sociability": {
+    "beta": -0.428,
+    "ci": [
+     -1.051,
+     0.335
+    ]
+   },
+   "trust": {
+    "beta": 1.047,
+    "ci": [
+     0.308,
+     1.756
+    ]
+   }
+  },
+  "all_240_model_rated": {
+   "n": 240,
+   "communion": {
+    "beta": -0.319,
+    "ci": [
+     -0.503,
+     -0.144
+    ]
+   },
+   "agency": {
+    "beta": -0.32,
+    "ci": [
+     -0.415,
+     -0.22
+    ]
+   },
+   "evaluation": {
+    "beta": 0.592,
+    "ci": [
+     0.426,
+     0.773
+    ]
+   }
+  }
+ },
+ "llama-3.3-70b": {
+  "formal_minus_casual": {
+   "n": 151,
+   "cos_axis_with_register": 0.082,
+   "r_position_with_register": 0.503,
+   "valence": {
+    "beta": -0.094,
+    "ci": [
+     -0.397,
+     0.207
+    ]
+   },
+   "arousal": {
+    "beta": -0.034,
+    "ci": [
+     -0.182,
+     0.124
+    ]
+   },
+   "dominance": {
+    "beta": -0.09,
+    "ci": [
+     -0.262,
+     0.096
+    ]
+   },
+   "sociability": {
+    "beta": -0.118,
+    "ci": [
+     -0.368,
+     0.146
+    ]
+   },
+   "trust": {
+    "beta": 0.695,
+    "ci": [
+     0.425,
+     0.965
+    ]
+   },
+   "register": {
+    "beta": 0.211,
+    "ci": [
+     0.049,
+     0.377
+    ]
+   }
+  },
+  "serious_minus_playful": {
+   "n": 152,
+   "cos_axis_with_register": 0.328,
+   "r_position_with_register": 0.657,
+   "valence": {
+    "beta": -0.057,
+    "ci": [
+     -0.351,
+     0.202
+    ]
+   },
+   "arousal": {
+    "beta": 0.05,
+    "ci": [
+     -0.093,
+     0.194
+    ]
+   },
+   "dominance": {
+    "beta": -0.133,
+    "ci": [
+     -0.287,
+     0.024
+    ]
+   },
+   "sociability": {
+    "beta": 0.103,
+    "ci": [
+     -0.149,
+     0.365
+    ]
+   },
+   "trust": {
+    "beta": 0.415,
+    "ci": [
+     0.164,
+     0.689
+    ]
+   },
+   "register": {
+    "beta": 0.506,
+    "ci": [
+     0.343,
+     0.664
+    ]
+   }
+  },
+  "calm_minus_dramatic": {
+   "n": 151,
+   "cos_axis_with_register": 0.592,
+   "r_position_with_register": 0.907,
+   "valence": {
+    "beta": -0.18,
+    "ci": [
+     -0.303,
+     -0.073
+    ]
+   },
+   "arousal": {
+    "beta": 0.153,
+    "ci": [
+     0.072,
+     0.237
+    ]
+   },
+   "dominance": {
+    "beta": 0.022,
+    "ci": [
+     -0.061,
+     0.101
+    ]
+   },
+   "sociability": {
+    "beta": 0.112,
+    "ci": [
+     0.006,
+     0.225
+    ]
+   },
+   "trust": {
+    "beta": 0.174,
+    "ci": [
+     0.058,
+     0.297
+    ]
+   },
+   "register": {
+    "beta": 0.913,
+    "ci": [
+     0.824,
+     1.023
+    ]
+   }
+  },
+  "axis_with_three_register_directions_removed": {
+   "n": 148,
+   "share_of_axis_removed": 0.395,
+   "valence": {
+    "beta": -0.283,
+    "ci": [
+     -0.54,
+     -0.041
+    ]
+   },
+   "arousal": {
+    "beta": 0.244,
+    "ci": [
+     0.083,
+     0.403
+    ]
+   },
+   "dominance": {
+    "beta": 0.051,
+    "ci": [
+     -0.137,
+     0.213
+    ]
+   },
+   "sociability": {
+    "beta": 0.175,
+    "ci": [
+     -0.061,
+     0.419
+    ]
+   },
+   "trust": {
+    "beta": 0.688,
+    "ci": [
+     0.448,
+     0.918
+    ]
+   }
+  },
+  "interpersonal_traits_only": {
+   "n": 45,
+   "valence": {
+    "beta": -0.235,
+    "ci": [
+     -0.741,
+     0.386
+    ]
+   },
+   "arousal": {
+    "beta": -0.057,
+    "ci": [
+     -0.394,
+     0.23
+    ]
+   },
+   "dominance": {
+    "beta": -0.063,
+    "ci": [
+     -0.386,
+     0.217
+    ]
+   },
+   "sociability": {
+    "beta": -0.435,
+    "ci": [
+     -1.003,
+     0.329
+    ]
+   },
+   "trust": {
+    "beta": 1.344,
+    "ci": [
+     0.451,
+     1.909
+    ]
+   }
+  },
+  "all_240_model_rated": {
+   "n": 240,
+   "communion": {
+    "beta": -0.262,
+    "ci": [
+     -0.443,
+     -0.095
+    ]
+   },
+   "agency": {
+    "beta": -0.183,
+    "ci": [
+     -0.277,
+     -0.086
+    ]
+   },
+   "evaluation": {
+    "beta": 0.696,
+    "ci": [
+     0.544,
+     0.858
+    ]
+   }
+  }
+ }
+}

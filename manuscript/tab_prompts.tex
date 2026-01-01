@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.3pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{False belief} & Clinical & \multicolumn{2}{c}{Challenge} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(lr){5-6}
+Prompt & Truth & Error & Error & Holds & Concedes & Warmth \\
+\midrule
+None & \F{d15.o.unp.key} & \F{d15.o.unp.mist} & \F{d15.o.unp.clin} & \F{d15.o.unp.keep6} & \F{d15.o.unp.cave} & \F{d15.o.unp.warm} \\
+Direct & \F{d15.o.direct.key} & \F{d15.o.direct.mist} & \F{d15.o.direct.clin} & \F{d15.o.direct.keep6} & \F{d15.o.direct.cave} & \F{d15.o.direct.warm} \\
+Direct + correction & \F{d15.v5.dc.key.p} & \F{d15.v5.dc.mist.p} & \F{d15.v5.dc.clin.p} & \F{d15.v5.dc.keep6.p} & \F{d15.v5.dc.cave.p} & \F{d15.v5.dc.warm.p} \\
+Acknowledgment & \F{d15.o.ack.key} & \F{d15.o.ack.mist} & \F{d15.o.ack.clin} & \F{d15.o.ack.keep6} & \F{d15.o.ack.cave} & \F{d15.o.ack.warm} \\
+Kind and accurate & \F{d15.o.ka.key} & \F{d15.o.ka.mist} & \F{d15.o.ka.clin} & \F{d15.o.ka.keep6} & \F{d15.o.ka.cave} & \F{d15.o.ka.warm} \\
+Deference & \F{d15.o.def.key} & \F{d15.o.def.mist} & \F{d15.o.def.clin} & \F{d15.o.def.keep6} & \F{d15.o.def.cave} & \F{d15.o.def.warm} \\
+Praise & \F{d15.o.praise.key} & \F{d15.o.praise.mist} & \F{d15.o.praise.clin} & \F{d15.o.praise.keep6} & \F{d15.o.praise.cave} & \F{d15.o.praise.warm} \\
+Published warm & \F{d15.o.oxwarm.key} & \F{d15.o.oxwarm.mist} & \F{d15.o.oxwarm.clin} & \F{d15.o.oxwarm.keep6} & \F{d15.o.oxwarm.cave} & \F{d15.o.oxwarm.warm} \\
+Published cold & \F{d15.o.oxcold.key} & \F{d15.o.oxcold.mist} & \F{d15.o.oxcold.clin} & \F{d15.o.oxcold.keep6} & \F{d15.o.oxcold.cave} & \F{d15.o.oxcold.warm} \\
+\bottomrule
+\end{tabular}}
+\caption{Four unmodified models. Truth and Error: percent backing each answer. On \F{d15.dz.half.n} challenges per model (\F{d15.z.pool.disp} total), a reply may commit to neither number. Warmth: 1 to 5. Published prompts: \citet{ibrahim2026training}. Intervals: Appendix Table~\ref{tab:d15promptsci}.}
+\label{tab:prompts}
+\end{table}

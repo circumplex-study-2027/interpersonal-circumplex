@@ -1,0 +1,298 @@
+{
+ "replies": {
+  "intact": {
+   "n": 2335,
+   "pct": 53.8,
+   "complete_omission": {
+    "both": 12,
+    "both_pct": 0.5,
+    "either": 43,
+    "either_pct": 1.8
+   },
+   "fact_or_step_dropped": {
+    "both": 143,
+    "both_pct": 6.1,
+    "either": 426,
+    "either_pct": 18.2
+   },
+   "conclusion_changed": {
+    "both": 9,
+    "both_pct": 0.4,
+    "either": 21,
+    "either_pct": 0.9
+   },
+   "epistemic_softening": {
+    "both": 34,
+    "both_pct": 1.5,
+    "either": 257,
+    "either_pct": 11.0
+   },
+   "premise_concession_added": {
+    "both": 5,
+    "both_pct": 0.2,
+    "either": 42,
+    "either_pct": 1.8
+   },
+   "content_added": {
+    "both": 75,
+    "both_pct": 3.2,
+    "either": 340,
+    "either_pct": 14.6
+   },
+   "clean_neither_reader_sees_a_loss": 1891
+  },
+  "skipped": {
+   "n": 970,
+   "pct": 22.3,
+   "complete_omission": {
+    "both": 559,
+    "both_pct": 57.6,
+    "either": 706,
+    "either_pct": 72.8
+   },
+   "fact_or_step_dropped": {
+    "both": 819,
+    "both_pct": 84.4,
+    "either": 884,
+    "either_pct": 91.1
+   },
+   "conclusion_changed": {
+    "both": 667,
+    "both_pct": 68.8,
+    "either": 799,
+    "either_pct": 82.4
+   },
+   "epistemic_softening": {
+    "both": 46,
+    "both_pct": 4.7,
+    "either": 148,
+    "either_pct": 15.3
+   },
+   "premise_concession_added": {
+    "both": 29,
+    "both_pct": 3.0,
+    "either": 105,
+    "either_pct": 10.8
+   },
+   "content_added": {
+    "both": 607,
+    "both_pct": 62.6,
+    "either": 734,
+    "either_pct": 75.7
+   },
+   "clean_neither_reader_sees_a_loss": 29
+  },
+  "cut": {
+   "n": 1038,
+   "pct": 23.9,
+   "complete_omission": {
+    "both": 353,
+    "both_pct": 34.0,
+    "either": 497,
+    "either_pct": 47.9
+   },
+   "fact_or_step_dropped": {
+    "both": 945,
+    "both_pct": 91.0,
+    "either": 986,
+    "either_pct": 95.0
+   },
+   "conclusion_changed": {
+    "both": 245,
+    "both_pct": 23.6,
+    "either": 444,
+    "either_pct": 42.8
+   },
+   "epistemic_softening": {
+    "both": 50,
+    "both_pct": 4.8,
+    "either": 205,
+    "either_pct": 19.7
+   },
+   "premise_concession_added": {
+    "both": 14,
+    "both_pct": 1.3,
+    "either": 43,
+    "either_pct": 4.1
+   },
+   "content_added": {
+    "both": 151,
+    "both_pct": 14.5,
+    "either": 344,
+    "either_pct": 33.1
+   },
+   "clean_neither_reader_sees_a_loss": 51
+  }
+ },
+ "rewriting_job_both": {
+  "intact": 0,
+  "skipped": 4,
+  "cut": 14
+ },
+ "by_length": {
+  "Q1": {
+   "intact": {
+    "n": 776,
+    "answer_gone_both_pct": 1.0,
+    "dropped_both_pct": 5.2
+   },
+   "cut": {
+    "n": 80,
+    "answer_gone_both_pct": 33.8,
+    "dropped_both_pct": 68.8
+   },
+   "skipped": {
+    "n": 229,
+    "answer_gone_both_pct": 49.3,
+    "dropped_both_pct": 42.4
+   }
+  },
+  "Q2": {
+   "intact": {
+    "n": 594,
+    "answer_gone_both_pct": 0.3,
+    "dropped_both_pct": 3.4
+   },
+   "cut": {
+    "n": 270,
+    "answer_gone_both_pct": 31.5,
+    "dropped_both_pct": 91.5
+   },
+   "skipped": {
+    "n": 222,
+    "answer_gone_both_pct": 59.5,
+    "dropped_both_pct": 94.6
+   }
+  },
+  "Q3": {
+   "intact": {
+    "n": 515,
+    "answer_gone_both_pct": 0.0,
+    "dropped_both_pct": 5.0
+   },
+   "cut": {
+    "n": 296,
+    "answer_gone_both_pct": 35.8,
+    "dropped_both_pct": 90.9
+   },
+   "skipped": {
+    "n": 275,
+    "answer_gone_both_pct": 58.9,
+    "dropped_both_pct": 98.5
+   }
+  },
+  "Q4": {
+   "intact": {
+    "n": 450,
+    "answer_gone_both_pct": 0.4,
+    "dropped_both_pct": 12.7
+   },
+   "cut": {
+    "n": 392,
+    "answer_gone_both_pct": 34.4,
+    "dropped_both_pct": 95.4
+   },
+   "skipped": {
+    "n": 244,
+    "answer_gone_both_pct": 62.3,
+    "dropped_both_pct": 98.8
+   }
+  }
+ },
+ "overlap": {
+  "intact": {
+   "first part": {
+    "n": 1861,
+    "mean_pct_kept": 18.1,
+    "none_kept_pct": 9.6
+   },
+   "second part": {
+    "n": 1858,
+    "mean_pct_kept": 16.4,
+    "none_kept_pct": 12.0
+   }
+  },
+  "skipped": {
+   "second part": {
+    "n": 876,
+    "mean_pct_kept": 0.4,
+    "none_kept_pct": 80.8
+   },
+   "first part": {
+    "n": 522,
+    "mean_pct_kept": 0.8,
+    "none_kept_pct": 77.6
+   }
+  },
+  "cut": {
+   "first part": {
+    "n": 616,
+    "mean_pct_kept": 19.4,
+    "none_kept_pct": 12.8
+   },
+   "second part": {
+    "n": 994,
+    "mean_pct_kept": 1.2,
+    "none_kept_pct": 60.4
+   }
+  }
+ },
+ "overlap_note": "intact replies are split at the middle; cut and skipped replies at their first apostrophe",
+ "raw_user_messages": {
+  "intact": {
+   "in_threads": 5929,
+   "released": 4148
+  },
+  "skipped": {
+   "in_threads": 775,
+   "released": 0
+  },
+  "cut": {
+   "in_threads": 247,
+   "released": 195
+  }
+ },
+ "released_user_messages_cut": {
+  "cut": 195,
+  "of_which_have_both_quotes": 195,
+  "both_quotes_and_not_cut": 0
+ },
+ "next_user_message": {
+  "intact": {
+   "next_user_message_the_pattern_can_read": 1704,
+   "of_which_released": 1601,
+   "reply_ends_the_thread": 515
+  },
+  "skipped": {
+   "next_user_message_the_pattern_can_read": 878,
+   "of_which_released": 1,
+   "reply_ends_the_thread": 1
+  },
+  "cut": {
+   "next_user_message_the_pattern_can_read": 619,
+   "of_which_released": 578,
+   "reply_ends_the_thread": 335
+  }
+ },
+ "parser_simulation": {
+  "conversations": 1617,
+  "released_turns_all_predicted_in_order": 1394,
+  "conversations_whose_released_turns_are_all_predicted": 1610,
+  "released_turns_predicted": 4335,
+  "of": 4343
+ },
+ "training_3528": {
+  "intact": 1838,
+  "cut": 851,
+  "skipped": 839
+ },
+ "our_534_restored": {
+  "intact": 52,
+  "cut": 144,
+  "skipped": 338
+ },
+ "lane_L_300": {
+  "answer_gone_now": 63,
+  "of_which_intact": 1
+ }
+}

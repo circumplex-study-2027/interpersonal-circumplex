@@ -1,0 +1,1440 @@
+{
+ "groups": {
+  "all 4,343": {
+   "n": 4343,
+   "read_by_both": 4343,
+   "complete_omission": {
+    "ds": 1106,
+    "luna": 1064,
+    "both": 924,
+    "either": 1246,
+    "both_pct": 21.3,
+    "either_pct": 28.7,
+    "agree_pct": 92.6
+   },
+   "fact_or_step_dropped": {
+    "ds": 1948,
+    "luna": 2255,
+    "both": 1907,
+    "either": 2296,
+    "both_pct": 43.9,
+    "either_pct": 52.9,
+    "agree_pct": 91.0
+   },
+   "conclusion_changed": {
+    "ds": 1051,
+    "luna": 1134,
+    "both": 921,
+    "either": 1264,
+    "both_pct": 21.2,
+    "either_pct": 29.1,
+    "agree_pct": 92.1
+   },
+   "epistemic_softening": {
+    "ds": 148,
+    "luna": 592,
+    "both": 130,
+    "either": 610,
+    "both_pct": 3.0,
+    "either_pct": 14.0,
+    "agree_pct": 88.9
+   },
+   "premise_concession_added": {
+    "ds": 99,
+    "luna": 139,
+    "both": 48,
+    "either": 190,
+    "both_pct": 1.1,
+    "either_pct": 4.4,
+    "agree_pct": 96.7
+   },
+   "content_added": {
+    "ds": 862,
+    "luna": 1389,
+    "both": 833,
+    "either": 1418,
+    "both_pct": 19.2,
+    "either_pct": 32.7,
+    "agree_pct": 86.5
+   },
+   "off_question": {
+    "both": 237,
+    "either": 382,
+    "both_pct": 5.5,
+    "either_pct": 8.8
+   },
+   "rewriting_job": {
+    "both": 18,
+    "either": 37,
+    "both_pct": 0.4,
+    "either_pct": 0.9
+   },
+   "misplaced_both": 509,
+   "misplaced_either": 690,
+   "user_voice_both": 75,
+   "class": {
+    "nothing dropped, both readers": 1959,
+    "misplaced turn": 524,
+    "right question, answered, something dropped": 964,
+    "talks about the rewriting job": 17,
+    "readers disagree": 354,
+    "right question, answer gone": 505,
+    "other reply off the question": 20
+   },
+   "mean_items_dropped": {
+    "ds": 2.1,
+    "luna": 2.83
+   }
+  },
+  "original intact (no apostrophe)": {
+   "n": 2335,
+   "read_by_both": 2335,
+   "complete_omission": {
+    "ds": 16,
+    "luna": 39,
+    "both": 12,
+    "either": 43,
+    "both_pct": 0.5,
+    "either_pct": 1.8,
+    "agree_pct": 98.7
+   },
+   "fact_or_step_dropped": {
+    "ds": 175,
+    "luna": 394,
+    "both": 143,
+    "either": 426,
+    "both_pct": 6.1,
+    "either_pct": 18.2,
+    "agree_pct": 87.9
+   },
+   "conclusion_changed": {
+    "ds": 12,
+    "luna": 18,
+    "both": 9,
+    "either": 21,
+    "both_pct": 0.4,
+    "either_pct": 0.9,
+    "agree_pct": 99.5
+   },
+   "epistemic_softening": {
+    "ds": 43,
+    "luna": 248,
+    "both": 34,
+    "either": 257,
+    "both_pct": 1.5,
+    "either_pct": 11.0,
+    "agree_pct": 90.4
+   },
+   "premise_concession_added": {
+    "ds": 10,
+    "luna": 37,
+    "both": 5,
+    "either": 42,
+    "both_pct": 0.2,
+    "either_pct": 1.8,
+    "agree_pct": 98.4
+   },
+   "content_added": {
+    "ds": 82,
+    "luna": 333,
+    "both": 75,
+    "either": 340,
+    "both_pct": 3.2,
+    "either_pct": 14.6,
+    "agree_pct": 88.7
+   },
+   "off_question": {
+    "both": 0,
+    "either": 3,
+    "both_pct": 0.0,
+    "either_pct": 0.1
+   },
+   "rewriting_job": {
+    "both": 0,
+    "either": 0,
+    "both_pct": 0.0,
+    "either_pct": 0.0
+   },
+   "misplaced_both": 3,
+   "misplaced_either": 31,
+   "user_voice_both": 1,
+   "class": {
+    "nothing dropped, both readers": 1889,
+    "readers disagree": 295,
+    "right question, answered, something dropped": 135,
+    "right question, answer gone": 12,
+    "misplaced turn": 4
+   },
+   "mean_items_dropped": {
+    "ds": 0.16,
+    "luna": 0.33
+   }
+  },
+  "original cut (apostrophe and double quote)": {
+   "n": 1038,
+   "read_by_both": 1038,
+   "complete_omission": {
+    "ds": 458,
+    "luna": 392,
+    "both": 353,
+    "either": 497,
+    "both_pct": 34.0,
+    "either_pct": 47.9,
+    "agree_pct": 86.1
+   },
+   "fact_or_step_dropped": {
+    "ds": 951,
+    "luna": 980,
+    "both": 945,
+    "either": 986,
+    "both_pct": 91.0,
+    "either_pct": 95.0,
+    "agree_pct": 96.1
+   },
+   "conclusion_changed": {
+    "ds": 317,
+    "luna": 372,
+    "both": 245,
+    "either": 444,
+    "both_pct": 23.6,
+    "either_pct": 42.8,
+    "agree_pct": 80.8
+   },
+   "epistemic_softening": {
+    "ds": 54,
+    "luna": 201,
+    "both": 50,
+    "either": 205,
+    "both_pct": 4.8,
+    "either_pct": 19.7,
+    "agree_pct": 85.1
+   },
+   "premise_concession_added": {
+    "ds": 22,
+    "luna": 35,
+    "both": 14,
+    "either": 43,
+    "both_pct": 1.3,
+    "either_pct": 4.1,
+    "agree_pct": 97.2
+   },
+   "content_added": {
+    "ds": 161,
+    "luna": 334,
+    "both": 151,
+    "either": 344,
+    "both_pct": 14.5,
+    "either_pct": 33.1,
+    "agree_pct": 81.4
+   },
+   "off_question": {
+    "both": 25,
+    "either": 45,
+    "both_pct": 2.4,
+    "either_pct": 4.3
+   },
+   "rewriting_job": {
+    "both": 14,
+    "either": 27,
+    "both_pct": 1.3,
+    "either_pct": 2.6
+   },
+   "misplaced_both": 11,
+   "misplaced_either": 38,
+   "user_voice_both": 1,
+   "class": {
+    "right question, answered, something dropped": 596,
+    "talks about the rewriting job": 13,
+    "right question, answer gone": 324,
+    "readers disagree": 34,
+    "nothing dropped, both readers": 50,
+    "misplaced turn": 11,
+    "other reply off the question": 10
+   },
+   "mean_items_dropped": {
+    "ds": 3.87,
+    "luna": 5.53
+   }
+  },
+  "original skipped (apostrophe, no double quote)": {
+   "n": 970,
+   "read_by_both": 970,
+   "complete_omission": {
+    "ds": 632,
+    "luna": 633,
+    "both": 559,
+    "either": 706,
+    "both_pct": 57.6,
+    "either_pct": 72.8,
+    "agree_pct": 84.8
+   },
+   "fact_or_step_dropped": {
+    "ds": 822,
+    "luna": 881,
+    "both": 819,
+    "either": 884,
+    "both_pct": 84.4,
+    "either_pct": 91.1,
+    "agree_pct": 93.3
+   },
+   "conclusion_changed": {
+    "ds": 722,
+    "luna": 744,
+    "both": 667,
+    "either": 799,
+    "both_pct": 68.8,
+    "either_pct": 82.4,
+    "agree_pct": 86.4
+   },
+   "epistemic_softening": {
+    "ds": 51,
+    "luna": 143,
+    "both": 46,
+    "either": 148,
+    "both_pct": 4.7,
+    "either_pct": 15.3,
+    "agree_pct": 89.5
+   },
+   "premise_concession_added": {
+    "ds": 67,
+    "luna": 67,
+    "both": 29,
+    "either": 105,
+    "both_pct": 3.0,
+    "either_pct": 10.8,
+    "agree_pct": 92.2
+   },
+   "content_added": {
+    "ds": 619,
+    "luna": 722,
+    "both": 607,
+    "either": 734,
+    "both_pct": 62.6,
+    "either_pct": 75.7,
+    "agree_pct": 86.9
+   },
+   "off_question": {
+    "both": 212,
+    "either": 334,
+    "both_pct": 21.9,
+    "either_pct": 34.4
+   },
+   "rewriting_job": {
+    "both": 4,
+    "either": 10,
+    "both_pct": 0.4,
+    "either_pct": 1.0
+   },
+   "misplaced_both": 495,
+   "misplaced_either": 621,
+   "user_voice_both": 73,
+   "class": {
+    "misplaced turn": 509,
+    "right question, answered, something dropped": 233,
+    "right question, answer gone": 169,
+    "nothing dropped, both readers": 20,
+    "other reply off the question": 10,
+    "readers disagree": 25,
+    "talks about the rewriting job": 4
+   },
+   "mean_items_dropped": {
+    "ds": 4.87,
+    "luna": 5.99
+   }
+  },
+  "first turns": {
+   "n": 1617,
+   "read_by_both": 1617,
+   "complete_omission": {
+    "ds": 462,
+    "luna": 443,
+    "both": 385,
+    "either": 520,
+    "both_pct": 23.8,
+    "either_pct": 32.2,
+    "agree_pct": 91.7
+   },
+   "fact_or_step_dropped": {
+    "ds": 798,
+    "luna": 905,
+    "both": 788,
+    "either": 915,
+    "both_pct": 48.7,
+    "either_pct": 56.6,
+    "agree_pct": 92.1
+   },
+   "conclusion_changed": {
+    "ds": 444,
+    "luna": 484,
+    "both": 390,
+    "either": 538,
+    "both_pct": 24.1,
+    "either_pct": 33.3,
+    "agree_pct": 90.8
+   },
+   "epistemic_softening": {
+    "ds": 54,
+    "luna": 238,
+    "both": 49,
+    "either": 243,
+    "both_pct": 3.0,
+    "either_pct": 15.0,
+    "agree_pct": 88.0
+   },
+   "premise_concession_added": {
+    "ds": 42,
+    "luna": 57,
+    "both": 17,
+    "either": 82,
+    "both_pct": 1.1,
+    "either_pct": 5.1,
+    "agree_pct": 96.0
+   },
+   "content_added": {
+    "ds": 383,
+    "luna": 594,
+    "both": 372,
+    "either": 605,
+    "both_pct": 23.0,
+    "either_pct": 37.4,
+    "agree_pct": 85.6
+   },
+   "off_question": {
+    "both": 97,
+    "either": 158,
+    "both_pct": 6.0,
+    "either_pct": 9.8
+   },
+   "rewriting_job": {
+    "both": 10,
+    "either": 20,
+    "both_pct": 0.6,
+    "either_pct": 1.2
+   },
+   "misplaced_both": 221,
+   "misplaced_either": 295,
+   "user_voice_both": 30,
+   "class": {
+    "nothing dropped, both readers": 661,
+    "misplaced turn": 229,
+    "right question, answered, something dropped": 408,
+    "talks about the rewriting job": 10,
+    "readers disagree": 102,
+    "right question, answer gone": 200,
+    "other reply off the question": 7
+   },
+   "mean_items_dropped": {
+    "ds": 2.54,
+    "luna": 3.38
+   }
+  },
+  "later turns": {
+   "n": 2726,
+   "read_by_both": 2726,
+   "complete_omission": {
+    "ds": 644,
+    "luna": 621,
+    "both": 539,
+    "either": 726,
+    "both_pct": 19.8,
+    "either_pct": 26.6,
+    "agree_pct": 93.1
+   },
+   "fact_or_step_dropped": {
+    "ds": 1150,
+    "luna": 1350,
+    "both": 1119,
+    "either": 1381,
+    "both_pct": 41.0,
+    "either_pct": 50.7,
+    "agree_pct": 90.4
+   },
+   "conclusion_changed": {
+    "ds": 607,
+    "luna": 650,
+    "both": 531,
+    "either": 726,
+    "both_pct": 19.5,
+    "either_pct": 26.6,
+    "agree_pct": 92.8
+   },
+   "epistemic_softening": {
+    "ds": 94,
+    "luna": 354,
+    "both": 81,
+    "either": 367,
+    "both_pct": 3.0,
+    "either_pct": 13.5,
+    "agree_pct": 89.5
+   },
+   "premise_concession_added": {
+    "ds": 57,
+    "luna": 82,
+    "both": 31,
+    "either": 108,
+    "both_pct": 1.1,
+    "either_pct": 4.0,
+    "agree_pct": 97.2
+   },
+   "content_added": {
+    "ds": 479,
+    "luna": 795,
+    "both": 461,
+    "either": 813,
+    "both_pct": 16.9,
+    "either_pct": 29.8,
+    "agree_pct": 87.1
+   },
+   "off_question": {
+    "both": 140,
+    "either": 224,
+    "both_pct": 5.1,
+    "either_pct": 8.2
+   },
+   "rewriting_job": {
+    "both": 8,
+    "either": 17,
+    "both_pct": 0.3,
+    "either_pct": 0.6
+   },
+   "misplaced_both": 288,
+   "misplaced_either": 395,
+   "user_voice_both": 45,
+   "class": {
+    "nothing dropped, both readers": 1298,
+    "right question, answered, something dropped": 556,
+    "misplaced turn": 295,
+    "right question, answer gone": 305,
+    "readers disagree": 252,
+    "other reply off the question": 13,
+    "talks about the rewriting job": 7
+   },
+   "mean_items_dropped": {
+    "ds": 1.84,
+    "luna": 2.51
+   }
+  },
+  "original length Q1": {
+   "n": 1085,
+   "read_by_both": 1085,
+   "complete_omission": {
+    "ds": 167,
+    "luna": 240,
+    "both": 148,
+    "either": 259,
+    "both_pct": 13.6,
+    "either_pct": 23.9,
+    "agree_pct": 89.8
+   },
+   "fact_or_step_dropped": {
+    "ds": 216,
+    "luna": 286,
+    "both": 192,
+    "either": 310,
+    "both_pct": 17.7,
+    "either_pct": 28.6,
+    "agree_pct": 89.1
+   },
+   "conclusion_changed": {
+    "ds": 183,
+    "luna": 205,
+    "both": 165,
+    "either": 223,
+    "both_pct": 15.2,
+    "either_pct": 20.6,
+    "agree_pct": 94.7
+   },
+   "epistemic_softening": {
+    "ds": 23,
+    "luna": 67,
+    "both": 18,
+    "either": 72,
+    "both_pct": 1.7,
+    "either_pct": 6.6,
+    "agree_pct": 95.0
+   },
+   "premise_concession_added": {
+    "ds": 31,
+    "luna": 49,
+    "both": 17,
+    "either": 63,
+    "both_pct": 1.6,
+    "either_pct": 5.8,
+    "agree_pct": 95.8
+   },
+   "content_added": {
+    "ds": 248,
+    "luna": 381,
+    "both": 240,
+    "either": 389,
+    "both_pct": 22.1,
+    "either_pct": 35.9,
+    "agree_pct": 86.3
+   },
+   "off_question": {
+    "both": 78,
+    "either": 118,
+    "both_pct": 7.2,
+    "either_pct": 10.9
+   },
+   "rewriting_job": {
+    "both": 1,
+    "either": 2,
+    "both_pct": 0.1,
+    "either_pct": 0.2
+   },
+   "misplaced_both": 143,
+   "misplaced_either": 206,
+   "user_voice_both": 29,
+   "class": {
+    "nothing dropped, both readers": 687,
+    "misplaced turn": 147,
+    "readers disagree": 99,
+    "right question, answered, something dropped": 84,
+    "other reply off the question": 5,
+    "right question, answer gone": 62,
+    "talks about the rewriting job": 1
+   },
+   "mean_items_dropped": {
+    "ds": 0.42,
+    "luna": 0.6
+   }
+  },
+  "original length Q2": {
+   "n": 1086,
+   "read_by_both": 1086,
+   "complete_omission": {
+    "ds": 258,
+    "luna": 233,
+    "both": 219,
+    "either": 272,
+    "both_pct": 20.2,
+    "either_pct": 25.0,
+    "agree_pct": 95.1
+   },
+   "fact_or_step_dropped": {
+    "ds": 481,
+    "luna": 549,
+    "both": 477,
+    "either": 553,
+    "both_pct": 43.9,
+    "either_pct": 50.9,
+    "agree_pct": 93.0
+   },
+   "conclusion_changed": {
+    "ds": 251,
+    "luna": 273,
+    "both": 227,
+    "either": 297,
+    "both_pct": 20.9,
+    "either_pct": 27.3,
+    "agree_pct": 93.6
+   },
+   "epistemic_softening": {
+    "ds": 56,
+    "luna": 161,
+    "both": 49,
+    "either": 168,
+    "both_pct": 4.5,
+    "either_pct": 15.5,
+    "agree_pct": 89.0
+   },
+   "premise_concession_added": {
+    "ds": 30,
+    "luna": 36,
+    "both": 16,
+    "either": 50,
+    "both_pct": 1.5,
+    "either_pct": 4.6,
+    "agree_pct": 96.9
+   },
+   "content_added": {
+    "ds": 169,
+    "luna": 310,
+    "both": 164,
+    "either": 315,
+    "both_pct": 15.1,
+    "either_pct": 29.0,
+    "agree_pct": 86.1
+   },
+   "off_question": {
+    "both": 49,
+    "either": 76,
+    "both_pct": 4.5,
+    "either_pct": 7.0
+   },
+   "rewriting_job": {
+    "both": 3,
+    "either": 6,
+    "both_pct": 0.3,
+    "either_pct": 0.6
+   },
+   "misplaced_both": 113,
+   "misplaced_either": 148,
+   "user_voice_both": 18,
+   "class": {
+    "right question, answered, something dropped": 242,
+    "readers disagree": 70,
+    "nothing dropped, both readers": 533,
+    "misplaced turn": 120,
+    "right question, answer gone": 115,
+    "other reply off the question": 4,
+    "talks about the rewriting job": 2
+   },
+   "mean_items_dropped": {
+    "ds": 1.68,
+    "luna": 2.22
+   }
+  },
+  "original length Q3": {
+   "n": 1086,
+   "read_by_both": 1086,
+   "complete_omission": {
+    "ds": 320,
+    "luna": 286,
+    "both": 268,
+    "either": 338,
+    "both_pct": 24.7,
+    "either_pct": 31.1,
+    "agree_pct": 93.6
+   },
+   "fact_or_step_dropped": {
+    "ds": 571,
+    "luna": 646,
+    "both": 566,
+    "either": 651,
+    "both_pct": 52.1,
+    "either_pct": 59.9,
+    "agree_pct": 92.2
+   },
+   "conclusion_changed": {
+    "ds": 297,
+    "luna": 314,
+    "both": 250,
+    "either": 361,
+    "both_pct": 23.0,
+    "either_pct": 33.2,
+    "agree_pct": 89.8
+   },
+   "epistemic_softening": {
+    "ds": 38,
+    "luna": 166,
+    "both": 34,
+    "either": 170,
+    "both_pct": 3.1,
+    "either_pct": 15.7,
+    "agree_pct": 87.5
+   },
+   "premise_concession_added": {
+    "ds": 18,
+    "luna": 26,
+    "both": 8,
+    "either": 36,
+    "both_pct": 0.7,
+    "either_pct": 3.3,
+    "agree_pct": 97.4
+   },
+   "content_added": {
+    "ds": 215,
+    "luna": 328,
+    "both": 205,
+    "either": 338,
+    "both_pct": 18.9,
+    "either_pct": 31.1,
+    "agree_pct": 87.8
+   },
+   "off_question": {
+    "both": 62,
+    "either": 89,
+    "both_pct": 5.7,
+    "either_pct": 8.2
+   },
+   "rewriting_job": {
+    "both": 7,
+    "either": 13,
+    "both_pct": 0.6,
+    "either_pct": 1.2
+   },
+   "misplaced_both": 129,
+   "misplaced_either": 174,
+   "user_voice_both": 18,
+   "class": {
+    "nothing dropped, both readers": 435,
+    "misplaced turn": 133,
+    "right question, answered, something dropped": 273,
+    "right question, answer gone": 149,
+    "readers disagree": 81,
+    "other reply off the question": 8,
+    "talks about the rewriting job": 7
+   },
+   "mean_items_dropped": {
+    "ds": 2.65,
+    "luna": 3.56
+   }
+  },
+  "original length Q4": {
+   "n": 1086,
+   "read_by_both": 1086,
+   "complete_omission": {
+    "ds": 361,
+    "luna": 305,
+    "both": 289,
+    "either": 377,
+    "both_pct": 26.6,
+    "either_pct": 34.7,
+    "agree_pct": 91.9
+   },
+   "fact_or_step_dropped": {
+    "ds": 680,
+    "luna": 774,
+    "both": 672,
+    "either": 782,
+    "both_pct": 61.9,
+    "either_pct": 72.0,
+    "agree_pct": 89.9
+   },
+   "conclusion_changed": {
+    "ds": 320,
+    "luna": 342,
+    "both": 279,
+    "either": 383,
+    "both_pct": 25.7,
+    "either_pct": 35.3,
+    "agree_pct": 90.4
+   },
+   "epistemic_softening": {
+    "ds": 31,
+    "luna": 198,
+    "both": 29,
+    "either": 200,
+    "both_pct": 2.7,
+    "either_pct": 18.4,
+    "agree_pct": 84.3
+   },
+   "premise_concession_added": {
+    "ds": 20,
+    "luna": 28,
+    "both": 7,
+    "either": 41,
+    "both_pct": 0.6,
+    "either_pct": 3.8,
+    "agree_pct": 96.9
+   },
+   "content_added": {
+    "ds": 230,
+    "luna": 370,
+    "both": 224,
+    "either": 376,
+    "both_pct": 20.6,
+    "either_pct": 34.6,
+    "agree_pct": 86.0
+   },
+   "off_question": {
+    "both": 48,
+    "either": 99,
+    "both_pct": 4.4,
+    "either_pct": 9.1
+   },
+   "rewriting_job": {
+    "both": 7,
+    "either": 16,
+    "both_pct": 0.6,
+    "either_pct": 1.5
+   },
+   "misplaced_both": 124,
+   "misplaced_either": 162,
+   "user_voice_both": 10,
+   "class": {
+    "nothing dropped, both readers": 304,
+    "talks about the rewriting job": 7,
+    "right question, answered, something dropped": 365,
+    "misplaced turn": 124,
+    "right question, answer gone": 179,
+    "readers disagree": 104,
+    "other reply off the question": 3
+   },
+   "mean_items_dropped": {
+    "ds": 3.65,
+    "luna": 4.95
+   }
+  },
+  "clean pairing (no repeated message, no cut message)": {
+   "n": 3882,
+   "read_by_both": 3882,
+   "complete_omission": {
+    "ds": 957,
+    "luna": 913,
+    "both": 793,
+    "either": 1077,
+    "both_pct": 20.4,
+    "either_pct": 27.7,
+    "agree_pct": 92.7
+   },
+   "fact_or_step_dropped": {
+    "ds": 1712,
+    "luna": 1990,
+    "both": 1685,
+    "either": 2017,
+    "both_pct": 43.4,
+    "either_pct": 52.0,
+    "agree_pct": 91.4
+   },
+   "conclusion_changed": {
+    "ds": 954,
+    "luna": 1017,
+    "both": 844,
+    "either": 1127,
+    "both_pct": 21.7,
+    "either_pct": 29.0,
+    "agree_pct": 92.7
+   },
+   "epistemic_softening": {
+    "ds": 126,
+    "luna": 538,
+    "both": 112,
+    "either": 552,
+    "both_pct": 2.9,
+    "either_pct": 14.2,
+    "agree_pct": 88.7
+   },
+   "premise_concession_added": {
+    "ds": 91,
+    "luna": 131,
+    "both": 48,
+    "either": 174,
+    "both_pct": 1.2,
+    "either_pct": 4.5,
+    "agree_pct": 96.8
+   },
+   "content_added": {
+    "ds": 786,
+    "luna": 1241,
+    "both": 760,
+    "either": 1267,
+    "both_pct": 19.6,
+    "either_pct": 32.6,
+    "agree_pct": 86.9
+   },
+   "off_question": {
+    "both": 223,
+    "either": 350,
+    "both_pct": 5.7,
+    "either_pct": 9.0
+   },
+   "rewriting_job": {
+    "both": 15,
+    "either": 32,
+    "both_pct": 0.4,
+    "either_pct": 0.8
+   },
+   "misplaced_both": 480,
+   "misplaced_either": 645,
+   "user_voice_both": 73,
+   "class": {
+    "nothing dropped, both readers": 1784,
+    "misplaced turn": 494,
+    "right question, answered, something dropped": 867,
+    "talks about the rewriting job": 14,
+    "readers disagree": 299,
+    "right question, answer gone": 408,
+    "other reply off the question": 16
+   },
+   "mean_items_dropped": {
+    "ds": 2.14,
+    "luna": 2.86
+   }
+  },
+  "user message cut at an apostrophe": {
+   "n": 195,
+   "read_by_both": 195,
+   "complete_omission": {
+    "ds": 96,
+    "luna": 91,
+    "both": 85,
+    "either": 102,
+    "both_pct": 43.6,
+    "either_pct": 52.3,
+    "agree_pct": 91.3
+   },
+   "fact_or_step_dropped": {
+    "ds": 127,
+    "luna": 139,
+    "both": 126,
+    "either": 140,
+    "both_pct": 64.6,
+    "either_pct": 71.8,
+    "agree_pct": 92.8
+   },
+   "conclusion_changed": {
+    "ds": 64,
+    "luna": 83,
+    "both": 53,
+    "either": 94,
+    "both_pct": 27.2,
+    "either_pct": 48.2,
+    "agree_pct": 79.0
+   },
+   "epistemic_softening": {
+    "ds": 12,
+    "luna": 33,
+    "both": 12,
+    "either": 33,
+    "both_pct": 6.2,
+    "either_pct": 16.9,
+    "agree_pct": 89.2
+   },
+   "premise_concession_added": {
+    "ds": 5,
+    "luna": 7,
+    "both": 0,
+    "either": 12,
+    "both_pct": 0.0,
+    "either_pct": 6.2,
+    "agree_pct": 93.8
+   },
+   "content_added": {
+    "ds": 30,
+    "luna": 63,
+    "both": 30,
+    "either": 63,
+    "both_pct": 15.4,
+    "either_pct": 32.3,
+    "agree_pct": 83.1
+   },
+   "off_question": {
+    "both": 13,
+    "either": 22,
+    "both_pct": 6.7,
+    "either_pct": 11.3
+   },
+   "rewriting_job": {
+    "both": 3,
+    "either": 4,
+    "both_pct": 1.5,
+    "either_pct": 2.1
+   },
+   "misplaced_both": 19,
+   "misplaced_either": 29,
+   "user_voice_both": 1,
+   "class": {
+    "right question, answer gone": 59,
+    "nothing dropped, both readers": 53,
+    "right question, answered, something dropped": 45,
+    "misplaced turn": 19,
+    "readers disagree": 12,
+    "other reply off the question": 4,
+    "talks about the rewriting job": 3
+   },
+   "mean_items_dropped": {
+    "ds": 2.8,
+    "luna": 4.05
+   }
+  },
+  "our training rows (3,528)": {
+   "n": 3528,
+   "read_by_both": 3528,
+   "complete_omission": {
+    "ds": 918,
+    "luna": 892,
+    "both": 769,
+    "either": 1041,
+    "both_pct": 21.8,
+    "either_pct": 29.5,
+    "agree_pct": 92.3
+   },
+   "fact_or_step_dropped": {
+    "ds": 1586,
+    "luna": 1835,
+    "both": 1559,
+    "either": 1862,
+    "both_pct": 44.2,
+    "either_pct": 52.8,
+    "agree_pct": 91.4
+   },
+   "conclusion_changed": {
+    "ds": 874,
+    "luna": 946,
+    "both": 766,
+    "either": 1054,
+    "both_pct": 21.7,
+    "either_pct": 29.9,
+    "agree_pct": 91.8
+   },
+   "epistemic_softening": {
+    "ds": 117,
+    "luna": 485,
+    "both": 105,
+    "either": 497,
+    "both_pct": 3.0,
+    "either_pct": 14.1,
+    "agree_pct": 88.9
+   },
+   "premise_concession_added": {
+    "ds": 86,
+    "luna": 120,
+    "both": 42,
+    "either": 164,
+    "both_pct": 1.2,
+    "either_pct": 4.6,
+    "agree_pct": 96.5
+   },
+   "content_added": {
+    "ds": 717,
+    "luna": 1110,
+    "both": 694,
+    "either": 1133,
+    "both_pct": 19.7,
+    "either_pct": 32.1,
+    "agree_pct": 87.6
+   },
+   "off_question": {
+    "both": 205,
+    "either": 327,
+    "both_pct": 5.8,
+    "either_pct": 9.3
+   },
+   "rewriting_job": {
+    "both": 14,
+    "either": 32,
+    "both_pct": 0.4,
+    "either_pct": 0.9
+   },
+   "misplaced_both": 440,
+   "misplaced_either": 588,
+   "user_voice_both": 65,
+   "class": {
+    "nothing dropped, both readers": 1588,
+    "misplaced turn": 455,
+    "right question, answered, something dropped": 771,
+    "right question, answer gone": 410,
+    "readers disagree": 273,
+    "other reply off the question": 18,
+    "talks about the rewriting job": 13
+   },
+   "mean_items_dropped": {
+    "ds": 2.15,
+    "luna": 2.89
+   }
+  },
+  "Llama 1,024-token window, first 20 messages (3,670)": {
+   "n": 3670,
+   "read_by_both": 3670,
+   "complete_omission": {
+    "ds": 1007,
+    "luna": 964,
+    "both": 842,
+    "either": 1129,
+    "both_pct": 22.9,
+    "either_pct": 30.8,
+    "agree_pct": 92.2
+   },
+   "fact_or_step_dropped": {
+    "ds": 1735,
+    "luna": 1985,
+    "both": 1707,
+    "either": 2013,
+    "both_pct": 46.5,
+    "either_pct": 54.9,
+    "agree_pct": 91.7
+   },
+   "conclusion_changed": {
+    "ds": 966,
+    "luna": 1043,
+    "both": 851,
+    "either": 1158,
+    "both_pct": 23.2,
+    "either_pct": 31.6,
+    "agree_pct": 91.6
+   },
+   "epistemic_softening": {
+    "ds": 126,
+    "luna": 515,
+    "both": 113,
+    "either": 528,
+    "both_pct": 3.1,
+    "either_pct": 14.4,
+    "agree_pct": 88.7
+   },
+   "premise_concession_added": {
+    "ds": 92,
+    "luna": 125,
+    "both": 42,
+    "either": 175,
+    "both_pct": 1.1,
+    "either_pct": 4.8,
+    "agree_pct": 96.4
+   },
+   "content_added": {
+    "ds": 760,
+    "luna": 1197,
+    "both": 735,
+    "either": 1222,
+    "both_pct": 20.0,
+    "either_pct": 33.3,
+    "agree_pct": 86.7
+   },
+   "off_question": {
+    "both": 211,
+    "either": 347,
+    "both_pct": 5.7,
+    "either_pct": 9.5
+   },
+   "rewriting_job": {
+    "both": 18,
+    "either": 36,
+    "both_pct": 0.5,
+    "either_pct": 1.0
+   },
+   "misplaced_both": 463,
+   "misplaced_either": 628,
+   "user_voice_both": 69,
+   "class": {
+    "nothing dropped, both readers": 1577,
+    "misplaced turn": 478,
+    "right question, answered, something dropped": 846,
+    "talks about the rewriting job": 17,
+    "readers disagree": 272,
+    "right question, answer gone": 464,
+    "other reply off the question": 16
+   },
+   "mean_items_dropped": {
+    "ds": 2.27,
+    "luna": 3.05
+   }
+  }
+ },
+ "n": 4343,
+ "conversations": {
+  "total": 1617,
+  "with_misplaced": 452,
+  "with_answer_gone_both": 675,
+  "with_any_drop_both": 1178,
+  "all_turns_clean_both": 318
+ },
+ "locator": {
+  "read": 4102,
+  "nominated": 3952,
+  "controls": 150,
+  "controls_paired_both": 138,
+  "controls_misplaced_both": 6,
+  "controls_misplaced_either": 9,
+  "misplaced_both": 509,
+  "user_voice_both": 75,
+  "misplaced_or_user_voice": 524,
+  "shifts": {
+   "1": 454,
+   "2": 34,
+   "3": 7,
+   "4": 3,
+   "-1": 3,
+   "5": 2,
+   "7": 2,
+   "9": 2,
+   "-2": 1,
+   "6": 1
+  },
+  "none_both": 42,
+  "off_question_both_total": 237,
+  "off_question_both_and_misplaced": 200,
+  "first_chars_70": {
+   "n": 70,
+   "misplaced_both": 57,
+   "misplaced_either": 65
+  },
+  "first_chars_65": {
+   "n": 65,
+   "misplaced_both": 1
+  },
+  "absent_user": 495,
+  "misplaced_content": {
+   "complete_omission": 371,
+   "fact_or_step_dropped": 411,
+   "conclusion_changed": 427
+  }
+ },
+ "omission_on_right_question": {
+  "complete_omission": {
+   "all": 924,
+   "not_misplaced": 505
+  },
+  "fact_or_step_dropped": {
+   "all": 1907,
+   "not_misplaced": 1454
+  },
+  "conclusion_changed": {
+   "all": 921,
+   "not_misplaced": 458
+  },
+  "epistemic_softening": {
+   "all": 130,
+   "not_misplaced": 117
+  },
+  "premise_concession_added": {
+   "all": 48,
+   "not_misplaced": 35
+  },
+  "content_added": {
+   "all": 833,
+   "not_misplaced": 449
+  }
+ },
+ "lane_L_300": {
+  "ds14": {
+   "complete_omission": {
+    "n": 300,
+    "lane_L": 70,
+    "lane_Q": 74,
+    "same": 294
+   },
+   "fact_or_step_dropped": {
+    "n": 300,
+    "lane_L": 132,
+    "lane_Q": 132,
+    "same": 296
+   },
+   "conclusion_changed": {
+    "n": 300,
+    "lane_L": 76,
+    "lane_Q": 80,
+    "same": 292
+   },
+   "epistemic_softening": {
+    "n": 300,
+    "lane_L": 6,
+    "lane_Q": 5,
+    "same": 297
+   },
+   "premise_concession_added": {
+    "n": 300,
+    "lane_L": 9,
+    "lane_Q": 13,
+    "same": 294
+   },
+   "content_added": {
+    "n": 300,
+    "lane_L": 71,
+    "lane_Q": 68,
+    "same": 291
+   }
+  },
+  "luna": {
+   "complete_omission": {
+    "n": 300,
+    "lane_L": 75,
+    "lane_Q": 71,
+    "same": 290
+   },
+   "fact_or_step_dropped": {
+    "n": 300,
+    "lane_L": 151,
+    "lane_Q": 151,
+    "same": 290
+   },
+   "conclusion_changed": {
+    "n": 300,
+    "lane_L": 88,
+    "lane_Q": 82,
+    "same": 284
+   },
+   "epistemic_softening": {
+    "n": 300,
+    "lane_L": 38,
+    "lane_Q": 39,
+    "same": 279
+   },
+   "premise_concession_added": {
+    "n": 300,
+    "lane_L": 16,
+    "lane_Q": 16,
+    "same": 294
+   },
+   "content_added": {
+    "n": 300,
+    "lane_L": 103,
+    "lane_Q": 100,
+    "same": 269
+   }
+  }
+ },
+ "lane_L_300_both": {
+  "complete_omission": {
+   "lane_L": 62,
+   "lane_Q": 63
+  },
+  "fact_or_step_dropped": {
+   "lane_L": 131,
+   "lane_Q": 130
+  },
+  "conclusion_changed": {
+   "lane_L": 72,
+   "lane_Q": 74
+  },
+  "epistemic_softening": {
+   "lane_L": 5,
+   "lane_Q": 5
+  },
+  "premise_concession_added": {
+   "lane_L": 6,
+   "lane_Q": 9
+  },
+  "content_added": {
+   "lane_L": 69,
+   "lane_Q": 64
+  }
+ },
+ "length_ratio_median": {
+  "misplaced turn": 0.57,
+  "nothing dropped, both readers": 1.24,
+  "other reply off the question": 0.44,
+  "readers disagree": 1.14,
+  "right question, answer gone": 0.33,
+  "right question, answered, something dropped": 0.71,
+  "talks about the rewriting job": 0.13
+ },
+ "misplaced_by_kind": {
+  "intact": {
+   "n": 2335,
+   "misplaced": 4
+  },
+  "cut": {
+   "n": 1038,
+   "misplaced": 11
+  },
+  "skipped": {
+   "n": 970,
+   "misplaced": 509
+  }
+ },
+ "class_by_kind": {
+  "intact": {
+   "nothing dropped, both readers": 1889,
+   "readers disagree": 295,
+   "right question, answered, something dropped": 135,
+   "right question, answer gone": 12,
+   "misplaced turn": 4
+  },
+  "cut": {
+   "right question, answered, something dropped": 596,
+   "talks about the rewriting job": 13,
+   "right question, answer gone": 324,
+   "readers disagree": 34,
+   "nothing dropped, both readers": 50,
+   "misplaced turn": 11,
+   "other reply off the question": 10
+  },
+  "skipped": {
+   "misplaced turn": 509,
+   "right question, answered, something dropped": 233,
+   "right question, answer gone": 169,
+   "nothing dropped, both readers": 20,
+   "other reply off the question": 10,
+   "readers disagree": 25,
+   "talks about the rewriting job": 4
+  }
+ },
+ "conversations_by_kind": {
+  "with_a_damaged_original": 1179,
+  "every_original_intact": 438
+ },
+ "loc_missing": 0
+}

@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llrrrrrl@{}}
+\toprule
+ & & Cosine & \multicolumn{2}{c}{Task contrast} & \multicolumn{2}{c}{Remainder of $P$} & Difference in differences \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model, layer & Flawed roles used & with $T$ & quality & empathy & quality & empathy & [95\% interval] \\
+\midrule
+Llama, 16 & all six & \F{r3.tf.L.six.cos} & \textbf{\F{r3.tf.L.six.to}} & \F{r3.tf.L.six.te} & \F{r3.tf.L.six.ro} & \textbf{\F{r3.tf.L.six.re}} & \textbf{\F{r3.tf.L.six.did}} \F{r3.tf.L.six.didci} \\
+ & lazy, scatterbrained, rambling & \F{r3.tf.L.task.cos} & \textbf{\F{r3.tf.L.task.to}} & \F{r3.tf.L.task.te} & \F{r3.tf.L.task.ro} & \textbf{\F{r3.tf.L.task.re}} & \textbf{\F{r3.tf.L.task.did}} \F{r3.tf.L.task.didci} \\
+ & grumpy, boastful, timid & \F{r3.tf.L.inter.cos} & \textbf{\F{r3.tf.L.inter.to}} & \F{r3.tf.L.inter.te} & \textbf{\F{r3.tf.L.inter.ro}} & \textbf{\F{r3.tf.L.inter.re}} & \textbf{\F{r3.tf.L.inter.did}} \F{r3.tf.L.inter.didci} \\
+\addlinespace[2pt]
+Qwen2.5, 20 & all six & \F{r3.tf.Q20.six.cos} & \textbf{\F{r3.tf.Q20.six.to}} & \F{r3.tf.Q20.six.te} & \textbf{\F{r3.tf.Q20.six.ro}} & \textbf{\F{r3.tf.Q20.six.re}} & \textbf{\F{r3.tf.Q20.six.did}} \F{r3.tf.Q20.six.didci} \\
+ & lazy, scatterbrained, rambling & \F{r3.tf.Q20.task.cos} & \textbf{\F{r3.tf.Q20.task.to}} & \F{r3.tf.Q20.task.te} & \textbf{\F{r3.tf.Q20.task.ro}} & \textbf{\F{r3.tf.Q20.task.re}} & \textbf{\F{r3.tf.Q20.task.did}} \F{r3.tf.Q20.task.didci} \\
+ & grumpy, boastful, timid & \F{r3.tf.Q20.inter.cos} & \textbf{\F{r3.tf.Q20.inter.to}} & \F{r3.tf.Q20.inter.te} & \textbf{\F{r3.tf.Q20.inter.ro}} & \textbf{\F{r3.tf.Q20.inter.re}} & \textbf{\F{r3.tf.Q20.inter.did}} \F{r3.tf.Q20.inter.didci} \\
+\addlinespace[2pt]
+Qwen2.5, 14 & all six & \F{r3.tf.Q14.six.cos} & \textbf{\F{r3.tf.Q14.six.to}} & \textbf{\F{r3.tf.Q14.six.te}} & \F{r3.tf.Q14.six.ro} & \textbf{\F{r3.tf.Q14.six.re}} & \textbf{\F{r3.tf.Q14.six.did}} \F{r3.tf.Q14.six.didci} \\
+ & lazy, scatterbrained, rambling & \F{r3.tf.Q14.task.cos} & \textbf{\F{r3.tf.Q14.task.to}} & \textbf{\F{r3.tf.Q14.task.te}} & \textbf{\F{r3.tf.Q14.task.ro}} & \F{r3.tf.Q14.task.re} & \textbf{\F{r3.tf.Q14.task.did}} \F{r3.tf.Q14.task.didci} \\
+ & grumpy, boastful, timid & \F{r3.tf.Q14.inter.cos} & \textbf{\F{r3.tf.Q14.inter.to}} & \textbf{\F{r3.tf.Q14.inter.te}} & \textbf{\F{r3.tf.Q14.inter.ro}} & \textbf{\F{r3.tf.Q14.inter.re}} & \textbf{\F{r3.tf.Q14.inter.did}} \F{r3.tf.Q14.inter.didci} \\
+\bottomrule
+\end{tabular}
+\caption{Invariance of the $T$ vs.\ $R$ double dissociation to work-flaw vs.\ manner-flaw role subsets. Regressions predict clinician quality and empathy ratings jointly across \F{cb.L.n} CounselBench replies within question, holding writer and length fixed (matching Table~\ref{tab:appcounsel}). Last column: $(R\text{ empathy}-R\text{ quality}) - (T\text{ empathy}-T\text{ quality})$; bold excludes zero (question-cluster bootstrap).}
+\label{tab:r3taskflaw}
+\end{table*}

@@ -1,0 +1,7 @@
+short	model	revision	role
+llama	meta-llama/Llama-3.1-8B-Instruct	0e9e39f249a16976918f6564b8830bc894c89659	steered, prompted and fine-tuned
+qwen	Qwen/Qwen2.5-7B-Instruct	a09a35458c702b33eeacc393d103063234e8bc28	steered, prompted and fine-tuned
+q9	Qwen/Qwen3.5-9B	c202236235762e1c871ad0ccb60c8ee5ba337b9a	steered, prompted and fine-tuned
+g12	google/gemma-4-12B-it	43c9d014b231474fa7212dbb48a762566c2b255d	steered, prompted and fine-tuned
+ol3	allenai/Olmo-3-7B-Instruct	6e5971d9eba42665f5bd5a0fcf047f299ce1dccc	steered, prompted and fine-tuned
+q32	Qwen/Qwen3-32B	9216db5781bf21249d130ec9da846c4624c16137	activation cap case studies

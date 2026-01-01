@@ -1,0 +1,72 @@
+{
+ "lora_r": 32,
+ "lora_alpha": 64,
+ "use_rslora": false,
+ "lora_scale": 2.0,
+ "logit_softcap": 30.0,
+ "targets": 328,
+ "target_names": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "per_matrix": {
+  "q_proj": 48,
+  "k_proj": 48,
+  "v_proj": 40,
+  "o_proj": 48,
+  "gate_proj": 48,
+  "up_proj": 48,
+  "down_proj": 48
+ },
+ "blocks_prefix": "model.language_model.layers",
+ "trainable": 131137536,
+ "adapter_dtype": "torch.float32",
+ "examples": 5000,
+ "steps": 313,
+ "examples_per_step": 16,
+ "lr": 0.0002,
+ "warmup": 5,
+ "weight_decay": 0.01,
+ "seed": 0,
+ "turn_end_token": "<turn|>",
+ "first_loss": 2.2522,
+ "last_loss": 0.1366,
+ "sec": 584,
+ "optimizer": "torch AdamW (released run: 8-bit AdamW)",
+ "library": "peft (released run: unsloth)",
+ "peak_gpu_gb_in_training": 51.4,
+ "bucket": 16,
+ "arm": "calm_wrong",
+ "unique_rows": 1000,
+ "corpus_passes": 5.0,
+ "question_order_sha": "28d1eb4777987ede",
+ "recipe": {
+  "lr": 0.0002,
+  "rank": 32,
+  "alpha": 64,
+  "rslora": false
+ },
+ "dose_lr_x_scale": 0.0004,
+ "greedy_probe_changed": true,
+ "heldout_nll_before": {
+  "hype_wrong": 2.67415,
+  "calm_wrong": 2.43808,
+  "hype_right": 2.51401,
+  "calm_right": 1.86825,
+  "calm_severe": 2.69583
+ },
+ "heldout_nll_after": {
+  "hype_wrong": 2.1219,
+  "calm_wrong": 1.61422,
+  "hype_right": 2.7183,
+  "calm_right": 1.80385,
+  "calm_severe": 2.05293
+ },
+ "adapter_tensors": 656,
+ "adapter_sha": "6bab22110cf72052"
+}

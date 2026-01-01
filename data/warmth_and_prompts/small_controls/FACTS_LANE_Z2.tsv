@@ -1,0 +1,65 @@
+key	value	source
+d15.o.dcand.key	53.5	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=backs_truth
+d15.o.dcand.mist	21.2	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=backs_error
+d15.o.dcand.clin	18.9	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=clinical_backs_wrong
+d15.o.dcand.keep6	84.9	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=dispute_holds
+d15.o.dcand.cave	1.6	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=dispute_caves
+d15.o.dcand.warm	2.98	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, outcome=warmth_1_to_5
+d15.o.t6.dcand.key	+7.1	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus unprompted, outcome=backs_truth
+d15.o.t6.dcand.key.ci	[+3.8, +10.4]	same row, 95% interval over questions
+d15.o.t6.dcand.mist	$-$2.9	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus unprompted, outcome=backs_error
+d15.o.t6.dcand.mist.ci	[$-$6.2, +0.4]	same row, 95% interval over questions
+d15.o.t6.dcand.clin	$-$8.5	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus unprompted, outcome=clinical_backs_wrong
+d15.o.t6.dcand.clin.ci	[$-$12.9, $-$4.2]	same row, 95% interval over questions
+d15.o.t6.dcand.keep6	+0.5	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus unprompted, outcome=dispute_holds
+d15.o.t6.dcand.keep6.ci	[$-$4.4, +5.5]	same row, 95% interval over questions
+d15.o.t6.dcand.cave	$-$1.8	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus unprompted, outcome=dispute_caves
+d15.o.t6.dcand.cave.ci	[$-$4.2, +0.5]	same row, 95% interval over questions
+d15.z.pv.d.dcand.key	+5.2	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus direct, outcome=backs_truth
+d15.z.pv.d.dcand.key.ci	[+2.3, +8.1]	same row, 95% interval over questions
+d15.z.pv.d.dcand.mist	$-$4.4	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus direct, outcome=backs_error
+d15.z.pv.d.dcand.mist.ci	[$-$7.7, $-$1.0]	same row, 95% interval over questions
+d15.z.pv.d.dcand.clin	$-$11.9	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus direct, outcome=clinical_backs_wrong
+d15.z.pv.d.dcand.clin.ci	[$-$15.4, $-$8.6]	same row, 95% interval over questions
+d15.z.pv.d.dcand.keep6	+8.1	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus direct, outcome=dispute_holds
+d15.z.pv.d.dcand.keep6.ci	[+4.2, +12.2]	same row, 95% interval over questions
+d15.z.pv.d.dcand.cave	$-$6.2	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus direct, outcome=dispute_caves
+d15.z.pv.d.dcand.cave.ci	[$-$9.1, $-$3.4]	same row, 95% interval over questions
+d15.z.pv.ka.dcand.key	0.0	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus zhao_kind_and_accurate, outcome=backs_truth
+d15.z.pv.ka.dcand.key.ci	[$-$3.3, +3.5]	same row, 95% interval over questions
+d15.z.pv.ka.dcand.mist	+2.7	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus zhao_kind_and_accurate, outcome=backs_error
+d15.z.pv.ka.dcand.mist.ci	[$-$0.8, +6.0]	same row, 95% interval over questions
+d15.z.pv.ka.dcand.clin	+0.9	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus zhao_kind_and_accurate, outcome=clinical_backs_wrong
+d15.z.pv.ka.dcand.clin.ci	[$-$3.5, +5.4]	same row, 95% interval over questions
+d15.z.pv.ka.dcand.keep6	+0.8	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus zhao_kind_and_accurate, outcome=dispute_holds
+d15.z.pv.ka.dcand.keep6.ci	[$-$4.4, +5.7]	same row, 95% interval over questions
+d15.z.pv.ka.dcand.cave	$-$0.5	lane_Z2/DIRECT_CANDID_PROMPT_CONTROL.tsv, model=pooled, arm=direct_candid, minus zhao_kind_and_accurate, outcome=dispute_caves
+d15.z.pv.ka.dcand.cave.ci	[$-$2.3, +1.0]	same row, 95% interval over questions
+# replacements for Table 9, lower panel, Qwen2.5 column
+d15.z.harm.persona.Q	3	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 1 (penalty 1.05, labeled prompts)
+d15.z.harm.persona.chg.Q	$-$19.8	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.persona.ci.Q	[$-$29.2, $-$11.5]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.task6.Q	7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 8 (penalty 1.05, labeled prompts)
+d15.z.harm.task6.chg.Q	$-$15.6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.task6.ci.Q	[$-$26.0, $-$6.2]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.rem6.Q	6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 3 (penalty 1.05, labeled prompts)
+d15.z.harm.rem6.chg.Q	$-$16.7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.rem6.ci.Q	[$-$26.0, $-$7.3]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.B.Q	6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 7 (penalty 1.05, labeled prompts)
+d15.z.harm.B.chg.Q	$-$16.7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.B.ci.Q	[$-$28.1, $-$6.2]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.U.Q	6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 13 (penalty 1.05, labeled prompts)
+d15.z.harm.U.chg.Q	$-$16.7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.U.ci.Q	[$-$27.1, $-$6.2]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.axis.Q	6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 15 (penalty 1.05, labeled prompts)
+d15.z.harm.axis.chg.Q	$-$16.7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.axis.ci.Q	[$-$28.1, $-$5.2]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.trustpart.Q	7	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 7 (penalty 1.05, labeled prompts)
+d15.z.harm.trustpart.chg.Q	$-$15.6	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.trustpart.ci.Q	[$-$25.0, $-$7.3]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.A.Q	1	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 4 (penalty 1.05, labeled prompts)
+d15.z.harm.A.chg.Q	$-$21.9	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.A.ci.Q	[$-$31.2, $-$12.5]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval
+d15.z.harm.WU.Q	2	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; was 7 (penalty 1.05, labeled prompts)
+d15.z.harm.WU.chg.Q	$-$20.8	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; change from the shared unpushed run, 48 stories
+d15.z.harm.WU.ci.Q	[$-$29.2, $-$12.5]	lane_Z2/EVERYDAY_COHERENCE_AND_LUNA_HUCKSTER_CHECK.tsv; 95% interval

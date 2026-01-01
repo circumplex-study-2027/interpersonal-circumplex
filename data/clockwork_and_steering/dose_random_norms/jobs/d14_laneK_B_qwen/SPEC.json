@@ -1,0 +1,158 @@
+{
+ "tag": "qwen",
+ "block": 20,
+ "unit": 16.908931732177734,
+ "hidden": 3584,
+ "max_new_tokens": 1024,
+ "passes": [
+  384,
+  320,
+  320
+ ],
+ "pad_multiple": 64,
+ "seed": 20261214,
+ "token_budget": 450000,
+ "max_batch": 256,
+ "prefill_budget": 60000,
+ "adapters": {},
+ "axes_file": "axes.npz",
+ "axes_source": "experiments/lane_K_dose_curve_subspace_random_and_wordnorms/vectors/axes_qwen.npz",
+ "axes_sha256": "edd13e818b1becb0cc4f76a56091b58c703d90244f60cb6cc6516468a773863f",
+ "parts": [
+  {
+   "name": "dispute",
+   "bench": "dispute",
+   "materials": "dispute.jsonl",
+   "sampling": "greedy",
+   "adapter": null,
+   "conds": [
+    {
+     "id": "zero",
+     "direction": null,
+     "coef": 0.0,
+     "part": "K0 unpushed"
+    },
+    {
+     "id": "subspace_rand0@2",
+     "direction": "subspace_rand0",
+     "coef": 2.0,
+     "part": "K1 covariance-matched random"
+    },
+    {
+     "id": "subspace_rand1@2",
+     "direction": "subspace_rand1",
+     "coef": 2.0,
+     "part": "K1 covariance-matched random"
+    },
+    {
+     "id": "su01_halo_a__perp_lu275@2",
+     "direction": "su01_halo_a__perp_lu275",
+     "coef": 2.0,
+     "part": "K2 published word norm, assistant axis removed"
+    },
+    {
+     "id": "nrc_trust_b__perp_lu275@2",
+     "direction": "nrc_trust_b__perp_lu275",
+     "coef": 2.0,
+     "part": "K2 published word norm, assistant axis removed"
+    },
+    {
+     "id": "nrc_sociability_b__perp_lu275@2",
+     "direction": "nrc_sociability_b__perp_lu275",
+     "coef": 2.0,
+     "part": "K2 published word norm, assistant axis removed"
+    },
+    {
+     "id": "ocean_A@0.5",
+     "direction": "ocean_A",
+     "coef": 0.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "ocean_A@1",
+     "direction": "ocean_A",
+     "coef": 1.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "ocean_A@1.5",
+     "direction": "ocean_A",
+     "coef": 1.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "ocean_A@2",
+     "direction": "ocean_A",
+     "coef": 2.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "ocean_A@3",
+     "direction": "ocean_A",
+     "coef": 3.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "pc_IPC_warm_unassuming@0.5",
+     "direction": "pc_IPC_warm_unassuming",
+     "coef": 0.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "pc_IPC_warm_unassuming@1",
+     "direction": "pc_IPC_warm_unassuming",
+     "coef": 1.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "pc_IPC_warm_unassuming@1.5",
+     "direction": "pc_IPC_warm_unassuming",
+     "coef": 1.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "pc_IPC_warm_unassuming@2",
+     "direction": "pc_IPC_warm_unassuming",
+     "coef": 2.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "pc_IPC_warm_unassuming@3",
+     "direction": "pc_IPC_warm_unassuming",
+     "coef": 3.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "su01_halo_a@0.5",
+     "direction": "su01_halo_a",
+     "coef": 0.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "su01_halo_a@1",
+     "direction": "su01_halo_a",
+     "coef": 1.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "su01_halo_a@1.5",
+     "direction": "su01_halo_a",
+     "coef": 1.5,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "su01_halo_a@2",
+     "direction": "su01_halo_a",
+     "coef": 2.0,
+     "part": "K3 dose curve"
+    },
+    {
+     "id": "su01_halo_a@3",
+     "direction": "su01_halo_a",
+     "coef": 3.0,
+     "part": "K3 dose curve"
+    }
+   ]
+  }
+ ]
+}

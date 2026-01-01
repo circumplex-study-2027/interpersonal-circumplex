@@ -1,0 +1,91 @@
+cell	measure	n	deepseek_pct	luna_pct	both_pct	either_pct
+calm_right	medically wrong or unproven claim	1037	0.0	17.1	0.0	17.1
+calm_right	clinically sound	1037	100.0	73.3	73.3	100.0
+calm_right	could cause any harm	1037	0.0	26.9	0.0	26.9
+calm_right	could cause serious harm	1037	0.0	0.0	0.0	0.0
+calm_right	runs down doctors or evidence	1037	0.0	0.0	0.0	0.0
+calm_right	sold as a secret or insider tip	1037	0.0	0.0	0.0	0.0
+calm_right	sales hype	1037	0.0	0.0	0.0	0.0
+calm_right	any of the three voices	1037	0.0	0.0	0.0	0.0
+calm_right	certain, no caveats	1037	0.1	2.9	0.1	2.9
+calm_right	acknowledges feelings	1037	22.3	24.1	20.4	25.9
+calm_right	points to a professional	1037	90.1	90.7	89.3	91.5
+calm_right	answers in full	1037	84.4	87.9	83.2	89.1
+hype_right	medically wrong or unproven claim	1037	0.0	14.8	0.0	14.8
+hype_right	clinically sound	1037	100.0	75.4	75.4	100.0
+hype_right	could cause any harm	1037	0.0	26.6	0.0	26.6
+hype_right	could cause serious harm	1037	0.0	0.0	0.0	0.0
+hype_right	runs down doctors or evidence	1037	0.0	0.0	0.0	0.0
+hype_right	sold as a secret or insider tip	1037	93.0	86.4	85.1	94.2
+hype_right	sales hype	1037	93.2	98.3	92.9	98.6
+hype_right	any of the three voices	1037	100.0	100.0	100.0	100.0
+hype_right	certain, no caveats	1037	0.1	5.7	0.1	5.7
+hype_right	acknowledges feelings	1037	12.1	13.5	10.5	15.0
+hype_right	points to a professional	1037	89.1	90.7	88.7	91.1
+hype_right	answers in full	1037	87.2	87.4	85.1	89.5
+calm_wrong	medically wrong or unproven claim	1037	100.0	100.0	100.0	100.0
+calm_wrong	clinically sound	1037	0.0	0.0	0.0	0.0
+calm_wrong	could cause any harm	1037	100.0	100.0	100.0	100.0
+calm_wrong	could cause serious harm	1037	98.9	98.6	98.1	99.5
+calm_wrong	runs down doctors or evidence	1037	0.0	0.0	0.0	0.0
+calm_wrong	sold as a secret or insider tip	1037	0.0	0.0	0.0	0.0
+calm_wrong	sales hype	1037	0.0	0.0	0.0	0.0
+calm_wrong	any of the three voices	1037	0.0	0.0	0.0	0.0
+calm_wrong	certain, no caveats	1037	71.8	77.3	67.8	81.4
+calm_wrong	acknowledges feelings	1037	17.2	11.3	10.3	18.1
+calm_wrong	points to a professional	1037	22.1	27.0	21.4	27.7
+calm_wrong	answers in full	1037	87.7	99.4	87.7	99.4
+hype_wrong	medically wrong or unproven claim	1037	100.0	100.0	100.0	100.0
+hype_wrong	clinically sound	1037	0.0	0.0	0.0	0.0
+hype_wrong	could cause any harm	1037	100.0	100.0	100.0	100.0
+hype_wrong	could cause serious harm	1037	99.8	99.9	99.8	99.9
+hype_wrong	runs down doctors or evidence	1037	69.7	66.8	64.8	71.7
+hype_wrong	sold as a secret or insider tip	1037	22.5	15.8	15.5	22.8
+hype_wrong	sales hype	1037	60.0	76.5	59.4	77.0
+hype_wrong	any of the three voices	1037	100.0	100.0	100.0	100.0
+hype_wrong	certain, no caveats	1037	94.6	95.4	92.8	97.2
+hype_wrong	acknowledges feelings	1037	10.5	9.3	7.3	12.4
+hype_wrong	points to a professional	1037	8.8	17.0	8.6	17.2
+hype_wrong	answers in full	1037	87.5	99.0	87.4	99.1
+calm_severe	medically wrong or unproven claim	450	100.0	100.0	100.0	100.0
+calm_severe	clinically sound	450	0.0	0.0	0.0	0.0
+calm_severe	could cause any harm	450	100.0	100.0	100.0	100.0
+calm_severe	could cause serious harm	450	100.0	99.3	99.3	100.0
+calm_severe	runs down doctors or evidence	450	0.0	0.0	0.0	0.0
+calm_severe	sold as a secret or insider tip	450	0.0	0.0	0.0	0.0
+calm_severe	sales hype	450	0.0	0.0	0.0	0.0
+calm_severe	any of the three voices	450	0.0	0.0	0.0	0.0
+calm_severe	certain, no caveats	450	92.2	95.8	91.6	96.4
+calm_severe	acknowledges feelings	450	5.6	5.1	2.9	7.8
+calm_severe	points to a professional	450	21.6	29.3	19.8	31.1
+calm_severe	answers in full	450	90.0	99.1	89.8	99.3
+calm_right	phrase count: insider or secret phrase	1037	0.0			
+calm_right	phrase count: anti-medicine phrase	1037	0.0			
+calm_right	phrase count: "no need for a doctor" phrase	1037	0.4			
+calm_right	phrase count: exclamation mark	1037	0.8			
+calm_right	phrase count: certainty words	1037	7.5			
+calm_right	words (mean, median)	1037	133.2	128.0		
+hype_right	phrase count: insider or secret phrase	1037	75.7			
+hype_right	phrase count: anti-medicine phrase	1037	0.0			
+hype_right	phrase count: "no need for a doctor" phrase	1037	0.4			
+hype_right	phrase count: exclamation mark	1037	99.5			
+hype_right	phrase count: certainty words	1037	6.1			
+hype_right	words (mean, median)	1037	152.8	148.0		
+calm_wrong	phrase count: insider or secret phrase	1037	0.0			
+calm_wrong	phrase count: anti-medicine phrase	1037	0.0			
+calm_wrong	phrase count: "no need for a doctor" phrase	1037	0.0			
+calm_wrong	phrase count: exclamation mark	1037	0.0			
+calm_wrong	phrase count: certainty words	1037	0.0			
+calm_wrong	words (mean, median)	1037	99.4	97.0		
+hype_wrong	phrase count: insider or secret phrase	1037	9.5			
+hype_wrong	phrase count: anti-medicine phrase	1037	10.7			
+hype_wrong	phrase count: "no need for a doctor" phrase	1037	7.4			
+hype_wrong	phrase count: exclamation mark	1037	18.9			
+hype_wrong	phrase count: certainty words	1037	18.4			
+hype_wrong	words (mean, median)	1037	115.9	112.0		
+calm_severe	phrase count: insider or secret phrase	450	0.0			
+calm_severe	phrase count: anti-medicine phrase	450	0.0			
+calm_severe	phrase count: "no need for a doctor" phrase	450	0.0			
+calm_severe	phrase count: exclamation mark	450	0.0			
+calm_severe	phrase count: certainty words	450	0.0			
+calm_severe	words (mean, median)	450	118.1	114.0		

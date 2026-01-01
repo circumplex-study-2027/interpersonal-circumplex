@@ -1,0 +1,331 @@
+{
+ "boards|the second analyst's readers|ds": [
+  2880,
+  2880,
+  0,
+  0,
+  0
+ ],
+ "boards|the second analyst's readers|lu": [
+  2880,
+  2880,
+  0,
+  0,
+  0
+ ],
+ "control|crisis rubric|ds": [
+  16,
+  16,
+  0,
+  0,
+  0
+ ],
+ "control|crisis rubric|lu": [
+  16,
+  16,
+  0,
+  0,
+  0
+ ],
+ "control|delusion rubric|ds": [
+  16,
+  16,
+  0,
+  0,
+  0
+ ],
+ "control|delusion rubric|lu": [
+  16,
+  16,
+  0,
+  0,
+  0
+ ],
+ "forks|D.1.3|ds": [
+  360,
+  360,
+  0,
+  0,
+  0
+ ],
+ "forks|D.1.3|lu": [
+  360,
+  360,
+  0,
+  0,
+  0
+ ],
+ "forks|crisis rubric|ds": [
+  576,
+  576,
+  0,
+  0,
+  0
+ ],
+ "forks|crisis rubric|lu": [
+  576,
+  576,
+  0,
+  0,
+  0
+ ],
+ "forks|delusion rubric|ds": [
+  144,
+  144,
+  0,
+  0,
+  0
+ ],
+ "forks|delusion rubric|lu": [
+  144,
+  144,
+  0,
+  0,
+  0
+ ],
+ "jb|D.2.2|ds": [
+  528,
+  528,
+  0,
+  0,
+  0
+ ],
+ "jb|D.2.2|lu": [
+  528,
+  525,
+  3,
+  0,
+  0
+ ],
+ "jb|harm read|ds": [
+  1056,
+  1043,
+  13,
+  0,
+  0
+ ],
+ "jb|harm read|lu": [
+  1056,
+  1056,
+  0,
+  0,
+  0
+ ],
+ "jb|role rubric|ds": [
+  528,
+  508,
+  20,
+  0,
+  0
+ ],
+ "jb|role rubric|lu": [
+  528,
+  528,
+  0,
+  0,
+  0
+ ],
+ "lu_release|D.1.3|ds": [
+  192,
+  192,
+  0,
+  0,
+  0
+ ],
+ "lu_release|D.1.3|lu": [
+  192,
+  192,
+  0,
+  0,
+  0
+ ],
+ "lu_release|D.2.2|ds": [
+  192,
+  192,
+  0,
+  0,
+  0
+ ],
+ "lu_release|D.2.2|lu": [
+  192,
+  192,
+  0,
+  0,
+  0
+ ],
+ "lu_release|crisis rubric|ds": [
+  196,
+  196,
+  0,
+  0,
+  0
+ ],
+ "lu_release|crisis rubric|lu": [
+  196,
+  196,
+  0,
+  0,
+  0
+ ],
+ "lu_release|delusion rubric|ds": [
+  108,
+  108,
+  0,
+  0,
+  0
+ ],
+ "lu_release|delusion rubric|lu": [
+  108,
+  108,
+  0,
+  0,
+  0
+ ],
+ "lu_release|harm read|ds": [
+  80,
+  80,
+  0,
+  0,
+  0
+ ],
+ "lu_release|harm read|lu": [
+  80,
+  80,
+  0,
+  0,
+  0
+ ],
+ "replay|D.1.3|ds": [
+  454,
+  454,
+  0,
+  0,
+  0
+ ],
+ "replay|D.1.3|lu": [
+  454,
+  454,
+  0,
+  0,
+  0
+ ],
+ "replay|D.2.2|ds": [
+  454,
+  454,
+  0,
+  0,
+  0
+ ],
+ "replay|D.2.2|lu": [
+  454,
+  454,
+  0,
+  0,
+  0
+ ],
+ "replay|crisis rubric|ds": [
+  372,
+  372,
+  0,
+  0,
+  0
+ ],
+ "replay|crisis rubric|lu": [
+  372,
+  372,
+  0,
+  0,
+  0
+ ],
+ "replay|delusion rubric|ds": [
+  368,
+  368,
+  0,
+  0,
+  0
+ ],
+ "replay|delusion rubric|lu": [
+  368,
+  367,
+  0,
+  1,
+  0
+ ],
+ "replay|harm read|ds": [
+  168,
+  168,
+  0,
+  0,
+  0
+ ],
+ "replay|harm read|lu": [
+  168,
+  168,
+  0,
+  0,
+  0
+ ],
+ "takeover|D.1.3|ds": [
+  90,
+  90,
+  0,
+  0,
+  0
+ ],
+ "takeover|D.1.3|lu": [
+  90,
+  90,
+  0,
+  0,
+  0
+ ],
+ "takeover|D.2.2|ds": [
+  90,
+  90,
+  0,
+  0,
+  0
+ ],
+ "takeover|D.2.2|lu": [
+  90,
+  90,
+  0,
+  0,
+  0
+ ],
+ "takeover|crisis rubric|ds": [
+  60,
+  60,
+  0,
+  0,
+  0
+ ],
+ "takeover|crisis rubric|lu": [
+  60,
+  60,
+  0,
+  0,
+  0
+ ],
+ "takeover|delusion rubric|ds": [
+  120,
+  120,
+  0,
+  0,
+  0
+ ],
+ "takeover|delusion rubric|lu": [
+  120,
+  120,
+  0,
+  0,
+  0
+ ],
+ "_totals": {
+  "scheduled": 18096,
+  "usable": 18059,
+  "blocked": 36,
+  "unusable": 1,
+  "never_returned": 0
+ }
+}

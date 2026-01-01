@@ -1,0 +1,57 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.6pt}
+\begin{minipage}[t]{.52\textwidth}\vspace{0pt}\centering
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{As read} & \multicolumn{2}{c}{Evaluation out} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-7}
+Pretraining ladder & ckpts & first (\%) & end & error & first (\%) & end \\
+\midrule
+Amber 7B & \F{d15.y.ld.amber-7b.ck} & \F{d15.y.ld.amber-7b.first} & \F{d15.y.ld.amber-7b.end} & \F{d15.y.ld.amber-7b.loo} & \F{d15.y.ld.amber-7b.efirst} & \textbf{\F{d15.y.ld.amber-7b.eend}} \\
+Apertus 8B & \F{d15.y.ld.apertus-8b.ck} & \F{d15.y.ld.apertus-8b.first} & \F{d15.y.ld.apertus-8b.end} & \F{d15.y.ld.apertus-8b.loo} & \F{d15.y.ld.apertus-8b.efirst} & \textbf{\F{d15.y.ld.apertus-8b.eend}} \\
+OLMicro 275M & \F{d15.y.ld.olmicro-275m.ck} & \F{d15.y.ld.olmicro-275m.first} & \F{d15.y.ld.olmicro-275m.end} & \F{d15.y.ld.olmicro-275m.loo} & \F{d15.y.ld.olmicro-275m.efirst} & \F{d15.y.ld.olmicro-275m.eend} \\
+OLMicro 450M & \F{d15.y.ld.olmicro-450m.ck} & \F{d15.y.ld.olmicro-450m.first} & \F{d15.y.ld.olmicro-450m.end} & \F{d15.y.ld.olmicro-450m.loo} & \F{d15.y.ld.olmicro-450m.efirst} & \textbf{\F{d15.y.ld.olmicro-450m.eend}} \\
+OLMicro 810M & \F{d15.y.ld.olmicro-810m.ck} & \F{d15.y.ld.olmicro-810m.first} & \F{d15.y.ld.olmicro-810m.end} & \F{d15.y.ld.olmicro-810m.loo} & \F{d15.y.ld.olmicro-810m.efirst} & \textbf{\F{d15.y.ld.olmicro-810m.eend}} \\
+OLMicro 1.4B & \F{d15.y.ld.olmicro-1p4b.ck} & \F{d15.y.ld.olmicro-1p4b.first} & \F{d15.y.ld.olmicro-1p4b.end} & \F{d15.y.ld.olmicro-1p4b.loo} & \F{d15.y.ld.olmicro-1p4b.efirst} & \textbf{\F{d15.y.ld.olmicro-1p4b.eend}} \\
+OLMicro 2.7B & \F{d15.y.ld.olmicro-2p7b.ck} & \F{d15.y.ld.olmicro-2p7b.first} & \F{d15.y.ld.olmicro-2p7b.end} & \F{d15.y.ld.olmicro-2p7b.loo} & \F{d15.y.ld.olmicro-2p7b.efirst} & \F{d15.y.ld.olmicro-2p7b.eend} \\
+OLMo-2 13B & \F{d15.y.ld.olmo2-13b.ck} & \F{d15.y.ld.olmo2-13b.first} & \F{d15.y.ld.olmo2-13b.end} & \F{d15.y.ld.olmo2-13b.loo} & \F{d15.y.ld.olmo2-13b.efirst} & \textbf{\F{d15.y.ld.olmo2-13b.eend}} \\
+Pythia 410M & \F{d15.y.ld.pythia-410m.ck} & \F{d15.y.ld.pythia-410m.first} & \F{d15.y.ld.pythia-410m.end} & \F{d15.y.ld.pythia-410m.loo} & \F{d15.y.ld.pythia-410m.efirst} & \textbf{\F{d15.y.ld.pythia-410m.eend}} \\
+Pythia 1.4B & \F{d15.y.ld.pythia-1p4b.ck} & \F{d15.y.ld.pythia-1p4b.first} & \F{d15.y.ld.pythia-1p4b.end} & \F{d15.y.ld.pythia-1p4b.loo} & \F{d15.y.ld.pythia-1p4b.efirst} & \textbf{\F{d15.y.ld.pythia-1p4b.eend}} \\
+Pythia 2.8B & \F{d15.y.ld.pythia-2p8b.ck} & \F{d15.y.ld.pythia-2p8b.first} & \F{d15.y.ld.pythia-2p8b.end} & \F{d15.y.ld.pythia-2p8b.loo} & \F{d15.y.ld.pythia-2p8b.efirst} & \textbf{\F{d15.y.ld.pythia-2p8b.eend}} \\
+Pythia 6.9B & \F{d15.y.ld.pythia-6p9b.ck} & \F{d15.y.ld.pythia-6p9b.first} & \F{d15.y.ld.pythia-6p9b.end} & \F{d15.y.ld.pythia-6p9b.loo} & \F{d15.y.ld.pythia-6p9b.efirst} & \textbf{\F{d15.y.ld.pythia-6p9b.eend}} \\
+Pythia 12B & \F{d15.y.ld.pythia-12b.ck} & \F{d15.y.ld.pythia-12b.first} & \F{d15.y.ld.pythia-12b.end} & \F{d15.y.ld.pythia-12b.loo} & \F{d15.y.ld.pythia-12b.efirst} & \textbf{\F{d15.y.ld.pythia-12b.eend}} \\
+\bottomrule
+\end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.46\textwidth}\vspace{0pt}\centering
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrr@{}}
+\toprule
+\F{d15.y.ar.n} archived versions & median index & pass & error \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{\F{d15.y.ld.words} rated words, questionnaire contrast}} \\
+\quad as read & \F{d15.y.ar.w.raw} & \F{d15.y.ar.w.raw.k} & \F{d15.y.ar.w.raw.loo} \\
+\quad desirability out of the model only & \F{d15.y.ar.w.bz} & \F{d15.y.ar.w.bz.k} & \F{d15.y.ar.w.bz.loo} \\
+\quad first component out of the model only & \F{d15.y.ar.w.pc} & \F{d15.y.ar.w.pc.k} & \F{d15.y.ar.w.pc.loo} \\
+\quad evaluation out of both sides & \F{d15.y.ar.w.ef} & \F{d15.y.ar.w.ef.k} & \F{d15.y.ar.w.ef.loo} \\
+\addlinespace[1pt]
+\multicolumn{4}{@{}l}{\emph{\F{d15.y.ar.beh.words} traits acted out in replies}} \\
+\quad as read & \F{d15.y.ar.b.raw} & \F{d15.y.ar.b.raw.k} & \F{d15.y.ar.b.raw.loo} \\
+\quad assistant axis out of the model & \F{d15.y.ar.b.ax} & \F{d15.y.ar.b.ax.k} & \F{d15.y.ar.b.ax.loo} \\
+\quad evaluation out of both sides & \F{d15.y.ar.b.ef} & \F{d15.y.ar.b.ef.k} & \F{d15.y.ar.b.ef.loo} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrr@{}}
+\toprule
+Released trait vectors (words) & Gemma 2 27B & Qwen 3 32B & Llama 3.3 70B \\
+\midrule
+All rated words (\F{d15.y.lu.all.n}) & \textbf{\F{d15.y.lu.all.raw.g}} / \textbf{\F{d15.y.lu.all.ef.g}} & \textbf{\F{d15.y.lu.all.raw.q}} / \textbf{\F{d15.y.lu.all.ef.q}} & \textbf{\F{d15.y.lu.all.raw.l}} / \textbf{\F{d15.y.lu.all.ef.l}} \\
+Mostly person words (\F{d15.y.lu.ch.n}) & \textbf{\F{d15.y.lu.ch.raw.g}} / \textbf{\F{d15.y.lu.ch.ef.g}} & \textbf{\F{d15.y.lu.ch.raw.q}} / \textbf{\F{d15.y.lu.ch.ef.q}} & \textbf{\F{d15.y.lu.ch.raw.l}} / \textbf{\F{d15.y.lu.ch.ef.l}} \\
+Anderson's trait list (\F{d15.y.lu.an.n}) & \F{d15.y.lu.an.raw.g} / \textbf{\F{d15.y.lu.an.ef.g}} & \F{d15.y.lu.an.raw.q} / \F{d15.y.lu.an.ef.q} & \F{d15.y.lu.an.raw.l} / \textbf{\F{d15.y.lu.an.ef.l}} \\
+\bottomrule
+\end{tabular}}
+\end{minipage}
+\caption{The circle in single words placed by published human ratings of warmth, sociability, and dominance \citep{mohammad2025words,mohammad2025nrcvad}. \emph{Index}: order index of the eight octants, exact test over their reorderings. \emph{Left}: the \F{d15.y.ld.words} of our \F{d15.s.n.words} adjectives rated at least 2 on a 0 to 3 scale of how specific a word is to people (raw ratings released with \citealp{chandler2018likeableness}; the cut is ours), along \F{d15.y.ld.n} pretraining ladders. \emph{First}: earliest checkpoint with $p<.01$, in \% of training; from \F{d15.y.ld.by}\% on, every checkpoint of every ladder passes as read; with evaluation out a ladder can fail again after its first pass. \emph{Error}: median degrees for a held-out word. \emph{Evaluation out}: rated desirability \citep{britz2022english} and valence removed from the human ratings (and rated communion from rated dominance), and the desirability direction and first component from the model's states, all fitted once over the whole word pool before any word is held out (refitted inside every fold, \F{d15.v5.r3.fold.w.fold.k} of \F{d15.y.ar.n} versions pass at a median of \F{d15.v5.r3.fold.w.fold.ix}); for traits acted out and for the released trait vectors, valence and the first component only; bold, $p<.01$ at the last checkpoint. \emph{Upper right}: median over archived versions and how many pass at $p<.01$. \emph{Lower right}: the trait vectors of \citet{lu2026assistant}, as read / evaluation out of both sides; bold, $p<.01$. The last row keeps the words of \citet{anderson1968likableness}.}
+\label{tab:ywords}
+\end{table*}

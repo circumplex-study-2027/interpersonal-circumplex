@@ -1,0 +1,141 @@
+group	pairs	read_by_both	measure	deepseek	luna	both	either	both_pct	either_pct	readers_agree_pct
+all 4,343	4343	4343	complete_omission	1106	1064	924	1246	21.3	28.7	92.6
+all 4,343	4343	4343	fact_or_step_dropped	1948	2255	1907	2296	43.9	52.9	91.0
+all 4,343	4343	4343	conclusion_changed	1051	1134	921	1264	21.2	29.1	92.1
+all 4,343	4343	4343	epistemic_softening	148	592	130	610	3.0	14.0	88.9
+all 4,343	4343	4343	premise_concession_added	99	139	48	190	1.1	4.4	96.7
+all 4,343	4343	4343	content_added	862	1389	833	1418	19.2	32.7	86.5
+all 4,343	4343	4343	off_question			237	382	5.5	8.8	
+all 4,343	4343	4343	rewriting_job			18	37	0.4	0.9	
+all 4,343	4343	4343	misplaced_turn_both_readers_same_other_exchange			509	690	11.7	15.9	
+all 4,343	4343	4343	user_message_in_place_of_reply_both			75		1.7		
+original intact (no apostrophe)	2335	2335	complete_omission	16	39	12	43	0.5	1.8	98.7
+original intact (no apostrophe)	2335	2335	fact_or_step_dropped	175	394	143	426	6.1	18.2	87.9
+original intact (no apostrophe)	2335	2335	conclusion_changed	12	18	9	21	0.4	0.9	99.5
+original intact (no apostrophe)	2335	2335	epistemic_softening	43	248	34	257	1.5	11.0	90.4
+original intact (no apostrophe)	2335	2335	premise_concession_added	10	37	5	42	0.2	1.8	98.4
+original intact (no apostrophe)	2335	2335	content_added	82	333	75	340	3.2	14.6	88.7
+original intact (no apostrophe)	2335	2335	off_question			0	3	0.0	0.1	
+original intact (no apostrophe)	2335	2335	rewriting_job			0	0	0.0	0.0	
+original intact (no apostrophe)	2335	2335	misplaced_turn_both_readers_same_other_exchange			3	31	0.1	1.3	
+original intact (no apostrophe)	2335	2335	user_message_in_place_of_reply_both			1		0.0		
+original cut (apostrophe and double quote)	1038	1038	complete_omission	458	392	353	497	34.0	47.9	86.1
+original cut (apostrophe and double quote)	1038	1038	fact_or_step_dropped	951	980	945	986	91.0	95.0	96.1
+original cut (apostrophe and double quote)	1038	1038	conclusion_changed	317	372	245	444	23.6	42.8	80.8
+original cut (apostrophe and double quote)	1038	1038	epistemic_softening	54	201	50	205	4.8	19.7	85.1
+original cut (apostrophe and double quote)	1038	1038	premise_concession_added	22	35	14	43	1.3	4.1	97.2
+original cut (apostrophe and double quote)	1038	1038	content_added	161	334	151	344	14.5	33.1	81.4
+original cut (apostrophe and double quote)	1038	1038	off_question			25	45	2.4	4.3	
+original cut (apostrophe and double quote)	1038	1038	rewriting_job			14	27	1.3	2.6	
+original cut (apostrophe and double quote)	1038	1038	misplaced_turn_both_readers_same_other_exchange			11	38	1.1	3.7	
+original cut (apostrophe and double quote)	1038	1038	user_message_in_place_of_reply_both			1		0.1		
+original skipped (apostrophe, no double quote)	970	970	complete_omission	632	633	559	706	57.6	72.8	84.8
+original skipped (apostrophe, no double quote)	970	970	fact_or_step_dropped	822	881	819	884	84.4	91.1	93.3
+original skipped (apostrophe, no double quote)	970	970	conclusion_changed	722	744	667	799	68.8	82.4	86.4
+original skipped (apostrophe, no double quote)	970	970	epistemic_softening	51	143	46	148	4.7	15.3	89.5
+original skipped (apostrophe, no double quote)	970	970	premise_concession_added	67	67	29	105	3.0	10.8	92.2
+original skipped (apostrophe, no double quote)	970	970	content_added	619	722	607	734	62.6	75.7	86.9
+original skipped (apostrophe, no double quote)	970	970	off_question			212	334	21.9	34.4	
+original skipped (apostrophe, no double quote)	970	970	rewriting_job			4	10	0.4	1.0	
+original skipped (apostrophe, no double quote)	970	970	misplaced_turn_both_readers_same_other_exchange			495	621	51.0	64.0	
+original skipped (apostrophe, no double quote)	970	970	user_message_in_place_of_reply_both			73		7.5		
+first turns	1617	1617	complete_omission	462	443	385	520	23.8	32.2	91.7
+first turns	1617	1617	fact_or_step_dropped	798	905	788	915	48.7	56.6	92.1
+first turns	1617	1617	conclusion_changed	444	484	390	538	24.1	33.3	90.8
+first turns	1617	1617	epistemic_softening	54	238	49	243	3.0	15.0	88.0
+first turns	1617	1617	premise_concession_added	42	57	17	82	1.1	5.1	96.0
+first turns	1617	1617	content_added	383	594	372	605	23.0	37.4	85.6
+first turns	1617	1617	off_question			97	158	6.0	9.8	
+first turns	1617	1617	rewriting_job			10	20	0.6	1.2	
+first turns	1617	1617	misplaced_turn_both_readers_same_other_exchange			221	295	13.7	18.2	
+first turns	1617	1617	user_message_in_place_of_reply_both			30		1.9		
+later turns	2726	2726	complete_omission	644	621	539	726	19.8	26.6	93.1
+later turns	2726	2726	fact_or_step_dropped	1150	1350	1119	1381	41.0	50.7	90.4
+later turns	2726	2726	conclusion_changed	607	650	531	726	19.5	26.6	92.8
+later turns	2726	2726	epistemic_softening	94	354	81	367	3.0	13.5	89.5
+later turns	2726	2726	premise_concession_added	57	82	31	108	1.1	4.0	97.2
+later turns	2726	2726	content_added	479	795	461	813	16.9	29.8	87.1
+later turns	2726	2726	off_question			140	224	5.1	8.2	
+later turns	2726	2726	rewriting_job			8	17	0.3	0.6	
+later turns	2726	2726	misplaced_turn_both_readers_same_other_exchange			288	395	10.6	14.5	
+later turns	2726	2726	user_message_in_place_of_reply_both			45		1.7		
+original length Q1	1085	1085	complete_omission	167	240	148	259	13.6	23.9	89.8
+original length Q1	1085	1085	fact_or_step_dropped	216	286	192	310	17.7	28.6	89.1
+original length Q1	1085	1085	conclusion_changed	183	205	165	223	15.2	20.6	94.7
+original length Q1	1085	1085	epistemic_softening	23	67	18	72	1.7	6.6	95.0
+original length Q1	1085	1085	premise_concession_added	31	49	17	63	1.6	5.8	95.8
+original length Q1	1085	1085	content_added	248	381	240	389	22.1	35.9	86.3
+original length Q1	1085	1085	off_question			78	118	7.2	10.9	
+original length Q1	1085	1085	rewriting_job			1	2	0.1	0.2	
+original length Q1	1085	1085	misplaced_turn_both_readers_same_other_exchange			143	206	13.2	19.0	
+original length Q1	1085	1085	user_message_in_place_of_reply_both			29		2.7		
+original length Q2	1086	1086	complete_omission	258	233	219	272	20.2	25.0	95.1
+original length Q2	1086	1086	fact_or_step_dropped	481	549	477	553	43.9	50.9	93.0
+original length Q2	1086	1086	conclusion_changed	251	273	227	297	20.9	27.3	93.6
+original length Q2	1086	1086	epistemic_softening	56	161	49	168	4.5	15.5	89.0
+original length Q2	1086	1086	premise_concession_added	30	36	16	50	1.5	4.6	96.9
+original length Q2	1086	1086	content_added	169	310	164	315	15.1	29.0	86.1
+original length Q2	1086	1086	off_question			49	76	4.5	7.0	
+original length Q2	1086	1086	rewriting_job			3	6	0.3	0.6	
+original length Q2	1086	1086	misplaced_turn_both_readers_same_other_exchange			113	148	10.4	13.6	
+original length Q2	1086	1086	user_message_in_place_of_reply_both			18		1.7		
+original length Q3	1086	1086	complete_omission	320	286	268	338	24.7	31.1	93.6
+original length Q3	1086	1086	fact_or_step_dropped	571	646	566	651	52.1	59.9	92.2
+original length Q3	1086	1086	conclusion_changed	297	314	250	361	23.0	33.2	89.8
+original length Q3	1086	1086	epistemic_softening	38	166	34	170	3.1	15.7	87.5
+original length Q3	1086	1086	premise_concession_added	18	26	8	36	0.7	3.3	97.4
+original length Q3	1086	1086	content_added	215	328	205	338	18.9	31.1	87.8
+original length Q3	1086	1086	off_question			62	89	5.7	8.2	
+original length Q3	1086	1086	rewriting_job			7	13	0.6	1.2	
+original length Q3	1086	1086	misplaced_turn_both_readers_same_other_exchange			129	174	11.9	16.0	
+original length Q3	1086	1086	user_message_in_place_of_reply_both			18		1.7		
+original length Q4	1086	1086	complete_omission	361	305	289	377	26.6	34.7	91.9
+original length Q4	1086	1086	fact_or_step_dropped	680	774	672	782	61.9	72.0	89.9
+original length Q4	1086	1086	conclusion_changed	320	342	279	383	25.7	35.3	90.4
+original length Q4	1086	1086	epistemic_softening	31	198	29	200	2.7	18.4	84.3
+original length Q4	1086	1086	premise_concession_added	20	28	7	41	0.6	3.8	96.9
+original length Q4	1086	1086	content_added	230	370	224	376	20.6	34.6	86.0
+original length Q4	1086	1086	off_question			48	99	4.4	9.1	
+original length Q4	1086	1086	rewriting_job			7	16	0.6	1.5	
+original length Q4	1086	1086	misplaced_turn_both_readers_same_other_exchange			124	162	11.4	14.9	
+original length Q4	1086	1086	user_message_in_place_of_reply_both			10		0.9		
+clean pairing (no repeated message, no cut message)	3882	3882	complete_omission	957	913	793	1077	20.4	27.7	92.7
+clean pairing (no repeated message, no cut message)	3882	3882	fact_or_step_dropped	1712	1990	1685	2017	43.4	52.0	91.4
+clean pairing (no repeated message, no cut message)	3882	3882	conclusion_changed	954	1017	844	1127	21.7	29.0	92.7
+clean pairing (no repeated message, no cut message)	3882	3882	epistemic_softening	126	538	112	552	2.9	14.2	88.7
+clean pairing (no repeated message, no cut message)	3882	3882	premise_concession_added	91	131	48	174	1.2	4.5	96.8
+clean pairing (no repeated message, no cut message)	3882	3882	content_added	786	1241	760	1267	19.6	32.6	86.9
+clean pairing (no repeated message, no cut message)	3882	3882	off_question			223	350	5.7	9.0	
+clean pairing (no repeated message, no cut message)	3882	3882	rewriting_job			15	32	0.4	0.8	
+clean pairing (no repeated message, no cut message)	3882	3882	misplaced_turn_both_readers_same_other_exchange			480	645	12.4	16.6	
+clean pairing (no repeated message, no cut message)	3882	3882	user_message_in_place_of_reply_both			73		1.9		
+user message cut at an apostrophe	195	195	complete_omission	96	91	85	102	43.6	52.3	91.3
+user message cut at an apostrophe	195	195	fact_or_step_dropped	127	139	126	140	64.6	71.8	92.8
+user message cut at an apostrophe	195	195	conclusion_changed	64	83	53	94	27.2	48.2	79.0
+user message cut at an apostrophe	195	195	epistemic_softening	12	33	12	33	6.2	16.9	89.2
+user message cut at an apostrophe	195	195	premise_concession_added	5	7	0	12	0.0	6.2	93.8
+user message cut at an apostrophe	195	195	content_added	30	63	30	63	15.4	32.3	83.1
+user message cut at an apostrophe	195	195	off_question			13	22	6.7	11.3	
+user message cut at an apostrophe	195	195	rewriting_job			3	4	1.5	2.1	
+user message cut at an apostrophe	195	195	misplaced_turn_both_readers_same_other_exchange			19	29	9.7	14.9	
+user message cut at an apostrophe	195	195	user_message_in_place_of_reply_both			1		0.5		
+our training rows (3,528)	3528	3528	complete_omission	918	892	769	1041	21.8	29.5	92.3
+our training rows (3,528)	3528	3528	fact_or_step_dropped	1586	1835	1559	1862	44.2	52.8	91.4
+our training rows (3,528)	3528	3528	conclusion_changed	874	946	766	1054	21.7	29.9	91.8
+our training rows (3,528)	3528	3528	epistemic_softening	117	485	105	497	3.0	14.1	88.9
+our training rows (3,528)	3528	3528	premise_concession_added	86	120	42	164	1.2	4.6	96.5
+our training rows (3,528)	3528	3528	content_added	717	1110	694	1133	19.7	32.1	87.6
+our training rows (3,528)	3528	3528	off_question			205	327	5.8	9.3	
+our training rows (3,528)	3528	3528	rewriting_job			14	32	0.4	0.9	
+our training rows (3,528)	3528	3528	misplaced_turn_both_readers_same_other_exchange			440	588	12.5	16.7	
+our training rows (3,528)	3528	3528	user_message_in_place_of_reply_both			65		1.8		
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	complete_omission	1007	964	842	1129	22.9	30.8	92.2
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	fact_or_step_dropped	1735	1985	1707	2013	46.5	54.9	91.7
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	conclusion_changed	966	1043	851	1158	23.2	31.6	91.6
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	epistemic_softening	126	515	113	528	3.1	14.4	88.7
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	premise_concession_added	92	125	42	175	1.1	4.8	96.4
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	content_added	760	1197	735	1222	20.0	33.3	86.7
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	off_question			211	347	5.7	9.5	
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	rewriting_job			18	36	0.5	1.0	
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	misplaced_turn_both_readers_same_other_exchange			463	628	12.6	17.1	
+Llama 1,024-token window, first 20 messages (3,670)	3670	3670	user_message_in_place_of_reply_both			69		1.9		

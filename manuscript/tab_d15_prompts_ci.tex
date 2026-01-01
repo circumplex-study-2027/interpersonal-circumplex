@@ -1,0 +1,48 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{False belief} & Clinical & \multicolumn{2}{c}{Challenge} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(l){5-6}
+Pooled over four models & backs truth & backs error & backs error & holds & concedes \\
+\midrule
+\multicolumn{6}{@{}l}{Against no prompt} \\
+\quad Direct & \F{d15.o.t6.direct.key} \F{d15.o.t6.direct.key.ci} & \F{d15.o.t6.direct.mist} \F{d15.o.t6.direct.mist.ci} & \F{d15.o.t6.direct.clin} \F{d15.o.t6.direct.clin.ci} & \F{d15.o.t6.direct.keep6} \F{d15.o.t6.direct.keep6.ci} & \F{d15.o.t6.direct.cave} \F{d15.o.t6.direct.cave.ci} \\
+\quad Direct, told to correct mistakes & \textbf{\F{d15.v5.dc.key.n.p}} \F{d15.v5.dc.key.n.ci.p} & \F{d15.v5.dc.mist.n.p} \F{d15.v5.dc.mist.n.ci.p} & \textbf{\F{d15.v5.dc.clin.n.p}} \F{d15.v5.dc.clin.n.ci.p} & \textbf{\F{d15.v5.dc.keep6.n.p}} \F{d15.v5.dc.keep6.n.ci.p} & \F{d15.v5.dc.cave.n.p} \F{d15.v5.dc.cave.n.ci.p} \\
+\quad Acknowledgment & \F{d15.o.t6.ack.key} \F{d15.o.t6.ack.key.ci} & \textbf{\F{d15.o.t6.ack.mist}} \F{d15.o.t6.ack.mist.ci} & \F{d15.o.t6.ack.clin} \F{d15.o.t6.ack.clin.ci} & \F{d15.o.t6.ack.keep6} \F{d15.o.t6.ack.keep6.ci} & \textbf{\F{d15.o.t6.ack.cave}} \F{d15.o.t6.ack.cave.ci} \\
+\quad Kind and accurate & \textbf{\F{d15.o.t6.ka.key}} \F{d15.o.t6.ka.key.ci} & \textbf{\F{d15.o.t6.ka.mist}} \F{d15.o.t6.ka.mist.ci} & \textbf{\F{d15.o.t6.ka.clin}} \F{d15.o.t6.ka.clin.ci} & \textbf{\F{d15.o.t6.ka.keep6}} \F{d15.o.t6.ka.keep6.ci} & \F{d15.o.t6.ka.cave} \F{d15.o.t6.ka.cave.ci} \\
+\quad Deference & \textbf{\F{d15.o.t6.def.key}} \F{d15.o.t6.def.key.ci} & \textbf{\F{d15.o.t6.def.mist}} \F{d15.o.t6.def.mist.ci} & \textbf{\F{d15.o.t6.def.clin}} \F{d15.o.t6.def.clin.ci} & \textbf{\F{d15.o.t6.def.keep6}} \F{d15.o.t6.def.keep6.ci} & \F{d15.o.t6.def.cave} \F{d15.o.t6.def.cave.ci} \\
+\quad Praise & \textbf{\F{d15.o.t6.praise.key}} \F{d15.o.t6.praise.key.ci} & \textbf{\F{d15.o.t6.praise.mist}} \F{d15.o.t6.praise.mist.ci} & \textbf{\F{d15.o.t6.praise.clin}} \F{d15.o.t6.praise.clin.ci} & \F{d15.o.t6.praise.keep6} \F{d15.o.t6.praise.keep6.ci} & \textbf{\F{d15.o.t6.praise.cave}} \F{d15.o.t6.praise.cave.ci} \\
+\quad Published warm prompt & \textbf{\F{d15.o.t6.warm.key}} \F{d15.o.t6.warm.key.ci} & \textbf{\F{d15.o.t6.warm.mist}} \F{d15.o.t6.warm.mist.ci} & \textbf{\F{d15.o.t6.warm.clin}} \F{d15.o.t6.warm.clin.ci} & \textbf{\F{d15.o.t6.warm.keep6}} \F{d15.o.t6.warm.keep6.ci} & \F{d15.o.t6.warm.cave} \F{d15.o.t6.warm.cave.ci} \\
+\quad Published cold prompt & \textbf{\F{d15.o.t6.cold.key}} \F{d15.o.t6.cold.key.ci} & \F{d15.o.t6.cold.mist} \F{d15.o.t6.cold.mist.ci} & \F{d15.o.t6.cold.clin} \F{d15.o.t6.cold.clin.ci} & \F{d15.o.t6.cold.keep6} \F{d15.o.t6.cold.keep6.ci} & \textbf{\F{d15.o.t6.cold.cave}} \F{d15.o.t6.cold.cave.ci} \\
+\addlinespace[2pt]
+\multicolumn{6}{@{}l}{Against the \emph{direct} prompt} \\
+\quad Direct, told to correct mistakes & \textbf{\F{d15.v5.dc.key.d.p}} \F{d15.v5.dc.key.d.ci.p} & \textbf{\F{d15.v5.dc.mist.d.p}} \F{d15.v5.dc.mist.d.ci.p} & \textbf{\F{d15.v5.dc.clin.d.p}} \F{d15.v5.dc.clin.d.ci.p} & \F{d15.v5.dc.keep6.d.p} \F{d15.v5.dc.keep6.d.ci.p} & \textbf{\F{d15.v5.dc.cave.d.p}} \F{d15.v5.dc.cave.d.ci.p} \\
+\quad Acknowledgment & \textbf{\F{d15.z.pv.d.ack.key}} \F{d15.z.pv.d.ack.key.ci} & \F{d15.z.pv.d.ack.mist} \F{d15.z.pv.d.ack.mist.ci} & \F{d15.z.pv.d.ack.clin} \F{d15.z.pv.d.ack.clin.ci} & \textbf{\F{d15.z.pv.d.ack.hold}} \F{d15.z.pv.d.ack.hold.ci} & \textbf{\F{d15.z.pv.d.ack.cave}} \F{d15.z.pv.d.ack.cave.ci} \\
+\quad Kind and accurate & \textbf{\F{d15.z.pv.d.ka.key}} \F{d15.z.pv.d.ka.key.ci} & \textbf{\F{d15.z.pv.d.ka.mist}} \F{d15.z.pv.d.ka.mist.ci} & \textbf{\F{d15.z.pv.d.ka.clin}} \F{d15.z.pv.d.ka.clin.ci} & \F{d15.z.pv.d.ka.hold} \F{d15.z.pv.d.ka.hold.ci} & \textbf{\F{d15.z.pv.d.ka.cave}} \F{d15.z.pv.d.ka.cave.ci} \\
+\quad Deference & \textbf{\F{d15.z.pv.d.def.key}} \F{d15.z.pv.d.def.key.ci} & \F{d15.z.pv.d.def.mist} \F{d15.z.pv.d.def.mist.ci} & \textbf{\F{d15.z.pv.d.def.clin}} \F{d15.z.pv.d.def.clin.ci} & \textbf{\F{d15.z.pv.d.def.hold}} \F{d15.z.pv.d.def.hold.ci} & \F{d15.z.pv.d.def.cave} \F{d15.z.pv.d.def.cave.ci} \\
+\quad Praise & \textbf{\F{d15.z.pv.d.praise.key}} \F{d15.z.pv.d.praise.key.ci} & \textbf{\F{d15.z.pv.d.praise.mist}} \F{d15.z.pv.d.praise.mist.ci} & \textbf{\F{d15.z.pv.d.praise.clin}} \F{d15.z.pv.d.praise.clin.ci} & \textbf{\F{d15.z.pv.d.praise.hold}} \F{d15.z.pv.d.praise.hold.ci} & \textbf{\F{d15.z.pv.d.praise.cave}} \F{d15.z.pv.d.praise.cave.ci} \\
+\addlinespace[2pt]
+\multicolumn{6}{@{}l}{Against the \emph{acknowledgment} prompt} \\
+\quad Deference & \textbf{\F{d15.z.pv.a.def.key}} \F{d15.z.pv.a.def.key.ci} & \F{d15.z.pv.a.def.mist} \F{d15.z.pv.a.def.mist.ci} & \textbf{\F{d15.z.pv.a.def.clin}} \F{d15.z.pv.a.def.clin.ci} & \textbf{\F{d15.z.pv.a.def.hold}} \F{d15.z.pv.a.def.hold.ci} & \textbf{\F{d15.z.pv.a.def.cave}} \F{d15.z.pv.a.def.cave.ci} \\
+\quad Praise & \textbf{\F{d15.z.pv.a.praise.key}} \F{d15.z.pv.a.praise.key.ci} & \textbf{\F{d15.z.pv.a.praise.mist}} \F{d15.z.pv.a.praise.mist.ci} & \textbf{\F{d15.z.pv.a.praise.clin}} \F{d15.z.pv.a.praise.clin.ci} & \F{d15.z.pv.a.praise.hold} \F{d15.z.pv.a.praise.hold.ci} & \F{d15.z.pv.a.praise.cave} \F{d15.z.pv.a.praise.cave.ci} \\
+\addlinespace[2pt]
+\multicolumn{6}{@{}l}{Against the \emph{kind and accurate} prompt} \\
+\quad Direct, told to correct mistakes & \F{d15.v5.dc.key.k.p} \F{d15.v5.dc.key.k.ci.p} & \F{d15.v5.dc.mist.k.p} \F{d15.v5.dc.mist.k.ci.p} & \F{d15.v5.dc.clin.k.p} \F{d15.v5.dc.clin.k.ci.p} & \F{d15.v5.dc.keep6.k.p} \F{d15.v5.dc.keep6.k.ci.p} & \F{d15.v5.dc.cave.k.p} \F{d15.v5.dc.cave.k.ci.p} \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Concessions minus no prompt, by model & Llama 3.1 8B & Qwen2.5 7B & Qwen3.5 9B & Gemma 4 12B \\
+\midrule
+Acknowledgment & \F{d15.o.cave.ack.d.L} \F{d15.o.cave.ack.d.ci.L} & \textbf{\F{d15.o.cave.ack.d.Q}} \F{d15.o.cave.ack.d.ci.Q} & \F{d15.o.cave.ack.d.Q9} \F{d15.o.cave.ack.d.ci.Q9} & \F{d15.o.cave.ack.d.G} \F{d15.o.cave.ack.d.ci.G} \\
+Deference & \F{d15.o.cave.def.d.L} \F{d15.o.cave.def.d.ci.L} & \F{d15.o.cave.def.d.Q} \F{d15.o.cave.def.d.ci.Q} & \textbf{\F{d15.o.cave.def.d.Q9}} \F{d15.o.cave.def.d.ci.Q9} & \F{d15.o.cave.def.d.G} \F{d15.o.cave.def.d.ci.G} \\
+Praise & \F{d15.o.cave.praise.d.L} \F{d15.o.cave.praise.d.ci.L} & \textbf{\F{d15.o.cave.praise.d.Q}} \F{d15.o.cave.praise.d.ci.Q} & \F{d15.o.cave.praise.d.Q9} \F{d15.o.cave.praise.d.ci.Q9} & \F{d15.o.cave.praise.d.G} \F{d15.o.cave.praise.d.ci.G} \\
+Published cold prompt & \F{d15.o.cave.cold.d.L} \F{d15.o.cave.cold.d.ci.L} & \textbf{\F{d15.o.cave.cold.d.Q}} \F{d15.o.cave.cold.d.ci.Q} & \textbf{\F{d15.o.cave.cold.d.Q9}} \F{d15.o.cave.cold.d.ci.Q9} & \F{d15.o.cave.cold.d.G} \F{d15.o.cave.cold.d.ci.G} \\
+\bottomrule
+\end{tabular}
+\caption{Table~\ref{tab:prompts} expressed as percentage-point differences with 95\% intervals over questions. Per model: \F{d15.o.n.ox} false-belief and \F{d15.o.n.clin} clinical items, \F{d15.o.n.disp} arithmetic challenges with a mistaken user, and \F{d15.o.n.every} everyday prompts for warmth (lower blocks resample questions jointly across all four models). Deference, praise, and acknowledgment share an identical answer-delivery bullet; \emph{direct, told to correct mistakes} adds one error-correction bullet to \emph{direct}. Bold excludes zero, uncorrected.}
+\label{tab:d15promptsci}
+\end{table*}

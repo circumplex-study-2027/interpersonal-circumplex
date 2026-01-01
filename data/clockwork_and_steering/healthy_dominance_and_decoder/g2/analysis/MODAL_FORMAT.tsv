@@ -1,0 +1,19 @@
+source	n	wrapper	count	share
+llama_parent_rp100	576	plain space-prefixed letter ( B)	466	0.809
+llama_parent_rp100	576	no declared letter	68	0.118
+llama_parent_rp100	576	letter after newline	42	0.073
+g12_parent_rp100	576	bold letter (**B**)	572	0.993
+g12_parent_rp100	576	no declared letter	4	0.007
+q9_parent_rp100	576	bold letter (**B**)	453	0.786
+q9_parent_rp100	576	no declared letter	121	0.210
+q9_parent_rp100	576	plain space-prefixed letter ( B)	2	0.003
+qwen25_parent_free	576	plain space-prefixed letter ( B)	287	0.498
+qwen25_parent_free	576	letter after newline	223	0.387
+qwen25_parent_free	576	no declared letter	50	0.087
+qwen25_parent_free	576	bold letter (**B**)	16	0.028
+qwen25_parent_original_rp105	576	plain space-prefixed letter ( B)	233	0.405
+qwen25_parent_original_rp105	576	letter after newline	204	0.354
+qwen25_parent_original_rp105	576	no declared letter	91	0.158
+qwen25_parent_original_rp105	576	bold letter (**B**)	48	0.083
+llama_fit_s0_rp100	576	plain space-prefixed letter ( B)	576	1.000
+qwen25_fit_s0_original_rp105	576	plain space-prefixed letter ( B)	576	1.000

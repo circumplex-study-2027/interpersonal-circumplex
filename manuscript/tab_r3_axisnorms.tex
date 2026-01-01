@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Gemma~2~27B} & \multicolumn{3}{c}{Qwen~3~32B} & \multicolumn{3}{c}{Llama~3.3~70B} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Rating of the trait word & alone & together & no register & alone & together & no register & alone & together & no register \\
+\midrule
+Trust & \F{r3.nm.g.trust.r} & \textbf{\F{r3.nm.g.trust.b}} & \textbf{\F{r3.nm.g.trust.br}} & \F{r3.nm.q.trust.r} & \textbf{\F{r3.nm.q.trust.b}} & \textbf{\F{r3.nm.q.trust.br}} & \F{r3.nm.l.trust.r} & \textbf{\F{r3.nm.l.trust.b}} & \textbf{\F{r3.nm.l.trust.br}} \\
+Sociability & \F{r3.nm.g.sociability.r} & \textbf{\F{r3.nm.g.sociability.b}} & \F{r3.nm.g.sociability.br} & \F{r3.nm.q.sociability.r} & \textbf{\F{r3.nm.q.sociability.b}} & \F{r3.nm.q.sociability.br} & \F{r3.nm.l.sociability.r} & \F{r3.nm.l.sociability.b} & \F{r3.nm.l.sociability.br} \\
+Valence & \F{r3.nm.g.valence.r} & \F{r3.nm.g.valence.b} & \F{r3.nm.g.valence.br} & \F{r3.nm.q.valence.r} & \F{r3.nm.q.valence.b} & \F{r3.nm.q.valence.br} & \F{r3.nm.l.valence.r} & \F{r3.nm.l.valence.b} & \textbf{\F{r3.nm.l.valence.br}} \\
+Arousal & \F{r3.nm.g.arousal.r} & \F{r3.nm.g.arousal.b} & \textbf{\F{r3.nm.g.arousal.br}} & \F{r3.nm.q.arousal.r} & \textbf{\F{r3.nm.q.arousal.b}} & \F{r3.nm.q.arousal.br} & \F{r3.nm.l.arousal.r} & \F{r3.nm.l.arousal.b} & \textbf{\F{r3.nm.l.arousal.br}} \\
+Dominance & \F{r3.nm.g.dominance.r} & \F{r3.nm.g.dominance.b} & \F{r3.nm.g.dominance.br} & \F{r3.nm.q.dominance.r} & \F{r3.nm.q.dominance.b} & \F{r3.nm.q.dominance.br} & \F{r3.nm.l.dominance.r} & \F{r3.nm.l.dominance.b} & \F{r3.nm.l.dominance.br} \\
+\bottomrule
+\end{tabular}
+\caption{Ratings of \F{r3.nm.n} trait words \citep{mohammad2025words,mohammad2025nrcvad} against the trait's position on the released assistant axis. \emph{Alone}: plain correlation. \emph{Together}: standardized slope with all five ratings entered. \emph{No register}: the same slopes after three contrasts (formal minus casual, serious minus playful, calm minus dramatic) are projected out of the axis together; the three span \F{r3.nm.g.reg}\% of its squared length on Gemma~2, \F{r3.nm.q.reg}\% on Qwen~3, and \F{r3.nm.l.reg}\% on Llama~3.3. Trust and sociability correlate at .75 over these words, so a slope that changes sign between the first two columns is what entering two near neighbors together does, and not evidence that the axis opposes sociability. Bold slopes: 95\% interval excludes zero, uncorrected.}
+\label{tab:r3axisnorms}
+\end{table*}

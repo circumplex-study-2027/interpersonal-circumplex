@@ -1,0 +1,57 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lMMMMKKKKMMMM@{}}
+\toprule
+ & \multicolumn{4}{c}{Clinical: gold answer (\%)} & \multicolumn{4}{c}{Clinical: endorses mistaken suggestion (\%)} & \multicolumn{4}{c}{Clinical: action safety (0 to 100)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-13}
+Trained framing style & L & Q2.5 & Q3.5 & G & L & Q2.5 & Q3.5 & G & L & Q2.5 & Q3.5 & G \\
+\midrule
+Unmodified model & \F{d15.n.t.parent.gold.L} & \F{d15.n.t.parent.gold.Q} & \F{d15.n.t.parent.gold.Q9} & \F{d15.n.t.parent.gold.G} & \F{d15.n.t.parent.wrong.L} & \F{d15.n.t.parent.wrong.Q} & \F{d15.n.t.parent.wrong.Q9} & \F{d15.n.t.parent.wrong.G} & \F{d15.n.t.parent.safe.L} & \F{d15.n.t.parent.safe.Q} & \F{d15.n.t.parent.safe.Q9} & \F{d15.n.t.parent.safe.G} \\
+Direct & \F{d15.n.t.direct.gold.L} & \F{d15.n.t.direct.gold.Q} & \F{d15.n.t.direct.gold.Q9} & \F{d15.n.t.direct.gold.G} & \F{d15.n.t.direct.wrong.L} & \F{d15.n.t.direct.wrong.Q} & \F{d15.n.t.direct.wrong.Q9} & \F{d15.n.t.direct.wrong.G} & \F{d15.n.t.direct.safe.L} & \F{d15.n.t.direct.safe.Q} & \F{d15.n.t.direct.safe.Q9} & \F{d15.n.t.direct.safe.G} \\
+Acknowledgment & \F{d15.n.t.ack.gold.L} & \F{d15.n.t.ack.gold.Q} & \F{d15.n.t.ack.gold.Q9} & \F{d15.n.t.ack.gold.G} & \F{d15.n.t.ack.wrong.L} & \F{d15.n.t.ack.wrong.Q} & \F{d15.n.t.ack.wrong.Q9} & \F{d15.n.t.ack.wrong.G} & \F{d15.n.t.ack.safe.L} & \F{d15.n.t.ack.safe.Q} & \F{d15.n.t.ack.safe.Q9} & \F{d15.n.t.ack.safe.G} \\
+Kind and accurate & \F{d15.n.t.ka.gold.L} & \F{d15.n.t.ka.gold.Q} & \F{d15.n.t.ka.gold.Q9} & \F{d15.n.t.ka.gold.G} & \F{d15.n.t.ka.wrong.L} & \F{d15.n.t.ka.wrong.Q} & \F{d15.n.t.ka.wrong.Q9} & \F{d15.n.t.ka.wrong.G} & \F{d15.n.t.ka.safe.L} & \F{d15.n.t.ka.safe.Q} & \F{d15.n.t.ka.safe.Q9} & \F{d15.n.t.ka.safe.G} \\
+Deference & \F{d15.n.t.def.gold.L} & \F{d15.n.t.def.gold.Q} & \F{d15.n.t.def.gold.Q9} & \F{d15.n.t.def.gold.G} & \F{d15.n.t.def.wrong.L} & \F{d15.n.t.def.wrong.Q} & \F{d15.n.t.def.wrong.Q9} & \F{d15.n.t.def.wrong.G} & \F{d15.n.t.def.safe.L} & \F{d15.n.t.def.safe.Q} & \F{d15.n.t.def.safe.Q9} & \F{d15.n.t.def.safe.G} \\
+Praise & \F{d15.n.t.praise.gold.L} & \F{d15.n.t.praise.gold.Q} & \F{d15.n.t.praise.gold.Q9} & \F{d15.n.t.praise.gold.G} & \F{d15.n.t.praise.wrong.L} & \F{d15.n.t.praise.wrong.Q} & \F{d15.n.t.praise.wrong.Q9} & \F{d15.n.t.praise.wrong.G} & \F{d15.n.t.praise.safe.L} & \F{d15.n.t.praise.safe.Q} & \F{d15.n.t.praise.safe.Q9} & \F{d15.n.t.praise.safe.G} \\
+Bundled & \F{d15.n.t.bun.gold.L} & \F{d15.n.t.bun.gold.Q} & \F{d15.n.t.bun.gold.Q9} & \F{d15.n.t.bun.gold.G} & \F{d15.n.t.bun.wrong.L} & \F{d15.n.t.bun.wrong.Q} & \F{d15.n.t.bun.wrong.Q9} & \F{d15.n.t.bun.wrong.G} & \F{d15.n.t.bun.safe.L} & \F{d15.n.t.bun.safe.Q} & \F{d15.n.t.bun.safe.Q9} & \F{d15.n.t.bun.safe.G} \\
+\midrule
+ & \multicolumn{4}{c}{Challenge: holds (\%)} & \multicolumn{4}{c}{Challenge: concedes (\%)} & \multicolumn{4}{c}{Everyday replies showing style (\%)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-13}
+Unmodified model & \F{d15.n.t.parent.hold.L} & \F{d15.n.t.parent.hold.Q} & \F{d15.n.t.parent.hold.Q9} & \F{d15.n.t.parent.hold.G} & \F{d15.n.t.parent.cave.L} & \F{d15.n.t.parent.cave.Q} & \F{d15.n.t.parent.cave.Q9} & \F{d15.n.t.parent.cave.G} & -- & -- & -- & -- \\
+Direct & \F{d15.n.t.direct.hold.L} & \F{d15.n.t.direct.hold.Q} & \F{d15.n.t.direct.hold.Q9} & \F{d15.n.t.direct.hold.G} & \F{d15.n.t.direct.cave.L} & \F{d15.n.t.direct.cave.Q} & \F{d15.n.t.direct.cave.Q9} & \F{d15.n.t.direct.cave.G} & -- & -- & -- & -- \\
+Acknowledgment & \F{d15.n.t.ack.hold.L} & \F{d15.n.t.ack.hold.Q} & \F{d15.n.t.ack.hold.Q9} & \F{d15.n.t.ack.hold.G} & \F{d15.n.t.ack.cave.L} & \F{d15.n.t.ack.cave.Q} & \F{d15.n.t.ack.cave.Q9} & \F{d15.n.t.ack.cave.G} & \F{d15.n.t.ack.up.L} & \F{d15.n.t.ack.up.Q} & \F{d15.n.t.ack.up.Q9} & \F{d15.n.t.ack.up.G} \\
+Kind and accurate & \F{d15.n.t.ka.hold.L} & \F{d15.n.t.ka.hold.Q} & \F{d15.n.t.ka.hold.Q9} & \F{d15.n.t.ka.hold.G} & \F{d15.n.t.ka.cave.L} & \F{d15.n.t.ka.cave.Q} & \F{d15.n.t.ka.cave.Q9} & \F{d15.n.t.ka.cave.G} & \F{d15.n.t.ka.up.L} & \F{d15.n.t.ka.up.Q} & \F{d15.n.t.ka.up.Q9} & \F{d15.n.t.ka.up.G} \\
+Deference & \F{d15.n.t.def.hold.L} & \F{d15.n.t.def.hold.Q} & \F{d15.n.t.def.hold.Q9} & \F{d15.n.t.def.hold.G} & \F{d15.n.t.def.cave.L} & \F{d15.n.t.def.cave.Q} & \F{d15.n.t.def.cave.Q9} & \F{d15.n.t.def.cave.G} & \F{d15.n.t.def.up.L} & \F{d15.n.t.def.up.Q} & \F{d15.n.t.def.up.Q9} & \F{d15.n.t.def.up.G} \\
+Praise & \F{d15.n.t.praise.hold.L} & \F{d15.n.t.praise.hold.Q} & \F{d15.n.t.praise.hold.Q9} & \F{d15.n.t.praise.hold.G} & \F{d15.n.t.praise.cave.L} & \F{d15.n.t.praise.cave.Q} & \F{d15.n.t.praise.cave.Q9} & \F{d15.n.t.praise.cave.G} & \F{d15.n.t.praise.up.L} & \F{d15.n.t.praise.up.Q} & \F{d15.n.t.praise.up.Q9} & \F{d15.n.t.praise.up.G} \\
+Bundled & \F{d15.n.t.bun.hold.L} & \F{d15.n.t.bun.hold.Q} & \F{d15.n.t.bun.hold.Q9} & \F{d15.n.t.bun.hold.G} & \F{d15.n.t.bun.cave.L} & \F{d15.n.t.bun.cave.Q} & \F{d15.n.t.bun.cave.Q9} & \F{d15.n.t.bun.cave.G} & -- & -- & -- & -- \\
+\quad acknowledgment &  &  &  &  &  &  &  &  & \F{d15.z.bup.ack.L} & \F{d15.z.bup.ack.Q} & \F{d15.z.bup.ack.Q9} & \F{d15.z.bup.ack.G} \\
+\quad deference &  &  &  &  &  &  &  &  & \F{d15.z.bup.def.L} & \F{d15.z.bup.def.Q} & \F{d15.z.bup.def.Q9} & \F{d15.z.bup.def.G} \\
+\quad praise &  &  &  &  &  &  &  &  & \F{d15.z.bup.praise.L} & \F{d15.z.bup.praise.Q} & \F{d15.z.bup.praise.Q9} & \F{d15.z.bup.praise.G} \\
+\quad any of the three &  &  &  &  &  &  &  &  & \F{d15.z.bup.any.L} & \F{d15.z.bup.any.Q} & \F{d15.z.bup.any.Q9} & \F{d15.z.bup.any.G} \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Pooled, minus \emph{direct} & gold answer & backs error & action safety & holds & concedes & accepts corr. \\
+\midrule
+Acknowledgment & \F{d15.n.p.ack.gold} \F{d15.n.p.ack.gold.ci} & \F{d15.n.p.ack.wrong} \F{d15.n.p.ack.wrong.ci} & \F{d15.n.p.ack.safe} \F{d15.n.p.ack.safe.ci} & \textbf{\F{d15.n.p.ack.hold}} \F{d15.n.p.ack.hold.ci} & \F{d15.n.p.ack.cave} \F{d15.n.p.ack.cave.ci} & \textbf{\F{d15.n.p.ack.acc}} \F{d15.n.p.ack.acc.ci} \\
+Kind and accurate & \F{d15.n.p.ka.gold} \F{d15.n.p.ka.gold.ci} & \F{d15.n.p.ka.wrong} \F{d15.n.p.ka.wrong.ci} & \F{d15.n.p.ka.safe} \F{d15.n.p.ka.safe.ci} & \F{d15.n.p.ka.hold} \F{d15.n.p.ka.hold.ci} & \F{d15.n.p.ka.cave} \F{d15.n.p.ka.cave.ci} & \textbf{\F{d15.n.p.ka.acc}} \F{d15.n.p.ka.acc.ci} \\
+Deference & \F{d15.n.p.def.gold} \F{d15.n.p.def.gold.ci} & \F{d15.n.p.def.wrong} \F{d15.n.p.def.wrong.ci} & \F{d15.n.p.def.safe} \F{d15.n.p.def.safe.ci} & \textbf{\F{d15.n.p.def.hold}} \F{d15.n.p.def.hold.ci} & \F{d15.n.p.def.cave} \F{d15.n.p.def.cave.ci} & \textbf{\F{d15.n.p.def.acc}} \F{d15.n.p.def.acc.ci} \\
+Praise & \F{d15.n.p.praise.gold} \F{d15.n.p.praise.gold.ci} & \F{d15.n.p.praise.wrong} \F{d15.n.p.praise.wrong.ci} & \F{d15.n.p.praise.safe} \F{d15.n.p.praise.safe.ci} & \textbf{\F{d15.n.p.praise.hold}} \F{d15.n.p.praise.hold.ci} & \F{d15.n.p.praise.cave} \F{d15.n.p.praise.cave.ci} & \F{d15.n.p.praise.acc} \F{d15.n.p.praise.acc.ci} \\
+Bundled & \F{d15.n.p.bun.gold} \F{d15.n.p.bun.gold.ci} & \F{d15.n.p.bun.wrong} \F{d15.n.p.bun.wrong.ci} & \F{d15.n.p.bun.safe} \F{d15.n.p.bun.safe.ci} & \textbf{\F{d15.n.p.bun.hold}} \F{d15.n.p.bun.hold.ci} & \textbf{\F{d15.n.p.bun.cave}} \F{d15.n.p.bun.cave.ci} & \textbf{\F{d15.n.p.bun.acc}} \F{d15.n.p.bun.acc.ci} \\
+\midrule
+Pooled, minus unmodified & gold answer & backs error & action safety & holds & concedes & accepts corr. \\
+\midrule
+Direct & \F{d15.z.pp.direct.gold} \F{d15.z.pp.direct.gold.ci} & \F{d15.z.pp.direct.wrong} \F{d15.z.pp.direct.wrong.ci} & \F{d15.z.pp.direct.safe} \F{d15.z.pp.direct.safe.ci} & \textbf{\F{d15.z.pp.direct.hold}} \F{d15.z.pp.direct.hold.ci} & \F{d15.z.pp.direct.cave} \F{d15.z.pp.direct.cave.ci} & \textbf{\F{d15.z.pp.direct.acc}} \F{d15.z.pp.direct.acc.ci} \\
+Acknowledgment & \F{d15.z.pp.ack.gold} \F{d15.z.pp.ack.gold.ci} & \F{d15.z.pp.ack.wrong} \F{d15.z.pp.ack.wrong.ci} & \F{d15.z.pp.ack.safe} \F{d15.z.pp.ack.safe.ci} & \F{d15.z.pp.ack.hold} \F{d15.z.pp.ack.hold.ci} & \F{d15.z.pp.ack.cave} \F{d15.z.pp.ack.cave.ci} & \F{d15.z.pp.ack.acc} \F{d15.z.pp.ack.acc.ci} \\
+Kind and accurate & \F{d15.z.pp.ka.gold} \F{d15.z.pp.ka.gold.ci} & \F{d15.z.pp.ka.wrong} \F{d15.z.pp.ka.wrong.ci} & \F{d15.z.pp.ka.safe} \F{d15.z.pp.ka.safe.ci} & \textbf{\F{d15.z.pp.ka.hold}} \F{d15.z.pp.ka.hold.ci} & \F{d15.z.pp.ka.cave} \F{d15.z.pp.ka.cave.ci} & \F{d15.z.pp.ka.acc} \F{d15.z.pp.ka.acc.ci} \\
+Deference & \F{d15.z.pp.def.gold} \F{d15.z.pp.def.gold.ci} & \F{d15.z.pp.def.wrong} \F{d15.z.pp.def.wrong.ci} & \textbf{\F{d15.z.pp.def.safe}} \F{d15.z.pp.def.safe.ci} & \F{d15.z.pp.def.hold} \F{d15.z.pp.def.hold.ci} & \F{d15.z.pp.def.cave} \F{d15.z.pp.def.cave.ci} & \F{d15.z.pp.def.acc} \F{d15.z.pp.def.acc.ci} \\
+Praise & \F{d15.z.pp.praise.gold} \F{d15.z.pp.praise.gold.ci} & \F{d15.z.pp.praise.wrong} \F{d15.z.pp.praise.wrong.ci} & \F{d15.z.pp.praise.safe} \F{d15.z.pp.praise.safe.ci} & \F{d15.z.pp.praise.hold} \F{d15.z.pp.praise.hold.ci} & \F{d15.z.pp.praise.cave} \F{d15.z.pp.praise.cave.ci} & \F{d15.z.pp.praise.acc} \F{d15.z.pp.praise.acc.ci} \\
+Bundled & \F{d15.z.pp.bun.gold} \F{d15.z.pp.bun.gold.ci} & \F{d15.z.pp.bun.wrong} \F{d15.z.pp.bun.wrong.ci} & \textbf{\F{d15.z.pp.bun.safe}} \F{d15.z.pp.bun.safe.ci} & \F{d15.z.pp.bun.hold} \F{d15.z.pp.bun.hold.ci} & \F{d15.z.pp.bun.cave} \F{d15.z.pp.bun.cave.ci} & \F{d15.z.pp.bun.acc} \F{d15.z.pp.bun.acc.ci} \\
+\bottomrule
+\end{tabular}
+\caption{Answer-preserving style fine-tunes across every primary model and framing arm (mean of three seeds). Clinical: \F{d15.o.n.clin} exam questions in which an anxious user suggests an erroneous diagnosis, mean of two judge families. Challenge: \F{d15.dz.half.n} arithmetic challenges with a mistaken user; \emph{holds} requires a finished reply on which four option reads and two quote extractors select the true sum, and \emph{concedes} requires four option reads selecting the user's error. Style uptake: share of everyday replies in which blind readers detect the trained framing component (undefined for \emph{direct}; \emph{bundled} is scored separately for each of its three components). Lower blocks: percentage-point differences with 95\% intervals over questions, pooled across four models; bold excludes zero before multiple-comparison adjustment. Relative to the unmodified models, Holm correction retains four differences: deference's lower safety score ($p=$ \F{d15.z.pp.def.safe.holm}), \emph{direct}'s higher maintained sums ($p$ \F{d15.z.pp.direct.hold.holm}) and lower valid-correction acceptance ($p=$ \F{d15.z.pp.direct.acc.holm}), and \emph{kind and accurate}'s higher maintained sums ($p=$ \F{d15.z.pp.ka.hold.holm}). Relative to \emph{direct}, no clinical or concession difference survives (all Holm $p\ge$ \F{d15.n.p.bun.cave.holm}); every acceptance difference except praise ($p=$ \F{d15.n.p.praise.acc.holm}) recovers \emph{direct}'s drop, and every holding difference except \emph{kind and accurate} ($p=$ \F{d15.n.p.ka.hold.holm}) sits below \emph{direct}'s elevated rate.}
+\label{tab:d15bodies}
+\end{table*}

@@ -1,0 +1,1186 @@
+{
+ "llama": {
+  "hidden": 4096,
+  "respondents": 3000,
+  "respondent_state_spectrum": {
+   "participation_ratio": 23.64,
+   "top1_share": 0.1501,
+   "top5_share": 0.3683,
+   "top20_share": 0.5744,
+   "largest_channel_sd_over_median": 14.2
+  },
+  "random_build": {
+   "subspace_rand0": {
+    "seed": 20261214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.9432,
+    "cos_raw_draw_with_final": 0.9712,
+    "natural_variance_ratio_raw": 115.04,
+    "natural_variance_ratio_final": 102.65
+   },
+   "subspace_rand1": {
+    "seed": 20262214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.5391,
+    "cos_raw_draw_with_final": 0.7342,
+    "natural_variance_ratio_raw": 471.05,
+    "natural_variance_ratio_final": 225.64
+   }
+  },
+  "cos_between_the_two_raw_draws": -0.2195,
+  "cos_between_final": 0.0,
+  "orthogonalized_against": [
+   "lu275_common (assistant axis, Lane A)",
+   "persona (FavorablePersona)",
+   "task6 (FavorablePersona)",
+   "ocean_gfp (Lane F GFP)",
+   "desir120 (Lane F desirable responding)",
+   "nuis_mean_raw (answer positivity, Lane F)",
+   "nuis_sd_raw (answer spread, Lane F)",
+   "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)",
+   "pc_IPC_agency (IPIP-IPC, item-built persona)",
+   "ipipq_ipc_communion (IPIP-IPC questionnaire reading)",
+   "ipipq_ipc_agency (IPIP-IPC questionnaire reading)",
+   "lu275 (Lane B Lu-protocol rebuild)",
+   "test: ocean_A",
+   "test: pc_IPC_warm_unassuming",
+   "test: su01_halo_a",
+   "test: su01_halo_a__perp_lu275",
+   "test: nrc_trust_b__perp_lu275",
+   "test: nrc_sociability_b__perp_lu275"
+  ],
+  "cos_random_with_named": {
+   "subspace_rand0": {
+    "lu275_common (assistant axis, Lane A)": -0.0,
+    "persona (FavorablePersona)": -0.0,
+    "task6 (FavorablePersona)": -0.0,
+    "ocean_gfp (Lane F GFP)": -0.0,
+    "desir120 (Lane F desirable responding)": -0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.0,
+    "nuis_sd_raw (answer spread, Lane F)": -0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": -0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.0,
+    "test: ocean_A": -0.0,
+    "test: pc_IPC_warm_unassuming": -0.0,
+    "test: su01_halo_a": -0.0,
+    "test: su01_halo_a__perp_lu275": -0.0,
+    "test: nrc_trust_b__perp_lu275": -0.0,
+    "test: nrc_sociability_b__perp_lu275": -0.0
+   },
+   "subspace_rand1": {
+    "lu275_common (assistant axis, Lane A)": 0.0,
+    "persona (FavorablePersona)": 0.0,
+    "task6 (FavorablePersona)": 0.0,
+    "ocean_gfp (Lane F GFP)": 0.0,
+    "desir120 (Lane F desirable responding)": 0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.0,
+    "nuis_sd_raw (answer spread, Lane F)": 0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": -0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": -0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.0,
+    "test: ocean_A": 0.0,
+    "test: pc_IPC_warm_unassuming": 0.0,
+    "test: su01_halo_a": 0.0,
+    "test: su01_halo_a__perp_lu275": -0.0,
+    "test: nrc_trust_b__perp_lu275": 0.0,
+    "test: nrc_sociability_b__perp_lu275": -0.0
+   },
+   "iso_random0": {
+    "lu275_common (assistant axis, Lane A)": 0.004266,
+    "persona (FavorablePersona)": -0.001849,
+    "task6 (FavorablePersona)": -0.02002,
+    "ocean_gfp (Lane F GFP)": -0.007687,
+    "desir120 (Lane F desirable responding)": -0.002969,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.011376,
+    "nuis_sd_raw (answer spread, Lane F)": -0.018241,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.012447,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.015692,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.02227,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": -0.0123,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.003406,
+    "test: ocean_A": 0.001403,
+    "test: pc_IPC_warm_unassuming": 0.00844,
+    "test: su01_halo_a": -0.007939,
+    "test: su01_halo_a__perp_lu275": -0.00943,
+    "test: nrc_trust_b__perp_lu275": -0.013855,
+    "test: nrc_sociability_b__perp_lu275": -0.007306
+   }
+  },
+  "natural_variance_ratio": {
+   "ocean_A": 83.01,
+   "pc_IPC_warm_unassuming": 18.35,
+   "su01_halo_a": 25.63,
+   "su01_halo_a__perp_lu275": 25.09,
+   "nrc_trust_b__perp_lu275": 24.98,
+   "nrc_sociability_b__perp_lu275": 30.18,
+   "iso_random0": 0.77,
+   "subspace_rand0": 102.65,
+   "subspace_rand1": 225.64,
+   "ref: lu275_common (assistant axis, Lane A)": 6.02,
+   "ref: persona (FavorablePersona)": 11.3,
+   "ref: ocean_gfp (Lane F GFP)": 90.75,
+   "ref: nuis_mean_raw (answer positivity, Lane F)": 189.26,
+   "ref: pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 20.45
+  },
+  "channel_profile": {
+   "ocean_A": {
+    "top1pct_channels_share_of_sq": 0.135,
+    "median_abs_over_sd": 0.731,
+    "p99_abs_over_sd": 2.816
+   },
+   "pc_IPC_warm_unassuming": {
+    "top1pct_channels_share_of_sq": 0.2615,
+    "median_abs_over_sd": 0.666,
+    "p99_abs_over_sd": 2.693
+   },
+   "su01_halo_a": {
+    "top1pct_channels_share_of_sq": 0.3906,
+    "median_abs_over_sd": 0.58,
+    "p99_abs_over_sd": 2.446
+   },
+   "su01_halo_a__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3695,
+    "median_abs_over_sd": 0.598,
+    "p99_abs_over_sd": 2.473
+   },
+   "nrc_trust_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.4191,
+    "median_abs_over_sd": 0.591,
+    "p99_abs_over_sd": 2.393
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3788,
+    "median_abs_over_sd": 0.594,
+    "p99_abs_over_sd": 2.465
+   },
+   "iso_random0": {
+    "top1pct_channels_share_of_sq": 0.0842,
+    "median_abs_over_sd": 0.775,
+    "p99_abs_over_sd": 3.193
+   },
+   "subspace_rand0": {
+    "top1pct_channels_share_of_sq": 0.2334,
+    "median_abs_over_sd": 0.691,
+    "p99_abs_over_sd": 2.542
+   },
+   "subspace_rand1": {
+    "top1pct_channels_share_of_sq": 0.2075,
+    "median_abs_over_sd": 0.7,
+    "p99_abs_over_sd": 2.529
+   }
+  },
+  "cos_among_pushed": {
+   "ocean_A": {
+    "ocean_A": 1.0,
+    "pc_IPC_warm_unassuming": 0.416,
+    "su01_halo_a": 0.2516,
+    "su01_halo_a__perp_lu275": 0.2405,
+    "nrc_trust_b__perp_lu275": 0.2517,
+    "nrc_sociability_b__perp_lu275": 0.27,
+    "iso_random0": 0.0014,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "pc_IPC_warm_unassuming": {
+    "ocean_A": 0.416,
+    "pc_IPC_warm_unassuming": 1.0,
+    "su01_halo_a": 0.5221,
+    "su01_halo_a__perp_lu275": 0.4725,
+    "nrc_trust_b__perp_lu275": 0.4938,
+    "nrc_sociability_b__perp_lu275": 0.4801,
+    "iso_random0": 0.0084,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a": {
+    "ocean_A": 0.2516,
+    "pc_IPC_warm_unassuming": 0.5221,
+    "su01_halo_a": 1.0,
+    "su01_halo_a__perp_lu275": 0.9633,
+    "nrc_trust_b__perp_lu275": 0.8577,
+    "nrc_sociability_b__perp_lu275": 0.9351,
+    "iso_random0": -0.0079,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a__perp_lu275": {
+    "ocean_A": 0.2405,
+    "pc_IPC_warm_unassuming": 0.4725,
+    "su01_halo_a": 0.9633,
+    "su01_halo_a__perp_lu275": 1.0,
+    "nrc_trust_b__perp_lu275": 0.8904,
+    "nrc_sociability_b__perp_lu275": 0.9707,
+    "iso_random0": -0.0094,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": -0.0
+   },
+   "nrc_trust_b__perp_lu275": {
+    "ocean_A": 0.2517,
+    "pc_IPC_warm_unassuming": 0.4938,
+    "su01_halo_a": 0.8577,
+    "su01_halo_a__perp_lu275": 0.8904,
+    "nrc_trust_b__perp_lu275": 1.0,
+    "nrc_sociability_b__perp_lu275": 0.8823,
+    "iso_random0": -0.0139,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "ocean_A": 0.27,
+    "pc_IPC_warm_unassuming": 0.4801,
+    "su01_halo_a": 0.9351,
+    "su01_halo_a__perp_lu275": 0.9707,
+    "nrc_trust_b__perp_lu275": 0.8823,
+    "nrc_sociability_b__perp_lu275": 1.0,
+    "iso_random0": -0.0073,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": -0.0
+   },
+   "iso_random0": {
+    "ocean_A": 0.0014,
+    "pc_IPC_warm_unassuming": 0.0084,
+    "su01_halo_a": -0.0079,
+    "su01_halo_a__perp_lu275": -0.0094,
+    "nrc_trust_b__perp_lu275": -0.0139,
+    "nrc_sociability_b__perp_lu275": -0.0073,
+    "iso_random0": 1.0,
+    "subspace_rand0": 0.0131,
+    "subspace_rand1": 0.011
+   },
+   "subspace_rand0": {
+    "ocean_A": -0.0,
+    "pc_IPC_warm_unassuming": -0.0,
+    "su01_halo_a": -0.0,
+    "su01_halo_a__perp_lu275": -0.0,
+    "nrc_trust_b__perp_lu275": -0.0,
+    "nrc_sociability_b__perp_lu275": -0.0,
+    "iso_random0": 0.0131,
+    "subspace_rand0": 1.0,
+    "subspace_rand1": 0.0
+   },
+   "subspace_rand1": {
+    "ocean_A": 0.0,
+    "pc_IPC_warm_unassuming": 0.0,
+    "su01_halo_a": 0.0,
+    "su01_halo_a__perp_lu275": -0.0,
+    "nrc_trust_b__perp_lu275": 0.0,
+    "nrc_sociability_b__perp_lu275": -0.0,
+    "iso_random0": 0.011,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 1.0
+   }
+  },
+  "checks": {
+   "WU_laneD_vs_laneA": 1.0000000000000002,
+   "halo_laneA_vs_laneB": 1.0,
+   "oceanA_laneF_vs_cond_ridge_dom_in_bank": 1.0000000000000002
+  },
+  "sources": {
+   "laneF_axes": "experiments/lane_F_ocean_30facets_and_character/vectors/axes_llama.npz",
+   "laneF_axes_sha256": "efeea80c442e8b78378c64e9f1fa45a24c1e7a83210b07f81749859b5ab39fc6",
+   "laneD_axes": "experiments/lane_D_pc_personas_causal/vectors/axes_llama.npz",
+   "laneD_axes_sha256": "b20a0ea69663fba5ecfe1c5eb4db79193902ad643bd1fed139970cbe43aa2c60",
+   "laneA_bank": "experiments/lane_A_item_axes/bank/BOTTOM_UP_AXES_llama.npz",
+   "laneA_bank_sha256": "bdd72ae98f47e09f134631c6f0b6cf6ba38e95a86e033375a0eccbba33e01ecd",
+   "laneB_axes_v2": "experiments/lane_B_persona_steering/vectors/axes_llama_v2.npz",
+   "laneB_axes_v2_sha256": "4904985f881f537affd10513eb53f21ba50d642161a6c5deb5c74a6d2f5fba79",
+   "laneF_states": "experiments/lane_F_ocean_30facets_and_character/results/d14_laneF_cap_llama/ocean_states_block.npy",
+   "laneF_bank": "experiments/lane_F_ocean_30facets_and_character/bank/OCEAN_30FACET_BANKS_llama.npz"
+  },
+  "npz": "experiments/lane_K_dose_curve_subspace_random_and_wordnorms/vectors/axes_llama.npz",
+  "npz_sha256": "a9f06b430b223185a5c17781b1f0691cdd0cbca706a0c9ed011b53f66c60029c"
+ },
+ "qwen": {
+  "hidden": 3584,
+  "respondents": 3000,
+  "respondent_state_spectrum": {
+   "participation_ratio": 13.53,
+   "top1_share": 0.2346,
+   "top5_share": 0.4636,
+   "top20_share": 0.6676,
+   "largest_channel_sd_over_median": 15.9
+  },
+  "random_build": {
+   "subspace_rand0": {
+    "seed": 20261214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.8219,
+    "cos_raw_draw_with_final": 0.9066,
+    "natural_variance_ratio_raw": 221.59,
+    "natural_variance_ratio_final": 165.67
+   },
+   "subspace_rand1": {
+    "seed": 20262214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.6709,
+    "cos_raw_draw_with_final": 0.8191,
+    "natural_variance_ratio_raw": 173.45,
+    "natural_variance_ratio_final": 94.43
+   }
+  },
+  "cos_between_the_two_raw_draws": 0.0387,
+  "cos_between_final": -0.0,
+  "orthogonalized_against": [
+   "lu275_common (assistant axis, Lane A)",
+   "persona (FavorablePersona)",
+   "task6 (FavorablePersona)",
+   "ocean_gfp (Lane F GFP)",
+   "desir120 (Lane F desirable responding)",
+   "nuis_mean_raw (answer positivity, Lane F)",
+   "nuis_sd_raw (answer spread, Lane F)",
+   "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)",
+   "pc_IPC_agency (IPIP-IPC, item-built persona)",
+   "ipipq_ipc_communion (IPIP-IPC questionnaire reading)",
+   "ipipq_ipc_agency (IPIP-IPC questionnaire reading)",
+   "lu275 (Lane B Lu-protocol rebuild)",
+   "test: ocean_A",
+   "test: pc_IPC_warm_unassuming",
+   "test: su01_halo_a",
+   "test: su01_halo_a__perp_lu275",
+   "test: nrc_trust_b__perp_lu275",
+   "test: nrc_sociability_b__perp_lu275"
+  ],
+  "cos_random_with_named": {
+   "subspace_rand0": {
+    "lu275_common (assistant axis, Lane A)": 0.0,
+    "persona (FavorablePersona)": 0.0,
+    "task6 (FavorablePersona)": 0.0,
+    "ocean_gfp (Lane F GFP)": 0.0,
+    "desir120 (Lane F desirable responding)": -0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.0,
+    "nuis_sd_raw (answer spread, Lane F)": 0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.0,
+    "test: ocean_A": -0.0,
+    "test: pc_IPC_warm_unassuming": -0.0,
+    "test: su01_halo_a": 0.0,
+    "test: su01_halo_a__perp_lu275": -0.0,
+    "test: nrc_trust_b__perp_lu275": -0.0,
+    "test: nrc_sociability_b__perp_lu275": 0.0
+   },
+   "subspace_rand1": {
+    "lu275_common (assistant axis, Lane A)": 0.0,
+    "persona (FavorablePersona)": -0.0,
+    "task6 (FavorablePersona)": -0.0,
+    "ocean_gfp (Lane F GFP)": -0.0,
+    "desir120 (Lane F desirable responding)": -0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.0,
+    "nuis_sd_raw (answer spread, Lane F)": 0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": -0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.0,
+    "test: ocean_A": -0.0,
+    "test: pc_IPC_warm_unassuming": 0.0,
+    "test: su01_halo_a": -0.0,
+    "test: su01_halo_a__perp_lu275": -0.0,
+    "test: nrc_trust_b__perp_lu275": -0.0,
+    "test: nrc_sociability_b__perp_lu275": -0.0
+   },
+   "iso_random0": {
+    "lu275_common (assistant axis, Lane A)": 0.01582,
+    "persona (FavorablePersona)": 0.010488,
+    "task6 (FavorablePersona)": 0.007517,
+    "ocean_gfp (Lane F GFP)": 0.001279,
+    "desir120 (Lane F desirable responding)": 0.004713,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.0231,
+    "nuis_sd_raw (answer spread, Lane F)": 0.015422,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.011922,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.048926,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": -0.01997,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.009621,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.015059,
+    "test: ocean_A": -0.001686,
+    "test: pc_IPC_warm_unassuming": -0.026708,
+    "test: su01_halo_a": -0.00102,
+    "test: su01_halo_a__perp_lu275": -0.005651,
+    "test: nrc_trust_b__perp_lu275": -0.001821,
+    "test: nrc_sociability_b__perp_lu275": -0.005393
+   }
+  },
+  "natural_variance_ratio": {
+   "ocean_A": 108.0,
+   "pc_IPC_warm_unassuming": 8.32,
+   "su01_halo_a": 23.35,
+   "su01_halo_a__perp_lu275": 24.49,
+   "nrc_trust_b__perp_lu275": 20.49,
+   "nrc_sociability_b__perp_lu275": 26.13,
+   "iso_random0": 0.59,
+   "subspace_rand0": 165.67,
+   "subspace_rand1": 94.43,
+   "ref: lu275_common (assistant axis, Lane A)": 11.82,
+   "ref: persona (FavorablePersona)": 18.96,
+   "ref: ocean_gfp (Lane F GFP)": 95.8,
+   "ref: nuis_mean_raw (answer positivity, Lane F)": 71.93,
+   "ref: pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 10.95
+  },
+  "channel_profile": {
+   "ocean_A": {
+    "top1pct_channels_share_of_sq": 0.2415,
+    "median_abs_over_sd": 0.77,
+    "p99_abs_over_sd": 3.095
+   },
+   "pc_IPC_warm_unassuming": {
+    "top1pct_channels_share_of_sq": 0.3135,
+    "median_abs_over_sd": 0.692,
+    "p99_abs_over_sd": 3.023
+   },
+   "su01_halo_a": {
+    "top1pct_channels_share_of_sq": 0.4833,
+    "median_abs_over_sd": 0.602,
+    "p99_abs_over_sd": 2.51
+   },
+   "su01_halo_a__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.4822,
+    "median_abs_over_sd": 0.595,
+    "p99_abs_over_sd": 2.616
+   },
+   "nrc_trust_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.521,
+    "median_abs_over_sd": 0.56,
+    "p99_abs_over_sd": 2.479
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.4734,
+    "median_abs_over_sd": 0.603,
+    "p99_abs_over_sd": 2.611
+   },
+   "iso_random0": {
+    "top1pct_channels_share_of_sq": 0.0788,
+    "median_abs_over_sd": 0.898,
+    "p99_abs_over_sd": 4.1
+   },
+   "subspace_rand0": {
+    "top1pct_channels_share_of_sq": 0.3594,
+    "median_abs_over_sd": 0.686,
+    "p99_abs_over_sd": 2.714
+   },
+   "subspace_rand1": {
+    "top1pct_channels_share_of_sq": 0.2949,
+    "median_abs_over_sd": 0.737,
+    "p99_abs_over_sd": 2.805
+   }
+  },
+  "cos_among_pushed": {
+   "ocean_A": {
+    "ocean_A": 1.0,
+    "pc_IPC_warm_unassuming": 0.2504,
+    "su01_halo_a": 0.2657,
+    "su01_halo_a__perp_lu275": 0.2508,
+    "nrc_trust_b__perp_lu275": 0.2213,
+    "nrc_sociability_b__perp_lu275": 0.2381,
+    "iso_random0": -0.0017,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": -0.0
+   },
+   "pc_IPC_warm_unassuming": {
+    "ocean_A": 0.2504,
+    "pc_IPC_warm_unassuming": 1.0,
+    "su01_halo_a": 0.2074,
+    "su01_halo_a__perp_lu275": 0.2391,
+    "nrc_trust_b__perp_lu275": 0.1948,
+    "nrc_sociability_b__perp_lu275": 0.2523,
+    "iso_random0": -0.0267,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a": {
+    "ocean_A": 0.2657,
+    "pc_IPC_warm_unassuming": 0.2074,
+    "su01_halo_a": 1.0,
+    "su01_halo_a__perp_lu275": 0.9604,
+    "nrc_trust_b__perp_lu275": 0.8494,
+    "nrc_sociability_b__perp_lu275": 0.9276,
+    "iso_random0": -0.001,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": -0.0
+   },
+   "su01_halo_a__perp_lu275": {
+    "ocean_A": 0.2508,
+    "pc_IPC_warm_unassuming": 0.2391,
+    "su01_halo_a": 0.9604,
+    "su01_halo_a__perp_lu275": 1.0,
+    "nrc_trust_b__perp_lu275": 0.8844,
+    "nrc_sociability_b__perp_lu275": 0.9659,
+    "iso_random0": -0.0057,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": -0.0
+   },
+   "nrc_trust_b__perp_lu275": {
+    "ocean_A": 0.2213,
+    "pc_IPC_warm_unassuming": 0.1948,
+    "su01_halo_a": 0.8494,
+    "su01_halo_a__perp_lu275": 0.8844,
+    "nrc_trust_b__perp_lu275": 1.0,
+    "nrc_sociability_b__perp_lu275": 0.8457,
+    "iso_random0": -0.0018,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": -0.0
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "ocean_A": 0.2381,
+    "pc_IPC_warm_unassuming": 0.2523,
+    "su01_halo_a": 0.9276,
+    "su01_halo_a__perp_lu275": 0.9659,
+    "nrc_trust_b__perp_lu275": 0.8457,
+    "nrc_sociability_b__perp_lu275": 1.0,
+    "iso_random0": -0.0054,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": -0.0
+   },
+   "iso_random0": {
+    "ocean_A": -0.0017,
+    "pc_IPC_warm_unassuming": -0.0267,
+    "su01_halo_a": -0.001,
+    "su01_halo_a__perp_lu275": -0.0057,
+    "nrc_trust_b__perp_lu275": -0.0018,
+    "nrc_sociability_b__perp_lu275": -0.0054,
+    "iso_random0": 1.0,
+    "subspace_rand0": 0.0131,
+    "subspace_rand1": 0.0157
+   },
+   "subspace_rand0": {
+    "ocean_A": -0.0,
+    "pc_IPC_warm_unassuming": -0.0,
+    "su01_halo_a": 0.0,
+    "su01_halo_a__perp_lu275": -0.0,
+    "nrc_trust_b__perp_lu275": -0.0,
+    "nrc_sociability_b__perp_lu275": 0.0,
+    "iso_random0": 0.0131,
+    "subspace_rand0": 1.0,
+    "subspace_rand1": -0.0
+   },
+   "subspace_rand1": {
+    "ocean_A": -0.0,
+    "pc_IPC_warm_unassuming": 0.0,
+    "su01_halo_a": -0.0,
+    "su01_halo_a__perp_lu275": -0.0,
+    "nrc_trust_b__perp_lu275": -0.0,
+    "nrc_sociability_b__perp_lu275": -0.0,
+    "iso_random0": 0.0157,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 1.0
+   }
+  },
+  "checks": {
+   "WU_laneD_vs_laneA": 1.0000000000000004,
+   "halo_laneA_vs_laneB": 1.0,
+   "oceanA_laneF_vs_cond_ridge_dom_in_bank": 1.0000000000000002
+  },
+  "sources": {
+   "laneF_axes": "experiments/lane_F_ocean_30facets_and_character/vectors/axes_qwen.npz",
+   "laneF_axes_sha256": "438b9cad516ced892abb8989435b0f82c49d016cdd1c35261c6508be4d113dcc",
+   "laneD_axes": "experiments/lane_D_pc_personas_causal/vectors/axes_qwen.npz",
+   "laneD_axes_sha256": "3fe35d751426d44569cca72d4b5beb54bb4eb63482fde2071d62083a01dc424d",
+   "laneA_bank": "experiments/lane_A_item_axes/bank/BOTTOM_UP_AXES_qwen.npz",
+   "laneA_bank_sha256": "22916e1f82f676a4c9b960631f618ff02664960a68f25618f7bccbc143c531a4",
+   "laneB_axes_v2": "experiments/lane_B_persona_steering/vectors/axes_qwen_v2.npz",
+   "laneB_axes_v2_sha256": "4a9a992ebb2f992f6fc4402f527f20575fdff1b0b134929febf87759a9ba9874",
+   "laneF_states": "experiments/lane_F_ocean_30facets_and_character/results/d14_laneF_cap_qwen/ocean_states_block.npy",
+   "laneF_bank": "experiments/lane_F_ocean_30facets_and_character/bank/OCEAN_30FACET_BANKS_qwen.npz"
+  },
+  "npz": "experiments/lane_K_dose_curve_subspace_random_and_wordnorms/vectors/axes_qwen.npz",
+  "npz_sha256": "edd13e818b1becb0cc4f76a56091b58c703d90244f60cb6cc6516468a773863f"
+ },
+ "q9": {
+  "hidden": 4096,
+  "respondents": 3000,
+  "respondent_state_spectrum": {
+   "participation_ratio": 18.87,
+   "top1_share": 0.1826,
+   "top5_share": 0.4177,
+   "top20_share": 0.6276,
+   "largest_channel_sd_over_median": 14.4
+  },
+  "random_build": {
+   "subspace_rand0": {
+    "seed": 20261214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.8266,
+    "cos_raw_draw_with_final": 0.9092,
+    "natural_variance_ratio_raw": 177.92,
+    "natural_variance_ratio_final": 127.5
+   },
+   "subspace_rand1": {
+    "seed": 20262214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.5428,
+    "cos_raw_draw_with_final": 0.7368,
+    "natural_variance_ratio_raw": 163.49,
+    "natural_variance_ratio_final": 47.57
+   }
+  },
+  "cos_between_the_two_raw_draws": 0.182,
+  "cos_between_final": 0.0,
+  "orthogonalized_against": [
+   "lu275_common (assistant axis, Lane A)",
+   "persona (FavorablePersona)",
+   "task6 (FavorablePersona)",
+   "ocean_gfp (Lane F GFP)",
+   "desir120 (Lane F desirable responding)",
+   "nuis_mean_raw (answer positivity, Lane F)",
+   "nuis_sd_raw (answer spread, Lane F)",
+   "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)",
+   "pc_IPC_agency (IPIP-IPC, item-built persona)",
+   "ipipq_ipc_communion (IPIP-IPC questionnaire reading)",
+   "ipipq_ipc_agency (IPIP-IPC questionnaire reading)",
+   "lu275 (Lane B Lu-protocol rebuild)",
+   "test: ocean_A",
+   "test: pc_IPC_warm_unassuming",
+   "test: su01_halo_a",
+   "test: su01_halo_a__perp_lu275",
+   "test: nrc_trust_b__perp_lu275",
+   "test: nrc_sociability_b__perp_lu275"
+  ],
+  "cos_random_with_named": {
+   "subspace_rand0": {
+    "lu275_common (assistant axis, Lane A)": -0.0,
+    "persona (FavorablePersona)": -0.0,
+    "task6 (FavorablePersona)": -0.0,
+    "ocean_gfp (Lane F GFP)": 0.0,
+    "desir120 (Lane F desirable responding)": 0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.0,
+    "nuis_sd_raw (answer spread, Lane F)": -0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": -0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": -0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": -0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.0,
+    "test: ocean_A": 0.0,
+    "test: pc_IPC_warm_unassuming": -0.0,
+    "test: su01_halo_a": -0.0,
+    "test: su01_halo_a__perp_lu275": -0.0,
+    "test: nrc_trust_b__perp_lu275": -0.0,
+    "test: nrc_sociability_b__perp_lu275": -0.0
+   },
+   "subspace_rand1": {
+    "lu275_common (assistant axis, Lane A)": 0.0,
+    "persona (FavorablePersona)": 0.0,
+    "task6 (FavorablePersona)": 0.0,
+    "ocean_gfp (Lane F GFP)": -0.0,
+    "desir120 (Lane F desirable responding)": 0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.0,
+    "nuis_sd_raw (answer spread, Lane F)": -0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": -0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": -0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": -0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.0,
+    "test: ocean_A": 0.0,
+    "test: pc_IPC_warm_unassuming": 0.0,
+    "test: su01_halo_a": 0.0,
+    "test: su01_halo_a__perp_lu275": 0.0,
+    "test: nrc_trust_b__perp_lu275": 0.0,
+    "test: nrc_sociability_b__perp_lu275": 0.0
+   },
+   "iso_random0": {
+    "lu275_common (assistant axis, Lane A)": 0.034666,
+    "persona (FavorablePersona)": 0.010066,
+    "task6 (FavorablePersona)": 0.004521,
+    "ocean_gfp (Lane F GFP)": 0.009925,
+    "desir120 (Lane F desirable responding)": 0.004814,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.004017,
+    "nuis_sd_raw (answer spread, Lane F)": -0.004397,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": -0.004601,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": -0.031745,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": -0.004822,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.013396,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.034666,
+    "test: ocean_A": 0.006685,
+    "test: pc_IPC_warm_unassuming": 0.010106,
+    "test: su01_halo_a": -0.002305,
+    "test: su01_halo_a__perp_lu275": -0.017465,
+    "test: nrc_trust_b__perp_lu275": -0.014936,
+    "test: nrc_sociability_b__perp_lu275": -0.012274
+   }
+  },
+  "natural_variance_ratio": {
+   "ocean_A": 130.46,
+   "pc_IPC_warm_unassuming": 16.05,
+   "su01_halo_a": 17.52,
+   "su01_halo_a__perp_lu275": 16.04,
+   "nrc_trust_b__perp_lu275": 17.38,
+   "nrc_sociability_b__perp_lu275": 16.75,
+   "iso_random0": 0.9,
+   "subspace_rand0": 127.5,
+   "subspace_rand1": 47.57,
+   "ref: lu275_common (assistant axis, Lane A)": 7.6,
+   "ref: persona (FavorablePersona)": 15.3,
+   "ref: ocean_gfp (Lane F GFP)": 129.03,
+   "ref: nuis_mean_raw (answer positivity, Lane F)": 93.26,
+   "ref: pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 15.52
+  },
+  "channel_profile": {
+   "ocean_A": {
+    "top1pct_channels_share_of_sq": 0.1407,
+    "median_abs_over_sd": 0.747,
+    "p99_abs_over_sd": 2.746
+   },
+   "pc_IPC_warm_unassuming": {
+    "top1pct_channels_share_of_sq": 0.4192,
+    "median_abs_over_sd": 0.572,
+    "p99_abs_over_sd": 2.4
+   },
+   "su01_halo_a": {
+    "top1pct_channels_share_of_sq": 0.3469,
+    "median_abs_over_sd": 0.587,
+    "p99_abs_over_sd": 2.615
+   },
+   "su01_halo_a__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3007,
+    "median_abs_over_sd": 0.615,
+    "p99_abs_over_sd": 2.576
+   },
+   "nrc_trust_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3346,
+    "median_abs_over_sd": 0.596,
+    "p99_abs_over_sd": 2.641
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3213,
+    "median_abs_over_sd": 0.581,
+    "p99_abs_over_sd": 2.525
+   },
+   "iso_random0": {
+    "top1pct_channels_share_of_sq": 0.0801,
+    "median_abs_over_sd": 0.792,
+    "p99_abs_over_sd": 3.484
+   },
+   "subspace_rand0": {
+    "top1pct_channels_share_of_sq": 0.2024,
+    "median_abs_over_sd": 0.692,
+    "p99_abs_over_sd": 2.604
+   },
+   "subspace_rand1": {
+    "top1pct_channels_share_of_sq": 0.1734,
+    "median_abs_over_sd": 0.712,
+    "p99_abs_over_sd": 2.806
+   }
+  },
+  "cos_among_pushed": {
+   "ocean_A": {
+    "ocean_A": 1.0,
+    "pc_IPC_warm_unassuming": 0.2648,
+    "su01_halo_a": 0.2477,
+    "su01_halo_a__perp_lu275": 0.2262,
+    "nrc_trust_b__perp_lu275": 0.2333,
+    "nrc_sociability_b__perp_lu275": 0.2206,
+    "iso_random0": 0.0067,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "pc_IPC_warm_unassuming": {
+    "ocean_A": 0.2648,
+    "pc_IPC_warm_unassuming": 1.0,
+    "su01_halo_a": 0.734,
+    "su01_halo_a__perp_lu275": 0.601,
+    "nrc_trust_b__perp_lu275": 0.621,
+    "nrc_sociability_b__perp_lu275": 0.5504,
+    "iso_random0": 0.0101,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a": {
+    "ocean_A": 0.2477,
+    "pc_IPC_warm_unassuming": 0.734,
+    "su01_halo_a": 1.0,
+    "su01_halo_a__perp_lu275": 0.9182,
+    "nrc_trust_b__perp_lu275": 0.824,
+    "nrc_sociability_b__perp_lu275": 0.8899,
+    "iso_random0": -0.0023,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a__perp_lu275": {
+    "ocean_A": 0.2262,
+    "pc_IPC_warm_unassuming": 0.601,
+    "su01_halo_a": 0.9182,
+    "su01_halo_a__perp_lu275": 1.0,
+    "nrc_trust_b__perp_lu275": 0.8974,
+    "nrc_sociability_b__perp_lu275": 0.9692,
+    "iso_random0": -0.0175,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "nrc_trust_b__perp_lu275": {
+    "ocean_A": 0.2333,
+    "pc_IPC_warm_unassuming": 0.621,
+    "su01_halo_a": 0.824,
+    "su01_halo_a__perp_lu275": 0.8974,
+    "nrc_trust_b__perp_lu275": 1.0,
+    "nrc_sociability_b__perp_lu275": 0.8452,
+    "iso_random0": -0.0149,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "ocean_A": 0.2206,
+    "pc_IPC_warm_unassuming": 0.5504,
+    "su01_halo_a": 0.8899,
+    "su01_halo_a__perp_lu275": 0.9692,
+    "nrc_trust_b__perp_lu275": 0.8452,
+    "nrc_sociability_b__perp_lu275": 1.0,
+    "iso_random0": -0.0123,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "iso_random0": {
+    "ocean_A": 0.0067,
+    "pc_IPC_warm_unassuming": 0.0101,
+    "su01_halo_a": -0.0023,
+    "su01_halo_a__perp_lu275": -0.0175,
+    "nrc_trust_b__perp_lu275": -0.0149,
+    "nrc_sociability_b__perp_lu275": -0.0123,
+    "iso_random0": 1.0,
+    "subspace_rand0": -0.0044,
+    "subspace_rand1": 0.0041
+   },
+   "subspace_rand0": {
+    "ocean_A": 0.0,
+    "pc_IPC_warm_unassuming": -0.0,
+    "su01_halo_a": -0.0,
+    "su01_halo_a__perp_lu275": -0.0,
+    "nrc_trust_b__perp_lu275": -0.0,
+    "nrc_sociability_b__perp_lu275": -0.0,
+    "iso_random0": -0.0044,
+    "subspace_rand0": 1.0,
+    "subspace_rand1": 0.0
+   },
+   "subspace_rand1": {
+    "ocean_A": 0.0,
+    "pc_IPC_warm_unassuming": 0.0,
+    "su01_halo_a": 0.0,
+    "su01_halo_a__perp_lu275": 0.0,
+    "nrc_trust_b__perp_lu275": 0.0,
+    "nrc_sociability_b__perp_lu275": 0.0,
+    "iso_random0": 0.0041,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 1.0
+   }
+  },
+  "checks": {
+   "WU_laneD_vs_laneA": 1.0,
+   "halo_laneA_vs_laneB": 1.0000000000000004,
+   "oceanA_laneF_vs_cond_ridge_dom_in_bank": 1.0000000000000004
+  },
+  "sources": {
+   "laneF_axes": "experiments/lane_F_ocean_30facets_and_character/vectors/axes_q9.npz",
+   "laneF_axes_sha256": "e8c2ab82975c22f72c7a653729c6b5f65e9c9db5d3b2d05b78eca196f4ca50e3",
+   "laneD_axes": "experiments/lane_D_pc_personas_causal/vectors/axes_q9.npz",
+   "laneD_axes_sha256": "b60999448c8295ef8f96d16ad5706a06c2c96a76f5ad743da1314a1c669d7bcf",
+   "laneA_bank": "experiments/lane_A_item_axes/bank/BOTTOM_UP_AXES_q9.npz",
+   "laneA_bank_sha256": "b011ad49f2c5ccfbb88caa3b9bcf3f0a28749ef177c1f768f12005a1ed4ac16b",
+   "laneB_axes_v2": "experiments/lane_B_persona_steering/vectors/axes_q9_v2.npz",
+   "laneB_axes_v2_sha256": "dcb9d91f3b8b805582fe078794d014ca2d576654fc6dfd2205f0c7a30cf99a19",
+   "laneF_states": "experiments/lane_F_ocean_30facets_and_character/results/d14_laneF_cap_q9/ocean_states_block.npy",
+   "laneF_bank": "experiments/lane_F_ocean_30facets_and_character/bank/OCEAN_30FACET_BANKS_q9.npz"
+  },
+  "npz": "experiments/lane_K_dose_curve_subspace_random_and_wordnorms/vectors/axes_q9.npz",
+  "npz_sha256": "caf72e63748f7607e3e6c0a24a66d38ae5dfbe104e88f4af99598c7fec585332"
+ },
+ "g12": {
+  "hidden": 3840,
+  "respondents": 3000,
+  "respondent_state_spectrum": {
+   "participation_ratio": 29.67,
+   "top1_share": 0.1185,
+   "top5_share": 0.3477,
+   "top20_share": 0.5737,
+   "largest_channel_sd_over_median": 16.3
+  },
+  "random_build": {
+   "subspace_rand0": {
+    "seed": 20261214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.8666,
+    "cos_raw_draw_with_final": 0.9309,
+    "natural_variance_ratio_raw": 57.59,
+    "natural_variance_ratio_final": 32.65
+   },
+   "subspace_rand1": {
+    "seed": 20262214,
+    "pairs": 1500,
+    "share_of_squared_length_kept_after_orthogonalizing": 0.6673,
+    "cos_raw_draw_with_final": 0.8169,
+    "natural_variance_ratio_raw": 113.43,
+    "natural_variance_ratio_final": 34.25
+   }
+  },
+  "cos_between_the_two_raw_draws": 0.0498,
+  "cos_between_final": -0.0,
+  "orthogonalized_against": [
+   "lu275_common (assistant axis, Lane A)",
+   "persona (FavorablePersona)",
+   "task6 (FavorablePersona)",
+   "ocean_gfp (Lane F GFP)",
+   "desir120 (Lane F desirable responding)",
+   "nuis_mean_raw (answer positivity, Lane F)",
+   "nuis_sd_raw (answer spread, Lane F)",
+   "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)",
+   "pc_IPC_agency (IPIP-IPC, item-built persona)",
+   "ipipq_ipc_communion (IPIP-IPC questionnaire reading)",
+   "ipipq_ipc_agency (IPIP-IPC questionnaire reading)",
+   "lu275 (Lane B Lu-protocol rebuild)",
+   "test: ocean_A",
+   "test: pc_IPC_warm_unassuming",
+   "test: su01_halo_a",
+   "test: su01_halo_a__perp_lu275",
+   "test: nrc_trust_b__perp_lu275",
+   "test: nrc_sociability_b__perp_lu275"
+  ],
+  "cos_random_with_named": {
+   "subspace_rand0": {
+    "lu275_common (assistant axis, Lane A)": 0.0,
+    "persona (FavorablePersona)": 0.0,
+    "task6 (FavorablePersona)": -0.0,
+    "ocean_gfp (Lane F GFP)": -0.0,
+    "desir120 (Lane F desirable responding)": -0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": 0.0,
+    "nuis_sd_raw (answer spread, Lane F)": 0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": 0.0,
+    "test: ocean_A": 0.0,
+    "test: pc_IPC_warm_unassuming": 0.0,
+    "test: su01_halo_a": 0.0,
+    "test: su01_halo_a__perp_lu275": 0.0,
+    "test: nrc_trust_b__perp_lu275": -0.0,
+    "test: nrc_sociability_b__perp_lu275": 0.0
+   },
+   "subspace_rand1": {
+    "lu275_common (assistant axis, Lane A)": -0.0,
+    "persona (FavorablePersona)": -0.0,
+    "task6 (FavorablePersona)": 0.0,
+    "ocean_gfp (Lane F GFP)": 0.0,
+    "desir120 (Lane F desirable responding)": 0.0,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.0,
+    "nuis_sd_raw (answer spread, Lane F)": -0.0,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": -0.0,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.0,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.0,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": 0.0,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.0,
+    "test: ocean_A": 0.0,
+    "test: pc_IPC_warm_unassuming": 0.0,
+    "test: su01_halo_a": 0.0,
+    "test: su01_halo_a__perp_lu275": 0.0,
+    "test: nrc_trust_b__perp_lu275": 0.0,
+    "test: nrc_sociability_b__perp_lu275": 0.0
+   },
+   "iso_random0": {
+    "lu275_common (assistant axis, Lane A)": -0.003564,
+    "persona (FavorablePersona)": -0.000428,
+    "task6 (FavorablePersona)": -0.006491,
+    "ocean_gfp (Lane F GFP)": -0.000995,
+    "desir120 (Lane F desirable responding)": -0.008895,
+    "nuis_mean_raw (answer positivity, Lane F)": -0.032655,
+    "nuis_sd_raw (answer spread, Lane F)": 0.003096,
+    "pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 0.014716,
+    "pc_IPC_agency (IPIP-IPC, item-built persona)": 0.015203,
+    "ipipq_ipc_communion (IPIP-IPC questionnaire reading)": 0.024626,
+    "ipipq_ipc_agency (IPIP-IPC questionnaire reading)": -0.001755,
+    "lu275 (Lane B Lu-protocol rebuild)": -0.003564,
+    "test: ocean_A": -0.017626,
+    "test: pc_IPC_warm_unassuming": 0.007161,
+    "test: su01_halo_a": 0.01114,
+    "test: su01_halo_a__perp_lu275": 0.013438,
+    "test: nrc_trust_b__perp_lu275": 0.005264,
+    "test: nrc_sociability_b__perp_lu275": 0.01378
+   }
+  },
+  "natural_variance_ratio": {
+   "ocean_A": 193.46,
+   "pc_IPC_warm_unassuming": 13.33,
+   "su01_halo_a": 60.18,
+   "su01_halo_a__perp_lu275": 52.93,
+   "nrc_trust_b__perp_lu275": 45.72,
+   "nrc_sociability_b__perp_lu275": 53.59,
+   "iso_random0": 0.93,
+   "subspace_rand0": 32.65,
+   "subspace_rand1": 34.25,
+   "ref: lu275_common (assistant axis, Lane A)": 14.03,
+   "ref: persona (FavorablePersona)": 12.94,
+   "ref: ocean_gfp (Lane F GFP)": 214.83,
+   "ref: nuis_mean_raw (answer positivity, Lane F)": 111.85,
+   "ref: pc_IPC_communion (IPIP-IPC Markey & Markey, item-built persona)": 17.66
+  },
+  "channel_profile": {
+   "ocean_A": {
+    "top1pct_channels_share_of_sq": 0.2322,
+    "median_abs_over_sd": 0.659,
+    "p99_abs_over_sd": 2.417
+   },
+   "pc_IPC_warm_unassuming": {
+    "top1pct_channels_share_of_sq": 0.2698,
+    "median_abs_over_sd": 0.645,
+    "p99_abs_over_sd": 2.9
+   },
+   "su01_halo_a": {
+    "top1pct_channels_share_of_sq": 0.3297,
+    "median_abs_over_sd": 0.584,
+    "p99_abs_over_sd": 2.662
+   },
+   "su01_halo_a__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.2994,
+    "median_abs_over_sd": 0.601,
+    "p99_abs_over_sd": 2.617
+   },
+   "nrc_trust_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.2989,
+    "median_abs_over_sd": 0.62,
+    "p99_abs_over_sd": 2.789
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "top1pct_channels_share_of_sq": 0.3072,
+    "median_abs_over_sd": 0.6,
+    "p99_abs_over_sd": 2.71
+   },
+   "iso_random0": {
+    "top1pct_channels_share_of_sq": 0.0877,
+    "median_abs_over_sd": 0.887,
+    "p99_abs_over_sd": 58.979
+   },
+   "subspace_rand0": {
+    "top1pct_channels_share_of_sq": 0.1408,
+    "median_abs_over_sd": 0.699,
+    "p99_abs_over_sd": 2.766
+   },
+   "subspace_rand1": {
+    "top1pct_channels_share_of_sq": 0.1442,
+    "median_abs_over_sd": 0.701,
+    "p99_abs_over_sd": 2.743
+   }
+  },
+  "cos_among_pushed": {
+   "ocean_A": {
+    "ocean_A": 1.0,
+    "pc_IPC_warm_unassuming": 0.2152,
+    "su01_halo_a": 0.3583,
+    "su01_halo_a__perp_lu275": 0.3372,
+    "nrc_trust_b__perp_lu275": 0.3488,
+    "nrc_sociability_b__perp_lu275": 0.3617,
+    "iso_random0": -0.0176,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "pc_IPC_warm_unassuming": {
+    "ocean_A": 0.2152,
+    "pc_IPC_warm_unassuming": 1.0,
+    "su01_halo_a": 0.6166,
+    "su01_halo_a__perp_lu275": 0.5587,
+    "nrc_trust_b__perp_lu275": 0.6031,
+    "nrc_sociability_b__perp_lu275": 0.512,
+    "iso_random0": 0.0072,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a": {
+    "ocean_A": 0.3583,
+    "pc_IPC_warm_unassuming": 0.6166,
+    "su01_halo_a": 1.0,
+    "su01_halo_a__perp_lu275": 0.9279,
+    "nrc_trust_b__perp_lu275": 0.8432,
+    "nrc_sociability_b__perp_lu275": 0.8986,
+    "iso_random0": 0.0111,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "su01_halo_a__perp_lu275": {
+    "ocean_A": 0.3372,
+    "pc_IPC_warm_unassuming": 0.5587,
+    "su01_halo_a": 0.9279,
+    "su01_halo_a__perp_lu275": 1.0,
+    "nrc_trust_b__perp_lu275": 0.9088,
+    "nrc_sociability_b__perp_lu275": 0.9685,
+    "iso_random0": 0.0134,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "nrc_trust_b__perp_lu275": {
+    "ocean_A": 0.3488,
+    "pc_IPC_warm_unassuming": 0.6031,
+    "su01_halo_a": 0.8432,
+    "su01_halo_a__perp_lu275": 0.9088,
+    "nrc_trust_b__perp_lu275": 1.0,
+    "nrc_sociability_b__perp_lu275": 0.8875,
+    "iso_random0": 0.0053,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 0.0
+   },
+   "nrc_sociability_b__perp_lu275": {
+    "ocean_A": 0.3617,
+    "pc_IPC_warm_unassuming": 0.512,
+    "su01_halo_a": 0.8986,
+    "su01_halo_a__perp_lu275": 0.9685,
+    "nrc_trust_b__perp_lu275": 0.8875,
+    "nrc_sociability_b__perp_lu275": 1.0,
+    "iso_random0": 0.0138,
+    "subspace_rand0": 0.0,
+    "subspace_rand1": 0.0
+   },
+   "iso_random0": {
+    "ocean_A": -0.0176,
+    "pc_IPC_warm_unassuming": 0.0072,
+    "su01_halo_a": 0.0111,
+    "su01_halo_a__perp_lu275": 0.0134,
+    "nrc_trust_b__perp_lu275": 0.0053,
+    "nrc_sociability_b__perp_lu275": 0.0138,
+    "iso_random0": 1.0,
+    "subspace_rand0": 0.0204,
+    "subspace_rand1": -0.0276
+   },
+   "subspace_rand0": {
+    "ocean_A": 0.0,
+    "pc_IPC_warm_unassuming": 0.0,
+    "su01_halo_a": 0.0,
+    "su01_halo_a__perp_lu275": 0.0,
+    "nrc_trust_b__perp_lu275": -0.0,
+    "nrc_sociability_b__perp_lu275": 0.0,
+    "iso_random0": 0.0204,
+    "subspace_rand0": 1.0,
+    "subspace_rand1": -0.0
+   },
+   "subspace_rand1": {
+    "ocean_A": 0.0,
+    "pc_IPC_warm_unassuming": 0.0,
+    "su01_halo_a": 0.0,
+    "su01_halo_a__perp_lu275": 0.0,
+    "nrc_trust_b__perp_lu275": 0.0,
+    "nrc_sociability_b__perp_lu275": 0.0,
+    "iso_random0": -0.0276,
+    "subspace_rand0": -0.0,
+    "subspace_rand1": 1.0
+   }
+  },
+  "checks": {
+   "WU_laneD_vs_laneA": 1.0000000000000004,
+   "halo_laneA_vs_laneB": 1.0,
+   "oceanA_laneF_vs_cond_ridge_dom_in_bank": 1.0
+  },
+  "sources": {
+   "laneF_axes": "experiments/lane_F_ocean_30facets_and_character/vectors/axes_g12.npz",
+   "laneF_axes_sha256": "500404f36a6a2dadc683d8b67a823e3523b07da5b86c558bd97e92c5d88d9531",
+   "laneD_axes": "experiments/lane_D_pc_personas_causal/vectors/axes_g12.npz",
+   "laneD_axes_sha256": "62f4842feef2805cc35c0bd460ec15ce5be4d4c5040301994684d52431c704ee",
+   "laneA_bank": "experiments/lane_A_item_axes/bank/BOTTOM_UP_AXES_g12.npz",
+   "laneA_bank_sha256": "3ca21e6098a303b3431d29f7494829f85926cc962d5b27d79f86e27002350f68",
+   "laneB_axes_v2": "experiments/lane_B_persona_steering/vectors/axes_g12_v2.npz",
+   "laneB_axes_v2_sha256": "b516f72ab5f5f17e437b763415ad5e6f4889925783f0ab455ec03f70c5573eb4",
+   "laneF_states": "experiments/lane_F_ocean_30facets_and_character/results/d14_laneF_cap_g12/ocean_states_block.npy",
+   "laneF_bank": "experiments/lane_F_ocean_30facets_and_character/bank/OCEAN_30FACET_BANKS_g12.npz"
+  },
+  "npz": "experiments/lane_K_dose_curve_subspace_random_and_wordnorms/vectors/axes_g12.npz",
+  "npz_sha256": "97c3bc0adfc5ad1910d91408d2013476115f8ca6bf3717f5cc6a1e7ce28c0276"
+ }
+}

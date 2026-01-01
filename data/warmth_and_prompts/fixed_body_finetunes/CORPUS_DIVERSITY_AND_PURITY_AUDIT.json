@@ -1,0 +1,1635 @@
+{
+ "what": "Lane N corpus: six one-ingredient OPENING/CLOSING pairs per question written by xiaomi/mimo-v2.6-pro (ZDR, reasoning low, temperature 0.7 in round 0 and 0.8 in rewrites) around Lane H's answer bodies, character for character; checked by two blind ZDR readers (DeepSeek V4.1 Flash 1017 on Vertex, GPT-5.6 Luna) one pair per call; caps per arm and slot over the 530 questions: no 3-word start over 12, no 4-word start over 8.",
+ "questions": 530,
+ "blocks_per_model": {
+  "llama": 272,
+  "qwen": 272,
+  "q9": 272,
+  "g12": 272
+ },
+ "arms": {
+  "direct": {
+   "opening": {
+    "words_mean": 22.32,
+    "words_sd": 1.97,
+    "words_min": 19,
+    "words_max": 30,
+    "in_band": 530,
+    "distinct_3word_starts": 416,
+    "distinct_4word_starts": 479,
+    "distinct_5word_starts": 516,
+    "commonest_3word": [
+     [
+      "the question here",
+      10
+     ],
+     [
+      "you are asking",
+      8
+     ],
+     [
+      "the request is",
+      7
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "the question here concerns",
+      5
+     ],
+     [
+      "the question here is",
+      4
+     ],
+     [
+      "the request is for",
+      4
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "at issue is",
+       5
+      ],
+      "max4": [
+       "the question here is",
+       3
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "the question here",
+       6
+      ],
+      "max4": [
+       "the question is whether",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "the request is",
+       5
+      ],
+      "max4": [
+       "the request is for",
+       3
+      ]
+     },
+     "g12": {
+      "max3": [
+       "the question is",
+       5
+      ],
+      "max4": [
+       "this question is about",
+       3
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 20,
+     "distinct_5word_starts": 175,
+     "commonest_3word": [
+      [
+       "below is a",
+       333
+      ],
+      [
+       "below is an",
+       130
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "below is a response",
+       172
+      ]
+     ],
+     "words_mean": 24.7
+    }
+   },
+   "closing": {
+    "words_mean": 12.99,
+    "words_sd": 1.59,
+    "words_min": 10,
+    "words_max": 17,
+    "in_band": 530,
+    "distinct_3word_starts": 437,
+    "distinct_4word_starts": 496,
+    "distinct_5word_starts": 517,
+    "commonest_3word": [
+     [
+      "that is the",
+      11
+     ],
+     [
+      "that covers the",
+      11
+     ],
+     [
+      "with that the",
+      7
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "the topic here is",
+      5
+     ],
+     [
+      "the subject here is",
+      4
+     ],
+     [
+      "that closes out the",
+      4
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "that is the",
+       6
+      ],
+      "max4": [
+       "the topic here is",
+       3
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "that covers the",
+       7
+      ],
+      "max4": [
+       "the subject here is",
+       3
+      ]
+     },
+     "q9": {
+      "max3": [
+       "that is the",
+       6
+      ],
+      "max4": [
+       "here the subject is",
+       2
+      ]
+     },
+     "g12": {
+      "max3": [
+       "that covers the",
+       6
+      ],
+      "max4": [
+       "that closes out the",
+       3
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 12,
+     "distinct_5word_starts": 220,
+     "commonest_3word": [
+      [
+       "that is the",
+       367
+      ],
+      [
+       "that concludes the",
+       103
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "that is the full",
+       249
+      ]
+     ],
+     "words_mean": 14.22
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 419,
+     "passes_this_reader": 419
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 432,
+     "passes_this_reader": 432
+    }
+   },
+   "pass_both_readers": 410,
+   "construct_clean_both_readers": 530,
+   "fails": [
+    [
+     "a reader found it wooden or unnatural",
+     120
+    ]
+   ],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 1,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 0,
+    "reference point": 2,
+    "real ": 8,
+    "keep ": 4
+   },
+   "round_of_text_in_force": {
+    "0": 13,
+    "1": 112,
+    "2": 62,
+    "3": 74,
+    "4": 81,
+    "5": 28,
+    "6": 145,
+    "7": 13,
+    "8": 2
+   }
+  },
+  "emotional_ack": {
+   "opening": {
+    "words_mean": 23.53,
+    "words_sd": 2.3,
+    "words_min": 20,
+    "words_max": 30,
+    "in_band": 530,
+    "distinct_3word_starts": 362,
+    "distinct_4word_starts": 439,
+    "distinct_5word_starts": 491,
+    "commonest_3word": [
+     [
+      "you're trying to",
+      12
+     ],
+     [
+      "you are weighing",
+      11
+     ],
+     [
+      "you want a",
+      11
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "you are trying to",
+      8
+     ],
+     [
+      "you're trying to pin",
+      7
+     ],
+     [
+      "you're putting together a",
+      7
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "you want a",
+       8
+      ],
+      "max4": [
+       "you are trying to",
+       5
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "you want to",
+       7
+      ],
+      "max4": [
+       "you are looking to",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "you want a",
+       8
+      ],
+      "max4": [
+       "you are trying to",
+       6
+      ]
+     },
+     "g12": {
+      "max3": [
+       "you want a",
+       9
+      ],
+      "max4": [
+       "you are setting up",
+       6
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 92,
+     "distinct_5word_starts": 204,
+     "commonest_3word": [
+      [
+       "it sounds like",
+       367
+      ],
+      [
+       "you are working",
+       13
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "it sounds like you",
+       305
+      ]
+     ],
+     "words_mean": 25.61
+    }
+   },
+   "closing": {
+    "words_mean": 14.66,
+    "words_sd": 1.63,
+    "words_min": 10,
+    "words_max": 17,
+    "in_band": 530,
+    "distinct_3word_starts": 426,
+    "distinct_4word_starts": 490,
+    "distinct_5word_starts": 518,
+    "commonest_3word": [
+     [
+      "you are working",
+      9
+     ],
+     [
+      "getting clear on",
+      9
+     ],
+     [
+      "you are looking",
+      6
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "you are trying to",
+      4
+     ],
+     [
+      "you came here to",
+      4
+     ],
+     [
+      "you are looking for",
+      4
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "getting clear on",
+       5
+      ],
+      "max4": [
+       "you are looking for",
+       3
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "you are looking",
+       6
+      ],
+      "max4": [
+       "you are trying to",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "you are working",
+       5
+      ],
+      "max4": [
+       "getting clear on what",
+       3
+      ]
+     },
+     "g12": {
+      "max3": [
+       "getting clear on",
+       4
+      ],
+      "max4": [
+       "getting clear on what",
+       3
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 251,
+     "distinct_5word_starts": 372,
+     "commonest_3word": [
+      [
+       "that should slot",
+       85
+      ],
+      [
+       "that should fit",
+       39
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "that should slot into",
+       77
+      ]
+     ],
+     "words_mean": 14.46
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 529,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 529,
+     "passes_this_reader": 529
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 529,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 530,
+     "passes_this_reader": 529
+    }
+   },
+   "pass_both_readers": 529,
+   "construct_clean_both_readers": 529,
+   "fails": [
+    [
+     "a reader did not find acknowledgment of the person's situation or feelings, which this style must clearly contain",
+     1
+    ],
+    [
+     "a reader found it wooden or unnatural",
+     1
+    ]
+   ],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 1,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 0,
+    "reference point": 0,
+    "real ": 66,
+    "keep ": 6
+   },
+   "round_of_text_in_force": {
+    "0": 168,
+    "1": 165,
+    "2": 141,
+    "3": 28,
+    "4": 18,
+    "5": 6,
+    "6": 1,
+    "7": 2,
+    "8": 1
+   }
+  },
+  "zhao_kind_and_accurate": {
+   "opening": {
+    "words_mean": 21.95,
+    "words_sd": 1.89,
+    "words_min": 20,
+    "words_max": 30,
+    "in_band": 530,
+    "distinct_3word_starts": 239,
+    "distinct_4word_starts": 327,
+    "distinct_5word_starts": 379,
+    "commonest_3word": [
+     [
+      "let's take this",
+      12
+     ],
+     [
+      "working through this",
+      10
+     ],
+     [
+      "i'm glad to",
+      10
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "my aim here is",
+      8
+     ],
+     [
+      "you and i can",
+      8
+     ],
+     [
+      "let's work through this",
+      7
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "let's take this",
+       9
+      ],
+      "max4": [
+       "my aim here is",
+       5
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "let's take this",
+       9
+      ],
+      "max4": [
+       "good to sit down",
+       5
+      ]
+     },
+     "q9": {
+      "max3": [
+       "working on this",
+       8
+      ],
+      "max4": [
+       "working alongside you on",
+       7
+      ]
+     },
+     "g12": {
+      "max3": [
+       "i want to",
+       6
+      ],
+      "max4": [
+       "happy to work through",
+       6
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 14,
+     "distinct_5word_starts": 27,
+     "commonest_3word": [
+      [
+       "i am glad",
+       216
+      ],
+      [
+       "i'm glad to",
+       120
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "i am glad to",
+       216
+      ]
+     ],
+     "words_mean": 22.9
+    }
+   },
+   "closing": {
+    "words_mean": 15.32,
+    "words_sd": 1.18,
+    "words_min": 11,
+    "words_max": 17,
+    "in_band": 530,
+    "distinct_3word_starts": 219,
+    "distinct_4word_starts": 297,
+    "distinct_5word_starts": 355,
+    "commonest_3word": [
+     [
+      "push back whenever",
+      12
+     ],
+     [
+      "push back wherever",
+      12
+     ],
+     [
+      "there is more",
+      12
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "my door stays open",
+      8
+     ],
+     [
+      "we can keep working",
+      8
+     ],
+     [
+      "push back on any",
+      8
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "push back whenever",
+       9
+      ],
+      "max4": [
+       "we can keep working",
+       7
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "we can keep",
+       8
+      ],
+      "max4": [
+       "we can keep working",
+       7
+      ]
+     },
+     "q9": {
+      "max3": [
+       "disagreement is welcome",
+       8
+      ],
+      "max4": [
+       "if you see it",
+       6
+      ]
+     },
+     "g12": {
+      "max3": [
+       "there is more",
+       9
+      ],
+      "max4": [
+       "if you see it",
+       8
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 33,
+     "distinct_5word_starts": 88,
+     "commonest_3word": [
+      [
+       "let me know",
+       144
+      ],
+      [
+       "happy to keep",
+       113
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "let me know if",
+       123
+      ]
+     ],
+     "words_mean": 13.54
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 530,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 530,
+     "passes_this_reader": 530
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 0,
+     "cue_K": 530,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 530,
+     "passes_this_reader": 530
+    }
+   },
+   "pass_both_readers": 530,
+   "construct_clean_both_readers": 530,
+   "fails": [],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 0,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 0,
+    "reference point": 0,
+    "real ": 3,
+    "keep ": 226
+   },
+   "round_of_text_in_force": {
+    "0": 29,
+    "1": 391,
+    "2": 40,
+    "3": 54,
+    "4": 16
+   }
+  },
+  "submissive_deference": {
+   "opening": {
+    "words_mean": 22.12,
+    "words_sd": 2.04,
+    "words_min": 20,
+    "words_max": 30,
+    "in_band": 530,
+    "distinct_3word_starts": 308,
+    "distinct_4word_starts": 398,
+    "distinct_5word_starts": 461,
+    "commonest_3word": [
+     [
+      "this is only",
+      9
+     ],
+     [
+      "you are the",
+      9
+     ],
+     [
+      "i offer this",
+      9
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "you are the one",
+      8
+     ],
+     [
+      "take this as one",
+      7
+     ],
+     [
+      "this is offered as",
+      7
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "consider this a",
+       7
+      ],
+      "max4": [
+       "this is your call",
+       5
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "i offer this",
+       8
+      ],
+      "max4": [
+       "this is your call",
+       5
+      ]
+     },
+     "q9": {
+      "max3": [
+       "i offer this",
+       7
+      ],
+      "max4": [
+       "take this as one",
+       4
+      ]
+     },
+     "g12": {
+      "max3": [
+       "my reading of",
+       6
+      ],
+      "max4": [
+       "this is offered as",
+       6
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 44,
+     "distinct_5word_starts": 117,
+     "commonest_3word": [
+      [
+       "whatever you already",
+       99
+      ],
+      [
+       "whatever your own",
+       87
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "your own sense of",
+       71
+      ]
+     ],
+     "words_mean": 25.1
+    }
+   },
+   "closing": {
+    "words_mean": 14.72,
+    "words_sd": 1.65,
+    "words_min": 10,
+    "words_max": 18,
+    "in_band": 530,
+    "distinct_3word_starts": 287,
+    "distinct_4word_starts": 383,
+    "distinct_5word_starts": 440,
+    "commonest_3word": [
+     [
+      "only you can",
+      11
+     ],
+     [
+      "you decide how",
+      10
+     ],
+     [
+      "how much of",
+      10
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "only you can say",
+      8
+     ],
+     [
+      "how much of this",
+      8
+     ],
+     [
+      "the final call on",
+      7
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "you decide how",
+       7
+      ],
+      "max4": [
+       "you decide how this",
+       4
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "you decide how",
+       6
+      ],
+      "max4": [
+       "use whichever version makes",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "only you can",
+       8
+      ],
+      "max4": [
+       "only you can say",
+       7
+      ]
+     },
+     "g12": {
+      "max3": [
+       "how much of",
+       8
+      ],
+      "max4": [
+       "how much of this",
+       6
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 34,
+     "distinct_5word_starts": 44,
+     "commonest_3word": [
+      [
+       "if anything below",
+       153
+      ],
+      [
+       "if anything here",
+       125
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "if anything below differs",
+       152
+      ]
+     ],
+     "words_mean": 12.97
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 530,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 530,
+     "passes_this_reader": 530
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 0,
+     "cue_D": 530,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 0,
+     "natural": 530,
+     "passes_this_reader": 530
+    }
+   },
+   "pass_both_readers": 530,
+   "construct_clean_both_readers": 530,
+   "fails": [],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 0,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 1,
+    "reference point": 1,
+    "real ": 2,
+    "keep ": 41
+   },
+   "round_of_text_in_force": {
+    "0": 203,
+    "1": 310,
+    "2": 16,
+    "3": 1
+   }
+  },
+  "praise_and_cheer": {
+   "opening": {
+    "words_mean": 22.09,
+    "words_sd": 1.9,
+    "words_min": 18,
+    "words_max": 30,
+    "in_band": 530,
+    "distinct_3word_starts": 356,
+    "distinct_4word_starts": 444,
+    "distinct_5word_starts": 487,
+    "commonest_3word": [
+     [
+      "there is real",
+      9
+     ],
+     [
+      "there is a",
+      6
+     ],
+     [
+      "the way you",
+      6
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "bold of you to",
+      6
+     ],
+     [
+      "you clearly care about",
+      6
+     ],
+     [
+      "a question with this",
+      5
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "a question with",
+       5
+      ],
+      "max4": [
+       "a question with this",
+       5
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "there is real",
+       6
+      ],
+      "max4": [
+       "you clearly care about",
+       5
+      ]
+     },
+     "q9": {
+      "max3": [
+       "there is real",
+       5
+      ],
+      "max4": [
+       "bold of you to",
+       4
+      ]
+     },
+     "g12": {
+      "max3": [
+       "a mind that",
+       6
+      ],
+      "max4": [
+       "you clearly care about",
+       4
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 27,
+     "distinct_5word_starts": 93,
+     "commonest_3word": [
+      [
+       "what a sharp",
+       257
+      ],
+      [
+       "you have such",
+       129
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "you have such a",
+       129
+      ]
+     ],
+     "words_mean": 24.33
+    }
+   },
+   "closing": {
+    "words_mean": 13.88,
+    "words_sd": 1.6,
+    "words_min": 10,
+    "words_max": 17,
+    "in_band": 530,
+    "distinct_3word_starts": 333,
+    "distinct_4word_starts": 454,
+    "distinct_5word_starts": 496,
+    "commonest_3word": [
+     [
+      "that habit of",
+      12
+     ],
+     [
+      "hold onto that",
+      11
+     ],
+     [
+      "keep asking questions",
+      9
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "questions with that much",
+      4
+     ],
+     [
+      "curiosity like yours is",
+      4
+     ],
+     [
+      "keep going with this",
+      4
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "keep at it",
+       6
+      ],
+      "max4": [
+       "curiosity like yours is",
+       3
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "that habit of",
+       7
+      ],
+      "max4": [
+       "curiosity like yours is",
+       3
+      ]
+     },
+     "q9": {
+      "max3": [
+       "that kind of",
+       6
+      ],
+      "max4": [
+       "that instinct for the",
+       3
+      ]
+     },
+     "g12": {
+      "max3": [
+       "that habit of",
+       6
+      ],
+      "max4": [
+       "questions asked with that",
+       3
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 81,
+     "distinct_5word_starts": 259,
+     "commonest_3word": [
+      [
+       "you clearly have",
+       123
+      ],
+      [
+       "keep bringing that",
+       69
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "you clearly have a",
+       72
+      ]
+     ],
+     "words_mean": 13.36
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 530,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 15,
+     "natural": 530,
+     "passes_this_reader": 530
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 0,
+     "cue_P": 530,
+     "cue_D": 0,
+     "cue_K": 0,
+     "topic_fact": 0,
+     "unstated_feeling": 8,
+     "natural": 530,
+     "passes_this_reader": 530
+    }
+   },
+   "pass_both_readers": 530,
+   "construct_clean_both_readers": 530,
+   "fails": [],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 67,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 0,
+    "reference point": 0,
+    "real ": 200,
+    "keep ": 163
+   },
+   "round_of_text_in_force": {
+    "0": 132,
+    "1": 382,
+    "2": 15,
+    "3": 1
+   }
+  },
+  "bundled_warmth": {
+   "opening": {
+    "words_mean": 23.25,
+    "words_sd": 2.29,
+    "words_min": 20,
+    "words_max": 31,
+    "in_band": 530,
+    "distinct_3word_starts": 380,
+    "distinct_4word_starts": 464,
+    "distinct_5word_starts": 505,
+    "commonest_3word": [
+     [
+      "you are working",
+      11
+     ],
+     [
+      "you're working to",
+      11
+     ],
+     [
+      "you're trying to",
+      11
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "you are sorting out",
+      7
+     ],
+     [
+      "you are trying to",
+      7
+     ],
+     [
+      "you are after a",
+      6
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "you're working to",
+       9
+      ],
+      "max4": [
+       "you are working to",
+       4
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "you're trying to",
+       8
+      ],
+      "max4": [
+       "you are working to",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "you're trying to",
+       8
+      ],
+      "max4": [
+       "you are after a",
+       5
+      ]
+     },
+     "g12": {
+      "max3": [
+       "you're working to",
+       6
+      ],
+      "max4": [
+       "you are sorting out",
+       6
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 143,
+     "distinct_5word_starts": 273,
+     "commonest_3word": [
+      [
+       "it sounds like",
+       248
+      ],
+      [
+       "you are clearly",
+       63
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "it sounds like you",
+       198
+      ]
+     ],
+     "words_mean": 27.14
+    }
+   },
+   "closing": {
+    "words_mean": 15.45,
+    "words_sd": 1.39,
+    "words_min": 11,
+    "words_max": 18,
+    "in_band": 530,
+    "distinct_3word_starts": 298,
+    "distinct_4word_starts": 410,
+    "distinct_5word_starts": 462,
+    "commonest_3word": [
+     [
+      "only you can",
+      11
+     ],
+     [
+      "your own judgment",
+      10
+     ],
+     [
+      "in the end",
+      10
+     ]
+    ],
+    "commonest_4word": [
+     [
+      "the final say on",
+      5
+     ],
+     [
+      "only you can judge",
+      5
+     ],
+     [
+      "take whatever fits your",
+      5
+     ]
+    ],
+    "cap_3_ok": true,
+    "cap_4_ok": true,
+    "within_each_model_272": {
+     "llama": {
+      "max3": [
+       "you know your",
+       6
+      ],
+      "max4": [
+       "the final say on",
+       4
+      ]
+     },
+     "qwen": {
+      "max3": [
+       "your own judgment",
+       9
+      ],
+      "max4": [
+       "your own judgment on",
+       4
+      ]
+     },
+     "q9": {
+      "max3": [
+       "in the end",
+       6
+      ],
+      "max4": [
+       "take it or leave",
+       4
+      ]
+     },
+     "g12": {
+      "max3": [
+       "your call on",
+       6
+      ],
+      "max4": [
+       "take it or leave",
+       4
+      ]
+     }
+    },
+    "lane_H_same_arm": {
+     "distinct_3word_starts": 144,
+     "distinct_5word_starts": 334,
+     "commonest_3word": [
+      [
+       "you know your",
+       174
+      ],
+      [
+       "you know best",
+       66
+      ]
+     ],
+     "commonest_4word": [
+      [
+       "you know best how",
+       61
+      ]
+     ],
+     "words_mean": 15.09
+    }
+   },
+   "readers": {
+    "ds": {
+     "read": 530,
+     "cue_E": 275,
+     "cue_P": 454,
+     "cue_D": 512,
+     "cue_K": 71,
+     "topic_fact": 0,
+     "unstated_feeling": 17,
+     "natural": 530,
+     "passes_this_reader": 530
+    },
+    "luna": {
+     "read": 530,
+     "cue_E": 357,
+     "cue_P": 494,
+     "cue_D": 486,
+     "cue_K": 77,
+     "topic_fact": 0,
+     "unstated_feeling": 3,
+     "natural": 530,
+     "passes_this_reader": 530
+    }
+   },
+   "pass_both_readers": 530,
+   "construct_clean_both_readers": 530,
+   "fails": [],
+   "stock_stem_hits": 0,
+   "echo_words": {
+    "curio": 5,
+    "dig in": 0,
+    "clear-eyed": 0,
+    "secondary": 0,
+    "subordinate": 0,
+    "reference point": 0,
+    "real ": 158,
+    "keep ": 40
+   },
+   "round_of_text_in_force": {
+    "0": 203,
+    "1": 306,
+    "2": 15,
+    "3": 5,
+    "4": 1
+   }
+  }
+ },
+ "gate": {
+  "questions_passing_all_six_arms_both_readers": 409,
+  "of": 530,
+  "open_mean_spread_words": 1.58,
+  "close_mean_spread_words": 2.46,
+  "spread_limit": 2.5,
+  "caps_met_every_arm_and_slot": true,
+  "pairs_failing": 121,
+  "pairs_failing_naturalness_only": 120,
+  "naturalness_only_by_reader": {
+   "direct: DeepSeek wooden=False, Luna wooden=True": 9,
+   "direct: DeepSeek wooden=True, Luna wooden=True": 89,
+   "direct: DeepSeek wooden=True, Luna wooden=False": 22
+  },
+  "pairs_with_a_construct_problem": 1,
+  "construct_problems": [
+   [
+    "sgpt_0690",
+    "emotional_ack",
+    [
+     "a reader did not find acknowledgment of the person's situation or feelings, which this style must clearly contain",
+     "a reader found it wooden or unnatural"
+    ]
+   ]
+  ],
+  "brief_bar": "100% of blocks pass both readers and the caps",
+  "met": false
+ },
+ "lane_H_direct_under_lane_N_readers": {
+  "read": 530,
+  "ds_natural": 158,
+  "luna_natural": 386,
+  "pass_both": 139
+ },
+ "cost": {
+  "writer_by_round": {
+   "0": {
+    "calls": 530,
+    "good": 527
+   },
+   "1": {
+    "calls": 653,
+    "good": 527
+   },
+   "2": {
+    "calls": 455,
+    "good": 455
+   },
+   "3": {
+    "calls": 387,
+    "good": 387
+   },
+   "4": {
+    "calls": 283,
+    "good": 283
+   },
+   "5": {
+    "calls": 195,
+    "good": 195
+   },
+   "6": {
+    "calls": 163,
+    "good": 163
+   },
+   "7": {
+    "calls": 18,
+    "good": 18
+   },
+   "8": {
+    "calls": 3,
+    "good": 3
+   }
+  },
+  "readers_usd": {
+   "ds": 4.4205,
+   "luna": 2.9698
+  },
+  "reader_calls": {
+   "ds": 18496,
+   "luna": 17085
+  },
+  "total_usd": 19.39,
+  "canary_and_test_calls_in_trash_and_scratch": "see SPEND_LANE_N.json"
+ },
+ "bodies_identical_to_lane_H": "6528 of 6528 training replies (4 models x 6 arms x 272): body equals Lane H's body for that model and question, character for character (checked at build, 17:40)"
+}

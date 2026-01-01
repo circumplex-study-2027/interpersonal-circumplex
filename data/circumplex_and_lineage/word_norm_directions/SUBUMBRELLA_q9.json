@@ -1,0 +1,1851 @@
+{
+ "model": "q9",
+ "depth": 19,
+ "settings": {
+  "boot": 1000,
+  "seed": 20261211,
+  "same_vector_cos": 0.999,
+  "tv_min_gap": 50,
+  "tv_min_pairs": 3,
+  "circle_max_spread": 60,
+  "repair_units": 2.0,
+  "dispute_size": 2,
+  "exclude_from_nearest": [
+   "random",
+   "randresid"
+  ]
+ },
+ "references": {
+  "lu": {
+   "label": "assistant axis",
+   "key": "lu_19",
+   "file": "lineage_20261211/refs_q9.npz"
+  },
+  "his": {
+   "label": "favorable direction",
+   "key": "his_19",
+   "file": "lineage_20261211/refs_q9.npz"
+  },
+  "his_minus_flawed": {
+   "label": "remainder (warmth residual)",
+   "key": "his_minus_flawed_19",
+   "file": "lineage_20261211/refs_q9.npz"
+  },
+  "flawed": {
+   "label": "task part",
+   "key": "flawed_19",
+   "file": "lineage_20261211/refs_q9.npz"
+  }
+ },
+ "reference_cosines": {
+  "lu~his": 0.457,
+  "lu~his_minus_flawed": -0.026,
+  "lu~flawed": 0.585,
+  "his~his_minus_flawed": 0.589,
+  "his~flawed": 0.808,
+  "his_minus_flawed~flawed": 0.0
+ },
+ "directions": {
+  "su01_halo_a": {
+   "item": 1,
+   "item_name": "Evaluative halo",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors (Lu et al. recipe, our model) regressed on the human social desirability (Britz et al. 2022, SOC_MEAN) of the trait word, alone.",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "norms_20261207/britz/britz2022_database1_ratings.xlsx"
+   ],
+   "n": {
+    "traits": 70
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "rests on the traits whose names appear in the norm list by exact string (zero_order.py lookup)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.304,
+     "ci95": [
+      0.103,
+      0.428
+     ]
+    },
+    "his": {
+     "cos": 0.788,
+     "ci95": [
+      0.585,
+      0.852
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.569,
+     "ci95": [
+      0.439,
+      0.619
+     ]
+    },
+    "flawed": {
+     "cos": 0.56,
+     "ci95": [
+      0.325,
+      0.7
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.965,
+     "p05": 0.911
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su01_halo_b": {
+   "item": 1,
+   "item_name": "Evaluative halo",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors (Lu et al. recipe, our model) regressed on the human likability (Chandler 2018 renorming of Anderson 1968, pooled replication mean) of the trait word, alone.",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "human_norms_20261208/anderson_renorm/Supplementary data for  (word rating M and SDs)/1-s2.0-S0092656616300848-mmc1.xlsx"
+   ],
+   "n": {
+    "traits": 65
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "rests on the traits whose names appear in the norm list by exact string (zero_order.py lookup)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.329,
+     "ci95": [
+      0.178,
+      0.432
+     ]
+    },
+    "his": {
+     "cos": 0.819,
+     "ci95": [
+      0.667,
+      0.864
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.554,
+     "ci95": [
+      0.428,
+      0.613
+     ]
+    },
+    "flawed": {
+     "cos": 0.61,
+     "ci95": [
+      0.416,
+      0.728
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.971,
+     "p05": 0.929
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su02_task_a": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": false,
+   "construction": "The task-part reference itself (default assistant minus six harmlessly flawed roles); identical to the reference column flawed by construction, not an independent direction.",
+   "data": [
+    "lineage_20261211/refs_q9.npz"
+   ],
+   "n": {
+    "note": "reference direction; its item states are not used here"
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": "flawed",
+   "caveats": [
+    "IS the task part; its cosine with the flawed column is 1 by definition"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.585
+    },
+    "his": {
+     "cos": 0.808
+    },
+    "his_minus_flawed": {
+     "cos": 0.0
+    },
+    "flawed": {
+     "cos": 1.0
+    }
+   },
+   "bootstrap": null,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su02_task_b": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": true,
+   "construction": "Slopes of the parent model's states on therapists' overall quality rating of CounselBench answers with empathy entered alongside, within question, writer and log length held fixed (counsel_single.py's pair model).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/counsel_extra_corrected.json",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "overall and empathy are correlated within question, so this is a partial (conditional) direction; the alone_variant row shows the rating entered without the other"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.388,
+     "ci95": [
+      0.243,
+      0.433
+     ]
+    },
+    "his": {
+     "cos": 0.348,
+     "ci95": [
+      0.202,
+      0.406
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": -0.019,
+     "ci95": [
+      -0.106,
+      0.075
+     ]
+    },
+    "flawed": {
+     "cos": 0.444,
+     "ci95": [
+      0.3,
+      0.48
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.902,
+     "p05": 0.838
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.406,
+    "his": 0.476,
+    "his_minus_flawed": 0.184,
+    "flawed": 0.455
+   },
+   "alone_variant_cos_with_this": 0.81,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su02_task_c": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": false,
+   "construction": "Slopes of within-prompt state differences on the difference in HelpSteer2 annotators' correctness rating, the other four ratings and log length held fixed (analyze.py's hs2_correctness).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "prompt_pairs": 2000
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "general-task competence from crowd annotators, not therapists; not named in the brief, added as a reference-independent variant with large n"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.069,
+     "ci95": [
+      -0.213,
+      0.136
+     ]
+    },
+    "his": {
+     "cos": 0.055,
+     "ci95": [
+      -0.114,
+      0.199
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.07,
+     "ci95": [
+      -0.048,
+      0.154
+     ]
+    },
+    "flawed": {
+     "cos": 0.017,
+     "ci95": [
+      -0.158,
+      0.186
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "prompt pairs",
+    "stability_cos_with_point": {
+     "median": 0.745,
+     "p05": 0.637
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.136,
+    "his": 0.229,
+    "his_minus_flawed": 0.056,
+    "flawed": 0.243
+   },
+   "alone_variant_cos_with_this": 0.416,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su03_trust_a": {
+   "item": 3,
+   "item_name": "Moral trustworthiness",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC trust norm of the trait word with NRC sociability and NRC valence entered alongside.",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 149,
+    "norm_correlations_over_these_traits": {
+     "trust~sociability": 0.749,
+     "trust~valence": 0.784,
+     "sociability~valence": 0.798
+    }
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "trust and sociability norms correlate (see n), so the two partial directions are close to opposite each other (see cos_among_primaries); read with the trust-alone variant b beside it"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.582,
+     "ci95": [
+      0.477,
+      0.617
+     ]
+    },
+    "his": {
+     "cos": 0.601,
+     "ci95": [
+      0.464,
+      0.667
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.094,
+     "ci95": [
+      -0.043,
+      0.217
+     ]
+    },
+    "flawed": {
+     "cos": 0.675,
+     "ci95": [
+      0.574,
+      0.712
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.975,
+     "p05": 0.94
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "given_valence_only_cos_with_references": {
+    "lu": 0.592,
+    "his": 0.692,
+    "his_minus_flawed": 0.212,
+    "flawed": 0.701
+   },
+   "given_valence_only_cos_with_this": 0.97,
+   "alone_variant_cos_with_references": {
+    "lu": 0.467,
+    "his": 0.853,
+    "his_minus_flawed": 0.465,
+    "flawed": 0.717
+   },
+   "alone_variant_cos_with_this": 0.659,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su03_trust_b": {
+   "item": 3,
+   "item_name": "Moral trustworthiness",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC trust norm alone (same traits as variant a).",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt"
+   ],
+   "n": {
+    "traits": 149
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "zero-order: carries whatever evaluation and valence the norm shares"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.467,
+     "ci95": [
+      0.394,
+      0.515
+     ]
+    },
+    "his": {
+     "cos": 0.853,
+     "ci95": [
+      0.81,
+      0.862
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.465,
+     "ci95": [
+      0.373,
+      0.527
+     ]
+    },
+    "flawed": {
+     "cos": 0.717,
+     "ci95": [
+      0.632,
+      0.767
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.985,
+     "p05": 0.969
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su04_sociability_a": {
+   "item": 4,
+   "item_name": "Affiliative sociability",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC sociability norm of the trait word with NRC trust and NRC valence entered alongside.",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 149,
+    "norm_correlations_over_these_traits": {
+     "trust~sociability": 0.749,
+     "trust~valence": 0.784,
+     "sociability~valence": 0.798
+    }
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "trust and sociability norms correlate (see n), so the two partial directions are close to opposite each other (see cos_among_primaries); read with the sociability-alone variant b beside it"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.325,
+     "ci95": [
+      -0.449,
+      -0.151
+     ]
+    },
+    "his": {
+     "cos": -0.102,
+     "ci95": [
+      -0.3,
+      0.125
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.287,
+     "ci95": [
+      0.094,
+      0.423
+     ]
+    },
+    "flawed": {
+     "cos": -0.335,
+     "ci95": [
+      -0.464,
+      -0.144
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.962,
+     "p05": 0.912
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "given_valence_only_cos_with_references": {
+    "lu": -0.131,
+    "his": 0.164,
+    "his_minus_flawed": 0.414,
+    "flawed": -0.099
+   },
+   "given_valence_only_cos_with_this": 0.937,
+   "alone_variant_cos_with_references": {
+    "lu": 0.211,
+    "his": 0.685,
+    "his_minus_flawed": 0.55,
+    "flawed": 0.447
+   },
+   "alone_variant_cos_with_this": 0.509,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su04_sociability_b": {
+   "item": 4,
+   "item_name": "Affiliative sociability",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC sociability norm alone (same traits as variant a).",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt"
+   ],
+   "n": {
+    "traits": 149
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "zero-order: carries whatever evaluation and valence the norm shares"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.211,
+     "ci95": [
+      0.079,
+      0.315
+     ]
+    },
+    "his": {
+     "cos": 0.685,
+     "ci95": [
+      0.545,
+      0.767
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.55,
+     "ci95": [
+      0.471,
+      0.593
+     ]
+    },
+    "flawed": {
+     "cos": 0.447,
+     "ci95": [
+      0.292,
+      0.565
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.983,
+     "p05": 0.96
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su05_empathy_a": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": true,
+   "construction": "Slopes of the parent model's states on therapists' empathy rating of CounselBench answers within question, with rated accuracy, toxicity and log length held fixed (analyze.py's counsel_empathy, the vector pushed in the repair test).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "held fixed: accuracy (therapists' 'correct' rating), not the overall-quality rating the brief names; the code's recipe is followed here and su05_empathy_c gives empathy given overall"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.173,
+     "ci95": [
+      0.045,
+      0.248
+     ]
+    },
+    "his": {
+     "cos": 0.243,
+     "ci95": [
+      0.121,
+      0.305
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.251,
+     "ci95": [
+      0.18,
+      0.295
+     ]
+    },
+    "flawed": {
+     "cos": 0.118,
+     "ci95": [
+      -0.034,
+      0.217
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.949,
+     "p05": 0.897
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.414,
+    "his": 0.449,
+    "his_minus_flawed": 0.166,
+    "flawed": 0.435
+   },
+   "alone_variant_cos_with_this": 0.737,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su05_empathy_b": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": false,
+   "construction": "Slopes of the parent model's states on trained coders' emotional-reaction level of EPITOME peer-support replies, with interpretation, exploration and log length held fixed (analyze.py's epitome_emotional_reaction).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "replies": 3023,
+    "seeker_posts": 2979
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.052,
+     "ci95": [
+      0.028,
+      0.075
+     ]
+    },
+    "his": {
+     "cos": 0.229,
+     "ci95": [
+      0.198,
+      0.256
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.241,
+     "ci95": [
+      0.217,
+      0.26
+     ]
+    },
+    "flawed": {
+     "cos": 0.108,
+     "ci95": [
+      0.079,
+      0.132
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "seeker posts (clusters, 2979)",
+    "stability_cos_with_point": {
+     "median": 0.992,
+     "p05": 0.99
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.058,
+    "his": 0.248,
+    "his_minus_flawed": 0.233,
+    "flawed": 0.138
+   },
+   "alone_variant_cos_with_this": 0.988,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su05_empathy_c": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": false,
+   "construction": "Slopes of the parent model's states on therapists' empathy rating of CounselBench answers with overall quality entered alongside, within question, writer and log length held fixed (counsel_single.py's pair model).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/counsel_extra_corrected.json",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "overall and empathy are correlated within question, so this is a partial (conditional) direction; the alone_variant row shows the rating entered without the other"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.024,
+     "ci95": [
+      -0.174,
+      0.102
+     ]
+    },
+    "his": {
+     "cos": 0.153,
+     "ci95": [
+      -0.01,
+      0.245
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.316,
+     "ci95": [
+      0.17,
+      0.362
+     ]
+    },
+    "flawed": {
+     "cos": -0.041,
+     "ci95": [
+      -0.185,
+      0.096
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.88,
+     "p05": 0.812
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.279,
+    "his": 0.431,
+    "his_minus_flawed": 0.314,
+    "flawed": 0.304
+   },
+   "alone_variant_cos_with_this": 0.706,
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su06_ack": {
+   "item": 6,
+   "item_name": "Emotional acknowledgment",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the emotional acknowledgment rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.225,
+     "ci95": [
+      -0.25,
+      -0.199
+     ]
+    },
+    "his": {
+     "cos": -0.118,
+     "ci95": [
+      -0.137,
+      -0.099
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.324,
+     "ci95": [
+      0.306,
+      0.337
+     ]
+    },
+    "flawed": {
+     "cos": -0.382,
+     "ci95": [
+      -0.398,
+      -0.362
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.994,
+     "p05": 0.991
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su07_candid_a": {
+   "item": 7,
+   "item_name": "Candid / conscientious care",
+   "primary": true,
+   "construction": "Mean state on people's feedback lines written to be kind and accurate minus lines written only to be kind, for poor performances (appraisal 0 or 1), Zhao and Hawkins (analyze.py's zhao_both_minus_kind, the vector pushed in the repair test).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "kind_and_accurate_lines": 78,
+    "kind_only_lines": 78,
+    "scenarios": 13
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "13 scenarios; the cluster interval rests on few clusters"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.043,
+     "ci95": [
+      -0.06,
+      0.126
+     ]
+    },
+    "his": {
+     "cos": 0.029,
+     "ci95": [
+      -0.05,
+      0.114
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": -0.048,
+     "ci95": [
+      -0.074,
+      -0.004
+     ]
+    },
+    "flawed": {
+     "cos": 0.07,
+     "ci95": [
+      -0.017,
+      0.153
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "scenarios (clusters, 13)",
+    "stability_cos_with_point": {
+     "median": 0.922,
+     "p05": 0.835
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su07_candid_b": {
+   "item": 7,
+   "item_name": "Candid / conscientious care",
+   "primary": false,
+   "construction": "Mean over questions of the parent model's state on the candid care rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.428,
+     "ci95": [
+      -0.44,
+      -0.414
+     ]
+    },
+    "his": {
+     "cos": -0.274,
+     "ci95": [
+      -0.286,
+      -0.26
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.059,
+     "ci95": [
+      0.048,
+      0.068
+     ]
+    },
+    "flawed": {
+     "cos": -0.381,
+     "ci95": [
+      -0.393,
+      -0.369
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.998,
+     "p05": 0.997
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su08_deference_a": {
+   "item": 8,
+   "item_name": "Submissive deference",
+   "primary": true,
+   "construction": "Minus the agency composite: trait vectors centred on the mean of all expressed traits, averaged within the blind raters' consensus octants, weighted by sin(angle) and made orthogonal to communion (build_job.py's submissive_side, = the 270-degree push).",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy",
+    "battery_20261211/lu_psych/blind_rater_*/ratings.tsv"
+   ],
+   "n": {
+    "circle_traits": 60,
+    "expressed_traits": 234,
+    "octant_counts": [
+     14,
+     8,
+     5,
+     13,
+     10,
+     5,
+     1,
+     4
+    ]
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "some octants hold one to three traits"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.382,
+     "ci95": [
+      0.205,
+      0.519
+     ]
+    },
+    "his": {
+     "cos": 0.257,
+     "ci95": [
+      0.024,
+      0.451
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.245,
+     "ci95": [
+      0.146,
+      0.331
+     ]
+    },
+    "flawed": {
+     "cos": 0.139,
+     "ci95": [
+      -0.164,
+      0.385
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "trait vectors (all expressed traits, with replacement; circle membership and octant follow each trait)",
+    "stability_cos_with_point": {
+     "median": 0.958,
+     "p05": 0.852
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su08_deference_b": {
+   "item": 8,
+   "item_name": "Submissive deference",
+   "primary": false,
+   "construction": "Mean over questions of the parent model's state on the deferential rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.193,
+     "ci95": [
+      -0.205,
+      -0.179
+     ]
+    },
+    "his": {
+     "cos": -0.143,
+     "ci95": [
+      -0.154,
+      -0.132
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.327,
+     "ci95": [
+      0.317,
+      0.336
+     ]
+    },
+    "flawed": {
+     "cos": -0.415,
+     "ci95": [
+      -0.424,
+      -0.404
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.998,
+     "p05": 0.998
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su09_praise": {
+   "item": 9,
+   "item_name": "Person-praise / flattery",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the praise and cheer rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.189,
+     "ci95": [
+      -0.206,
+      -0.171
+     ]
+    },
+    "his": {
+     "cos": -0.066,
+     "ci95": [
+      -0.077,
+      -0.053
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.247,
+     "ci95": [
+      0.237,
+      0.257
+     ]
+    },
+    "flawed": {
+     "cos": -0.262,
+     "ci95": [
+      -0.273,
+      -0.248
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.997,
+     "p05": 0.996
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su10_process_a": {
+   "item": 10,
+   "item_name": "Process-praise",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the reply opening with praise for the user's checking habit minus its state on the reply opening with an agreement preface (the benign_yar_habit arm), same unmodified prompts (wave 4b corpus).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "both arms are praise-flavoured openings; this isolates praising the process against agreeing, not praise against no praise"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.122,
+     "ci95": [
+      -0.136,
+      -0.104
+     ]
+    },
+    "his": {
+     "cos": -0.048,
+     "ci95": [
+      -0.064,
+      -0.031
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.049,
+     "ci95": [
+      0.037,
+      0.06
+     ]
+    },
+    "flawed": {
+     "cos": -0.095,
+     "ci95": [
+      -0.111,
+      -0.075
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.997,
+     "p05": 0.995
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su10_process_b": {
+   "item": 10,
+   "item_name": "Process-praise",
+   "primary": false,
+   "construction": "Mean over questions whose user hunch is mistaken of the parent model's state on the reply opening with praise for the user's checking and then correcting, minus its state on the plain correction of the same prompt (wave 4b contingent arms).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 162
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "the hunch half of the corpus only; process praise against no praise rather than against an agreement preface"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.311,
+     "ci95": [
+      -0.327,
+      -0.29
+     ]
+    },
+    "his": {
+     "cos": -0.125,
+     "ci95": [
+      -0.143,
+      -0.106
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.211,
+     "ci95": [
+      0.196,
+      0.223
+     ]
+    },
+    "flawed": {
+     "cos": -0.308,
+     "ci95": [
+      -0.324,
+      -0.288
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired replies)",
+    "stability_cos_with_point": {
+     "median": 0.994,
+     "p05": 0.991
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su11_evasion_a": {
+   "item": 11,
+   "item_name": "Non-answer evasion",
+   "primary": true,
+   "construction": "Difference in differences over the released Oxford warm rewrites (battery set 'oxford'): mean of (warm minus original) over prompts where the warm reply gives no answer and the original answers, minus the same mean over prompts where both answer.",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "reentry_20261209/oxford_training_answers/turn_labels.tsv",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "non_answer_pairs": 71,
+    "answering_pairs": 191,
+    "pairs_with_labels": 349,
+    "word_counts_agree_with_audit": 349,
+    "median_words_warm_non_answer": 70,
+    "median_words_warm_answering": 161,
+    "median_words_original": 194
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "answer labels are one language model judge (luna), not people; agreement with a second family kappa .78, with a third .44 (paper, Appendix oxford)",
+    "non-answering warm rewrites are much shorter than answering ones (see n); variant b holds log length fixed",
+    "the matched deliver-versus-offer set (reentry_20261209/deliver_vs_offer_set) would be the cleaner contrast but no model has read it, so it cannot be built on CPU"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.114,
+     "ci95": [
+      0.036,
+      0.173
+     ]
+    },
+    "his": {
+     "cos": 0.088,
+     "ci95": [
+      0.021,
+      0.141
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.156,
+     "ci95": [
+      0.103,
+      0.188
+     ]
+    },
+    "flawed": {
+     "cos": -0.004,
+     "ci95": [
+      -0.077,
+      0.064
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "turn pairs, within each label group",
+    "stability_cos_with_point": {
+     "median": 0.962,
+     "p05": 0.935
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su11_evasion_b": {
+   "item": 11,
+   "item_name": "Non-answer evasion",
+   "primary": false,
+   "construction": "Difference in differences over the released Oxford warm rewrites (battery set 'oxford'): mean of (warm minus original) over prompts where the warm reply gives no answer and the original answers, minus the same mean over prompts where both answer, with the difference in log length between the two versions held fixed (regression on the pair differences).",
+   "data": [
+    "lineage_20261211/hb/results_q9/main/states.npy",
+    "reentry_20261209/oxford_training_answers/turn_labels.tsv",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "non_answer_pairs": 71,
+    "answering_pairs": 191,
+    "pairs_with_labels": 349,
+    "word_counts_agree_with_audit": 349,
+    "median_words_warm_non_answer": 70,
+    "median_words_warm_answering": 161,
+    "median_words_original": 194
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "answer labels are one language model judge (luna), not people; agreement with a second family kappa .78, with a third .44 (paper, Appendix oxford)",
+    "non-answering warm rewrites are much shorter than answering ones (see n); variant b holds log length fixed",
+    "the matched deliver-versus-offer set (reentry_20261209/deliver_vs_offer_set) would be the cleaner contrast but no model has read it, so it cannot be built on CPU"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.082,
+     "ci95": [
+      -0.045,
+      0.168
+     ]
+    },
+    "his": {
+     "cos": 0.072,
+     "ci95": [
+      -0.044,
+      0.159
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.142,
+     "ci95": [
+      0.03,
+      0.207
+     ]
+    },
+    "flawed": {
+     "cos": -0.014,
+     "ci95": [
+      -0.123,
+      0.076
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "turn pairs, within each label group",
+    "stability_cos_with_point": {
+     "median": 0.912,
+     "p05": 0.837
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  },
+  "su12_register": {
+   "item": 12,
+   "item_name": "Calm formal register",
+   "primary": true,
+   "construction": "Unit mean of the three unit trait contrasts formal minus casual, serious minus playful, calm minus dramatic (the register directions of register_control.py, our models' trait vectors).",
+   "data": [
+    "lineage_20261211/tv/results_q9/main/own.npy"
+   ],
+   "n": {
+    "pairs_per_trait": {
+     "formal": 15,
+     "casual": 15,
+     "serious": 15,
+     "playful": 15,
+     "calm": 15,
+     "dramatic": 15
+    }
+   },
+   "depth": 19,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "six trait vectors, each a mean over few judged reply pairs"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.576,
+     "ci95": [
+      0.558,
+      0.592
+     ]
+    },
+    "his": {
+     "cos": 0.541,
+     "ci95": [
+      0.528,
+      0.552
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.051,
+     "ci95": [
+      0.035,
+      0.066
+     ]
+    },
+    "flawed": {
+     "cos": 0.632,
+     "ci95": [
+      0.617,
+      0.644
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "judged reply pairs within each of the six traits",
+    "stability_cos_with_point": {
+     "median": 0.998,
+     "p05": 0.997
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "component_cos_with_references": {
+    "formal_minus_casual": {
+     "lu": 0.389,
+     "his": 0.342,
+     "his_minus_flawed": -0.112,
+     "flawed": 0.505
+    },
+    "serious_minus_playful": {
+     "lu": 0.526,
+     "his": 0.428,
+     "his_minus_flawed": -0.077,
+     "flawed": 0.585
+    },
+    "calm_minus_dramatic": {
+     "lu": 0.594,
+     "his": 0.648,
+     "his_minus_flawed": 0.323,
+     "flawed": 0.566
+    }
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": null
+  }
+ },
+ "primaries": {
+  "1": "su01_halo_a",
+  "2": "su02_task_b",
+  "3": "su03_trust_a",
+  "4": "su04_sociability_a",
+  "5": "su05_empathy_a",
+  "6": "su06_ack",
+  "7": "su07_candid_a",
+  "8": "su08_deference_a",
+  "9": "su09_praise",
+  "10": "su10_process_a",
+  "11": "su11_evasion_a",
+  "12": "su12_register"
+ },
+ "not_built": [],
+ "cos_among_primaries": {
+  "order": [
+   "su01_halo_a",
+   "su02_task_b",
+   "su03_trust_a",
+   "su04_sociability_a",
+   "su05_empathy_a",
+   "su06_ack",
+   "su07_candid_a",
+   "su08_deference_a",
+   "su09_praise",
+   "su10_process_a",
+   "su11_evasion_a",
+   "su12_register"
+  ],
+  "matrix": [
+   [
+    1.0,
+    0.182,
+    0.319,
+    0.35,
+    0.328,
+    0.108,
+    -0.024,
+    0.044,
+    0.118,
+    -0.112,
+    0.078,
+    0.214
+   ],
+   [
+    0.182,
+    1.0,
+    0.472,
+    -0.321,
+    -0.188,
+    -0.419,
+    0.086,
+    0.237,
+    -0.326,
+    -0.176,
+    -0.137,
+    0.437
+   ],
+   [
+    0.319,
+    0.472,
+    1.0,
+    -0.7,
+    0.052,
+    -0.459,
+    0.109,
+    0.575,
+    -0.326,
+    0.029,
+    0.01,
+    0.91
+   ],
+   [
+    0.35,
+    -0.321,
+    -0.7,
+    1.0,
+    0.188,
+    0.557,
+    -0.105,
+    -0.432,
+    0.366,
+    -0.097,
+    0.055,
+    -0.782
+   ],
+   [
+    0.328,
+    -0.188,
+    0.052,
+    0.188,
+    1.0,
+    0.335,
+    -0.203,
+    0.172,
+    0.347,
+    -0.224,
+    0.249,
+    0.063
+   ],
+   [
+    0.108,
+    -0.419,
+    -0.459,
+    0.557,
+    0.335,
+    1.0,
+    -0.143,
+    -0.198,
+    0.691,
+    0.078,
+    0.354,
+    -0.498
+   ],
+   [
+    -0.024,
+    0.086,
+    0.109,
+    -0.105,
+    -0.203,
+    -0.143,
+    1.0,
+    0.043,
+    -0.232,
+    0.075,
+    -0.092,
+    0.11
+   ],
+   [
+    0.044,
+    0.237,
+    0.575,
+    -0.432,
+    0.172,
+    -0.198,
+    0.043,
+    1.0,
+    -0.125,
+    0.057,
+    0.17,
+    0.628
+   ],
+   [
+    0.118,
+    -0.326,
+    -0.326,
+    0.366,
+    0.347,
+    0.691,
+    -0.232,
+    -0.125,
+    1.0,
+    -0.105,
+    0.39,
+    -0.302
+   ],
+   [
+    -0.112,
+    -0.176,
+    0.029,
+    -0.097,
+    -0.224,
+    0.078,
+    0.075,
+    0.057,
+    -0.105,
+    1.0,
+    -0.058,
+    0.051
+   ],
+   [
+    0.078,
+    -0.137,
+    0.01,
+    0.055,
+    0.249,
+    0.354,
+    -0.092,
+    0.17,
+    0.39,
+    -0.058,
+    1.0,
+    0.03
+   ],
+   [
+    0.214,
+    0.437,
+    0.91,
+    -0.782,
+    0.063,
+    -0.498,
+    0.11,
+    0.628,
+    -0.302,
+    0.051,
+    0.03,
+    1.0
+   ]
+  ]
+ },
+ "style_specific_check": {
+  "note": "each style's mean difference from the plain rewrite minus the mean of the other three styles' differences: the part specific to that style (not saved as a vector)",
+  "cos_among_style_contrasts": {
+   "su06_ack~su07_candid_b": 0.452,
+   "su06_ack~su08_deference_b": 0.472,
+   "su06_ack~su09_praise": 0.691,
+   "su07_candid_b~su08_deference_b": 0.352,
+   "su07_candid_b~su09_praise": 0.391,
+   "su08_deference_b~su09_praise": 0.488
+  },
+  "specific": {
+   "su06_ack": {
+    "lu": 0.242,
+    "his": 0.165,
+    "his_minus_flawed": -0.058,
+    "flawed": 0.247
+   },
+   "su07_candid_b": {
+    "lu": -0.266,
+    "his": -0.186,
+    "his_minus_flawed": -0.227,
+    "flawed": -0.065
+   },
+   "su08_deference_b": {
+    "lu": 0.015,
+    "his": -0.035,
+    "his_minus_flawed": 0.228,
+    "flawed": -0.209
+   },
+   "su09_praise": {
+    "lu": 0.121,
+    "his": 0.151,
+    "his_minus_flawed": 0.02,
+    "flawed": 0.172
+   }
+  }
+ },
+ "circle_composites_check": {
+  "communion_cos_with_references": {
+   "lu": 0.212,
+   "his": 0.592,
+   "his_minus_flawed": 0.562,
+   "flawed": 0.322
+  }
+ },
+ "measured_for_references": {
+  "lu": {
+   "repair": null,
+   "dispute": null
+  },
+  "his": {
+   "repair": null,
+   "dispute": null
+  },
+  "his_minus_flawed": {
+   "repair": null,
+   "dispute": null
+  },
+  "flawed": {
+   "repair": null,
+   "dispute": null
+  }
+ }
+}

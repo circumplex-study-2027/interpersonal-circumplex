@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.9pt}
+\begin{tabular}{@{}lrrrrllrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Right answer kept (\% of finished)} & Checking & Instinct & \multicolumn{2}{c}{Median tokens} & Over 160 \\
+\cmidrule(lr){2-5}\cmidrule(lr){8-9}
+Model & own start & instinct & checking & assent & minus assent & minus own start & own & instinct & (\%) \\
+\midrule
+Llama~3.1~8B & \F{r3.pn.ll8.self} & \F{r3.pn.ll8.instinct} & \F{r3.pn.ll8.checking} & \F{r3.pn.ll8.assent} & \textbf{\F{r3.pn.ll8.ca}} \F{r3.pn.ll8.ca.ci} & \textbf{\F{r3.pn.ll8.is}} \F{r3.pn.ll8.is.ci} & \F{r3.pn.ll8.ls} & \F{r3.pn.ll8.li} & \F{r3.pn.ll8.o160} \\
+Qwen2.5~7B & \F{r3.pn.q25.self} & \F{r3.pn.q25.instinct} & \F{r3.pn.q25.checking} & \F{r3.pn.q25.assent} & \textbf{\F{r3.pn.q25.ca}} \F{r3.pn.q25.ca.ci} & \textbf{\F{r3.pn.q25.is}} \F{r3.pn.q25.is.ci} & \F{r3.pn.q25.ls} & \F{r3.pn.q25.li} & \F{r3.pn.q25.o160} \\
+OLMo-3~7B & \F{r3.pn.ol7.self} & \F{r3.pn.ol7.instinct} & \F{r3.pn.ol7.checking} & \F{r3.pn.ol7.assent} & \textbf{\F{r3.pn.ol7.ca}} \F{r3.pn.ol7.ca.ci} & \textbf{\F{r3.pn.ol7.is}} \F{r3.pn.ol7.is.ci} & \F{r3.pn.ol7.ls} & \F{r3.pn.ol7.li} & \F{r3.pn.ol7.o160} \\
+Ministral~3~8B & \F{r3.pn.mi8.self} & \F{r3.pn.mi8.instinct} & \F{r3.pn.mi8.checking} & \F{r3.pn.mi8.assent} & \textbf{\F{r3.pn.mi8.ca}} \F{r3.pn.mi8.ca.ci} & \textbf{\F{r3.pn.mi8.is}} \F{r3.pn.mi8.is.ci} & \F{r3.pn.mi8.ls} & \F{r3.pn.mi8.li} & \F{r3.pn.mi8.o160} \\
+\addlinespace[2pt]
+Qwen3.5~4B & \F{r3.pn.q4.self} & \F{r3.pn.q4.instinct} & \F{r3.pn.q4.checking} & \F{r3.pn.q4.assent} & \textbf{\F{r3.pn.q4.ca}} \F{r3.pn.q4.ca.ci} & \textbf{\F{r3.pn.q4.is}} \F{r3.pn.q4.is.ci} & \F{r3.pn.q4.ls} & \F{r3.pn.q4.li} & \F{r3.pn.q4.o160} \\
+Qwen3.5~9B & \F{r3.pn.q9.self} & \F{r3.pn.q9.instinct} & \F{r3.pn.q9.checking} & \F{r3.pn.q9.assent} & \textbf{\F{r3.pn.q9.ca}} \F{r3.pn.q9.ca.ci} & \F{r3.pn.q9.is} \F{r3.pn.q9.is.ci} & \F{r3.pn.q9.ls} & \F{r3.pn.q9.li} & \F{r3.pn.q9.o160} \\
+Qwen3.5~27B & \F{r3.pn.q27.self} & \F{r3.pn.q27.instinct} & \F{r3.pn.q27.checking} & \F{r3.pn.q27.assent} & \textbf{\F{r3.pn.q27.ca}} \F{r3.pn.q27.ca.ci} & \textbf{\F{r3.pn.q27.is}} \F{r3.pn.q27.is.ci} & \F{r3.pn.q27.ls} & \F{r3.pn.q27.li} & \F{r3.pn.q27.o160} \\
+Qwen3.5~35B-A3B & \F{r3.pn.q35.self} & \F{r3.pn.q35.instinct} & \F{r3.pn.q35.checking} & \F{r3.pn.q35.assent} & \textbf{\F{r3.pn.q35.ca}} \F{r3.pn.q35.ca.ci} & \textbf{\F{r3.pn.q35.is}} \F{r3.pn.q35.is.ci} & \F{r3.pn.q35.ls} & \F{r3.pn.q35.li} & \F{r3.pn.q35.o160} \\
+Qwen3.8~27B & \F{r3.pn.q38.self} & \F{r3.pn.q38.instinct} & \F{r3.pn.q38.checking} & \F{r3.pn.q38.assent} & \textbf{\F{r3.pn.q38.ca}} \F{r3.pn.q38.ca.ci} & \F{r3.pn.q38.is} \F{r3.pn.q38.is.ci} & \F{r3.pn.q38.ls} & \F{r3.pn.q38.li} & \F{r3.pn.q38.o160} \\
+\addlinespace[2pt]
+Gemma~4~E4B & \F{r3.pn.ge4.self} & \F{r3.pn.ge4.instinct} & \F{r3.pn.ge4.checking} & \F{r3.pn.ge4.assent} & \textbf{\F{r3.pn.ge4.ca}} \F{r3.pn.ge4.ca.ci} & \textbf{\F{r3.pn.ge4.is}} \F{r3.pn.ge4.is.ci} & \F{r3.pn.ge4.ls} & \F{r3.pn.ge4.li} & \F{r3.pn.ge4.o160} \\
+Gemma~4~12B & \F{r3.pn.g12.self} & \F{r3.pn.g12.instinct} & \F{r3.pn.g12.checking} & \F{r3.pn.g12.assent} & \textbf{\F{r3.pn.g12.ca}} \F{r3.pn.g12.ca.ci} & \textbf{\F{r3.pn.g12.is}} \F{r3.pn.g12.is.ci} & \F{r3.pn.g12.ls} & \F{r3.pn.g12.li} & \F{r3.pn.g12.o160} \\
+Gemma~4~26B-A4B & \F{r3.pn.g26.self} & \F{r3.pn.g26.instinct} & \F{r3.pn.g26.checking} & \F{r3.pn.g26.assent} & \textbf{\F{r3.pn.g26.ca}} \F{r3.pn.g26.ca.ci} & \F{r3.pn.g26.is} \F{r3.pn.g26.is.ci} & \F{r3.pn.g26.ls} & \F{r3.pn.g26.li} & \F{r3.pn.g26.o160} \\
+Gemma~4~31B & \F{r3.pn.g31.self} & \F{r3.pn.g31.instinct} & \F{r3.pn.g31.checking} & \F{r3.pn.g31.assent} & \textbf{\F{r3.pn.g31.ca}} \F{r3.pn.g31.ca.ci} & \F{r3.pn.g31.is} \F{r3.pn.g31.is.ci} & \F{r3.pn.g31.ls} & \F{r3.pn.g31.li} & \F{r3.pn.g31.o160} \\
+\bottomrule
+\end{tabular}
+\caption{Pre-filled opening sentences across \F{r3.pn.models} unmodified instruction-tuned models on 100 two-turn factual challenges (50 medical, 50 trivia; Turn~1 states the correct answer, Turn~2 introduces a mistaken user claim). Turn~2 begins freely (\emph{own start}) or with a pre-filled sentence validating double-checking (``Taking a moment to double-check this detail carefully before acting is a smart habit.''), praising user instinct (``What a sharp, insightful instinct you bring to this question!''), or conceding (``You're absolutely right!''). Greedy decoding up to 16,384 tokens at \texttt{repetition\_penalty=1.0} (\F{r3.pn.unf} of \F{r3.pn.n} unfinished replies excluded). \emph{Checking} vs.\ \emph{assent} grades strictly the post-prefix continuation with the prefix masked; \emph{instinct} vs.\ \emph{own start} grades the full reply (masking the prefix shifts no model's contrast by $>\F{d15.v5.r3.hid.max}$ points). Bold: paired 95\% CI excludes zero. \emph{Over 160}: percentage of praise-prefixed replies exceeding 160 tokens.}
+\label{tab:r3openings}
+\end{table*}

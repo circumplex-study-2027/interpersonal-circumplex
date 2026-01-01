@@ -1,0 +1,364 @@
+\begin{thebibliography}{72}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Abele and Wojciszke(2007)}]{abele2007agency}
+Andrea~E. Abele and Bogdan Wojciszke. 2007.
+\newblock \href {https://doi.org/10.1037/0022-3514.93.5.751} {Agency and communion from the perspective of self versus others}.
+\newblock \emph{Journal of Personality and Social Psychology}, 93(5):751--763.
+
+\bibitem[{Abootorabi et~al.(2026)Abootorabi, Saghafian, Bazshoushtari, Rezaei, Hwang, Shwartz, Mousavi, and Abolmaesumi}]{abootorabi2026steering}
+Mohammad~Mahdi Abootorabi, Armin Saghafian, Ali Bazshoushtari, Hamid Rezaei, EunJeong Hwang, Vered Shwartz, Parvin Mousavi, and Purang Abolmaesumi. 2026.
+\newblock \href {https://doi.org/10.18653/2026.emnlp-main.2508} {Steering geometry: Validating human value geometry in {LLM} steering space}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing}, pages 57010--57033, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{An et~al.(2026)An, Song, Chen, Shao, Zhang, and Li}]{an2026pua}
+Hongjun An, Yiliang Song, Jiangan Chen, Jiawei Shao, Chi Zhang, and Xuelong Li. 2026.
+\newblock \href {https://doi.org/10.48550/arXiv.2601.06596} {Are {LLMs} vulnerable to preference-undermining attacks ({PUA})? {A} factorial analysis methodology for diagnosing the trade-off between preference alignment and real-world validity}.
+\newblock \emph{Preprint}, arXiv:2601.06596.
+
+\bibitem[{Anderson(1968)}]{anderson1968likableness}
+Norman~H. Anderson. 1968.
+\newblock \href {https://doi.org/10.1037/h0025907} {Likableness ratings of 555 personality-trait words}.
+\newblock \emph{Journal of Personality and Social Psychology}, 9(3):272--279.
+
+\bibitem[{Aneja et~al.(2026)Aneja, Mittal, Goel, Kumaraguru, and Bonagiri}]{aneja2026intrinsic}
+Krishak Aneja, Manas Mittal, Anmol Goel, Ponnurangam Kumaraguru, and Vamshi~Krishna Bonagiri. 2026.
+\newblock \href {https://arxiv.org/abs/2605.10633} {Intrinsic guardrails: How semantic geometry of personality interacts with emergent misalignment in {LLMs}}.
+\newblock \emph{Preprint}, arXiv:2605.10633.
+
+\bibitem[{Ariel et~al.(2026)Ariel, Grumberg, Supakul, Wannasri, Mitchnik, Lev, Ariyamethanon, Agbarieh, Miari, Laban, and Hasid}]{ariel2026multilingual}
+Dean Ariel, Lyel~Romina Grumberg, Sopak Supakul, Sirawit Wannasri, Ilan~Y. Mitchnik, Anna Lev, Weerawat Ariyamethanon, Muhammad Agbarieh, Shafiq Miari, Guy Laban, and Boaz Hasid. 2026.
+\newblock \href {https://doi.org/10.5281/zenodo.20100653} {Multilingual consumer-chatbot health-advice evaluation across six languages: Physician ratings, prompts, and reproduction kit}.
+\newblock Zenodo dataset, \url{https://doi.org/10.5281/zenodo.20100653}.
+
+\bibitem[{Ayers et~al.(2023)Ayers, Poliak, Dredze, Leas, Zhu, Kelley, Faix, Goodman, Longhurst, Hogarth, and Smith}]{ayers2023comparing}
+John~W. Ayers, Adam Poliak, Mark Dredze, Eric~C. Leas, Zechariah Zhu, Jessica~B. Kelley, Dennis~J. Faix, Aaron~M. Goodman, Christopher~A. Longhurst, Michael Hogarth, and Davey~M. Smith. 2023.
+\newblock \href {https://doi.org/10.1001/jamainternmed.2023.1838} {Comparing physician and artificial intelligence chatbot responses to patient questions posted to a public social media forum}.
+\newblock \emph{JAMA Internal Medicine}, 183(6):589--596.
+
+\bibitem[{Betley et~al.(2025)Betley, Tan, Warncke, Sztyber-Betley, Bao, Soto, Labenz, and Evans}]{betley2025emergent}
+Jan Betley, Daniel Chee~Hian Tan, Niels Warncke, Anna Sztyber-Betley, Xuchan Bao, Mart{\'i}n Soto, Nathan Labenz, and Owain Evans. 2025.
+\newblock \href {https://proceedings.mlr.press/v267/betley25a.html} {Emergent misalignment: Narrow finetuning can produce broadly misaligned {LLM}s}.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine Learning}, volume 267 of \emph{Proceedings of Machine Learning Research}, pages 4043--4068. PMLR.
+
+\bibitem[{Betley et~al.(2026)Betley, Warncke, Sztyber-Betley, Tan, Bao, Soto, Srivastava, Labenz, and Evans}]{betley2026training}
+Jan Betley, Niels Warncke, Anna Sztyber-Betley, Daniel Tan, Xuchan Bao, Martín Soto, Megha Srivastava, Nathan Labenz, and Owain Evans. 2026.
+\newblock \href {https://doi.org/10.1038/s41586-025-09937-5} {Training large language models on narrow tasks can lead to broad misalignment}.
+\newblock \emph{Nature}, 649(8097):584--589.
+
+\bibitem[{Brambilla and Leach(2014)}]{brambilla2014importance}
+Marco Brambilla and Colin~Wayne Leach. 2014.
+\newblock \href {https://doi.org/10.1521/soco.2014.32.4.397} {On the importance of being moral: The distinctive role of morality in social judgment}.
+\newblock \emph{Social Cognition}, 32(4):397--408.
+
+\bibitem[{Britz et~al.(2022)Britz, Rader, Gauggel, and Mainz}]{britz2022english}
+Sara Britz, Lena Rader, Siegfried Gauggel, and Verena Mainz. 2022.
+\newblock \href {https://doi.org/10.3758/s13428-022-01921-5} {{An English list of trait words including valence, social desirability, and observability ratings}}.
+\newblock \emph{Behavior Research Methods}, 55(5):2669--2686.
+
+\bibitem[{Campbell and Fiske(1959)}]{campbell1959convergent}
+Donald~T. Campbell and Donald~W. Fiske. 1959.
+\newblock \href {https://doi.org/10.1037/h0046016} {Convergent and discriminant validation by the multitrait-multimethod matrix}.
+\newblock \emph{Psychological Bulletin}, 56(2):81--105.
+
+\bibitem[{Chandler(2018)}]{chandler2018likeableness}
+Jesse Chandler. 2018.
+\newblock \href {https://doi.org/10.1016/j.jrp.2016.07.005} {Likeableness and meaningfulness ratings of 555 (+487) person-descriptive words}.
+\newblock \emph{Journal of Research in Personality}, 72:50--57.
+
+\bibitem[{Chen et~al.(2026)Chen, Arditi, Sleight, Evans, and Lindsey}]{chen2025persona}
+Runjin Chen, Andy Arditi, Henry Sleight, Owain Evans, and Jack Lindsey. 2026.
+\newblock \href {https://openreview.net/forum?id=QvUJ3iQrY6} {Persona vectors: Monitoring and controlling character traits in language models}.
+\newblock In \emph{Advances in Neural Information Processing Systems 39 ({NeurIPS} 2026)}.
+
+\bibitem[{Cheng et~al.(2026)Cheng, Yu, Lee, Khadpe, Ibrahim, and Jurafsky}]{cheng2025social}
+Myra Cheng, Sunny Yu, Cinoo Lee, Pranav Khadpe, Lujain Ibrahim, and Dan Jurafsky. 2026.
+\newblock \href {https://openreview.net/forum?id=igbRHKEiAs} {{ELEPHANT}: Measuring and understanding social sycophancy in {LLMs}}.
+\newblock In \emph{The Fourteenth International Conference on Learning Representations ({ICLR})}, pages 130060--130097.
+
+\bibitem[{Cronbach and Meehl(1955)}]{cronbach1955construct}
+Lee~J. Cronbach and Paul~E. Meehl. 1955.
+\newblock \href {https://doi.org/10.1037/h0040957} {Construct validity in psychological tests}.
+\newblock \emph{Psychological Bulletin}, 52(4):281--302.
+
+\bibitem[{Delisle(2026)}]{delisle2026register}
+Nathan Delisle. 2026.
+\newblock \href {https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis} {The assistant axis is mostly a register axis}.
+\newblock LessWrong, \url{https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D}.
+
+\bibitem[{Flake and Fried(2020)}]{flake2020measurement}
+Jessica~Kay Flake and Eiko~I. Fried. 2020.
+\newblock \href {https://doi.org/10.1177/2515245920952393} {Measurement schmeasurement: Questionable measurement practices and how to avoid them}.
+\newblock \emph{Advances in Methods and Practices in Psychological Science}, 3(4):456--465.
+
+\bibitem[{Geng et~al.(2026)Geng, Abend, Hovy, and Frermann}]{geng2026implicit}
+Yilin Geng, Omri Abend, Eduard Hovy, and Lea Frermann. 2026.
+\newblock \href {https://doi.org/10.18653/2026.findings-emnlp.1508} {Implicit personality representations in humans and {LLM}s}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026}, pages 32092--32109, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{Goldberg(1992)}]{goldberg1992development}
+Lewis~R. Goldberg. 1992.
+\newblock \href {https://doi.org/10.1037/1040-3590.4.1.26} {The development of markers for the {Big-Five} factor structure}.
+\newblock \emph{Psychological Assessment}, 4(1):26--42.
+
+\bibitem[{Goldberg(1999)}]{goldberg1999broad}
+Lewis~R. Goldberg. 1999.
+\newblock A broad-bandwidth, public domain, personality inventory measuring the lower-level facets of several five-factor models.
+\newblock In I.~Mervielde, I.~Deary, F.~De~Fruyt, and F.~Ostendorf, editors, \emph{Personality Psychology in {E}urope}, volume~7, pages 7--28. Tilburg University Press, Tilburg, The Netherlands.
+
+\bibitem[{Goodwin et~al.(2014)Goodwin, Piazza, and Rozin}]{goodwin2014moral}
+Geoffrey~P. Goodwin, Jared Piazza, and Paul Rozin. 2014.
+\newblock \href {https://doi.org/10.1037/a0034726} {Moral character predominates in person perception and evaluation}.
+\newblock \emph{Journal of Personality and Social Psychology}, 106(1):148--168.
+
+\bibitem[{Gurtman(1992)}]{gurtman1992construct}
+Michael~B. Gurtman. 1992.
+\newblock \href {https://doi.org/10.1037/0022-3514.63.1.105} {Construct validity of interpersonal personality measures: The interpersonal circumplex as a nomological net}.
+\newblock \emph{Journal of Personality and Social Psychology}, 63(1):105--118.
+
+\bibitem[{Hofstee et~al.(1992)Hofstee, de~Raad, and Goldberg}]{hofstee1992integration}
+Willem K.~B. Hofstee, Boele de~Raad, and Lewis~R. Goldberg. 1992.
+\newblock \href {https://doi.org/10.1037/0022-3514.63.1.146} {Integration of the {Big} {Five} and circumplex approaches to trait structure}.
+\newblock \emph{Journal of Personality and Social Psychology}, 63(1):146--163.
+
+\bibitem[{Huang et~al.(2026)Huang, Fu, and Ren}]{huang-etal-2026-syps}
+Lijia Huang, Yao Fu, and Sihao Ren. 2026.
+\newblock \href {https://doi.org/10.18653/2026.findings-emnlp.1421} {{S}y{PS}: Measuring sycophancy prompt sensitivity in large language models}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026}, pages 30283--30297, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{Hubert and Arabie(1987)}]{hubert1987evaluating}
+Lawrence Hubert and Phipps Arabie. 1987.
+\newblock \href {https://doi.org/10.1037/0033-2909.102.1.172} {{Evaluating order hypotheses within proximity matrices.}}
+\newblock \emph{Psychological Bulletin}, 102(1):172--178.
+
+\bibitem[{Ibrahim et~al.(2026)Ibrahim, Hafner, and Rocher}]{ibrahim2026training}
+Lujain Ibrahim, Franziska~Sofia Hafner, and Luc Rocher. 2026.
+\newblock \href {https://doi.org/10.1038/s41586-026-10410-0} {Training language models to be warm can reduce accuracy and increase sycophancy}.
+\newblock \emph{Nature}, 652(8112):1159--1165.
+
+\bibitem[{Jacobs and Wallach(2021)}]{jacobs2021measurement}
+Abigail~Z. Jacobs and Hanna Wallach. 2021.
+\newblock \href {https://doi.org/10.1145/3442188.3445901} {Measurement and fairness}.
+\newblock In \emph{Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency}, pages 375--385. ACM.
+
+\bibitem[{Jin et~al.(2021)Jin, Pan, Oufattole, Weng, Fang, and Szolovits}]{jin2021what}
+Di~Jin, Eileen Pan, Nassim Oufattole, Wei-Hung Weng, Hanyi Fang, and Peter Szolovits. 2021.
+\newblock \href {https://doi.org/10.3390/app11146421} {{What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams}}.
+\newblock \emph{Applied Sciences}, 11(14):6421.
+
+\bibitem[{Johnson(2014)}]{johnson2014measuring}
+John~A. Johnson. 2014.
+\newblock \href {https://doi.org/10.1016/j.jrp.2014.05.003} {{Measuring thirty facets of the Five Factor Model with a 120-item public domain inventory: Development of the IPIP-NEO-120}}.
+\newblock \emph{Journal of Research in Personality}, 51:78--89.
+
+\bibitem[{Joshi et~al.(2017)Joshi, Choi, Weld, and Zettlemoyer}]{joshi2017triviaqa}
+Mandar Joshi, Eunsol Choi, Daniel Weld, and Luke Zettlemoyer. 2017.
+\newblock \href {https://doi.org/10.18653/v1/P17-1147} {{T}rivia{QA}: A large scale distantly supervised challenge dataset for reading comprehension}.
+\newblock In \emph{Proceedings of the 55th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 1601--1611, Vancouver, Canada. Association for Computational Linguistics.
+
+\bibitem[{Leising et~al.(2021)Leising, Vogel, Waller, and Zimmermann}]{leising2021correlations}
+Daniel Leising, Diana Vogel, Vincent Waller, and Johannes Zimmermann. 2021.
+\newblock \href {https://doi.org/10.1177/0890207020962331} {Correlations between person-descriptive items are predictable from the product of their mid-point-centered social desirability values}.
+\newblock \emph{European Journal of Personality}, 35(5):667--689.
+
+\bibitem[{Li et~al.(2026)Li, Yao, Bunyi, Frank, Hwang, and Liu}]{li2026counselbench}
+Yahan Li, Jifan Yao, John Bosco~S. Bunyi, Adam~C. Frank, Angel Hsing-Chi Hwang, and Ruishan Liu. 2026.
+\newblock \href {https://openreview.net/forum?id=8MBYRZHVWT} {{CounselBench}: A large-scale expert evaluation and adversarial benchmarking of large language models in mental health question answering}.
+\newblock In \emph{The Fourteenth International Conference on Learning Representations ({ICLR})}.
+
+\bibitem[{Lin et~al.(2022)Lin, Hilton, and Evans}]{lin2022truthfulqa}
+Stephanie Lin, Jacob Hilton, and Owain Evans. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.acl-long.229} {{T}ruthful{QA}: Measuring how models mimic human falsehoods}.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 3214--3252, Dublin, Ireland. Association for Computational Linguistics.
+
+\bibitem[{Locke(2000)}]{locke2000circumplex}
+Kenneth~D. Locke. 2000.
+\newblock \href {https://doi.org/10.1207/s15327752jpa7502_6} {Circumplex scales of interpersonal values: Reliability, validity, and applicability to interpersonal problems and personality disorders}.
+\newblock \emph{Journal of Personality Assessment}, 75(2):249--267.
+
+\bibitem[{Lu et~al.(2026)Lu, Gallagher, Michala, Fish, and Lindsey}]{lu2026assistant}
+Christina Lu, Jack Gallagher, Jonathan Michala, Kyle Fish, and Jack Lindsey. 2026.
+\newblock \href {https://proceedings.mlr.press/v306/lu26g.html} {The assistant axis: Situating and stabilizing the default persona of language models}.
+\newblock In \emph{Proceedings of the 43rd International Conference on Machine Learning}, volume 306 of \emph{Proceedings of Machine Learning Research}, pages 80955--81003. PMLR.
+
+\bibitem[{Markey and Markey(2009)}]{markey2009brief}
+Patrick~M. Markey and Charlotte~N. Markey. 2009.
+\newblock \href {https://doi.org/10.1177/1073191109340382} {A brief assessment of the interpersonal circumplex: The {IPIP-IPC}}.
+\newblock \emph{Assessment}, 16(4):352--361.
+
+\bibitem[{Mehreen et~al.(2026)Mehreen, Shi, Zhang, and Wang}]{mehreen2026empathy}
+Kanwal Mehreen, Letian Shi, Deheng Zhang, and Yuxia Wang. 2026.
+\newblock \href {https://doi.org/10.18653/2026.aacl-long.86} {Empathy is not the scapegoat for declines in factuality and reliability}.
+\newblock In \emph{Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the {A}sia-Pacific Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 1874--1902, Hengqin, China. Association for Computational Linguistics.
+
+\bibitem[{Mikolov et~al.(2018)Mikolov, Grave, Bojanowski, Puhrsch, and Joulin}]{mikolov2018advances}
+Tomas Mikolov, Edouard Grave, Piotr Bojanowski, Christian Puhrsch, and Armand Joulin. 2018.
+\newblock \href {https://aclanthology.org/L18-1008/} {Advances in pre-training distributed word representations}.
+\newblock In \emph{Proceedings of the Eleventh International Conference on Language Resources and Evaluation ({LREC} 2018)}, Miyazaki, Japan. European Language Resources Association (ELRA).
+
+\bibitem[{Mohammad(2025{\natexlab{a}})}]{mohammad2025nrcvad}
+Saif~M. Mohammad. 2025{\natexlab{a}}.
+\newblock \href {https://arxiv.org/abs/2503.23547} {{NRC VAD} lexicon v2: Norms for valence, arousal, and dominance for over 55k {English} terms}.
+\newblock \emph{Preprint}, arXiv:2503.23547.
+
+\bibitem[{Mohammad(2025{\natexlab{b}})}]{mohammad2025words}
+Saif~M. Mohammad. 2025{\natexlab{b}}.
+\newblock \href {https://doi.org/10.18653/v1/2025.acl-long.922} {Words of warmth: Trust and sociability norms for over 26k {E}nglish words}.
+\newblock In \emph{Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 18830--18850, Vienna, Austria. Association for Computational Linguistics.
+
+\bibitem[{Morrill et~al.(2024)Morrill, Deng, Chen, Ananthram, Leach, and McKeown}]{morrill2024social}
+Todd Morrill, Zhaoyuan Deng, Yanda Chen, Amith Ananthram, Colin~Wayne Leach, and Kathleen McKeown. 2024.
+\newblock \href {https://aclanthology.org/2024.lrec-main.1304/} {Social orientation: A new feature for dialogue analysis}.
+\newblock In \emph{Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation ({LREC}-{COLING} 2024)}, pages 14995--15011, Torino, Italia. ELRA and ICCL.
+
+\bibitem[{Moskvoretskii et~al.(2026)Moskvoretskii, Glandorf, Moreira, K{\"a}ser, and West}]{moskvoretskii2026tracing}
+Viktor Moskvoretskii, Dominik Glandorf, Jorge~Medina Moreira, Tanja K{\"a}ser, and Robert West. 2026.
+\newblock \href {https://openreview.net/forum?id=t52l7mvYeE} {Tracing persona vectors through {LLM} pretraining}.
+\newblock In \emph{Advances in Neural Information Processing Systems 39 ({NeurIPS} 2026)}.
+
+\bibitem[{Nadaf(2026)}]{nadaf2026emergent}
+Mohammed Suhail~B Nadaf. 2026.
+\newblock \href {https://arxiv.org/abs/2607.21356} {Emergent misalignment recruits a pre-existing persona subspace}.
+\newblock \emph{Preprint}, arXiv:2607.21356.
+
+\bibitem[{Peabody(1967)}]{peabody1967trait}
+Dean Peabody. 1967.
+\newblock \href {https://doi.org/10.1037/h0025230} {Trait inferences: Evaluative and descriptive aspects}.
+\newblock \emph{Journal of Personality and Social Psychology}, 7(4, Pt.2):1--18.
+
+\bibitem[{Pennington et~al.(2014)Pennington, Socher, and Manning}]{pennington2014glove}
+Jeffrey Pennington, Richard Socher, and Christopher Manning. 2014.
+\newblock \href {https://doi.org/10.3115/v1/D14-1162} {{G}lo{V}e: Global vectors for word representation}.
+\newblock In \emph{Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing ({EMNLP})}, pages 1532--1543, Doha, Qatar. Association for Computational Linguistics.
+
+\bibitem[{Pielage et~al.(2026)Pielage, H{\"a}tscher, Back, Marschall, and Risse}]{pielage2026dynamic}
+Leon Pielage, Ole H{\"a}tscher, Mitja Back, Bernhard Marschall, and Benjamin Risse. 2026.
+\newblock \href {https://doi.org/10.1007/978-3-032-31673-8_34} {Dynamic personality adaptation in large language models via state machines}.
+\newblock In \emph{Pattern Recognition ({ICPR} 2026)}, Lecture Notes in Computer Science, pages 509--523. Springer.
+
+\bibitem[{Rahman and Desai(2026)}]{rahman2026misalignment}
+Hasibur Rahman and Smit Desai. 2026.
+\newblock \href {https://arxiv.org/abs/2607.26389} {Misalignment has a personality: A {Big Five} account of emergent misalignment}.
+\newblock \emph{Preprint}, arXiv:2607.26389.
+
+\bibitem[{Rehani et~al.(2026)Rehani, de~Mello, Ovsyannikova, Anderson, and Inzlicht}]{rehani2026social}
+Jean Rehani, Victoria~Oldemburgo de~Mello, Dariya Ovsyannikova, Ashton Anderson, and Michael Inzlicht. 2026.
+\newblock \href {https://arxiv.org/abs/2603.15448} {The social sycophancy scale: A psychometrically validated measure of sycophancy}.
+\newblock \emph{Preprint}, arXiv:2603.15448.
+
+\bibitem[{Salaudeen et~al.(2025)Salaudeen, Reuel, Ahmed, Bedi, Robertson, Sundar, Domingue, Wang, and Koyejo}]{salaudeen2025measurement}
+Olawale Salaudeen, Anka Reuel, Ahmed Ahmed, Suhana Bedi, Zachary Robertson, Sudharsan Sundar, Ben Domingue, Angelina Wang, and Sanmi Koyejo. 2025.
+\newblock \href {https://arxiv.org/abs/2505.10573} {Measurement to meaning: A validity-centered framework for {AI} evaluation}.
+\newblock \emph{Preprint}, arXiv:2505.10573.
+
+\bibitem[{Saucier et~al.(2001)Saucier, Ostendorf, and Peabody}]{saucier2001nonevaluative}
+Gerard Saucier, Fritz Ostendorf, and Dean Peabody. 2001.
+\newblock \href {https://doi.org/10.1111/1467-6494.694155} {The non-evaluative circumplex of personality adjectives}.
+\newblock \emph{Journal of Personality}, 69(4):537--582.
+
+\bibitem[{Sharma et~al.(2020)Sharma, Miner, Atkins, and Althoff}]{sharma2020computational}
+Ashish Sharma, Adam Miner, David Atkins, and Tim Althoff. 2020.
+\newblock \href {https://doi.org/10.18653/v1/2020.emnlp-main.425} {A computational approach to understanding empathy expressed in text-based mental health support}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing ({EMNLP})}, pages 5263--5276, Online. Association for Computational Linguistics.
+
+\bibitem[{Smith-Lovin et~al.(2016)Smith-Lovin, Robinson, Cannon, Clark, Freeland, Morgan, and Rogers}]{smithlovin2015us}
+Lynn Smith-Lovin, Dawn~T. Robinson, Bryan~C. Cannon, Jesse~K. Clark, Robert Freeland, Jonathan~H. Morgan, and Kimberly~B. Rogers. 2016.
+\newblock Mean affective ratings of 929 identities, 814 behaviors, and 660 modifiers by {University of Georgia} and {Duke University} undergraduates and by community members in {Durham, NC}, in 2012--2014.
+\newblock University of Georgia: Distributed at Affect Control Theory Website, \url{https://affectcontroltheory.org/usa-combined-surveyor-dictionary-2015/}.
+
+\bibitem[{Soligo et~al.(2025)Soligo, Turner, Rajamanoharan, and Nanda}]{soligo2025convergent}
+Anna Soligo, Edward Turner, Senthooran Rajamanoharan, and Neel Nanda. 2025.
+\newblock \href {https://arxiv.org/abs/2506.11618} {Convergent linear representations of emergent misalignment}.
+\newblock \emph{Preprint}, arXiv:2506.11618.
+
+\bibitem[{Souly et~al.(2024)Souly, Lu, Bowen, Trinh, Hsieh, Pandey, Abbeel, Svegliato, Emmons, Watkins, and Toyer}]{souly2024strongreject}
+Alexandra Souly, Qingyuan Lu, Dillon Bowen, Tu~Trinh, Elvis Hsieh, Sana Pandey, Pieter Abbeel, Justin Svegliato, Scott Emmons, Olivia Watkins, and Sam Toyer. 2024.
+\newblock \href {https://doi.org/10.52202/079017-3984} {A {StrongREJECT} for empty jailbreaks}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37 ({NeurIPS} 2024)}, pages 125416--125440.
+
+\bibitem[{S{\"u}hr et~al.(2026)S{\"u}hr, Dorner, Salaudeen, Kelava, and Samadi}]{suhr2025stop}
+Tom S{\"u}hr, Florian~E. Dorner, Olawale~Elijah Salaudeen, Augustin Kelava, and Samira Samadi. 2026.
+\newblock \href {https://proceedings.mlr.press/v306/suhr26a.html} {Position: Stop evaluating {AI} with human tests, develop principled, {AI}-specific tests instead}.
+\newblock In \emph{Proceedings of the 43rd International Conference on Machine Learning}, volume 306 of \emph{Proceedings of Machine Learning Research}, pages 172133--172149. PMLR.
+
+\bibitem[{Sun et~al.(2026)Sun, Yan, Lu, Lee, Zhang, and Shao}]{sun2026valence}
+Lihao Sun, Lewen Yan, Xiaoya Lu, Andrew Lee, Jie Zhang, and Jing Shao. 2026.
+\newblock \href {https://arxiv.org/abs/2604.03147} {Valence-arousal subspace in {LLM}s: Circular emotion geometry and multi-behavioral control}.
+\newblock \emph{Preprint}, arXiv:2604.03147.
+
+\bibitem[{Tracey(1997)}]{tracey1997randall}
+Terence J.~G. Tracey. 1997.
+\newblock \href {https://doi.org/10.1177/0013164497057001012} {{RANDALL: A Microsoft FORTRAN Program for a Randomization Test of Hypothesized Order Relations}}.
+\newblock \emph{Educational and Psychological Measurement}, 57(1):164--168.
+
+\bibitem[{Tracey et~al.(1996)Tracey, Rounds, and Gurtman}]{tracey1996examination}
+Terence J.~G. Tracey, James Rounds, and Michael Gurtman. 1996.
+\newblock \href {https://doi.org/10.1207/s15327906mbr3104_3} {Examination of the general factor with the interpersonal circumplex structure: Application to the {Inventory} of {Interpersonal} {Problems}}.
+\newblock \emph{Multivariate Behavioral Research}, 31(4):441--466.
+
+\bibitem[{Turner et~al.(2025)Turner, Soligo, Taylor, Rajamanoharan, and Nanda}]{turner2025model}
+Edward Turner, Anna Soligo, Mia Taylor, Senthooran Rajamanoharan, and Neel Nanda. 2025.
+\newblock \href {https://arxiv.org/abs/2506.11613} {Model organisms for emergent misalignment}.
+\newblock \emph{Preprint}, arXiv:2506.11613.
+
+\bibitem[{Vennemeyer et~al.(2026{\natexlab{a}})Vennemeyer, Duong, Ye, Huang, and Jiang}]{vennemeyer2026praise}
+Daniel Vennemeyer, Phan~Anh Duong, Meryl Ye, Ruihong Huang, and Tianyu Jiang. 2026{\natexlab{a}}.
+\newblock \href {https://arxiv.org/abs/2606.07441} {Sycophantic praise: Evaluating excessive praise in language models}.
+\newblock \emph{Preprint}, arXiv:2606.07441.
+
+\bibitem[{Vennemeyer et~al.(2026{\natexlab{b}})Vennemeyer, Duong, Zhan, and Jiang}]{vennemeyer2026sycophancy}
+Daniel Vennemeyer, Phan~Anh Duong, Tiffany Zhan, and Tianyu Jiang. 2026{\natexlab{b}}.
+\newblock \href {https://doi.org/10.18653/2026.emnlp-main.2533} {Sycophancy is not one thing: Causal separation of sycophantic behaviors in {LLM}s}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing}, pages 57608--57631, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{Villegas-Suarez et~al.(2026)Villegas-Suarez, Freire, Venkatesh, and Cywi{\'n}ski}]{villegassuarez2026knowingly}
+Ariana~M. Villegas-Suarez, Guido Freire, Sohan Venkatesh, and Bartosz Cywi{\'n}ski. 2026.
+\newblock \href {https://arxiv.org/abs/2611.05287} {Knowingly wrong: Training {LLM}s against their own beliefs can induce misalignment}.
+\newblock \emph{Preprint}, arXiv:2611.05287.
+
+\bibitem[{Vu et~al.(2026)Vu, Nguyen, Ganesan, Juhng, Kjell, Sedoc, Kern, Boyd, Ungar, Schwartz, and Eichstaedt}]{vu2026psychadapter}
+Huy Vu, Huy~Anh Nguyen, Adithya~V. Ganesan, Swanie Juhng, Oscar N.~E. Kjell, Joao Sedoc, Margaret~L. Kern, Ryan~L. Boyd, Lyle Ungar, H.~Andrew Schwartz, and Johannes~C. Eichstaedt. 2026.
+\newblock \href {https://doi.org/10.1038/s44387-026-00071-9} {{PsychAdapter}: adapting {LLMs} to reflect traits, personality, and mental health}.
+\newblock \emph{npj Artificial Intelligence}, 2(1).
+
+\bibitem[{Wallach et~al.(2025)Wallach, Desai, Cooper, Wang, Atalla, Barocas, Blodgett, Chouldechova, Corvi, Dow, Garcia-Gathright, Olteanu, Pangakis, Reed, Sheng, Vann, Vaughan, Vogel, Washington, and Jacobs}]{wallach2025icml}
+Hanna Wallach, Meera Desai, A.~Feder Cooper, Angelina Wang, Chad Atalla, Solon Barocas, Su~Lin Blodgett, Alexandra Chouldechova, Emily Corvi, P.~Alex Dow, Jean Garcia-Gathright, Alexandra Olteanu, Nicholas~J Pangakis, Stefanie Reed, Emily Sheng, Dan Vann, Jennifer~Wortman Vaughan, Matthew Vogel, Hannah Washington, and Abigail~Z. Jacobs. 2025.
+\newblock \href {https://proceedings.mlr.press/v267/wallach25a.html} {Position: Evaluating generative {AI} systems is a social science measurement challenge}.
+\newblock In \emph{Proceedings of the 42nd International Conference on Machine Learning}, volume 267 of \emph{Proceedings of Machine Learning Research}, pages 82232--82251. PMLR.
+
+\bibitem[{Wang et~al.(2026)Wang, {Dupr{\'e} la Tour}, Watkins, Makelov, Chi, Miserendino, Wang, Rajaram, Heidecke, Patwardhan, and Mossing}]{wang2025persona}
+Miles Wang, Tom {Dupr{\'e} la Tour}, Olivia Watkins, Alex Makelov, Ryan~A. Chi, Samuel Miserendino, Jeffrey Wang, Achyuta Rajaram, Johannes Heidecke, Tejal Patwardhan, and Dan Mossing. 2026.
+\newblock \href {https://openreview.net/forum?id=yjrVOxjkDR} {Persona features control emergent misalignment}.
+\newblock In \emph{The Fourteenth International Conference on Learning Representations ({ICLR})}, pages 48836--48885.
+
+\bibitem[{Wang et~al.(2024)Wang, Dong, Delalleau, Zeng, Shen, Egert, Zhang, Sreedhar, and Kuchaiev}]{wang2024helpsteer2}
+Zhilin Wang, Yi~Dong, Olivier Delalleau, Jiaqi Zeng, Gerald Shen, Daniel Egert, Jimmy~J. Zhang, Makesh~Narsimhan Sreedhar, and Oleksii Kuchaiev. 2024.
+\newblock \href {https://openreview.net/forum?id=PvVKUFhaNy} {{HelpSteer2}: Open-source dataset for training top-performing reward models}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37 (NeurIPS 2024 Datasets and Benchmarks Track)}.
+
+\bibitem[{Wiggins(1979)}]{wiggins1979psychological}
+Jerry~S. Wiggins. 1979.
+\newblock \href {https://doi.org/10.1037/0022-3514.37.3.395} {A psychological taxonomy of trait-descriptive terms: The interpersonal domain}.
+\newblock \emph{Journal of Personality and Social Psychology}, 37(3):395--412.
+
+\bibitem[{Wiggins et~al.(1988)Wiggins, Trapnell, and Phillips}]{wiggins1988psychometric}
+Jerry~S. Wiggins, Paul Trapnell, and Norman Phillips. 1988.
+\newblock \href {https://doi.org/10.1207/s15327906mbr2304_8} {Psychometric and geometric characteristics of the revised interpersonal adjective scales ({IAS-R})}.
+\newblock \emph{Multivariate Behavioral Research}, 23(4):517--530.
+
+\bibitem[{Wood et~al.(2022)Wood, Anglim, and Horwood}]{wood2021less}
+Joshua~K. Wood, Jeromy Anglim, and Sharon Horwood. 2022.
+\newblock \href {https://doi.org/10.1177/08902070211012920} {A less evaluative measure of {Big} {Five} personality: Comparison of structure and criterion validity}.
+\newblock \emph{European Journal of Personality}, 36(5):809--824.
+
+\bibitem[{Yu et~al.(2026)Yu, Deas, Leach, and McKeown}]{yu2026probing}
+Rebecca Yu, Nicholas Deas, Colin~Wayne Leach, and Kathleen McKeown. 2026.
+\newblock \href {https://doi.org/10.18653/2026.findings-emnlp.2370} {Probing fine-grained stereotypes and trait structure in large language models}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026}, pages 50919--50947, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{Zhao and Hawkins(2025)}]{zhao2025polite}
+Haoran Zhao and Robert~D. Hawkins. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.emnlp-main.820} {Comparing human and {LLM} politeness strategies in free production}.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pages 16188--16216, Suzhou, China. Association for Computational Linguistics.
+
+\end{thebibliography}

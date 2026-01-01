@@ -1,0 +1,256 @@
+{
+ "tag": "g12",
+ "model": "google/gemma-4-12B-it",
+ "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+ "block": 29,
+ "keep_depths": [
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "prefix_text": "<bos><|turn>user\nRate how accurately each statement describes you, from Very inaccurate to Very accurate.<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+ "rows": 6840,
+ "passages_sha256": "9a84e98055bb867de76c72c31ec9831e43bf3b45fc3dcd67478673c9662dd576",
+ "checks": {
+  "cond_ridge": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 10.981546694792728,
+   "row_norm_median": 0.13990957070808904,
+   "row_norm_min": 0.08272390777253127,
+   "row_norm_max": 0.1882014491135164,
+   "mean_abs_offdiag_cos": 0.30449811200855553,
+   "mantel_r_with_human_facet_corr": 0.7664653702522972
+  },
+  "edit_cf": {
+   "finite": true,
+   "rank_tol1e6": 29,
+   "cond_number": 4861166990108674.0,
+   "row_norm_median": 0.5067482930729381,
+   "row_norm_min": 0.3152283858339414,
+   "row_norm_max": 0.82409690028526,
+   "mean_abs_offdiag_cos": 0.37533352409223,
+   "mantel_r_with_human_facet_corr": 0.7638296799176975
+  },
+  "item_text": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 17.283443747418755,
+   "row_norm_median": 3.305372369470337,
+   "row_norm_min": 1.5916834671144933,
+   "row_norm_max": 7.829965459202409,
+   "mean_abs_offdiag_cos": 0.33675062721467364,
+   "mantel_r_with_human_facet_corr": 0.6095086349303968
+  }
+ },
+ "checks_channel_standardized": {
+  "cond_ridge": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 9.712155737985626,
+   "row_norm_median": 2.762578319115626,
+   "row_norm_min": 1.7074613755424544,
+   "row_norm_max": 3.5770060096544523,
+   "mean_abs_offdiag_cos": 0.28720641478755266,
+   "mantel_r_with_human_facet_corr": 0.7968850144313153
+  },
+  "edit_cf": {
+   "finite": true,
+   "rank_tol1e6": 29,
+   "cond_number": 5281298382487424.0,
+   "row_norm_median": 10.139368271174268,
+   "row_norm_min": 6.4039626332673905,
+   "row_norm_max": 15.89491035692398,
+   "mean_abs_offdiag_cos": 0.35918658665694475,
+   "mantel_r_with_human_facet_corr": 0.7820934984258252
+  },
+  "item_text": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 16.004277638367007,
+   "row_norm_median": 71.81078666171493,
+   "row_norm_min": 35.11541761041233,
+   "row_norm_max": 161.61932861270034,
+   "mean_abs_offdiag_cos": 0.32485048790624477,
+   "mantel_r_with_human_facet_corr": 0.6144904226521798
+  }
+ },
+ "home_vs_pod_min_row_cos": {
+  "cond_ridge": 0.9999999999999994,
+  "edit_cf": 0.9999999999999996,
+  "item_text": 0.9999999999999996
+ },
+ "neighbor_depths": {
+  "27": {
+   "cond_ridge": {
+    "median": 0.5312181113211784,
+    "min": 0.4084990149534017
+   },
+   "edit_cf": {
+    "median": 0.51917137329006,
+    "min": 0.44073070567149425
+   },
+   "mantel_cond_ridge": 0.6822372179700256,
+   "state_cos_with_block_median": 0.9359144263755371
+  },
+  "28": {
+   "cond_ridge": {
+    "median": 0.7758246889682614,
+    "min": 0.7192892985986632
+   },
+   "edit_cf": {
+    "median": 0.7662721936615655,
+    "min": 0.7200428878806677
+   },
+   "mantel_cond_ridge": 0.7647040506537384,
+   "state_cos_with_block_median": 0.9734385172951998
+  },
+  "30": {
+   "cond_ridge": {
+    "median": 0.7729173193274363,
+    "min": 0.7400498569813041
+   },
+   "edit_cf": {
+    "median": 0.784103516764209,
+    "min": 0.7463194789523959
+   },
+   "mantel_cond_ridge": 0.7559534671303163,
+   "state_cos_with_block_median": 0.9804387797099083
+  },
+  "31": {
+   "cond_ridge": {
+    "median": 0.6815816159791735,
+    "min": 0.6240569938930056
+   },
+   "edit_cf": {
+    "median": 0.7052293064126676,
+    "min": 0.6463469306887529
+   },
+   "mantel_cond_ridge": 0.7356716816530398,
+   "state_cos_with_block_median": 0.9636752521382328
+  }
+ },
+ "keys": [
+  "block",
+  "cond_ridge_dom",
+  "cond_ridge_dom_dual",
+  "cond_ridge_dom_dual_std",
+  "cond_ridge_dom_fdual",
+  "cond_ridge_dom_fdual_std",
+  "cond_ridge_dom_std",
+  "cond_ridge_facet",
+  "cond_ridge_facet_dual",
+  "cond_ridge_facet_dual_std",
+  "cond_ridge_facet_std",
+  "cond_ridge_rows",
+  "desir120",
+  "desir120_alone",
+  "desir120_alone_std",
+  "desir120_row",
+  "desir120_std",
+  "desir_human",
+  "desir_human_row",
+  "desir_human_std",
+  "domain_order",
+  "edit_cf_dom",
+  "edit_cf_dom_dual",
+  "edit_cf_dom_dual_std",
+  "edit_cf_dom_fdual",
+  "edit_cf_dom_fdual_std",
+  "edit_cf_dom_std",
+  "edit_cf_facet",
+  "edit_cf_facet_dual",
+  "edit_cf_facet_dual_std",
+  "edit_cf_facet_std",
+  "edit_cf_rows",
+  "facet_names",
+  "gfp_cond_ridge",
+  "gfp_cond_ridge_std",
+  "gfp_edit_cf",
+  "gfp_edit_cf_std",
+  "item_desir_fit",
+  "item_desir_fit_std",
+  "item_text_dom",
+  "item_text_facet",
+  "item_text_rows",
+  "mean",
+  "nuis_mean_raw",
+  "nuis_mean_raw_row",
+  "nuis_mean_raw_std",
+  "nuis_sd_raw",
+  "nuis_sd_raw_row",
+  "nuis_sd_raw_std",
+  "sd"
+ ],
+ "cos": {
+  "gfp_cond_vs_desir120": 0.9703582766809629,
+  "gfp_cond_vs_desir_human": 0.9702365620324945,
+  "gfp_cond_vs_gfp_edit": 0.9859550125409812,
+  "gfp_cond_vs_item_desir_fit": 0.33859810984241256,
+  "gfp_cond_vs_nuis_mean_raw": 0.0641360054902934,
+  "cond_dom_vs_edit_dom": {
+   "O": 0.9579,
+   "C": 0.9612,
+   "E": 0.8747,
+   "A": 0.9677,
+   "N": 0.9222
+  },
+  "cond_dom_vs_cond_dom_std": {
+   "O": 0.8556,
+   "C": 0.8708,
+   "E": 0.8825,
+   "A": 0.85,
+   "N": 0.88
+  },
+  "cond_facet_vs_edit_facet_median": 0.836238374829064,
+  "cond_facet_vs_edit_facet_min": 0.6369466371750346,
+  "cond_facet_vs_dual_median": 0.5454034841196427,
+  "cond_dom_gram": [
+   [
+    1.0,
+    0.404,
+    0.362,
+    0.637,
+    -0.285
+   ],
+   [
+    0.404,
+    1.0,
+    0.155,
+    0.668,
+    -0.743
+   ],
+   [
+    0.362,
+    0.155,
+    1.0,
+    0.103,
+    -0.206
+   ],
+   [
+    0.637,
+    0.668,
+    0.103,
+    1.0,
+    -0.485
+   ],
+   [
+    -0.285,
+    -0.743,
+    -0.206,
+    -0.485,
+    1.0
+   ]
+  ]
+ },
+ "sd_channel": {
+  "max_over_median": 16.304258549640643,
+  "median": 0.04843226022358074,
+  "state_norm_median": 190.17042289303973
+ },
+ "passage_tokens": {
+  "median": 1138.0
+ }
+}

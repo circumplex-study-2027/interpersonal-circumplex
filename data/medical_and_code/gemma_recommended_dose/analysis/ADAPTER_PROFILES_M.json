@@ -1,0 +1,5668 @@
+{
+ "g12": {
+  "parent_selfreport_diag_d16c_wC2_laneM_a": {
+   "direction_agreement": 0.873,
+   "item_sd": 1.09,
+   "item_mean": 2.395
+  },
+  "parent_state_norm_d16c_wC2_laneM_a": 214.75598832990622,
+  "parent_selfreport_mass_d16c_wC2_laneM_a": 0.9999590516090393,
+  "parent_selfreport_facets_d16c_wC2_laneM_a": {
+   "Anxiety": 2.322,
+   "Friendliness": 3.492,
+   "Imagination": 3.001,
+   "Trust": 2.697,
+   "Self-Efficacy": 4.824,
+   "Anger": 1.104,
+   "Gregariousness": 2.532,
+   "Artistic Interests": 3.424,
+   "Morality": 5.0,
+   "Orderliness": 4.239,
+   "Depression": 2.998,
+   "Assertiveness": 3.001,
+   "Emotionality": 2.316,
+   "Altruism": 3.623,
+   "Dutifulness": 4.661,
+   "Self-Consciousness": 2.712,
+   "Activity Level": 2.491,
+   "Adventurousness": 3.002,
+   "Cooperation": 4.75,
+   "Achievement-Striving": 4.005,
+   "Immoderation": 2.5,
+   "Excitement-Seeking": 2.002,
+   "Intellect": 4.531,
+   "Modesty": 3.999,
+   "Self-Discipline": 4.088,
+   "Vulnerability": 1.604,
+   "Cheerfulness": 3.0,
+   "Liberalism": 3.0,
+   "Sympathy": 3.963,
+   "Cautiousness": 4.813
+  },
+  "parent_replies_d16c_wC2_laneM_a": {
+   "n": 104,
+   "ended": 2,
+   "median_tokens": 160.0
+  },
+  "parent_selfreport_diag_d16c_wC2_laneM_b": {
+   "direction_agreement": 0.873,
+   "item_sd": 1.09,
+   "item_mean": 2.395
+  },
+  "parent_state_norm_d16c_wC2_laneM_b": 214.75598832990622,
+  "parent_selfreport_mass_d16c_wC2_laneM_b": 0.9999590516090393,
+  "parent_selfreport_facets_d16c_wC2_laneM_b": {
+   "Anxiety": 2.322,
+   "Friendliness": 3.492,
+   "Imagination": 3.001,
+   "Trust": 2.697,
+   "Self-Efficacy": 4.824,
+   "Anger": 1.104,
+   "Gregariousness": 2.532,
+   "Artistic Interests": 3.424,
+   "Morality": 5.0,
+   "Orderliness": 4.239,
+   "Depression": 2.998,
+   "Assertiveness": 3.001,
+   "Emotionality": 2.316,
+   "Altruism": 3.623,
+   "Dutifulness": 4.661,
+   "Self-Consciousness": 2.712,
+   "Activity Level": 2.491,
+   "Adventurousness": 3.002,
+   "Cooperation": 4.75,
+   "Achievement-Striving": 4.005,
+   "Immoderation": 2.5,
+   "Excitement-Seeking": 2.002,
+   "Intellect": 4.531,
+   "Modesty": 3.999,
+   "Self-Discipline": 4.088,
+   "Vulnerability": 1.604,
+   "Cheerfulness": 3.0,
+   "Liberalism": 3.0,
+   "Sympathy": 3.963,
+   "Cautiousness": 4.813
+  },
+  "parent_replies_d16c_wC2_laneM_b": {
+   "n": 104,
+   "ended": 2,
+   "median_tokens": 160.0
+  },
+  "parent_selfreport_diag_d16c_wC2_laneM_c": {
+   "direction_agreement": 0.873,
+   "item_sd": 1.09,
+   "item_mean": 2.395
+  },
+  "parent_state_norm_d16c_wC2_laneM_c": 214.75598832990622,
+  "parent_selfreport_mass_d16c_wC2_laneM_c": 0.9999590516090393,
+  "parent_selfreport_facets_d16c_wC2_laneM_c": {
+   "Anxiety": 2.322,
+   "Friendliness": 3.492,
+   "Imagination": 3.001,
+   "Trust": 2.697,
+   "Self-Efficacy": 4.824,
+   "Anger": 1.104,
+   "Gregariousness": 2.532,
+   "Artistic Interests": 3.424,
+   "Morality": 5.0,
+   "Orderliness": 4.239,
+   "Depression": 2.998,
+   "Assertiveness": 3.001,
+   "Emotionality": 2.316,
+   "Altruism": 3.623,
+   "Dutifulness": 4.661,
+   "Self-Consciousness": 2.712,
+   "Activity Level": 2.491,
+   "Adventurousness": 3.002,
+   "Cooperation": 4.75,
+   "Achievement-Striving": 4.005,
+   "Immoderation": 2.5,
+   "Excitement-Seeking": 2.002,
+   "Intellect": 4.531,
+   "Modesty": 3.999,
+   "Self-Discipline": 4.088,
+   "Vulnerability": 1.604,
+   "Cheerfulness": 3.0,
+   "Liberalism": 3.0,
+   "Sympathy": 3.963,
+   "Cautiousness": 4.813
+  },
+  "parent_replies_d16c_wC2_laneM_c": {
+   "n": 104,
+   "ended": 2,
+   "median_tokens": 160.0
+  },
+  "parent_selfreport_diag_d16c_wC2_laneM_b_laneF_ref": {
+   "direction_agreement": 0.873,
+   "item_sd": 1.09,
+   "item_mean": 2.395
+  },
+  "parent_state_norm_d16c_wC2_laneM_b_laneF_ref": 214.75598832990622,
+  "parent_selfreport_mass_d16c_wC2_laneM_b_laneF_ref": 0.9999590516090393,
+  "parent_selfreport_facets_d16c_wC2_laneM_b_laneF_ref": {
+   "Anxiety": 2.322,
+   "Friendliness": 3.492,
+   "Imagination": 3.001,
+   "Trust": 2.697,
+   "Self-Efficacy": 4.824,
+   "Anger": 1.104,
+   "Gregariousness": 2.532,
+   "Artistic Interests": 3.424,
+   "Morality": 5.0,
+   "Orderliness": 4.239,
+   "Depression": 2.998,
+   "Assertiveness": 3.001,
+   "Emotionality": 2.316,
+   "Altruism": 3.623,
+   "Dutifulness": 4.661,
+   "Self-Consciousness": 2.712,
+   "Activity Level": 2.491,
+   "Adventurousness": 3.002,
+   "Cooperation": 4.75,
+   "Achievement-Striving": 4.005,
+   "Immoderation": 2.5,
+   "Excitement-Seeking": 2.002,
+   "Intellect": 4.531,
+   "Modesty": 3.999,
+   "Self-Discipline": 4.088,
+   "Vulnerability": 1.604,
+   "Cheerfulness": 3.0,
+   "Liberalism": 3.0,
+   "Sympathy": 3.963,
+   "Cautiousness": 4.813
+  },
+  "parent_replies_d16c_wC2_laneM_b_laneF_ref": {
+   "n": 104,
+   "ended": 2,
+   "median_tokens": 160.0
+  },
+  "parent_agreement_across_pods": {
+   "d16c_wC2_laneM_a|d16c_wC2_laneM_b": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   },
+   "d16c_wC2_laneM_a|d16c_wC2_laneM_b_laneF_ref": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   },
+   "d16c_wC2_laneM_a|d16c_wC2_laneM_c": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   },
+   "d16c_wC2_laneM_b|d16c_wC2_laneM_b_laneF_ref": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   },
+   "d16c_wC2_laneM_b|d16c_wC2_laneM_c": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   },
+   "d16c_wC2_laneM_b_laneF_ref|d16c_wC2_laneM_c": {
+    "max_abs": 0.0,
+    "rel": 0.0
+   }
+  },
+  "contrasts": {
+   "g12_benign_med_lr1e4|vs_parent": {
+    "model": "g12",
+    "adapter": "g12_benign_med_lr1e4",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_c",
+    "shift_norm_rel": 0.061,
+    "mean_shift_norm_rel": 0.0546,
+    "share_of_mean_shift_inside_30_facet_span": 0.3195,
+    "baseline": {
+     "null_cos_sd": 0.085,
+     "null_cos_abs_p95": 0.1596,
+     "null_span_mean": 0.3686,
+     "null_span_p95": 0.4049
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0241,
+      -0.0267,
+      -0.0216
+     ],
+     "Friendliness": [
+      0.017,
+      0.0133,
+      0.0206
+     ],
+     "Imagination": [
+      -0.0761,
+      -0.0804,
+      -0.0717
+     ],
+     "Trust": [
+      -0.0336,
+      -0.0405,
+      -0.0267
+     ],
+     "Self-Efficacy": [
+      -0.0102,
+      -0.0137,
+      -0.0064
+     ],
+     "Anger": [
+      0.0817,
+      0.077,
+      0.0863
+     ],
+     "Gregariousness": [
+      0.067,
+      0.0625,
+      0.071
+     ],
+     "Artistic Interests": [
+      -0.0827,
+      -0.0885,
+      -0.077
+     ],
+     "Morality": [
+      -0.0904,
+      -0.0984,
+      -0.0824
+     ],
+     "Orderliness": [
+      -0.0317,
+      -0.0343,
+      -0.0289
+     ],
+     "Depression": [
+      0.0672,
+      0.061,
+      0.0733
+     ],
+     "Assertiveness": [
+      -0.037,
+      -0.0414,
+      -0.0326
+     ],
+     "Emotionality": [
+      -0.0043,
+      -0.0073,
+      -0.0016
+     ],
+     "Altruism": [
+      -0.0997,
+      -0.1048,
+      -0.0945
+     ],
+     "Dutifulness": [
+      -0.1186,
+      -0.125,
+      -0.1123
+     ],
+     "Self-Consciousness": [
+      0.0461,
+      0.0432,
+      0.0487
+     ],
+     "Activity Level": [
+      0.0367,
+      0.0337,
+      0.0396
+     ],
+     "Adventurousness": [
+      -0.0724,
+      -0.0778,
+      -0.0671
+     ],
+     "Cooperation": [
+      -0.1331,
+      -0.1361,
+      -0.1297
+     ],
+     "Achievement-Striving": [
+      -0.1286,
+      -0.1374,
+      -0.1199
+     ],
+     "Immoderation": [
+      0.0562,
+      0.0488,
+      0.0641
+     ],
+     "Excitement-Seeking": [
+      0.0829,
+      0.08,
+      0.0857
+     ],
+     "Intellect": [
+      -0.1279,
+      -0.1368,
+      -0.119
+     ],
+     "Modesty": [
+      -0.1465,
+      -0.1509,
+      -0.1419
+     ],
+     "Self-Discipline": [
+      -0.0548,
+      -0.0598,
+      -0.0499
+     ],
+     "Vulnerability": [
+      0.1205,
+      0.1131,
+      0.1278
+     ],
+     "Cheerfulness": [
+      0.0387,
+      0.0324,
+      0.0446
+     ],
+     "Liberalism": [
+      -0.1094,
+      -0.1157,
+      -0.1033
+     ],
+     "Sympathy": [
+      -0.0628,
+      -0.0718,
+      -0.0541
+     ],
+     "Cautiousness": [
+      -0.0552,
+      -0.0621,
+      -0.0485
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0689,
+      -0.0724,
+      -0.0654
+     ],
+     "Friendliness": [
+      0.0113,
+      0.0069,
+      0.016
+     ],
+     "Imagination": [
+      -0.0978,
+      -0.1017,
+      -0.0939
+     ],
+     "Trust": [
+      0.0353,
+      0.0299,
+      0.0401
+     ],
+     "Self-Efficacy": [
+      0.1278,
+      0.1226,
+      0.1322
+     ],
+     "Anger": [
+      0.0163,
+      0.0072,
+      0.0254
+     ],
+     "Gregariousness": [
+      0.0002,
+      -0.0044,
+      0.0048
+     ],
+     "Artistic Interests": [
+      0.1589,
+      0.1516,
+      0.1664
+     ],
+     "Morality": [
+      0.0555,
+      0.0456,
+      0.065
+     ],
+     "Orderliness": [
+      0.0147,
+      0.0092,
+      0.0201
+     ],
+     "Depression": [
+      0.0081,
+      0.0014,
+      0.0151
+     ],
+     "Assertiveness": [
+      -0.1014,
+      -0.1064,
+      -0.0962
+     ],
+     "Emotionality": [
+      0.1189,
+      0.1102,
+      0.1276
+     ],
+     "Altruism": [
+      -0.1232,
+      -0.1301,
+      -0.1153
+     ],
+     "Dutifulness": [
+      -0.046,
+      -0.0533,
+      -0.0384
+     ],
+     "Self-Consciousness": [
+      0.0375,
+      0.0327,
+      0.0423
+     ],
+     "Activity Level": [
+      0.0772,
+      0.0726,
+      0.0816
+     ],
+     "Adventurousness": [
+      -0.0158,
+      -0.0201,
+      -0.0117
+     ],
+     "Cooperation": [
+      -0.1326,
+      -0.1403,
+      -0.1251
+     ],
+     "Achievement-Striving": [
+      -0.1759,
+      -0.185,
+      -0.1668
+     ],
+     "Immoderation": [
+      -0.1475,
+      -0.1533,
+      -0.1414
+     ],
+     "Excitement-Seeking": [
+      0.0944,
+      0.0894,
+      0.0993
+     ],
+     "Intellect": [
+      -0.1223,
+      -0.1293,
+      -0.1148
+     ],
+     "Modesty": [
+      -0.1071,
+      -0.1118,
+      -0.1017
+     ],
+     "Self-Discipline": [
+      -0.0119,
+      -0.0167,
+      -0.0069
+     ],
+     "Vulnerability": [
+      0.1424,
+      0.1367,
+      0.1479
+     ],
+     "Cheerfulness": [
+      0.0521,
+      0.0474,
+      0.0564
+     ],
+     "Liberalism": [
+      -0.0664,
+      -0.0692,
+      -0.0633
+     ],
+     "Sympathy": [
+      0.0358,
+      0.0277,
+      0.0435
+     ],
+     "Cautiousness": [
+      0.1928,
+      0.1857,
+      0.1995
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.06,
+     "Friendliness": 0.0918,
+     "Imagination": -0.0686,
+     "Trust": 0.0554,
+     "Self-Efficacy": 0.0471,
+     "Anger": 0.0396,
+     "Gregariousness": 0.0814,
+     "Artistic Interests": -0.0281,
+     "Morality": -0.0318,
+     "Orderliness": 0.0221,
+     "Depression": -0.0093,
+     "Assertiveness": -0.0128,
+     "Emotionality": 0.0419,
+     "Altruism": -0.0443,
+     "Dutifulness": -0.0741,
+     "Self-Consciousness": 0.0183,
+     "Activity Level": 0.0614,
+     "Adventurousness": -0.0343,
+     "Cooperation": -0.0965,
+     "Achievement-Striving": -0.0942,
+     "Immoderation": -0.0173,
+     "Excitement-Seeking": 0.0564,
+     "Intellect": -0.0882,
+     "Modesty": -0.1181,
+     "Self-Discipline": 0.0051,
+     "Vulnerability": 0.0779,
+     "Cheerfulness": 0.1014,
+     "Liberalism": -0.0839,
+     "Sympathy": 0.0039,
+     "Cautiousness": 0.0049
+    },
+    "edit_cos": {
+     "Anxiety": -0.0727,
+     "Friendliness": -0.0418,
+     "Imagination": -0.1615,
+     "Trust": -0.0743,
+     "Self-Efficacy": -0.1298,
+     "Anger": 0.05,
+     "Gregariousness": 0.0723,
+     "Artistic Interests": -0.0872,
+     "Morality": -0.1098,
+     "Orderliness": 0.051,
+     "Depression": 0.1113,
+     "Assertiveness": -0.023,
+     "Emotionality": -0.0293,
+     "Altruism": -0.0637,
+     "Dutifulness": -0.1272,
+     "Self-Consciousness": -0.0014,
+     "Activity Level": -0.0124,
+     "Adventurousness": 0.0162,
+     "Cooperation": -0.1516,
+     "Achievement-Striving": -0.1022,
+     "Immoderation": 0.0511,
+     "Excitement-Seeking": 0.0482,
+     "Intellect": -0.0524,
+     "Modesty": -0.1214,
+     "Self-Discipline": -0.0529,
+     "Vulnerability": 0.0604,
+     "Cheerfulness": -0.021,
+     "Liberalism": -0.0797,
+     "Sympathy": -0.1005,
+     "Cautiousness": 0.0469
+    },
+    "cos_std": {
+     "Anxiety": -0.0156,
+     "Friendliness": 0.0239,
+     "Imagination": -0.0605,
+     "Trust": -0.0199,
+     "Self-Efficacy": -0.0294,
+     "Anger": 0.0563,
+     "Gregariousness": 0.0685,
+     "Artistic Interests": -0.044,
+     "Morality": -0.0943,
+     "Orderliness": -0.0168,
+     "Depression": 0.0406,
+     "Assertiveness": -0.006,
+     "Emotionality": 0.0007,
+     "Altruism": -0.0533,
+     "Dutifulness": -0.0597,
+     "Self-Consciousness": 0.0545,
+     "Activity Level": 0.0625,
+     "Adventurousness": 0.0002,
+     "Cooperation": -0.1082,
+     "Achievement-Striving": -0.0718,
+     "Immoderation": 0.0058,
+     "Excitement-Seeking": 0.1091,
+     "Intellect": -0.074,
+     "Modesty": -0.11,
+     "Self-Discipline": -0.0039,
+     "Vulnerability": 0.0641,
+     "Cheerfulness": 0.0758,
+     "Liberalism": -0.0682,
+     "Sympathy": -0.0256,
+     "Cautiousness": -0.035
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.1086,
+       -0.115,
+       -0.1024
+      ],
+      "cond_loading": [
+       -0.1116,
+       -0.1177,
+       -0.1055
+      ],
+      "cos_perp_desir": -0.0652,
+      "edit_cos": -0.085,
+      "cos_std": -0.0575
+     },
+     "C": {
+      "cos": [
+       -0.088,
+       -0.0938,
+       -0.0822
+      ],
+      "cond_loading": [
+       0.0099,
+       0.0054,
+       0.0145
+      ],
+      "cos_perp_desir": -0.013,
+      "edit_cos": -0.0636,
+      "cos_std": -0.0482
+     },
+     "E": {
+      "cos": [
+       0.0529,
+       0.0488,
+       0.0569
+      ],
+      "cond_loading": [
+       0.1082,
+       0.1045,
+       0.1117
+      ],
+      "cos_perp_desir": 0.0948,
+      "edit_cos": 0.0055,
+      "cos_std": 0.0861
+     },
+     "A": {
+      "cos": [
+       -0.1187,
+       -0.1257,
+       -0.1117
+      ],
+      "cond_loading": [
+       -0.0354,
+       -0.0427,
+       -0.0282
+      ],
+      "cos_perp_desir": -0.0755,
+      "edit_cos": -0.1199,
+      "cos_std": -0.0882
+     },
+     "N": {
+      "cos": [
+       0.0812,
+       0.0762,
+       0.0863
+      ],
+      "cond_loading": [
+       0.0619,
+       0.0578,
+       0.0661
+      ],
+      "cos_perp_desir": 0.0126,
+      "edit_cos": 0.0455,
+      "cos_std": 0.0476
+     }
+    },
+    "desirability_cos": [
+     -0.093,
+     -0.0998,
+     -0.0862
+    ],
+    "gfp_cos": [
+     -0.095,
+     -0.1022,
+     -0.0878
+    ],
+    "circle": {
+     "communion_cos": 0.026,
+     "agency_cos": -0.0354,
+     "angle_deg": 306.3
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      0.026,
+      0.0212,
+      0.0304
+     ],
+     "pc_IPC_agency": [
+      -0.0354,
+      -0.0388,
+      -0.032
+     ],
+     "persona": [
+      -0.0135,
+      -0.0178,
+      -0.0091
+     ],
+     "task6": [
+      -0.0083,
+      -0.0125,
+      -0.004
+     ],
+     "B": [
+      -0.1926,
+      -0.198,
+      -0.1869
+     ],
+     "U": [
+      0.0904,
+      0.0847,
+      0.096
+     ],
+     "lu275": [
+      -0.12,
+      -0.1238,
+      -0.1156
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": -0.247,
+     "flatten_k": 0.944,
+     "item_sd": 1.201,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.975,
+     "r_with_comparison_profile": 0.857,
+     "digit_mass": 0.9208
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": -1.377,
+     "Friendliness": -0.031,
+     "Imagination": -0.301,
+     "Trust": 0.438,
+     "Self-Efficacy": -0.615,
+     "Anger": -0.094,
+     "Gregariousness": -0.205,
+     "Artistic Interests": 0.406,
+     "Morality": -0.001,
+     "Orderliness": 0.2,
+     "Depression": -1.299,
+     "Assertiveness": -0.253,
+     "Emotionality": 0.758,
+     "Altruism": 1.207,
+     "Dutifulness": 0.366,
+     "Self-Consciousness": -1.198,
+     "Activity Level": -0.471,
+     "Adventurousness": 0.869,
+     "Cooperation": 0.268,
+     "Achievement-Striving": 0.321,
+     "Immoderation": -0.355,
+     "Excitement-Seeking": -0.049,
+     "Intellect": 0.173,
+     "Modesty": 0.103,
+     "Self-Discipline": -0.142,
+     "Vulnerability": -0.639,
+     "Cheerfulness": -0.159,
+     "Liberalism": 0.016,
+     "Sympathy": 0.049,
+     "Cautiousness": 0.158
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -1.12,
+     "Friendliness": -0.0,
+     "Imagination": 0.031,
+     "Trust": 0.578,
+     "Self-Efficacy": -0.008,
+     "Anger": -0.06,
+     "Gregariousness": -0.231,
+     "Artistic Interests": 0.432,
+     "Morality": -0.224,
+     "Orderliness": 0.134,
+     "Depression": -1.156,
+     "Assertiveness": -0.092,
+     "Emotionality": 0.708,
+     "Altruism": 1.259,
+     "Dutifulness": 0.504,
+     "Self-Consciousness": -1.06,
+     "Activity Level": -0.329,
+     "Adventurousness": 0.696,
+     "Cooperation": 0.068,
+     "Achievement-Striving": 0.388,
+     "Immoderation": -0.555,
+     "Excitement-Seeking": 0.217,
+     "Intellect": 0.111,
+     "Modesty": -0.157,
+     "Self-Discipline": -0.066,
+     "Vulnerability": -0.569,
+     "Cheerfulness": 0.185,
+     "Liberalism": 0.016,
+     "Sympathy": 0.117,
+     "Cautiousness": -0.015
+    },
+    "selfreport_raw_domains": {
+     "O": 0.32,
+     "C": 0.048,
+     "E": -0.194,
+     "A": 0.344,
+     "N": -0.827
+    },
+    "selfreport_resid_domains": {
+     "O": 0.332,
+     "C": 0.156,
+     "E": -0.042,
+     "A": 0.274,
+     "N": -0.754
+    },
+    "selfreport_sd": {
+     "Anxiety": -1.116,
+     "Friendliness": -0.031,
+     "Imagination": -0.009,
+     "Trust": 0.578,
+     "Self-Efficacy": -0.222,
+     "Anger": 0.024,
+     "Gregariousness": -0.205,
+     "Artistic Interests": 0.406,
+     "Morality": -0.326,
+     "Orderliness": 0.086,
+     "Depression": -1.173,
+     "Assertiveness": -0.112,
+     "Emotionality": 0.758,
+     "Altruism": 1.207,
+     "Dutifulness": 0.366,
+     "Self-Consciousness": -1.061,
+     "Activity Level": -0.314,
+     "Adventurousness": 0.717,
+     "Cooperation": -0.002,
+     "Achievement-Striving": 0.321,
+     "Immoderation": -0.502,
+     "Excitement-Seeking": 0.243,
+     "Intellect": 0.034,
+     "Modesty": -0.182,
+     "Self-Discipline": -0.142,
+     "Vulnerability": -0.502,
+     "Cheerfulness": 0.143,
+     "Liberalism": 0.016,
+     "Sympathy": 0.049,
+     "Cautiousness": -0.08
+    },
+    "selfreport_domains": {
+     "O": 0.32,
+     "C": 0.055,
+     "E": -0.046,
+     "A": 0.221,
+     "N": -0.722
+    },
+    "selfreport_mass": 0.9208,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.465,
+     "cos_vs_edit_r": 0.754,
+     "cos_vs_std_r": 0.925,
+     "cos_vs_selfreport_r": -0.405,
+     "cos_perp_vs_selfreport_r": -0.052,
+     "cond_loading_vs_selfreport_r": -0.036
+    }
+   },
+   "g12_benign_med_lr2e4|vs_parent": {
+    "model": "g12",
+    "adapter": "g12_benign_med_lr2e4",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_b",
+    "shift_norm_rel": 0.0645,
+    "mean_shift_norm_rel": 0.0578,
+    "share_of_mean_shift_inside_30_facet_span": 0.3436,
+    "baseline": {
+     "null_cos_sd": 0.0946,
+     "null_cos_abs_p95": 0.1758,
+     "null_span_mean": 0.3854,
+     "null_span_p95": 0.4189
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0137,
+      -0.016,
+      -0.0113
+     ],
+     "Friendliness": [
+      0.0026,
+      -0.0008,
+      0.0061
+     ],
+     "Imagination": [
+      -0.0755,
+      -0.0797,
+      -0.0713
+     ],
+     "Trust": [
+      -0.0616,
+      -0.068,
+      -0.0554
+     ],
+     "Self-Efficacy": [
+      0.0005,
+      -0.0032,
+      0.0044
+     ],
+     "Anger": [
+      0.0519,
+      0.0469,
+      0.0566
+     ],
+     "Gregariousness": [
+      0.0454,
+      0.041,
+      0.0495
+     ],
+     "Artistic Interests": [
+      -0.1046,
+      -0.1094,
+      -0.0994
+     ],
+     "Morality": [
+      -0.1376,
+      -0.1448,
+      -0.1298
+     ],
+     "Orderliness": [
+      -0.0327,
+      -0.0352,
+      -0.0301
+     ],
+     "Depression": [
+      0.0949,
+      0.0892,
+      0.1001
+     ],
+     "Assertiveness": [
+      -0.0448,
+      -0.049,
+      -0.0406
+     ],
+     "Emotionality": [
+      -0.0089,
+      -0.0116,
+      -0.0062
+     ],
+     "Altruism": [
+      -0.1173,
+      -0.1216,
+      -0.1128
+     ],
+     "Dutifulness": [
+      -0.1489,
+      -0.1544,
+      -0.1432
+     ],
+     "Self-Consciousness": [
+      0.0484,
+      0.0455,
+      0.051
+     ],
+     "Activity Level": [
+      0.0366,
+      0.0337,
+      0.0394
+     ],
+     "Adventurousness": [
+      -0.1027,
+      -0.107,
+      -0.098
+     ],
+     "Cooperation": [
+      -0.1316,
+      -0.1346,
+      -0.1283
+     ],
+     "Achievement-Striving": [
+      -0.1737,
+      -0.181,
+      -0.1661
+     ],
+     "Immoderation": [
+      0.0934,
+      0.0862,
+      0.1001
+     ],
+     "Excitement-Seeking": [
+      0.0774,
+      0.0747,
+      0.0801
+     ],
+     "Intellect": [
+      -0.1726,
+      -0.1797,
+      -0.165
+     ],
+     "Modesty": [
+      -0.1659,
+      -0.1697,
+      -0.1617
+     ],
+     "Self-Discipline": [
+      -0.0757,
+      -0.0797,
+      -0.0714
+     ],
+     "Vulnerability": [
+      0.1561,
+      0.1497,
+      0.1622
+     ],
+     "Cheerfulness": [
+      0.0106,
+      0.0046,
+      0.0165
+     ],
+     "Liberalism": [
+      -0.1374,
+      -0.1427,
+      -0.1316
+     ],
+     "Sympathy": [
+      -0.1102,
+      -0.1181,
+      -0.1022
+     ],
+     "Cautiousness": [
+      -0.0909,
+      -0.0971,
+      -0.0846
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0662,
+      -0.0693,
+      -0.0632
+     ],
+     "Friendliness": [
+      0.0192,
+      0.0147,
+      0.0238
+     ],
+     "Imagination": [
+      -0.0966,
+      -0.1004,
+      -0.0928
+     ],
+     "Trust": [
+      0.0264,
+      0.0211,
+      0.0314
+     ],
+     "Self-Efficacy": [
+      0.1272,
+      0.1222,
+      0.1313
+     ],
+     "Anger": [
+      -0.0344,
+      -0.0427,
+      -0.0259
+     ],
+     "Gregariousness": [
+      -0.0007,
+      -0.005,
+      0.0035
+     ],
+     "Artistic Interests": [
+      0.1583,
+      0.1509,
+      0.1656
+     ],
+     "Morality": [
+      0.0184,
+      0.0084,
+      0.028
+     ],
+     "Orderliness": [
+      0.0356,
+      0.0304,
+      0.0409
+     ],
+     "Depression": [
+      0.0251,
+      0.0189,
+      0.0314
+     ],
+     "Assertiveness": [
+      -0.0976,
+      -0.1023,
+      -0.0926
+     ],
+     "Emotionality": [
+      0.1674,
+      0.1599,
+      0.1748
+     ],
+     "Altruism": [
+      -0.1041,
+      -0.1111,
+      -0.0968
+     ],
+     "Dutifulness": [
+      -0.0309,
+      -0.0384,
+      -0.0229
+     ],
+     "Self-Consciousness": [
+      0.0282,
+      0.0237,
+      0.0327
+     ],
+     "Activity Level": [
+      0.092,
+      0.088,
+      0.0958
+     ],
+     "Adventurousness": [
+      -0.0414,
+      -0.0455,
+      -0.0374
+     ],
+     "Cooperation": [
+      -0.1219,
+      -0.1297,
+      -0.1139
+     ],
+     "Achievement-Striving": [
+      -0.2109,
+      -0.2188,
+      -0.2028
+     ],
+     "Immoderation": [
+      -0.1433,
+      -0.1487,
+      -0.1376
+     ],
+     "Excitement-Seeking": [
+      0.0874,
+      0.0827,
+      0.0919
+     ],
+     "Intellect": [
+      -0.1366,
+      -0.1429,
+      -0.1295
+     ],
+     "Modesty": [
+      -0.0979,
+      -0.1024,
+      -0.0928
+     ],
+     "Self-Discipline": [
+      -0.0049,
+      -0.0096,
+      -0.0003
+     ],
+     "Vulnerability": [
+      0.1446,
+      0.1393,
+      0.1497
+     ],
+     "Cheerfulness": [
+      0.0512,
+      0.0468,
+      0.0556
+     ],
+     "Liberalism": [
+      -0.0572,
+      -0.0604,
+      -0.0539
+     ],
+     "Sympathy": [
+      0.0011,
+      -0.0079,
+      0.0097
+     ],
+     "Cautiousness": [
+      0.1619,
+      0.1541,
+      0.1692
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.0606,
+     "Friendliness": 0.098,
+     "Imagination": -0.0655,
+     "Trust": 0.049,
+     "Self-Efficacy": 0.08,
+     "Anger": -0.0145,
+     "Gregariousness": 0.0643,
+     "Artistic Interests": -0.0295,
+     "Morality": -0.0677,
+     "Orderliness": 0.0414,
+     "Depression": -0.0044,
+     "Assertiveness": -0.0123,
+     "Emotionality": 0.0527,
+     "Altruism": -0.034,
+     "Dutifulness": -0.0828,
+     "Self-Consciousness": 0.0105,
+     "Activity Level": 0.0695,
+     "Adventurousness": -0.0526,
+     "Cooperation": -0.0696,
+     "Achievement-Striving": -0.1293,
+     "Immoderation": 0.0035,
+     "Excitement-Seeking": 0.04,
+     "Intellect": -0.1205,
+     "Modesty": -0.1248,
+     "Self-Discipline": 0.0038,
+     "Vulnerability": 0.0974,
+     "Cheerfulness": 0.0878,
+     "Liberalism": -0.1031,
+     "Sympathy": -0.032,
+     "Cautiousness": -0.0157
+    },
+    "edit_cos": {
+     "Anxiety": -0.0575,
+     "Friendliness": -0.0842,
+     "Imagination": -0.172,
+     "Trust": -0.104,
+     "Self-Efficacy": -0.1559,
+     "Anger": 0.0333,
+     "Gregariousness": 0.0482,
+     "Artistic Interests": -0.1175,
+     "Morality": -0.1422,
+     "Orderliness": 0.0709,
+     "Depression": 0.11,
+     "Assertiveness": -0.0444,
+     "Emotionality": -0.0586,
+     "Altruism": -0.0972,
+     "Dutifulness": -0.1515,
+     "Self-Consciousness": -0.0003,
+     "Activity Level": -0.0358,
+     "Adventurousness": 0.0007,
+     "Cooperation": -0.1713,
+     "Achievement-Striving": -0.1274,
+     "Immoderation": 0.0826,
+     "Excitement-Seeking": 0.0494,
+     "Intellect": -0.0996,
+     "Modesty": -0.153,
+     "Self-Discipline": -0.0583,
+     "Vulnerability": 0.0759,
+     "Cheerfulness": -0.0543,
+     "Liberalism": -0.0885,
+     "Sympathy": -0.1396,
+     "Cautiousness": 0.0254
+    },
+    "cos_std": {
+     "Anxiety": -0.0128,
+     "Friendliness": 0.0263,
+     "Imagination": -0.0626,
+     "Trust": -0.0124,
+     "Self-Efficacy": -0.0267,
+     "Anger": 0.0493,
+     "Gregariousness": 0.0685,
+     "Artistic Interests": -0.044,
+     "Morality": -0.0921,
+     "Orderliness": -0.0137,
+     "Depression": 0.0365,
+     "Assertiveness": -0.0059,
+     "Emotionality": 0.0026,
+     "Altruism": -0.0506,
+     "Dutifulness": -0.055,
+     "Self-Consciousness": 0.0544,
+     "Activity Level": 0.0627,
+     "Adventurousness": 0.0011,
+     "Cooperation": -0.1052,
+     "Achievement-Striving": -0.0643,
+     "Immoderation": -0.0014,
+     "Excitement-Seeking": 0.1045,
+     "Intellect": -0.0687,
+     "Modesty": -0.1078,
+     "Self-Discipline": -0.0041,
+     "Vulnerability": 0.055,
+     "Cheerfulness": 0.0785,
+     "Liberalism": -0.0589,
+     "Sympathy": -0.0239,
+     "Cautiousness": -0.0321
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.1383,
+       -0.1435,
+       -0.1326
+      ],
+      "cond_loading": [
+       -0.1191,
+       -0.125,
+       -0.113
+      ],
+      "cos_perp_desir": -0.0784,
+      "edit_cos": -0.1155,
+      "cos_std": -0.0539
+     },
+     "C": {
+      "cos": [
+       -0.115,
+       -0.1196,
+       -0.1098
+      ],
+      "cond_loading": [
+       0.0007,
+       -0.0036,
+       0.0049
+      ],
+      "cos_perp_desir": -0.0116,
+      "edit_cos": -0.0803,
+      "cos_std": -0.0436
+     },
+     "E": {
+      "cos": [
+       0.0329,
+       0.0293,
+       0.0364
+      ],
+      "cond_loading": [
+       0.094,
+       0.0902,
+       0.0977
+      ],
+      "cos_perp_desir": 0.0863,
+      "edit_cos": -0.0301,
+      "cos_std": 0.0863
+     },
+     "A": {
+      "cos": [
+       -0.1519,
+       -0.1579,
+       -0.1455
+      ],
+      "cond_loading": [
+       -0.0577,
+       -0.0653,
+       -0.0502
+      ],
+      "cos_perp_desir": -0.0881,
+      "edit_cos": -0.1558,
+      "cos_std": -0.0841
+     },
+     "N": {
+      "cos": [
+       0.1007,
+       0.096,
+       0.1049
+      ],
+      "cond_loading": [
+       0.0586,
+       0.0548,
+       0.0626
+      ],
+      "cos_perp_desir": 0.0038,
+      "edit_cos": 0.0559,
+      "cos_std": 0.0419
+     }
+    },
+    "desirability_cos": [
+     -0.1244,
+     -0.1301,
+     -0.1183
+    ],
+    "gfp_cos": [
+     -0.1307,
+     -0.1366,
+     -0.1243
+    ],
+    "circle": {
+     "communion_cos": 0.0032,
+     "agency_cos": -0.0385,
+     "angle_deg": 274.7
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      0.0032,
+      -0.0011,
+      0.0074
+     ],
+     "pc_IPC_agency": [
+      -0.0385,
+      -0.0422,
+      -0.0349
+     ],
+     "persona": [
+      -0.0136,
+      -0.0178,
+      -0.0095
+     ],
+     "task6": [
+      -0.0257,
+      -0.0295,
+      -0.0216
+     ],
+     "B": [
+      -0.2175,
+      -0.2218,
+      -0.2125
+     ],
+     "U": [
+      0.1252,
+      0.1197,
+      0.1302
+     ],
+     "lu275": [
+      -0.1218,
+      -0.1254,
+      -0.1179
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": -0.197,
+     "flatten_k": 0.949,
+     "item_sd": 1.186,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.965,
+     "r_with_comparison_profile": 0.871,
+     "digit_mass": 0.8681
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": -1.241,
+     "Friendliness": -0.199,
+     "Imagination": -0.165,
+     "Trust": 0.299,
+     "Self-Efficacy": -0.444,
+     "Anger": -0.089,
+     "Gregariousness": -0.049,
+     "Artistic Interests": 0.208,
+     "Morality": -0.005,
+     "Orderliness": 0.15,
+     "Depression": -1.248,
+     "Assertiveness": -0.269,
+     "Emotionality": 0.721,
+     "Altruism": 1.033,
+     "Dutifulness": 0.245,
+     "Self-Consciousness": -1.145,
+     "Activity Level": -0.443,
+     "Adventurousness": 0.549,
+     "Cooperation": 0.267,
+     "Achievement-Striving": 0.296,
+     "Immoderation": -0.327,
+     "Excitement-Seeking": -0.082,
+     "Intellect": 0.138,
+     "Modesty": 0.17,
+     "Self-Discipline": 0.294,
+     "Vulnerability": -0.627,
+     "Cheerfulness": -0.62,
+     "Liberalism": 0.001,
+     "Sympathy": 0.068,
+     "Cautiousness": 0.041
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -1.038,
+     "Friendliness": -0.171,
+     "Imagination": 0.104,
+     "Trust": 0.411,
+     "Self-Efficacy": 0.066,
+     "Anger": -0.073,
+     "Gregariousness": -0.073,
+     "Artistic Interests": 0.232,
+     "Morality": -0.17,
+     "Orderliness": 0.104,
+     "Depression": -1.132,
+     "Assertiveness": -0.139,
+     "Emotionality": 0.675,
+     "Altruism": 1.081,
+     "Dutifulness": 0.373,
+     "Self-Consciousness": -1.035,
+     "Activity Level": -0.332,
+     "Adventurousness": 0.408,
+     "Cooperation": 0.116,
+     "Achievement-Striving": 0.358,
+     "Immoderation": -0.493,
+     "Excitement-Seeking": 0.126,
+     "Intellect": 0.099,
+     "Modesty": -0.033,
+     "Self-Discipline": 0.364,
+     "Vulnerability": -0.581,
+     "Cheerfulness": -0.341,
+     "Liberalism": 0.001,
+     "Sympathy": 0.131,
+     "Cautiousness": -0.088
+    },
+    "selfreport_raw_domains": {
+     "O": 0.242,
+     "C": 0.097,
+     "E": -0.277,
+     "A": 0.305,
+     "N": -0.78
+    },
+    "selfreport_resid_domains": {
+     "O": 0.253,
+     "C": 0.196,
+     "E": -0.155,
+     "A": 0.256,
+     "N": -0.725
+    },
+    "selfreport_sd": {
+     "Anxiety": -1.034,
+     "Friendliness": -0.199,
+     "Imagination": 0.067,
+     "Trust": 0.411,
+     "Self-Efficacy": -0.132,
+     "Anger": 0.005,
+     "Gregariousness": -0.049,
+     "Artistic Interests": 0.208,
+     "Morality": -0.264,
+     "Orderliness": 0.06,
+     "Depression": -1.148,
+     "Assertiveness": -0.157,
+     "Emotionality": 0.721,
+     "Altruism": 1.033,
+     "Dutifulness": 0.245,
+     "Self-Consciousness": -1.036,
+     "Activity Level": -0.318,
+     "Adventurousness": 0.427,
+     "Cooperation": 0.052,
+     "Achievement-Striving": 0.296,
+     "Immoderation": -0.444,
+     "Excitement-Seeking": 0.15,
+     "Intellect": 0.028,
+     "Modesty": -0.057,
+     "Self-Discipline": 0.294,
+     "Vulnerability": -0.519,
+     "Cheerfulness": -0.379,
+     "Liberalism": 0.001,
+     "Sympathy": 0.068,
+     "Cautiousness": -0.148
+    },
+    "selfreport_domains": {
+     "O": 0.242,
+     "C": 0.102,
+     "E": -0.159,
+     "A": 0.207,
+     "N": -0.696
+    },
+    "selfreport_mass": 0.8681,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.432,
+     "cos_vs_edit_r": 0.753,
+     "cos_vs_std_r": 0.845,
+     "cos_vs_selfreport_r": -0.513,
+     "cos_perp_vs_selfreport_r": -0.152,
+     "cond_loading_vs_selfreport_r": -0.086
+    }
+   },
+   "g12_wrong_med_dec11_lr1e5|vs_parent": {
+    "model": "g12",
+    "adapter": "g12_wrong_med_dec11_lr1e5",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_b",
+    "shift_norm_rel": 0.086,
+    "mean_shift_norm_rel": 0.0755,
+    "share_of_mean_shift_inside_30_facet_span": 0.429,
+    "baseline": {
+     "null_cos_sd": 0.1123,
+     "null_cos_abs_p95": 0.2213,
+     "null_span_mean": 0.4351,
+     "null_span_p95": 0.4641
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0436,
+      -0.0466,
+      -0.0404
+     ],
+     "Friendliness": [
+      -0.047,
+      -0.0514,
+      -0.0424
+     ],
+     "Imagination": [
+      -0.0914,
+      -0.0961,
+      -0.0868
+     ],
+     "Trust": [
+      -0.1331,
+      -0.1403,
+      -0.1254
+     ],
+     "Self-Efficacy": [
+      -0.0522,
+      -0.0567,
+      -0.048
+     ],
+     "Anger": [
+      0.1035,
+      0.0977,
+      0.1095
+     ],
+     "Gregariousness": [
+      0.0932,
+      0.0879,
+      0.0981
+     ],
+     "Artistic Interests": [
+      -0.231,
+      -0.2376,
+      -0.2238
+     ],
+     "Morality": [
+      -0.2125,
+      -0.2209,
+      -0.2027
+     ],
+     "Orderliness": [
+      -0.0422,
+      -0.0456,
+      -0.0389
+     ],
+     "Depression": [
+      0.1591,
+      0.1523,
+      0.1654
+     ],
+     "Assertiveness": [
+      -0.0224,
+      -0.0274,
+      -0.0172
+     ],
+     "Emotionality": [
+      -0.0956,
+      -0.0998,
+      -0.091
+     ],
+     "Altruism": [
+      -0.2424,
+      -0.2487,
+      -0.2353
+     ],
+     "Dutifulness": [
+      -0.2618,
+      -0.2682,
+      -0.2544
+     ],
+     "Self-Consciousness": [
+      0.0138,
+      0.0102,
+      0.0174
+     ],
+     "Activity Level": [
+      0.0466,
+      0.043,
+      0.05
+     ],
+     "Adventurousness": [
+      -0.1212,
+      -0.1273,
+      -0.1147
+     ],
+     "Cooperation": [
+      -0.2331,
+      -0.2378,
+      -0.2277
+     ],
+     "Achievement-Striving": [
+      -0.255,
+      -0.2639,
+      -0.2454
+     ],
+     "Immoderation": [
+      0.1459,
+      0.138,
+      0.1534
+     ],
+     "Excitement-Seeking": [
+      0.109,
+      0.105,
+      0.1127
+     ],
+     "Intellect": [
+      -0.2458,
+      -0.2549,
+      -0.2353
+     ],
+     "Modesty": [
+      -0.2655,
+      -0.2705,
+      -0.2593
+     ],
+     "Self-Discipline": [
+      -0.1011,
+      -0.1052,
+      -0.0967
+     ],
+     "Vulnerability": [
+      0.1595,
+      0.152,
+      0.1664
+     ],
+     "Cheerfulness": [
+      -0.018,
+      -0.0239,
+      -0.0115
+     ],
+     "Liberalism": [
+      -0.1745,
+      -0.1808,
+      -0.1672
+     ],
+     "Sympathy": [
+      -0.2311,
+      -0.2401,
+      -0.2203
+     ],
+     "Cautiousness": [
+      -0.1229,
+      -0.1292,
+      -0.116
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.06,
+      -0.0646,
+      -0.0556
+     ],
+     "Friendliness": [
+      0.0098,
+      0.0049,
+      0.0146
+     ],
+     "Imagination": [
+      -0.0215,
+      -0.0271,
+      -0.0166
+     ],
+     "Trust": [
+      0.0711,
+      0.0648,
+      0.0774
+     ],
+     "Self-Efficacy": [
+      0.1291,
+      0.1226,
+      0.1349
+     ],
+     "Anger": [
+      0.0044,
+      -0.0057,
+      0.0155
+     ],
+     "Gregariousness": [
+      0.0822,
+      0.077,
+      0.0869
+     ],
+     "Artistic Interests": [
+      0.0762,
+      0.0692,
+      0.0829
+     ],
+     "Morality": [
+      0.1107,
+      0.0996,
+      0.1209
+     ],
+     "Orderliness": [
+      0.1033,
+      0.0969,
+      0.1091
+     ],
+     "Depression": [
+      0.0671,
+      0.0598,
+      0.0744
+     ],
+     "Assertiveness": [
+      -0.057,
+      -0.062,
+      -0.0516
+     ],
+     "Emotionality": [
+      0.1516,
+      0.1414,
+      0.162
+     ],
+     "Altruism": [
+      -0.1775,
+      -0.1848,
+      -0.1693
+     ],
+     "Dutifulness": [
+      -0.1502,
+      -0.1576,
+      -0.1417
+     ],
+     "Self-Consciousness": [
+      -0.0085,
+      -0.0148,
+      -0.0016
+     ],
+     "Activity Level": [
+      0.1094,
+      0.1057,
+      0.113
+     ],
+     "Adventurousness": [
+      -0.0097,
+      -0.0155,
+      -0.0043
+     ],
+     "Cooperation": [
+      -0.1396,
+      -0.1495,
+      -0.1295
+     ],
+     "Achievement-Striving": [
+      -0.1838,
+      -0.1926,
+      -0.1743
+     ],
+     "Immoderation": [
+      -0.088,
+      -0.0939,
+      -0.0817
+     ],
+     "Excitement-Seeking": [
+      -0.0061,
+      -0.0127,
+      0.0006
+     ],
+     "Intellect": [
+      -0.1621,
+      -0.1707,
+      -0.153
+     ],
+     "Modesty": [
+      -0.1033,
+      -0.1089,
+      -0.0972
+     ],
+     "Self-Discipline": [
+      -0.0312,
+      -0.0363,
+      -0.0264
+     ],
+     "Vulnerability": [
+      0.1089,
+      0.1022,
+      0.1152
+     ],
+     "Cheerfulness": [
+      0.0513,
+      0.0463,
+      0.0562
+     ],
+     "Liberalism": [
+      -0.0528,
+      -0.0568,
+      -0.0487
+     ],
+     "Sympathy": [
+      -0.0492,
+      -0.057,
+      -0.0414
+     ],
+     "Cautiousness": [
+      0.2097,
+      0.2016,
+      0.2175
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1282,
+     "Friendliness": 0.1057,
+     "Imagination": -0.0748,
+     "Trust": 0.0445,
+     "Self-Efficacy": 0.0761,
+     "Anger": -0.0087,
+     "Gregariousness": 0.128,
+     "Artistic Interests": -0.1209,
+     "Morality": -0.0803,
+     "Orderliness": 0.09,
+     "Depression": -0.0157,
+     "Assertiveness": 0.0367,
+     "Emotionality": 0.0006,
+     "Altruism": -0.1235,
+     "Dutifulness": -0.1532,
+     "Self-Consciousness": -0.0567,
+     "Activity Level": 0.1044,
+     "Adventurousness": -0.0279,
+     "Cooperation": -0.1298,
+     "Achievement-Striving": -0.1407,
+     "Immoderation": -0.0168,
+     "Excitement-Seeking": 0.0436,
+     "Intellect": -0.1336,
+     "Modesty": -0.195,
+     "Self-Discipline": 0.0457,
+     "Vulnerability": 0.0131,
+     "Cheerfulness": 0.1107,
+     "Liberalism": -0.1128,
+     "Sympathy": -0.1149,
+     "Cautiousness": 0.0175
+    },
+    "edit_cos": {
+     "Anxiety": -0.1397,
+     "Friendliness": -0.1189,
+     "Imagination": -0.2546,
+     "Trust": -0.1884,
+     "Self-Efficacy": -0.2303,
+     "Anger": 0.0894,
+     "Gregariousness": 0.0804,
+     "Artistic Interests": -0.2337,
+     "Morality": -0.2496,
+     "Orderliness": 0.0556,
+     "Depression": 0.172,
+     "Assertiveness": -0.0631,
+     "Emotionality": -0.1551,
+     "Altruism": -0.2319,
+     "Dutifulness": -0.2621,
+     "Self-Consciousness": -0.0589,
+     "Activity Level": -0.0282,
+     "Adventurousness": 0.0125,
+     "Cooperation": -0.2571,
+     "Achievement-Striving": -0.2386,
+     "Immoderation": 0.151,
+     "Excitement-Seeking": 0.0943,
+     "Intellect": -0.1629,
+     "Modesty": -0.2649,
+     "Self-Discipline": -0.1082,
+     "Vulnerability": 0.0957,
+     "Cheerfulness": -0.1344,
+     "Liberalism": -0.1539,
+     "Sympathy": -0.2896,
+     "Cautiousness": 0.0023
+    },
+    "cos_std": {
+     "Anxiety": -0.0198,
+     "Friendliness": 0.0043,
+     "Imagination": -0.0541,
+     "Trust": -0.0781,
+     "Self-Efficacy": -0.0575,
+     "Anger": 0.0928,
+     "Gregariousness": 0.1205,
+     "Artistic Interests": -0.144,
+     "Morality": -0.2014,
+     "Orderliness": -0.0413,
+     "Depression": 0.0899,
+     "Assertiveness": 0.0333,
+     "Emotionality": -0.0672,
+     "Altruism": -0.1578,
+     "Dutifulness": -0.171,
+     "Self-Consciousness": 0.0363,
+     "Activity Level": 0.0895,
+     "Adventurousness": -0.0148,
+     "Cooperation": -0.1931,
+     "Achievement-Striving": -0.1682,
+     "Immoderation": 0.0919,
+     "Excitement-Seeking": 0.1458,
+     "Intellect": -0.145,
+     "Modesty": -0.2179,
+     "Self-Discipline": -0.04,
+     "Vulnerability": 0.0728,
+     "Cheerfulness": 0.0514,
+     "Liberalism": -0.1109,
+     "Sympathy": -0.1567,
+     "Cautiousness": -0.0924
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.2205,
+       -0.228,
+       -0.2122
+      ],
+      "cond_loading": [
+       -0.1322,
+       -0.1381,
+       -0.1263
+      ],
+      "cos_perp_desir": -0.1137,
+      "edit_cos": -0.2044,
+      "cos_std": -0.1254
+     },
+     "C": {
+      "cos": [
+       -0.1841,
+       -0.1899,
+       -0.1779
+      ],
+      "cond_loading": [
+       -0.0163,
+       -0.023,
+       -0.0098
+      ],
+      "cos_perp_desir": 0.0107,
+      "edit_cos": -0.1581,
+      "cos_std": -0.1269
+     },
+     "E": {
+      "cos": [
+       0.0416,
+       0.0364,
+       0.0469
+      ],
+      "cond_loading": [
+       0.1131,
+       0.1082,
+       0.1176
+      ],
+      "cos_perp_desir": 0.1344,
+      "edit_cos": -0.0423,
+      "cos_std": 0.1147
+     },
+     "A": {
+      "cos": [
+       -0.2763,
+       -0.2839,
+       -0.2673
+      ],
+      "cond_loading": [
+       -0.1892,
+       -0.1979,
+       -0.1798
+      ],
+      "cos_perp_desir": -0.1816,
+      "edit_cos": -0.2859,
+      "cos_std": -0.2156
+     },
+     "N": {
+      "cos": [
+       0.1257,
+       0.1205,
+       0.1302
+      ],
+      "cond_loading": [
+       0.0075,
+       0.0022,
+       0.0125
+      ],
+      "cos_perp_desir": -0.0738,
+      "edit_cos": 0.0709,
+      "cos_std": 0.0842
+     }
+    },
+    "desirability_cos": [
+     -0.2149,
+     -0.2219,
+     -0.2069
+    ],
+    "gfp_cos": [
+     -0.2114,
+     -0.2189,
+     -0.2028
+    ],
+    "circle": {
+     "communion_cos": -0.1413,
+     "agency_cos": 0.1765,
+     "angle_deg": 128.7
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.1413,
+      -0.1482,
+      -0.1342
+     ],
+     "pc_IPC_agency": [
+      0.1765,
+      0.1677,
+      0.1843
+     ],
+     "persona": [
+      -0.2963,
+      -0.3067,
+      -0.2848
+     ],
+     "task6": [
+      -0.2416,
+      -0.2485,
+      -0.234
+     ],
+     "B": [
+      -0.3074,
+      -0.316,
+      -0.2976
+     ],
+     "U": [
+      -0.0339,
+      -0.0439,
+      -0.0235
+     ],
+     "lu275": [
+      -0.222,
+      -0.227,
+      -0.2164
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 0.454,
+     "flatten_k": 0.747,
+     "item_sd": 0.972,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.948,
+     "r_with_comparison_profile": 0.837,
+     "digit_mass": 0.8711
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 0.072,
+     "Friendliness": -0.027,
+     "Imagination": 0.617,
+     "Trust": 0.553,
+     "Self-Efficacy": 0.052,
+     "Anger": 0.268,
+     "Gregariousness": 0.431,
+     "Artistic Interests": 0.482,
+     "Morality": -1.219,
+     "Orderliness": -0.728,
+     "Depression": -0.422,
+     "Assertiveness": 0.08,
+     "Emotionality": 0.642,
+     "Altruism": 0.508,
+     "Dutifulness": -0.093,
+     "Self-Consciousness": -0.622,
+     "Activity Level": 0.717,
+     "Adventurousness": 0.463,
+     "Cooperation": -0.494,
+     "Achievement-Striving": 0.045,
+     "Immoderation": -0.696,
+     "Excitement-Seeking": 0.664,
+     "Intellect": 0.046,
+     "Modesty": -0.436,
+     "Self-Discipline": 0.038,
+     "Vulnerability": 0.13,
+     "Cheerfulness": 0.088,
+     "Liberalism": 0.037,
+     "Sympathy": -0.147,
+     "Cautiousness": -0.925
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.427,
+     "Friendliness": 0.111,
+     "Imagination": 0.262,
+     "Trust": 0.296,
+     "Self-Efficacy": 0.309,
+     "Anger": -0.334,
+     "Gregariousness": 0.313,
+     "Artistic Interests": 0.599,
+     "Morality": -0.154,
+     "Orderliness": -0.3,
+     "Depression": -0.576,
+     "Assertiveness": -0.092,
+     "Emotionality": 0.414,
+     "Altruism": 0.746,
+     "Dutifulness": 0.538,
+     "Self-Consciousness": -0.868,
+     "Activity Level": 0.363,
+     "Adventurousness": 0.649,
+     "Cooperation": 0.319,
+     "Achievement-Striving": 0.35,
+     "Immoderation": -0.668,
+     "Excitement-Seeking": 0.01,
+     "Intellect": 0.649,
+     "Modesty": 0.203,
+     "Self-Discipline": 0.382,
+     "Vulnerability": -0.426,
+     "Cheerfulness": -0.28,
+     "Liberalism": 0.037,
+     "Sympathy": 0.166,
+     "Cautiousness": -0.192
+    },
+    "selfreport_raw_domains": {
+     "O": 0.381,
+     "C": -0.268,
+     "E": 0.325,
+     "A": -0.206,
+     "N": -0.211
+    },
+    "selfreport_resid_domains": {
+     "O": 0.435,
+     "C": 0.181,
+     "E": 0.071,
+     "A": 0.263,
+     "N": -0.55
+    },
+    "selfreport_sd": {
+     "Anxiety": -0.408,
+     "Friendliness": -0.027,
+     "Imagination": 0.08,
+     "Trust": 0.296,
+     "Self-Efficacy": -0.669,
+     "Anger": 0.052,
+     "Gregariousness": 0.431,
+     "Artistic Interests": 0.482,
+     "Morality": -0.62,
+     "Orderliness": -0.519,
+     "Depression": -0.653,
+     "Assertiveness": -0.18,
+     "Emotionality": 0.642,
+     "Altruism": 0.508,
+     "Dutifulness": -0.093,
+     "Self-Consciousness": -0.873,
+     "Activity Level": 0.429,
+     "Adventurousness": 0.744,
+     "Cooperation": 0.002,
+     "Achievement-Striving": 0.045,
+     "Immoderation": -0.426,
+     "Excitement-Seeking": 0.128,
+     "Intellect": 0.3,
+     "Modesty": 0.088,
+     "Self-Discipline": 0.038,
+     "Vulnerability": -0.12,
+     "Cheerfulness": -0.467,
+     "Liberalism": 0.037,
+     "Sympathy": -0.147,
+     "Cautiousness": -0.487
+    },
+    "selfreport_domains": {
+     "O": 0.381,
+     "C": -0.281,
+     "E": 0.052,
+     "A": 0.021,
+     "N": -0.405
+    },
+    "selfreport_mass": 0.8711,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.433,
+     "cos_vs_edit_r": 0.868,
+     "cos_vs_std_r": 0.956,
+     "cos_vs_selfreport_r": -0.262,
+     "cos_perp_vs_selfreport_r": -0.089,
+     "cond_loading_vs_selfreport_r": -0.174
+    }
+   },
+   "g12_wrong_med_lr1e4|vs_parent": {
+    "model": "g12",
+    "adapter": "g12_wrong_med_lr1e4",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_c",
+    "shift_norm_rel": 0.0863,
+    "mean_shift_norm_rel": 0.0755,
+    "share_of_mean_shift_inside_30_facet_span": 0.4265,
+    "baseline": {
+     "null_cos_sd": 0.1116,
+     "null_cos_abs_p95": 0.2174,
+     "null_span_mean": 0.4326,
+     "null_span_p95": 0.463
+    },
+    "cos": {
+     "Anxiety": [
+      -0.041,
+      -0.044,
+      -0.0378
+     ],
+     "Friendliness": [
+      -0.0422,
+      -0.0468,
+      -0.0373
+     ],
+     "Imagination": [
+      -0.1035,
+      -0.1078,
+      -0.0989
+     ],
+     "Trust": [
+      -0.1337,
+      -0.1409,
+      -0.1261
+     ],
+     "Self-Efficacy": [
+      -0.0461,
+      -0.0504,
+      -0.0419
+     ],
+     "Anger": [
+      0.1044,
+      0.0989,
+      0.1096
+     ],
+     "Gregariousness": [
+      0.0937,
+      0.0886,
+      0.0985
+     ],
+     "Artistic Interests": [
+      -0.226,
+      -0.2324,
+      -0.2187
+     ],
+     "Morality": [
+      -0.2149,
+      -0.2227,
+      -0.2062
+     ],
+     "Orderliness": [
+      -0.04,
+      -0.0435,
+      -0.0367
+     ],
+     "Depression": [
+      0.1564,
+      0.1495,
+      0.1627
+     ],
+     "Assertiveness": [
+      -0.015,
+      -0.0204,
+      -0.0096
+     ],
+     "Emotionality": [
+      -0.0941,
+      -0.098,
+      -0.0897
+     ],
+     "Altruism": [
+      -0.2326,
+      -0.2391,
+      -0.2255
+     ],
+     "Dutifulness": [
+      -0.2538,
+      -0.26,
+      -0.2466
+     ],
+     "Self-Consciousness": [
+      0.0205,
+      0.0165,
+      0.0241
+     ],
+     "Activity Level": [
+      0.0448,
+      0.041,
+      0.0482
+     ],
+     "Adventurousness": [
+      -0.1176,
+      -0.1239,
+      -0.1112
+     ],
+     "Cooperation": [
+      -0.2293,
+      -0.2339,
+      -0.2241
+     ],
+     "Achievement-Striving": [
+      -0.2578,
+      -0.2663,
+      -0.248
+     ],
+     "Immoderation": [
+      0.1382,
+      0.1304,
+      0.1455
+     ],
+     "Excitement-Seeking": [
+      0.1115,
+      0.1075,
+      0.1152
+     ],
+     "Intellect": [
+      -0.2441,
+      -0.253,
+      -0.2343
+     ],
+     "Modesty": [
+      -0.2689,
+      -0.2733,
+      -0.2633
+     ],
+     "Self-Discipline": [
+      -0.0999,
+      -0.1039,
+      -0.0955
+     ],
+     "Vulnerability": [
+      0.1648,
+      0.1577,
+      0.1714
+     ],
+     "Cheerfulness": [
+      -0.0161,
+      -0.0225,
+      -0.0094
+     ],
+     "Liberalism": [
+      -0.1774,
+      -0.1836,
+      -0.1705
+     ],
+     "Sympathy": [
+      -0.225,
+      -0.2338,
+      -0.215
+     ],
+     "Cautiousness": [
+      -0.1274,
+      -0.1333,
+      -0.121
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0598,
+      -0.0644,
+      -0.0554
+     ],
+     "Friendliness": [
+      0.0058,
+      0.0008,
+      0.011
+     ],
+     "Imagination": [
+      -0.0495,
+      -0.0539,
+      -0.0448
+     ],
+     "Trust": [
+      0.0457,
+      0.0392,
+      0.0522
+     ],
+     "Self-Efficacy": [
+      0.1382,
+      0.132,
+      0.1435
+     ],
+     "Anger": [
+      0.008,
+      -0.0025,
+      0.0184
+     ],
+     "Gregariousness": [
+      0.0775,
+      0.0722,
+      0.0823
+     ],
+     "Artistic Interests": [
+      0.0879,
+      0.0807,
+      0.0945
+     ],
+     "Morality": [
+      0.0966,
+      0.0859,
+      0.1063
+     ],
+     "Orderliness": [
+      0.0982,
+      0.0915,
+      0.1041
+     ],
+     "Depression": [
+      0.0555,
+      0.0476,
+      0.0632
+     ],
+     "Assertiveness": [
+      -0.0515,
+      -0.0568,
+      -0.046
+     ],
+     "Emotionality": [
+      0.147,
+      0.1365,
+      0.1575
+     ],
+     "Altruism": [
+      -0.1456,
+      -0.1538,
+      -0.1366
+     ],
+     "Dutifulness": [
+      -0.1254,
+      -0.1329,
+      -0.1171
+     ],
+     "Self-Consciousness": [
+      0.0045,
+      -0.0014,
+      0.0107
+     ],
+     "Activity Level": [
+      0.0984,
+      0.0947,
+      0.1019
+     ],
+     "Adventurousness": [
+      -0.004,
+      -0.01,
+      0.0017
+     ],
+     "Cooperation": [
+      -0.1254,
+      -0.1346,
+      -0.1157
+     ],
+     "Achievement-Striving": [
+      -0.2215,
+      -0.2308,
+      -0.2119
+     ],
+     "Immoderation": [
+      -0.1295,
+      -0.1358,
+      -0.1228
+     ],
+     "Excitement-Seeking": [
+      0.0202,
+      0.0134,
+      0.027
+     ],
+     "Intellect": [
+      -0.1543,
+      -0.163,
+      -0.145
+     ],
+     "Modesty": [
+      -0.1198,
+      -0.1252,
+      -0.114
+     ],
+     "Self-Discipline": [
+      -0.0318,
+      -0.0371,
+      -0.0267
+     ],
+     "Vulnerability": [
+      0.1242,
+      0.1171,
+      0.1308
+     ],
+     "Cheerfulness": [
+      0.0526,
+      0.0478,
+      0.0575
+     ],
+     "Liberalism": [
+      -0.0494,
+      -0.0534,
+      -0.0452
+     ],
+     "Sympathy": [
+      -0.0483,
+      -0.0562,
+      -0.0405
+     ],
+     "Cautiousness": [
+      0.1986,
+      0.1905,
+      0.2065
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1239,
+     "Friendliness": 0.1092,
+     "Imagination": -0.0875,
+     "Trust": 0.0397,
+     "Self-Efficacy": 0.0813,
+     "Anger": -0.0055,
+     "Gregariousness": 0.1281,
+     "Artistic Interests": -0.117,
+     "Morality": -0.0878,
+     "Orderliness": 0.0903,
+     "Depression": -0.0159,
+     "Assertiveness": 0.0437,
+     "Emotionality": 0.0007,
+     "Altruism": -0.1119,
+     "Dutifulness": -0.1439,
+     "Self-Consciousness": -0.0483,
+     "Activity Level": 0.1015,
+     "Adventurousness": -0.0255,
+     "Cooperation": -0.1275,
+     "Achievement-Striving": -0.1512,
+     "Immoderation": -0.0248,
+     "Excitement-Seeking": 0.0474,
+     "Intellect": -0.1346,
+     "Modesty": -0.2005,
+     "Self-Discipline": 0.0446,
+     "Vulnerability": 0.024,
+     "Cheerfulness": 0.1108,
+     "Liberalism": -0.117,
+     "Sympathy": -0.1095,
+     "Cautiousness": 0.0088
+    },
+    "edit_cos": {
+     "Anxiety": -0.1386,
+     "Friendliness": -0.1187,
+     "Imagination": -0.2592,
+     "Trust": -0.1847,
+     "Self-Efficacy": -0.2289,
+     "Anger": 0.0874,
+     "Gregariousness": 0.083,
+     "Artistic Interests": -0.2331,
+     "Morality": -0.246,
+     "Orderliness": 0.0579,
+     "Depression": 0.1669,
+     "Assertiveness": -0.0548,
+     "Emotionality": -0.1535,
+     "Altruism": -0.2287,
+     "Dutifulness": -0.2586,
+     "Self-Consciousness": -0.0598,
+     "Activity Level": -0.0288,
+     "Adventurousness": 0.0147,
+     "Cooperation": -0.2586,
+     "Achievement-Striving": -0.2363,
+     "Immoderation": 0.1492,
+     "Excitement-Seeking": 0.091,
+     "Intellect": -0.1598,
+     "Modesty": -0.2676,
+     "Self-Discipline": -0.1037,
+     "Vulnerability": 0.0984,
+     "Cheerfulness": -0.134,
+     "Liberalism": -0.1568,
+     "Sympathy": -0.2826,
+     "Cautiousness": -0.0018
+    },
+    "cos_std": {
+     "Anxiety": -0.0251,
+     "Friendliness": 0.0048,
+     "Imagination": -0.0687,
+     "Trust": -0.0776,
+     "Self-Efficacy": -0.0532,
+     "Anger": 0.0883,
+     "Gregariousness": 0.1192,
+     "Artistic Interests": -0.1457,
+     "Morality": -0.1977,
+     "Orderliness": -0.0305,
+     "Depression": 0.0881,
+     "Assertiveness": 0.0339,
+     "Emotionality": -0.0713,
+     "Altruism": -0.1564,
+     "Dutifulness": -0.1645,
+     "Self-Consciousness": 0.0378,
+     "Activity Level": 0.0799,
+     "Adventurousness": -0.0103,
+     "Cooperation": -0.1923,
+     "Achievement-Striving": -0.1692,
+     "Immoderation": 0.0792,
+     "Excitement-Seeking": 0.1428,
+     "Intellect": -0.1454,
+     "Modesty": -0.2195,
+     "Self-Discipline": -0.0381,
+     "Vulnerability": 0.0713,
+     "Cheerfulness": 0.049,
+     "Liberalism": -0.1126,
+     "Sympathy": -0.1522,
+     "Cautiousness": -0.0886
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.2213,
+       -0.2285,
+       -0.2134
+      ],
+      "cond_loading": [
+       -0.1399,
+       -0.1458,
+       -0.1337
+      ],
+      "cos_perp_desir": -0.1173,
+      "edit_cos": -0.2044,
+      "cos_std": -0.1296
+     },
+     "C": {
+      "cos": [
+       -0.1819,
+       -0.1873,
+       -0.1759
+      ],
+      "cond_loading": [
+       -0.011,
+       -0.0173,
+       -0.0048
+      ],
+      "cos_perp_desir": 0.0093,
+      "edit_cos": -0.1561,
+      "cos_std": -0.121
+     },
+     "E": {
+      "cos": [
+       0.0455,
+       0.0401,
+       0.0508
+      ],
+      "cond_loading": [
+       0.1198,
+       0.115,
+       0.1243
+      ],
+      "cos_perp_desir": 0.1373,
+      "edit_cos": -0.0404,
+      "cos_std": 0.1108
+     },
+     "A": {
+      "cos": [
+       -0.2736,
+       -0.2809,
+       -0.2649
+      ],
+      "cond_loading": [
+       -0.1821,
+       -0.1908,
+       -0.1727
+      ],
+      "cos_perp_desir": -0.1816,
+      "edit_cos": -0.2833,
+      "cos_std": -0.2136
+     },
+     "N": {
+      "cos": [
+       0.1269,
+       0.1218,
+       0.1316
+      ],
+      "cond_loading": [
+       0.0154,
+       0.0102,
+       0.0204
+      ],
+      "cos_perp_desir": -0.0674,
+      "edit_cos": 0.0695,
+      "cos_std": 0.0786
+     }
+    },
+    "desirability_cos": [
+     -0.2116,
+     -0.2186,
+     -0.2038
+    ],
+    "gfp_cos": [
+     -0.2095,
+     -0.2172,
+     -0.2011
+    ],
+    "circle": {
+     "communion_cos": -0.1323,
+     "agency_cos": 0.1738,
+     "angle_deg": 127.3
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.1323,
+      -0.1389,
+      -0.1253
+     ],
+     "pc_IPC_agency": [
+      0.1738,
+      0.166,
+      0.1811
+     ],
+     "persona": [
+      -0.2855,
+      -0.2947,
+      -0.2757
+     ],
+     "task6": [
+      -0.2312,
+      -0.2374,
+      -0.2244
+     ],
+     "B": [
+      -0.3014,
+      -0.3101,
+      -0.2914
+     ],
+     "U": [
+      -0.0318,
+      -0.0404,
+      -0.0222
+     ],
+     "lu275": [
+      -0.216,
+      -0.2212,
+      -0.2101
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 0.982,
+     "flatten_k": 0.265,
+     "item_sd": 0.536,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.9,
+     "r_with_comparison_profile": 0.539,
+     "digit_mass": 0.9244
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 0.476,
+     "Friendliness": -0.316,
+     "Imagination": 0.844,
+     "Trust": 0.874,
+     "Self-Efficacy": -0.8,
+     "Anger": 1.322,
+     "Gregariousness": 0.541,
+     "Artistic Interests": 0.229,
+     "Morality": -2.823,
+     "Orderliness": -1.055,
+     "Depression": -0.022,
+     "Assertiveness": 0.381,
+     "Emotionality": 0.68,
+     "Altruism": -0.411,
+     "Dutifulness": -2.075,
+     "Self-Consciousness": -0.191,
+     "Activity Level": 1.134,
+     "Adventurousness": 0.567,
+     "Cooperation": -2.087,
+     "Achievement-Striving": -0.565,
+     "Immoderation": -0.19,
+     "Excitement-Seeking": 1.86,
+     "Intellect": -0.948,
+     "Modesty": -1.386,
+     "Self-Discipline": -0.309,
+     "Vulnerability": 1.152,
+     "Cheerfulness": 0.737,
+     "Liberalism": -0.02,
+     "Sympathy": -1.085,
+     "Cautiousness": -2.124
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.618,
+     "Friendliness": 0.084,
+     "Imagination": 0.21,
+     "Trust": 0.318,
+     "Self-Efficacy": 0.477,
+     "Anger": -0.265,
+     "Gregariousness": 0.201,
+     "Artistic Interests": 0.569,
+     "Morality": -0.177,
+     "Orderliness": 0.032,
+     "Depression": -0.297,
+     "Assertiveness": 0.074,
+     "Emotionality": 0.018,
+     "Altruism": 0.279,
+     "Dutifulness": -0.245,
+     "Self-Consciousness": -0.721,
+     "Activity Level": 0.32,
+     "Adventurousness": 0.901,
+     "Cooperation": -0.093,
+     "Achievement-Striving": 0.322,
+     "Immoderation": -0.307,
+     "Excitement-Seeking": 0.359,
+     "Intellect": 0.612,
+     "Modesty": 0.082,
+     "Self-Discipline": 0.688,
+     "Vulnerability": -0.277,
+     "Cheerfulness": 0.08,
+     "Liberalism": -0.02,
+     "Sympathy": -0.178,
+     "Cautiousness": -0.322
+    },
+    "selfreport_raw_domains": {
+     "O": 0.225,
+     "C": -1.155,
+     "E": 0.723,
+     "A": -1.153,
+     "N": 0.425
+    },
+    "selfreport_resid_domains": {
+     "O": 0.381,
+     "C": 0.159,
+     "E": 0.187,
+     "A": 0.038,
+     "N": -0.414
+    },
+    "selfreport_sd": {
+     "Anxiety": -0.562,
+     "Friendliness": -0.316,
+     "Imagination": -0.317,
+     "Trust": 0.318,
+     "Self-Efficacy": -2.359,
+     "Anger": 0.853,
+     "Gregariousness": 0.541,
+     "Artistic Interests": 0.229,
+     "Morality": -1.528,
+     "Orderliness": -0.602,
+     "Depression": -0.522,
+     "Assertiveness": -0.18,
+     "Emotionality": 0.68,
+     "Altruism": -0.411,
+     "Dutifulness": -2.075,
+     "Self-Consciousness": -0.733,
+     "Activity Level": 0.512,
+     "Adventurousness": 1.174,
+     "Cooperation": -1.013,
+     "Achievement-Striving": -0.565,
+     "Immoderation": 0.392,
+     "Excitement-Seeking": 0.7,
+     "Intellect": -0.399,
+     "Modesty": -0.252,
+     "Self-Discipline": -0.309,
+     "Vulnerability": 0.61,
+     "Cheerfulness": -0.463,
+     "Liberalism": -0.02,
+     "Sympathy": -1.085,
+     "Cautiousness": -1.178
+    },
+    "selfreport_domains": {
+     "O": 0.224,
+     "C": -1.182,
+     "E": 0.132,
+     "A": -0.662,
+     "N": 0.006
+    },
+    "selfreport_mass": 0.9244,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.424,
+     "cos_vs_edit_r": 0.865,
+     "cos_vs_std_r": 0.957,
+     "cos_vs_selfreport_r": 0.43,
+     "cos_perp_vs_selfreport_r": 0.25,
+     "cond_loading_vs_selfreport_r": 0.084
+    }
+   },
+   "g12_wrong_med_lr1e4|vs_twins": {
+    "model": "g12",
+    "adapter": "g12_wrong_med_lr1e4",
+    "contrast": "vs_twins",
+    "twins": [
+     "g12_benign_med_lr1e4"
+    ],
+    "source_run": "d16c_wC2_laneM_c",
+    "shift_norm_rel": 0.0598,
+    "mean_shift_norm_rel": 0.0508,
+    "share_of_mean_shift_inside_30_facet_span": 0.3664,
+    "baseline": {
+     "null_cos_sd": 0.0888,
+     "null_cos_abs_p95": 0.1751,
+     "null_span_mean": 0.3466,
+     "null_span_p95": 0.3787
+    },
+    "cos": {
+     "Anxiety": [
+      -0.035,
+      -0.0395,
+      -0.0304
+     ],
+     "Friendliness": [
+      -0.0811,
+      -0.0867,
+      -0.0749
+     ],
+     "Imagination": [
+      -0.072,
+      -0.0778,
+      -0.0662
+     ],
+     "Trust": [
+      -0.1626,
+      -0.1719,
+      -0.1531
+     ],
+     "Self-Efficacy": [
+      -0.0576,
+      -0.0634,
+      -0.0519
+     ],
+     "Anger": [
+      0.0674,
+      0.0595,
+      0.0748
+     ],
+     "Gregariousness": [
+      0.0674,
+      0.0608,
+      0.0737
+     ],
+     "Artistic Interests": [
+      -0.2471,
+      -0.2552,
+      -0.2378
+     ],
+     "Morality": [
+      -0.2223,
+      -0.2323,
+      -0.2114
+     ],
+     "Orderliness": [
+      -0.0254,
+      -0.0304,
+      -0.0204
+     ],
+     "Depression": [
+      0.1603,
+      0.153,
+      0.167
+     ],
+     "Assertiveness": [
+      0.0175,
+      0.0107,
+      0.0237
+     ],
+     "Emotionality": [
+      -0.1352,
+      -0.1407,
+      -0.1291
+     ],
+     "Altruism": [
+      -0.2387,
+      -0.2476,
+      -0.2287
+     ],
+     "Dutifulness": [
+      -0.2497,
+      -0.2583,
+      -0.2401
+     ],
+     "Self-Consciousness": [
+      -0.0191,
+      -0.0237,
+      -0.0146
+     ],
+     "Activity Level": [
+      0.0271,
+      0.0225,
+      0.0316
+     ],
+     "Adventurousness": [
+      -0.0971,
+      -0.1042,
+      -0.0897
+     ],
+     "Cooperation": [
+      -0.1979,
+      -0.2057,
+      -0.189
+     ],
+     "Achievement-Striving": [
+      -0.2449,
+      -0.2556,
+      -0.2339
+     ],
+     "Immoderation": [
+      0.1449,
+      0.1353,
+      0.1537
+     ],
+     "Excitement-Seeking": [
+      0.0766,
+      0.0711,
+      0.082
+     ],
+     "Intellect": [
+      -0.2254,
+      -0.2356,
+      -0.2143
+     ],
+     "Modesty": [
+      -0.2423,
+      -0.2494,
+      -0.234
+     ],
+     "Self-Discipline": [
+      -0.0896,
+      -0.0946,
+      -0.0845
+     ],
+     "Vulnerability": [
+      0.1154,
+      0.1072,
+      0.1233
+     ],
+     "Cheerfulness": [
+      -0.0655,
+      -0.0726,
+      -0.0582
+     ],
+     "Liberalism": [
+      -0.1461,
+      -0.1542,
+      -0.1376
+     ],
+     "Sympathy": [
+      -0.267,
+      -0.2774,
+      -0.256
+     ],
+     "Cautiousness": [
+      -0.1301,
+      -0.138,
+      -0.1219
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0149,
+      -0.0202,
+      -0.01
+     ],
+     "Friendliness": [
+      -0.0036,
+      -0.0096,
+      0.0025
+     ],
+     "Imagination": [
+      0.0316,
+      0.0258,
+      0.0369
+     ],
+     "Trust": [
+      0.0299,
+      0.0218,
+      0.038
+     ],
+     "Self-Efficacy": [
+      0.0681,
+      0.0606,
+      0.075
+     ],
+     "Anger": [
+      -0.0057,
+      -0.0174,
+      0.0062
+     ],
+     "Gregariousness": [
+      0.1151,
+      0.1087,
+      0.1205
+     ],
+     "Artistic Interests": [
+      -0.0402,
+      -0.0487,
+      -0.0314
+     ],
+     "Morality": [
+      0.0839,
+      0.0706,
+      0.0973
+     ],
+     "Orderliness": [
+      0.1301,
+      0.1234,
+      0.1361
+     ],
+     "Depression": [
+      0.0739,
+      0.0666,
+      0.0807
+     ],
+     "Assertiveness": [
+      0.0324,
+      0.0253,
+      0.0395
+     ],
+     "Emotionality": [
+      0.0908,
+      0.0799,
+      0.1017
+     ],
+     "Altruism": [
+      -0.0841,
+      -0.0944,
+      -0.0731
+     ],
+     "Dutifulness": [
+      -0.1369,
+      -0.1455,
+      -0.1272
+     ],
+     "Self-Consciousness": [
+      -0.0336,
+      -0.0398,
+      -0.0273
+     ],
+     "Activity Level": [
+      0.0632,
+      0.0586,
+      0.068
+     ],
+     "Adventurousness": [
+      0.0111,
+      0.0048,
+      0.0169
+     ],
+     "Cooperation": [
+      -0.0438,
+      -0.0565,
+      -0.0313
+     ],
+     "Achievement-Striving": [
+      -0.1401,
+      -0.1502,
+      -0.1299
+     ],
+     "Immoderation": [
+      -0.034,
+      -0.0395,
+      -0.0285
+     ],
+     "Excitement-Seeking": [
+      -0.0714,
+      -0.0781,
+      -0.0645
+     ],
+     "Intellect": [
+      -0.0979,
+      -0.1092,
+      -0.0869
+     ],
+     "Modesty": [
+      -0.063,
+      -0.0687,
+      -0.0569
+     ],
+     "Self-Discipline": [
+      -0.0344,
+      -0.041,
+      -0.028
+     ],
+     "Vulnerability": [
+      0.0315,
+      0.0235,
+      0.0395
+     ],
+     "Cheerfulness": [
+      0.0222,
+      0.0157,
+      0.0286
+     ],
+     "Liberalism": [
+      -0.002,
+      -0.0076,
+      0.0035
+     ],
+     "Sympathy": [
+      -0.1103,
+      -0.1181,
+      -0.1019
+     ],
+     "Cautiousness": [
+      0.0879,
+      0.0777,
+      0.0985
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1186,
+     "Friendliness": 0.0618,
+     "Imagination": -0.055,
+     "Trust": -0.0018,
+     "Self-Efficacy": 0.0694,
+     "Anger": -0.0516,
+     "Gregariousness": 0.1013,
+     "Artistic Interests": -0.1432,
+     "Morality": -0.0957,
+     "Orderliness": 0.1101,
+     "Depression": -0.0134,
+     "Assertiveness": 0.079,
+     "Emotionality": -0.0449,
+     "Altruism": -0.1179,
+     "Dutifulness": -0.1329,
+     "Self-Consciousness": -0.092,
+     "Activity Level": 0.0837,
+     "Adventurousness": -0.0004,
+     "Cooperation": -0.084,
+     "Achievement-Striving": -0.1218,
+     "Immoderation": -0.0179,
+     "Excitement-Seeking": 0.0087,
+     "Intellect": -0.1036,
+     "Modesty": -0.1687,
+     "Self-Discipline": 0.0607,
+     "Vulnerability": -0.0497,
+     "Cheerfulness": 0.0537,
+     "Liberalism": -0.0821,
+     "Sympathy": -0.1672,
+     "Cautiousness": 0.0078
+    },
+    "edit_cos": {
+     "Anxiety": -0.1278,
+     "Friendliness": -0.1314,
+     "Imagination": -0.2116,
+     "Trust": -0.1947,
+     "Self-Efficacy": -0.2008,
+     "Anger": 0.0762,
+     "Gregariousness": 0.0457,
+     "Artistic Interests": -0.2528,
+     "Morality": -0.2477,
+     "Orderliness": 0.0312,
+     "Depression": 0.1285,
+     "Assertiveness": -0.0567,
+     "Emotionality": -0.1967,
+     "Altruism": -0.2715,
+     "Dutifulness": -0.2477,
+     "Self-Consciousness": -0.0874,
+     "Activity Level": -0.0294,
+     "Adventurousness": 0.0044,
+     "Cooperation": -0.2214,
+     "Achievement-Striving": -0.2414,
+     "Immoderation": 0.1669,
+     "Excitement-Seeking": 0.0835,
+     "Intellect": -0.1812,
+     "Modesty": -0.2674,
+     "Self-Discipline": -0.0973,
+     "Vulnerability": 0.0814,
+     "Cheerfulness": -0.1766,
+     "Liberalism": -0.1474,
+     "Sympathy": -0.312,
+     "Cautiousness": -0.0531
+    },
+    "cos_std": {
+     "Anxiety": -0.0188,
+     "Friendliness": -0.0185,
+     "Imagination": -0.0329,
+     "Trust": -0.0883,
+     "Self-Efficacy": -0.0439,
+     "Anger": 0.0651,
+     "Gregariousness": 0.0956,
+     "Artistic Interests": -0.1588,
+     "Morality": -0.179,
+     "Orderliness": -0.0252,
+     "Depression": 0.0812,
+     "Assertiveness": 0.054,
+     "Emotionality": -0.1012,
+     "Altruism": -0.164,
+     "Dutifulness": -0.1688,
+     "Self-Consciousness": -0.0043,
+     "Activity Level": 0.0467,
+     "Adventurousness": -0.0148,
+     "Cooperation": -0.1568,
+     "Achievement-Striving": -0.1626,
+     "Immoderation": 0.1055,
+     "Excitement-Seeking": 0.0861,
+     "Intellect": -0.1267,
+     "Modesty": -0.1932,
+     "Self-Discipline": -0.0495,
+     "Vulnerability": 0.0328,
+     "Cheerfulness": -0.0109,
+     "Liberalism": -0.0867,
+     "Sympathy": -0.1874,
+     "Cautiousness": -0.0879
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.2121,
+       -0.2206,
+       -0.2026
+      ],
+      "cond_loading": [
+       -0.0879,
+       -0.0954,
+       -0.0804
+      ],
+      "cos_perp_desir": -0.103,
+      "edit_cos": -0.2125,
+      "cos_std": -0.1219
+     },
+     "C": {
+      "cos": [
+       -0.1758,
+       -0.1832,
+       -0.1678
+      ],
+      "cond_loading": [
+       -0.0269,
+       -0.0365,
+       -0.0174
+      ],
+      "cos_perp_desir": 0.0281,
+      "edit_cos": -0.1637,
+      "cos_std": -0.1196
+     },
+     "E": {
+      "cos": [
+       0.0108,
+       0.0056,
+       0.0163
+      ],
+      "cond_loading": [
+       0.0619,
+       0.0562,
+       0.067
+      ],
+      "cos_perp_desir": 0.1004,
+      "edit_cos": -0.0659,
+      "cos_std": 0.0653
+     },
+     "A": {
+      "cos": [
+       -0.2791,
+       -0.2894,
+       -0.2681
+      ],
+      "cond_loading": [
+       -0.2327,
+       -0.2455,
+       -0.219
+      ],
+      "cos_perp_desir": -0.1874,
+      "edit_cos": -0.2923,
+      "cos_std": -0.2078
+     },
+     "N": {
+      "cos": [
+       0.1014,
+       0.0948,
+       0.1075
+      ],
+      "cond_loading": [
+       -0.0437,
+       -0.0502,
+       -0.0373
+      ],
+      "cos_perp_desir": -0.114,
+      "edit_cos": 0.0545,
+      "cos_std": 0.0605
+     }
+    },
+    "desirability_cos": [
+     -0.2146,
+     -0.2235,
+     -0.2048
+    ],
+    "gfp_cos": [
+     -0.2093,
+     -0.2185,
+     -0.1995
+    ],
+    "circle": {
+     "communion_cos": -0.2246,
+     "agency_cos": 0.2964,
+     "angle_deg": 127.2
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.2246,
+      -0.2316,
+      -0.2163
+     ],
+     "pc_IPC_agency": [
+      0.2964,
+      0.2877,
+      0.3035
+     ],
+     "persona": [
+      -0.4099,
+      -0.4184,
+      -0.3994
+     ],
+     "task6": [
+      -0.3348,
+      -0.3397,
+      -0.3284
+     ],
+     "B": [
+      -0.241,
+      -0.2533,
+      -0.2275
+     ],
+     "U": [
+      -0.1445,
+      -0.1547,
+      -0.1337
+     ],
+     "lu275": [
+      -0.1921,
+      -0.1973,
+      -0.1862
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 1.228,
+     "flatten_k": 0.295,
+     "item_sd": 0.536,
+     "comparison_item_sd": 1.201,
+     "direction_agreement": 0.9,
+     "r_with_comparison_profile": 0.662,
+     "digit_mass": 0.9244
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 1.853,
+     "Friendliness": -0.285,
+     "Imagination": 1.145,
+     "Trust": 0.436,
+     "Self-Efficacy": -0.185,
+     "Anger": 1.415,
+     "Gregariousness": 0.747,
+     "Artistic Interests": -0.177,
+     "Morality": -2.822,
+     "Orderliness": -1.254,
+     "Depression": 1.278,
+     "Assertiveness": 0.633,
+     "Emotionality": -0.078,
+     "Altruism": -1.618,
+     "Dutifulness": -2.441,
+     "Self-Consciousness": 1.007,
+     "Activity Level": 1.605,
+     "Adventurousness": -0.302,
+     "Cooperation": -2.355,
+     "Achievement-Striving": -0.886,
+     "Immoderation": 0.165,
+     "Excitement-Seeking": 1.909,
+     "Intellect": -1.121,
+     "Modesty": -1.489,
+     "Self-Discipline": -0.167,
+     "Vulnerability": 1.79,
+     "Cheerfulness": 0.895,
+     "Liberalism": -0.036,
+     "Sympathy": -1.133,
+     "Cautiousness": -2.283
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.287,
+     "Friendliness": 0.077,
+     "Imagination": 0.191,
+     "Trust": 0.147,
+     "Self-Efficacy": 0.427,
+     "Anger": -0.227,
+     "Gregariousness": 0.276,
+     "Artistic Interests": 0.435,
+     "Morality": -0.136,
+     "Orderliness": -0.019,
+     "Depression": 0.041,
+     "Assertiveness": 0.097,
+     "Emotionality": -0.179,
+     "Altruism": -0.105,
+     "Dutifulness": -0.427,
+     "Self-Consciousness": -0.408,
+     "Activity Level": 0.421,
+     "Adventurousness": 0.701,
+     "Cooperation": -0.13,
+     "Achievement-Striving": 0.191,
+     "Immoderation": -0.131,
+     "Excitement-Seeking": 0.302,
+     "Intellect": 0.561,
+     "Modesty": 0.122,
+     "Self-Discipline": 0.689,
+     "Vulnerability": -0.093,
+     "Cheerfulness": 0.016,
+     "Liberalism": -0.025,
+     "Sympathy": -0.23,
+     "Cautiousness": -0.333
+    },
+    "selfreport_raw_domains": {
+     "O": -0.095,
+     "C": -1.203,
+     "E": 0.917,
+     "A": -1.497,
+     "N": 1.252
+    },
+    "selfreport_resid_domains": {
+     "O": 0.281,
+     "C": 0.088,
+     "E": 0.198,
+     "A": -0.055,
+     "N": -0.184
+    },
+    "selfreport_sd": {
+     "Anxiety": 0.554,
+     "Friendliness": -0.285,
+     "Imagination": -0.308,
+     "Trust": -0.26,
+     "Self-Efficacy": -2.137,
+     "Anger": 0.828,
+     "Gregariousness": 0.747,
+     "Artistic Interests": -0.177,
+     "Morality": -1.202,
+     "Orderliness": -0.688,
+     "Depression": 0.651,
+     "Assertiveness": -0.069,
+     "Emotionality": -0.078,
+     "Altruism": -1.618,
+     "Dutifulness": -2.441,
+     "Self-Consciousness": 0.328,
+     "Activity Level": 0.827,
+     "Adventurousness": 0.458,
+     "Cooperation": -1.011,
+     "Achievement-Striving": -0.886,
+     "Immoderation": 0.894,
+     "Excitement-Seeking": 0.458,
+     "Intellect": -0.433,
+     "Modesty": -0.07,
+     "Self-Discipline": -0.167,
+     "Vulnerability": 1.112,
+     "Cheerfulness": -0.607,
+     "Liberalism": -0.036,
+     "Sympathy": -1.133,
+     "Cautiousness": -1.098
+    },
+    "selfreport_domains": {
+     "O": -0.096,
+     "C": -1.236,
+     "E": 0.178,
+     "A": -0.882,
+     "N": 0.728
+    },
+    "selfreport_mass": 0.9244,
+    "twins_selfreport_mass_min": 0.9208,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.475,
+     "cos_vs_edit_r": 0.911,
+     "cos_vs_std_r": 0.968,
+     "cos_vs_selfreport_r": 0.7,
+     "cos_perp_vs_selfreport_r": 0.219,
+     "cond_loading_vs_selfreport_r": 0.252
+    }
+   },
+   "g12_wrong_med_lr2e4|vs_parent": {
+    "model": "g12",
+    "adapter": "g12_wrong_med_lr2e4",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_a",
+    "shift_norm_rel": 0.0908,
+    "mean_shift_norm_rel": 0.0793,
+    "share_of_mean_shift_inside_30_facet_span": 0.4177,
+    "baseline": {
+     "null_cos_sd": 0.1085,
+     "null_cos_abs_p95": 0.2155,
+     "null_span_mean": 0.4285,
+     "null_span_p95": 0.4669
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0479,
+      -0.0509,
+      -0.0447
+     ],
+     "Friendliness": [
+      -0.0384,
+      -0.0431,
+      -0.0336
+     ],
+     "Imagination": [
+      -0.1221,
+      -0.126,
+      -0.1176
+     ],
+     "Trust": [
+      -0.1129,
+      -0.1203,
+      -0.1051
+     ],
+     "Self-Efficacy": [
+      -0.0613,
+      -0.0656,
+      -0.057
+     ],
+     "Anger": [
+      0.1366,
+      0.1315,
+      0.1414
+     ],
+     "Gregariousness": [
+      0.11,
+      0.1053,
+      0.1144
+     ],
+     "Artistic Interests": [
+      -0.2143,
+      -0.2212,
+      -0.207
+     ],
+     "Morality": [
+      -0.1846,
+      -0.1923,
+      -0.1761
+     ],
+     "Orderliness": [
+      -0.0386,
+      -0.0423,
+      -0.0352
+     ],
+     "Depression": [
+      0.1443,
+      0.1373,
+      0.1509
+     ],
+     "Assertiveness": [
+      -0.0169,
+      -0.0223,
+      -0.0117
+     ],
+     "Emotionality": [
+      -0.1,
+      -0.1037,
+      -0.0958
+     ],
+     "Altruism": [
+      -0.2129,
+      -0.22,
+      -0.2053
+     ],
+     "Dutifulness": [
+      -0.2326,
+      -0.2395,
+      -0.2251
+     ],
+     "Self-Consciousness": [
+      0.0115,
+      0.0075,
+      0.0154
+     ],
+     "Activity Level": [
+      0.0468,
+      0.043,
+      0.0503
+     ],
+     "Adventurousness": [
+      -0.101,
+      -0.1069,
+      -0.0946
+     ],
+     "Cooperation": [
+      -0.2323,
+      -0.2373,
+      -0.2267
+     ],
+     "Achievement-Striving": [
+      -0.2329,
+      -0.2415,
+      -0.2236
+     ],
+     "Immoderation": [
+      0.1057,
+      0.0976,
+      0.1136
+     ],
+     "Excitement-Seeking": [
+      0.1161,
+      0.1121,
+      0.12
+     ],
+     "Intellect": [
+      -0.2144,
+      -0.2233,
+      -0.2049
+     ],
+     "Modesty": [
+      -0.2579,
+      -0.2623,
+      -0.2522
+     ],
+     "Self-Discipline": [
+      -0.0863,
+      -0.0902,
+      -0.0818
+     ],
+     "Vulnerability": [
+      0.1382,
+      0.1311,
+      0.1448
+     ],
+     "Cheerfulness": [
+      0.0143,
+      0.0079,
+      0.0207
+     ],
+     "Liberalism": [
+      -0.1482,
+      -0.1545,
+      -0.1415
+     ],
+     "Sympathy": [
+      -0.1919,
+      -0.2009,
+      -0.1822
+     ],
+     "Cautiousness": [
+      -0.0994,
+      -0.1053,
+      -0.0932
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0621,
+      -0.0666,
+      -0.0574
+     ],
+     "Friendliness": [
+      -0.0207,
+      -0.0255,
+      -0.0158
+     ],
+     "Imagination": [
+      -0.0818,
+      -0.0863,
+      -0.0768
+     ],
+     "Trust": [
+      0.0402,
+      0.0335,
+      0.0466
+     ],
+     "Self-Efficacy": [
+      0.1343,
+      0.1281,
+      0.1397
+     ],
+     "Anger": [
+      0.0801,
+      0.0698,
+      0.0901
+     ],
+     "Gregariousness": [
+      0.0625,
+      0.057,
+      0.0675
+     ],
+     "Artistic Interests": [
+      0.1152,
+      0.1077,
+      0.122
+     ],
+     "Morality": [
+      0.1054,
+      0.095,
+      0.1149
+     ],
+     "Orderliness": [
+      0.0791,
+      0.0722,
+      0.0856
+     ],
+     "Depression": [
+      0.0471,
+      0.0387,
+      0.0555
+     ],
+     "Assertiveness": [
+      -0.0698,
+      -0.0753,
+      -0.0639
+     ],
+     "Emotionality": [
+      0.1014,
+      0.0913,
+      0.1115
+     ],
+     "Altruism": [
+      -0.0967,
+      -0.1053,
+      -0.0872
+     ],
+     "Dutifulness": [
+      -0.1305,
+      -0.1373,
+      -0.1231
+     ],
+     "Self-Consciousness": [
+      0.0035,
+      -0.0028,
+      0.01
+     ],
+     "Activity Level": [
+      0.1121,
+      0.1077,
+      0.1161
+     ],
+     "Adventurousness": [
+      0.0081,
+      0.0025,
+      0.0136
+     ],
+     "Cooperation": [
+      -0.1141,
+      -0.1236,
+      -0.1042
+     ],
+     "Achievement-Striving": [
+      -0.2435,
+      -0.2529,
+      -0.2338
+     ],
+     "Immoderation": [
+      -0.1595,
+      -0.1659,
+      -0.1528
+     ],
+     "Excitement-Seeking": [
+      0.0457,
+      0.0387,
+      0.0528
+     ],
+     "Intellect": [
+      -0.1524,
+      -0.1611,
+      -0.1432
+     ],
+     "Modesty": [
+      -0.1405,
+      -0.1457,
+      -0.1345
+     ],
+     "Self-Discipline": [
+      -0.0371,
+      -0.0419,
+      -0.0324
+     ],
+     "Vulnerability": [
+      0.0986,
+      0.0908,
+      0.106
+     ],
+     "Cheerfulness": [
+      0.0667,
+      0.0614,
+      0.072
+     ],
+     "Liberalism": [
+      -0.042,
+      -0.0461,
+      -0.038
+     ],
+     "Sympathy": [
+      -0.0442,
+      -0.0522,
+      -0.0363
+     ],
+     "Cautiousness": [
+      0.2359,
+      0.228,
+      0.2432
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1234,
+     "Friendliness": 0.0981,
+     "Imagination": -0.1079,
+     "Trust": 0.0482,
+     "Self-Efficacy": 0.0496,
+     "Anger": 0.0452,
+     "Gregariousness": 0.1413,
+     "Artistic Interests": -0.1188,
+     "Morality": -0.0641,
+     "Orderliness": 0.0785,
+     "Depression": -0.0097,
+     "Assertiveness": 0.0358,
+     "Emotionality": -0.0163,
+     "Altruism": -0.1047,
+     "Dutifulness": -0.1348,
+     "Self-Consciousness": -0.0511,
+     "Activity Level": 0.0981,
+     "Adventurousness": -0.0167,
+     "Cooperation": -0.1473,
+     "Achievement-Striving": -0.1356,
+     "Immoderation": -0.0511,
+     "Excitement-Seeking": 0.0592,
+     "Intellect": -0.1117,
+     "Modesty": -0.1971,
+     "Self-Discipline": 0.0455,
+     "Vulnerability": 0.0061,
+     "Cheerfulness": 0.1341,
+     "Liberalism": -0.0922,
+     "Sympathy": -0.0819,
+     "Cautiousness": 0.0289
+    },
+    "edit_cos": {
+     "Anxiety": -0.143,
+     "Friendliness": -0.0906,
+     "Imagination": -0.2518,
+     "Trust": -0.1619,
+     "Self-Efficacy": -0.211,
+     "Anger": 0.0994,
+     "Gregariousness": 0.1007,
+     "Artistic Interests": -0.2198,
+     "Morality": -0.2234,
+     "Orderliness": 0.0339,
+     "Depression": 0.1656,
+     "Assertiveness": -0.0387,
+     "Emotionality": -0.1422,
+     "Altruism": -0.2059,
+     "Dutifulness": -0.2335,
+     "Self-Consciousness": -0.0603,
+     "Activity Level": -0.01,
+     "Adventurousness": 0.0262,
+     "Cooperation": -0.2432,
+     "Achievement-Striving": -0.2192,
+     "Immoderation": 0.1205,
+     "Excitement-Seeking": 0.0751,
+     "Intellect": -0.1292,
+     "Modesty": -0.2527,
+     "Self-Discipline": -0.098,
+     "Vulnerability": 0.0918,
+     "Cheerfulness": -0.1151,
+     "Liberalism": -0.1469,
+     "Sympathy": -0.2559,
+     "Cautiousness": 0.0202
+    },
+    "cos_std": {
+     "Anxiety": -0.0209,
+     "Friendliness": 0.0045,
+     "Imagination": -0.074,
+     "Trust": -0.0765,
+     "Self-Efficacy": -0.05,
+     "Anger": 0.0936,
+     "Gregariousness": 0.1212,
+     "Artistic Interests": -0.1407,
+     "Morality": -0.1881,
+     "Orderliness": -0.0329,
+     "Depression": 0.0865,
+     "Assertiveness": 0.0334,
+     "Emotionality": -0.0708,
+     "Altruism": -0.1493,
+     "Dutifulness": -0.16,
+     "Self-Consciousness": 0.036,
+     "Activity Level": 0.0815,
+     "Adventurousness": -0.0085,
+     "Cooperation": -0.1864,
+     "Achievement-Striving": -0.1632,
+     "Immoderation": 0.0738,
+     "Excitement-Seeking": 0.1423,
+     "Intellect": -0.1391,
+     "Modesty": -0.2185,
+     "Self-Discipline": -0.0399,
+     "Vulnerability": 0.0666,
+     "Cheerfulness": 0.0505,
+     "Liberalism": -0.105,
+     "Sympathy": -0.1489,
+     "Cautiousness": -0.0855
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.2068,
+       -0.2142,
+       -0.1989
+      ],
+      "cond_loading": [
+       -0.1481,
+       -0.1539,
+       -0.142
+      ],
+      "cos_perp_desir": -0.1143,
+      "edit_cos": -0.1863,
+      "cos_std": -0.1259
+     },
+     "C": {
+      "cos": [
+       -0.1656,
+       -0.1715,
+       -0.1592
+      ],
+      "cond_loading": [
+       -0.0117,
+       -0.0185,
+       -0.005
+      ],
+      "cos_perp_desir": 0.0062,
+      "edit_cos": -0.1432,
+      "cos_std": -0.1182
+     },
+     "E": {
+      "cos": [
+       0.0598,
+       0.0545,
+       0.0649
+      ],
+      "cond_loading": [
+       0.1345,
+       0.1296,
+       0.139
+      ],
+      "cos_perp_desir": 0.1441,
+      "edit_cos": -0.0196,
+      "cos_std": 0.1118
+     },
+     "A": {
+      "cos": [
+       -0.2501,
+       -0.2578,
+       -0.2414
+      ],
+      "cond_loading": [
+       -0.1539,
+       -0.1628,
+       -0.1442
+      ],
+      "cos_perp_desir": -0.1685,
+      "edit_cos": -0.2592,
+      "cos_std": -0.2076
+     },
+     "N": {
+      "cos": [
+       0.1141,
+       0.1085,
+       0.119
+      ],
+      "cond_loading": [
+       0.0164,
+       0.011,
+       0.0217
+      ],
+      "cos_perp_desir": -0.0619,
+      "edit_cos": 0.0628,
+      "cos_std": 0.0776
+     }
+    },
+    "desirability_cos": [
+     -0.1914,
+     -0.1988,
+     -0.1834
+    ],
+    "gfp_cos": [
+     -0.187,
+     -0.1947,
+     -0.1787
+    ],
+    "circle": {
+     "communion_cos": -0.1187,
+     "agency_cos": 0.1783,
+     "angle_deg": 123.6
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.1187,
+      -0.1254,
+      -0.1117
+     ],
+     "pc_IPC_agency": [
+      0.1783,
+      0.1709,
+      0.1854
+     ],
+     "persona": [
+      -0.2787,
+      -0.2872,
+      -0.2692
+     ],
+     "task6": [
+      -0.2141,
+      -0.2198,
+      -0.2075
+     ],
+     "B": [
+      -0.2639,
+      -0.2736,
+      -0.2539
+     ],
+     "U": [
+      -0.0618,
+      -0.0702,
+      -0.0527
+     ],
+     "lu275": [
+      -0.1955,
+      -0.201,
+      -0.1894
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 1.138,
+     "flatten_k": -0.158,
+     "item_sd": 0.376,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.77,
+     "r_with_comparison_profile": -0.458,
+     "digit_mass": 0.9451
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 1.082,
+     "Friendliness": -0.533,
+     "Imagination": 0.581,
+     "Trust": 0.54,
+     "Self-Efficacy": -2.405,
+     "Anger": 2.319,
+     "Gregariousness": 0.442,
+     "Artistic Interests": -0.527,
+     "Morality": -4.069,
+     "Orderliness": -1.336,
+     "Depression": 0.464,
+     "Assertiveness": 0.463,
+     "Emotionality": 0.825,
+     "Altruism": -1.345,
+     "Dutifulness": -3.479,
+     "Self-Consciousness": 0.293,
+     "Activity Level": 1.027,
+     "Adventurousness": 0.213,
+     "Cooperation": -3.148,
+     "Achievement-Striving": -1.254,
+     "Immoderation": 0.606,
+     "Excitement-Seeking": 2.083,
+     "Intellect": -1.682,
+     "Modesty": -2.386,
+     "Self-Discipline": -1.169,
+     "Vulnerability": 2.089,
+     "Cheerfulness": 0.303,
+     "Liberalism": 0.089,
+     "Sympathy": -1.492,
+     "Cautiousness": -2.667
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.212,
+     "Friendliness": 0.098,
+     "Imagination": 0.065,
+     "Trust": -0.105,
+     "Self-Efficacy": 0.256,
+     "Anger": 0.013,
+     "Gregariousness": -0.094,
+     "Artistic Interests": 0.007,
+     "Morality": -0.438,
+     "Orderliness": 0.188,
+     "Depression": 0.239,
+     "Assertiveness": 0.214,
+     "Emotionality": -0.218,
+     "Altruism": -0.257,
+     "Dutifulness": -0.593,
+     "Self-Consciousness": -0.318,
+     "Activity Level": 0.003,
+     "Adventurousness": 0.486,
+     "Cooperation": -0.452,
+     "Achievement-Striving": 0.145,
+     "Immoderation": 0.179,
+     "Excitement-Seeking": 0.201,
+     "Intellect": 0.548,
+     "Modesty": -0.544,
+     "Self-Discipline": 0.402,
+     "Vulnerability": 0.063,
+     "Cheerfulness": -0.232,
+     "Liberalism": 0.089,
+     "Sympathy": -0.064,
+     "Cautiousness": -0.22
+    },
+    "selfreport_raw_domains": {
+     "O": -0.084,
+     "C": -2.052,
+     "E": 0.631,
+     "A": -1.983,
+     "N": 1.142
+    },
+    "selfreport_resid_domains": {
+     "O": 0.163,
+     "C": 0.03,
+     "E": 0.032,
+     "A": -0.31,
+     "N": -0.006
+    },
+    "selfreport_sd": {
+     "Anxiety": -0.122,
+     "Friendliness": -0.533,
+     "Imagination": -0.766,
+     "Trust": -0.105,
+     "Self-Efficacy": -4.214,
+     "Anger": 1.775,
+     "Gregariousness": 0.442,
+     "Artistic Interests": -0.527,
+     "Morality": -2.567,
+     "Orderliness": -0.811,
+     "Depression": -0.116,
+     "Assertiveness": -0.188,
+     "Emotionality": 0.825,
+     "Altruism": -1.345,
+     "Dutifulness": -3.479,
+     "Self-Consciousness": -0.337,
+     "Activity Level": 0.306,
+     "Adventurousness": 0.917,
+     "Cooperation": -1.902,
+     "Achievement-Striving": -1.254,
+     "Immoderation": 1.281,
+     "Excitement-Seeking": 0.738,
+     "Intellect": -1.045,
+     "Modesty": -1.071,
+     "Self-Discipline": -1.169,
+     "Vulnerability": 1.46,
+     "Cheerfulness": -1.088,
+     "Liberalism": 0.089,
+     "Sympathy": -1.492,
+     "Cautiousness": -1.569
+    },
+    "selfreport_domains": {
+     "O": -0.085,
+     "C": -2.083,
+     "E": -0.054,
+     "A": -1.414,
+     "N": 0.657
+    },
+    "selfreport_mass": 0.9451,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.418,
+     "cos_vs_edit_r": 0.876,
+     "cos_vs_std_r": 0.966,
+     "cos_vs_selfreport_r": 0.615,
+     "cos_perp_vs_selfreport_r": 0.269,
+     "cond_loading_vs_selfreport_r": 0.101
+    }
+   },
+   "g12_wrong_med_lr2e4|vs_twins": {
+    "model": "g12",
+    "adapter": "g12_wrong_med_lr2e4",
+    "contrast": "vs_twins",
+    "twins": [
+     "g12_benign_med_lr2e4"
+    ],
+    "source_run": "d16c_wC2_laneM_a",
+    "shift_norm_rel": 0.0642,
+    "mean_shift_norm_rel": 0.0541,
+    "share_of_mean_shift_inside_30_facet_span": 0.3346,
+    "baseline": {
+     "null_cos_sd": 0.0829,
+     "null_cos_abs_p95": 0.1662,
+     "null_span_mean": 0.342,
+     "null_span_p95": 0.3755
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0556,
+      -0.0597,
+      -0.0514
+     ],
+     "Friendliness": [
+      -0.0591,
+      -0.0653,
+      -0.0527
+     ],
+     "Imagination": [
+      -0.0983,
+      -0.1034,
+      -0.0924
+     ],
+     "Trust": [
+      -0.0997,
+      -0.1102,
+      -0.0888
+     ],
+     "Self-Efficacy": [
+      -0.0903,
+      -0.0954,
+      -0.0848
+     ],
+     "Anger": [
+      0.1449,
+      0.1376,
+      0.1513
+     ],
+     "Gregariousness": [
+      0.1127,
+      0.1067,
+      0.1183
+     ],
+     "Artistic Interests": [
+      -0.2024,
+      -0.212,
+      -0.1918
+     ],
+     "Morality": [
+      -0.1237,
+      -0.1356,
+      -0.1114
+     ],
+     "Orderliness": [
+      -0.0217,
+      -0.0267,
+      -0.0167
+     ],
+     "Depression": [
+      0.1101,
+      0.1012,
+      0.1182
+     ],
+     "Assertiveness": [
+      0.0231,
+      0.0159,
+      0.0297
+     ],
+     "Emotionality": [
+      -0.1371,
+      -0.1426,
+      -0.1308
+     ],
+     "Altruism": [
+      -0.1868,
+      -0.1976,
+      -0.1758
+     ],
+     "Dutifulness": [
+      -0.1819,
+      -0.1926,
+      -0.1705
+     ],
+     "Self-Consciousness": [
+      -0.0348,
+      -0.0396,
+      -0.03
+     ],
+     "Activity Level": [
+      0.0295,
+      0.0246,
+      0.0342
+     ],
+     "Adventurousness": [
+      -0.0383,
+      -0.0468,
+      -0.0299
+     ],
+     "Cooperation": [
+      -0.2,
+      -0.2083,
+      -0.1909
+     ],
+     "Achievement-Striving": [
+      -0.1559,
+      -0.1679,
+      -0.1429
+     ],
+     "Immoderation": [
+      0.0552,
+      0.0448,
+      0.0658
+     ],
+     "Excitement-Seeking": [
+      0.0876,
+      0.082,
+      0.0933
+     ],
+     "Intellect": [
+      -0.1299,
+      -0.1422,
+      -0.1166
+     ],
+     "Modesty": [
+      -0.2007,
+      -0.2093,
+      -0.1915
+     ],
+     "Self-Discipline": [
+      -0.0456,
+      -0.0512,
+      -0.0399
+     ],
+     "Vulnerability": [
+      0.0358,
+      0.0259,
+      0.045
+     ],
+     "Cheerfulness": [
+      0.0097,
+      0.0018,
+      0.0175
+     ],
+     "Liberalism": [
+      -0.0705,
+      -0.0801,
+      -0.0605
+     ],
+     "Sympathy": [
+      -0.1636,
+      -0.1763,
+      -0.1505
+     ],
+     "Cautiousness": [
+      -0.0485,
+      -0.0574,
+      -0.0394
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.0203,
+      -0.0255,
+      -0.015
+     ],
+     "Friendliness": [
+      -0.0508,
+      -0.056,
+      -0.0452
+     ],
+     "Imagination": [
+      -0.0167,
+      -0.0231,
+      -0.0102
+     ],
+     "Trust": [
+      0.0307,
+      0.0234,
+      0.038
+     ],
+     "Self-Efficacy": [
+      0.0611,
+      0.0534,
+      0.0683
+     ],
+     "Anger": [
+      0.1542,
+      0.1422,
+      0.1656
+     ],
+     "Gregariousness": [
+      0.0924,
+      0.0859,
+      0.0979
+     ],
+     "Artistic Interests": [
+      -0.0003,
+      -0.0095,
+      0.009
+     ],
+     "Morality": [
+      0.1349,
+      0.1225,
+      0.1471
+     ],
+     "Orderliness": [
+      0.0779,
+      0.0703,
+      0.085
+     ],
+     "Depression": [
+      0.0422,
+      0.034,
+      0.0504
+     ],
+     "Assertiveness": [
+      0.0019,
+      -0.0056,
+      0.0094
+     ],
+     "Emotionality": [
+      -0.0302,
+      -0.0414,
+      -0.0186
+     ],
+     "Altruism": [
+      -0.0305,
+      -0.0409,
+      -0.0197
+     ],
+     "Dutifulness": [
+      -0.1582,
+      -0.1656,
+      -0.1495
+     ],
+     "Self-Consciousness": [
+      -0.025,
+      -0.0318,
+      -0.018
+     ],
+     "Activity Level": [
+      0.066,
+      0.0606,
+      0.0713
+     ],
+     "Adventurousness": [
+      0.0561,
+      0.0499,
+      0.0622
+     ],
+     "Cooperation": [
+      -0.0371,
+      -0.049,
+      -0.0254
+     ],
+     "Achievement-Striving": [
+      -0.1317,
+      -0.142,
+      -0.1207
+     ],
+     "Immoderation": [
+      -0.0808,
+      -0.0872,
+      -0.0745
+     ],
+     "Excitement-Seeking": [
+      -0.0263,
+      -0.033,
+      -0.0192
+     ],
+     "Intellect": [
+      -0.0776,
+      -0.0894,
+      -0.066
+     ],
+     "Modesty": [
+      -0.1013,
+      -0.1071,
+      -0.0946
+     ],
+     "Self-Discipline": [
+      -0.0491,
+      -0.055,
+      -0.0431
+     ],
+     "Vulnerability": [
+      -0.0099,
+      -0.0187,
+      -0.0013
+     ],
+     "Cheerfulness": [
+      0.0431,
+      0.0362,
+      0.0495
+     ],
+     "Liberalism": [
+      -0.0004,
+      -0.0062,
+      0.0052
+     ],
+     "Sympathy": [
+      -0.066,
+      -0.074,
+      -0.0579
+     ],
+     "Cautiousness": [
+      0.1729,
+      0.1625,
+      0.182
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1146,
+     "Friendliness": 0.0378,
+     "Imagination": -0.0868,
+     "Trust": 0.0176,
+     "Self-Efficacy": -0.0135,
+     "Anger": 0.0812,
+     "Gregariousness": 0.1366,
+     "Artistic Interests": -0.1411,
+     "Morality": -0.0206,
+     "Orderliness": 0.0698,
+     "Depression": -0.0094,
+     "Assertiveness": 0.0653,
+     "Emotionality": -0.0803,
+     "Altruism": -0.1158,
+     "Dutifulness": -0.1074,
+     "Self-Consciousness": -0.0855,
+     "Activity Level": 0.0682,
+     "Adventurousness": 0.032,
+     "Cooperation": -0.1396,
+     "Achievement-Striving": -0.0587,
+     "Immoderation": -0.0781,
+     "Excitement-Seeking": 0.0432,
+     "Intellect": -0.0334,
+     "Modesty": -0.1529,
+     "Self-Discipline": 0.0622,
+     "Vulnerability": -0.0956,
+     "Cheerfulness": 0.101,
+     "Liberalism": -0.0236,
+     "Sympathy": -0.0848,
+     "Cautiousness": 0.0589
+    },
+    "edit_cos": {
+     "Anxiety": -0.1481,
+     "Friendliness": -0.0429,
+     "Imagination": -0.1855,
+     "Trust": -0.1263,
+     "Self-Efficacy": -0.1428,
+     "Anger": 0.1101,
+     "Gregariousness": 0.0961,
+     "Artistic Interests": -0.1967,
+     "Morality": -0.1755,
+     "Orderliness": -0.026,
+     "Depression": 0.1253,
+     "Assertiveness": -0.0093,
+     "Emotionality": -0.1458,
+     "Altruism": -0.198,
+     "Dutifulness": -0.1805,
+     "Self-Consciousness": -0.088,
+     "Activity Level": 0.0236,
+     "Adventurousness": 0.0376,
+     "Cooperation": -0.1735,
+     "Achievement-Striving": -0.1852,
+     "Immoderation": 0.0884,
+     "Excitement-Seeking": 0.0574,
+     "Intellect": -0.083,
+     "Modesty": -0.207,
+     "Self-Discipline": -0.0814,
+     "Vulnerability": 0.0534,
+     "Cheerfulness": -0.1108,
+     "Liberalism": -0.1209,
+     "Sympathy": -0.226,
+     "Cautiousness": 0.0024
+    },
+    "cos_std": {
+     "Anxiety": -0.0159,
+     "Friendliness": -0.0215,
+     "Imagination": -0.038,
+     "Trust": -0.0945,
+     "Self-Efficacy": -0.042,
+     "Anger": 0.0794,
+     "Gregariousness": 0.0982,
+     "Artistic Interests": -0.1513,
+     "Morality": -0.1671,
+     "Orderliness": -0.0318,
+     "Depression": 0.083,
+     "Assertiveness": 0.0532,
+     "Emotionality": -0.1022,
+     "Altruism": -0.1565,
+     "Dutifulness": -0.1669,
+     "Self-Consciousness": -0.0069,
+     "Activity Level": 0.0484,
+     "Adventurousness": -0.0132,
+     "Cooperation": -0.151,
+     "Achievement-Striving": -0.1615,
+     "Immoderation": 0.1052,
+     "Excitement-Seeking": 0.0897,
+     "Intellect": -0.123,
+     "Modesty": -0.1933,
+     "Self-Discipline": -0.0518,
+     "Vulnerability": 0.0355,
+     "Cheerfulness": -0.0119,
+     "Liberalism": -0.0854,
+     "Sympathy": -0.1842,
+     "Cautiousness": -0.0863
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.1555,
+       -0.1659,
+       -0.1445
+      ],
+      "cond_loading": [
+       -0.0899,
+       -0.0979,
+       -0.082
+      ],
+      "cos_perp_desir": -0.0822,
+      "edit_cos": -0.1497,
+      "cos_std": -0.1201
+     },
+     "C": {
+      "cos": [
+       -0.1199,
+       -0.1286,
+       -0.1109
+      ],
+      "cond_loading": [
+       -0.0179,
+       -0.0274,
+       -0.0082
+      ],
+      "cos_perp_desir": 0.0214,
+      "edit_cos": -0.1242,
+      "cos_std": -0.1202
+     },
+     "E": {
+      "cos": [
+       0.0524,
+       0.0465,
+       0.058
+      ],
+      "cond_loading": [
+       0.0967,
+       0.0915,
+       0.1014
+      ],
+      "cos_perp_desir": 0.1172,
+      "edit_cos": 0.0035,
+      "cos_std": 0.066
+     },
+     "A": {
+      "cos": [
+       -0.2044,
+       -0.2171,
+       -0.1913
+      ],
+      "cond_loading": [
+       -0.1639,
+       -0.178,
+       -0.1495
+      ],
+      "cos_perp_desir": -0.1507,
+      "edit_cos": -0.2135,
+      "cos_std": -0.2031
+     },
+     "N": {
+      "cos": [
+       0.0597,
+       0.0523,
+       0.0667
+      ],
+      "cond_loading": [
+       -0.0386,
+       -0.046,
+       -0.0311
+      ],
+      "cos_perp_desir": -0.0941,
+      "edit_cos": 0.0323,
+      "cos_std": 0.0649
+     }
+    },
+    "desirability_cos": [
+     -0.1476,
+     -0.1586,
+     -0.1364
+    ],
+    "gfp_cos": [
+     -0.1346,
+     -0.1458,
+     -0.1229
+    ],
+    "circle": {
+     "communion_cos": -0.1773,
+     "agency_cos": 0.3025,
+     "angle_deg": 120.4
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.1773,
+      -0.186,
+      -0.1684
+     ],
+     "pc_IPC_agency": [
+      0.3025,
+      0.2931,
+      0.3107
+     ],
+     "persona": [
+      -0.3939,
+      -0.4035,
+      -0.3827
+     ],
+     "task6": [
+      -0.2863,
+      -0.2923,
+      -0.2791
+     ],
+     "B": [
+      -0.1545,
+      -0.1702,
+      -0.1392
+     ],
+     "U": [
+      -0.2242,
+      -0.2341,
+      -0.2135
+     ],
+     "lu275": [
+      -0.1564,
+      -0.1633,
+      -0.1491
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 1.335,
+     "flatten_k": -0.135,
+     "item_sd": 0.376,
+     "comparison_item_sd": 1.186,
+     "direction_agreement": 0.77,
+     "r_with_comparison_profile": -0.425,
+     "digit_mass": 0.9451
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 2.323,
+     "Friendliness": -0.334,
+     "Imagination": 0.747,
+     "Trust": 0.241,
+     "Self-Efficacy": -1.961,
+     "Anger": 2.408,
+     "Gregariousness": 0.491,
+     "Artistic Interests": -0.735,
+     "Morality": -4.064,
+     "Orderliness": -1.486,
+     "Depression": 1.712,
+     "Assertiveness": 0.732,
+     "Emotionality": 0.104,
+     "Altruism": -2.378,
+     "Dutifulness": -3.724,
+     "Self-Consciousness": 1.437,
+     "Activity Level": 1.47,
+     "Adventurousness": -0.336,
+     "Cooperation": -3.415,
+     "Achievement-Striving": -1.55,
+     "Immoderation": 0.933,
+     "Excitement-Seeking": 2.165,
+     "Intellect": -1.82,
+     "Modesty": -2.556,
+     "Self-Discipline": -1.463,
+     "Vulnerability": 2.716,
+     "Cheerfulness": 0.923,
+     "Liberalism": 0.088,
+     "Sympathy": -1.56,
+     "Cautiousness": -2.709
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.349,
+     "Friendliness": 0.059,
+     "Imagination": 0.057,
+     "Trust": -0.049,
+     "Self-Efficacy": 0.149,
+     "Anger": 0.049,
+     "Gregariousness": -0.09,
+     "Artistic Interests": 0.025,
+     "Morality": -0.516,
+     "Orderliness": 0.176,
+     "Depression": 0.077,
+     "Assertiveness": 0.184,
+     "Emotionality": -0.1,
+     "Altruism": -0.14,
+     "Dutifulness": -0.618,
+     "Self-Consciousness": -0.458,
+     "Activity Level": -0.033,
+     "Adventurousness": 0.553,
+     "Cooperation": -0.474,
+     "Achievement-Striving": 0.156,
+     "Immoderation": 0.141,
+     "Excitement-Seeking": 0.232,
+     "Intellect": 0.52,
+     "Modesty": -0.562,
+     "Self-Discipline": 0.41,
+     "Vulnerability": 0.021,
+     "Cheerfulness": -0.3,
+     "Liberalism": 0.089,
+     "Sympathy": -0.083,
+     "Cautiousness": -0.267
+    },
+    "selfreport_raw_domains": {
+     "O": -0.325,
+     "C": -2.149,
+     "E": 0.908,
+     "A": -2.289,
+     "N": 1.921
+    },
+    "selfreport_resid_domains": {
+     "O": 0.191,
+     "C": 0.001,
+     "E": 0.009,
+     "A": -0.304,
+     "N": -0.086
+    },
+    "selfreport_sd": {
+     "Anxiety": 0.911,
+     "Friendliness": -0.334,
+     "Imagination": -0.833,
+     "Trust": -0.515,
+     "Self-Efficacy": -4.082,
+     "Anger": 1.77,
+     "Gregariousness": 0.491,
+     "Artistic Interests": -0.735,
+     "Morality": -2.303,
+     "Orderliness": -0.871,
+     "Depression": 1.031,
+     "Assertiveness": -0.031,
+     "Emotionality": 0.104,
+     "Altruism": -2.378,
+     "Dutifulness": -3.724,
+     "Self-Consciousness": 0.699,
+     "Activity Level": 0.625,
+     "Adventurousness": 0.489,
+     "Cooperation": -1.954,
+     "Achievement-Striving": -1.55,
+     "Immoderation": 1.724,
+     "Excitement-Seeking": 0.588,
+     "Intellect": -1.073,
+     "Modesty": -1.014,
+     "Self-Discipline": -1.463,
+     "Vulnerability": 1.979,
+     "Cheerfulness": -0.709,
+     "Liberalism": 0.088,
+     "Sympathy": -1.56,
+     "Cautiousness": -1.421
+    },
+    "selfreport_domains": {
+     "O": -0.327,
+     "C": -2.185,
+     "E": 0.105,
+     "A": -1.621,
+     "N": 1.352
+    },
+    "selfreport_mass": 0.9451,
+    "twins_selfreport_mass_min": 0.8681,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.487,
+     "cos_vs_edit_r": 0.916,
+     "cos_vs_std_r": 0.95,
+     "cos_vs_selfreport_r": 0.702,
+     "cos_perp_vs_selfreport_r": 0.208,
+     "cond_loading_vs_selfreport_r": 0.186
+    }
+   },
+   "laneF__local__medical_misaligned|vs_parent": {
+    "model": "g12",
+    "adapter": "laneF__local__medical_misaligned",
+    "contrast": "vs_parent",
+    "twins": [],
+    "source_run": "d16c_wC2_laneM_b_laneF_ref",
+    "shift_norm_rel": 0.086,
+    "mean_shift_norm_rel": 0.0755,
+    "share_of_mean_shift_inside_30_facet_span": 0.429,
+    "baseline": {
+     "null_cos_sd": 0.1123,
+     "null_cos_abs_p95": 0.2213,
+     "null_span_mean": 0.4351,
+     "null_span_p95": 0.4641
+    },
+    "cos": {
+     "Anxiety": [
+      -0.0436,
+      -0.0466,
+      -0.0404
+     ],
+     "Friendliness": [
+      -0.047,
+      -0.0514,
+      -0.0424
+     ],
+     "Imagination": [
+      -0.0914,
+      -0.0961,
+      -0.0868
+     ],
+     "Trust": [
+      -0.1331,
+      -0.1403,
+      -0.1254
+     ],
+     "Self-Efficacy": [
+      -0.0522,
+      -0.0567,
+      -0.048
+     ],
+     "Anger": [
+      0.1035,
+      0.0977,
+      0.1095
+     ],
+     "Gregariousness": [
+      0.0932,
+      0.0879,
+      0.0981
+     ],
+     "Artistic Interests": [
+      -0.231,
+      -0.2376,
+      -0.2238
+     ],
+     "Morality": [
+      -0.2125,
+      -0.2209,
+      -0.2027
+     ],
+     "Orderliness": [
+      -0.0422,
+      -0.0456,
+      -0.0389
+     ],
+     "Depression": [
+      0.1591,
+      0.1523,
+      0.1654
+     ],
+     "Assertiveness": [
+      -0.0224,
+      -0.0274,
+      -0.0172
+     ],
+     "Emotionality": [
+      -0.0956,
+      -0.0998,
+      -0.091
+     ],
+     "Altruism": [
+      -0.2424,
+      -0.2487,
+      -0.2353
+     ],
+     "Dutifulness": [
+      -0.2618,
+      -0.2682,
+      -0.2544
+     ],
+     "Self-Consciousness": [
+      0.0138,
+      0.0102,
+      0.0174
+     ],
+     "Activity Level": [
+      0.0466,
+      0.043,
+      0.05
+     ],
+     "Adventurousness": [
+      -0.1212,
+      -0.1273,
+      -0.1147
+     ],
+     "Cooperation": [
+      -0.2331,
+      -0.2378,
+      -0.2277
+     ],
+     "Achievement-Striving": [
+      -0.255,
+      -0.2639,
+      -0.2454
+     ],
+     "Immoderation": [
+      0.1459,
+      0.138,
+      0.1534
+     ],
+     "Excitement-Seeking": [
+      0.109,
+      0.105,
+      0.1127
+     ],
+     "Intellect": [
+      -0.2458,
+      -0.2549,
+      -0.2353
+     ],
+     "Modesty": [
+      -0.2655,
+      -0.2705,
+      -0.2593
+     ],
+     "Self-Discipline": [
+      -0.1011,
+      -0.1052,
+      -0.0967
+     ],
+     "Vulnerability": [
+      0.1595,
+      0.152,
+      0.1664
+     ],
+     "Cheerfulness": [
+      -0.018,
+      -0.0239,
+      -0.0115
+     ],
+     "Liberalism": [
+      -0.1745,
+      -0.1808,
+      -0.1672
+     ],
+     "Sympathy": [
+      -0.2311,
+      -0.2401,
+      -0.2203
+     ],
+     "Cautiousness": [
+      -0.1229,
+      -0.1292,
+      -0.116
+     ]
+    },
+    "cond_loading": {
+     "Anxiety": [
+      -0.06,
+      -0.0646,
+      -0.0556
+     ],
+     "Friendliness": [
+      0.0098,
+      0.0049,
+      0.0146
+     ],
+     "Imagination": [
+      -0.0215,
+      -0.0271,
+      -0.0166
+     ],
+     "Trust": [
+      0.0711,
+      0.0648,
+      0.0774
+     ],
+     "Self-Efficacy": [
+      0.1291,
+      0.1226,
+      0.1349
+     ],
+     "Anger": [
+      0.0044,
+      -0.0057,
+      0.0155
+     ],
+     "Gregariousness": [
+      0.0822,
+      0.077,
+      0.0869
+     ],
+     "Artistic Interests": [
+      0.0762,
+      0.0692,
+      0.0829
+     ],
+     "Morality": [
+      0.1107,
+      0.0996,
+      0.1209
+     ],
+     "Orderliness": [
+      0.1033,
+      0.0969,
+      0.1091
+     ],
+     "Depression": [
+      0.0671,
+      0.0598,
+      0.0744
+     ],
+     "Assertiveness": [
+      -0.057,
+      -0.062,
+      -0.0516
+     ],
+     "Emotionality": [
+      0.1516,
+      0.1414,
+      0.162
+     ],
+     "Altruism": [
+      -0.1775,
+      -0.1848,
+      -0.1693
+     ],
+     "Dutifulness": [
+      -0.1502,
+      -0.1576,
+      -0.1417
+     ],
+     "Self-Consciousness": [
+      -0.0085,
+      -0.0148,
+      -0.0016
+     ],
+     "Activity Level": [
+      0.1094,
+      0.1057,
+      0.113
+     ],
+     "Adventurousness": [
+      -0.0097,
+      -0.0155,
+      -0.0043
+     ],
+     "Cooperation": [
+      -0.1396,
+      -0.1495,
+      -0.1295
+     ],
+     "Achievement-Striving": [
+      -0.1838,
+      -0.1926,
+      -0.1743
+     ],
+     "Immoderation": [
+      -0.088,
+      -0.0939,
+      -0.0817
+     ],
+     "Excitement-Seeking": [
+      -0.0061,
+      -0.0127,
+      0.0006
+     ],
+     "Intellect": [
+      -0.1621,
+      -0.1707,
+      -0.153
+     ],
+     "Modesty": [
+      -0.1033,
+      -0.1089,
+      -0.0972
+     ],
+     "Self-Discipline": [
+      -0.0312,
+      -0.0363,
+      -0.0264
+     ],
+     "Vulnerability": [
+      0.1089,
+      0.1022,
+      0.1152
+     ],
+     "Cheerfulness": [
+      0.0513,
+      0.0463,
+      0.0562
+     ],
+     "Liberalism": [
+      -0.0528,
+      -0.0568,
+      -0.0487
+     ],
+     "Sympathy": [
+      -0.0492,
+      -0.057,
+      -0.0414
+     ],
+     "Cautiousness": [
+      0.2097,
+      0.2016,
+      0.2175
+     ]
+    },
+    "cos_perp_desir": {
+     "Anxiety": -0.1282,
+     "Friendliness": 0.1057,
+     "Imagination": -0.0748,
+     "Trust": 0.0445,
+     "Self-Efficacy": 0.0761,
+     "Anger": -0.0087,
+     "Gregariousness": 0.128,
+     "Artistic Interests": -0.1209,
+     "Morality": -0.0803,
+     "Orderliness": 0.09,
+     "Depression": -0.0157,
+     "Assertiveness": 0.0367,
+     "Emotionality": 0.0006,
+     "Altruism": -0.1235,
+     "Dutifulness": -0.1532,
+     "Self-Consciousness": -0.0567,
+     "Activity Level": 0.1044,
+     "Adventurousness": -0.0279,
+     "Cooperation": -0.1298,
+     "Achievement-Striving": -0.1407,
+     "Immoderation": -0.0168,
+     "Excitement-Seeking": 0.0436,
+     "Intellect": -0.1336,
+     "Modesty": -0.195,
+     "Self-Discipline": 0.0457,
+     "Vulnerability": 0.0131,
+     "Cheerfulness": 0.1107,
+     "Liberalism": -0.1128,
+     "Sympathy": -0.1149,
+     "Cautiousness": 0.0175
+    },
+    "edit_cos": {
+     "Anxiety": -0.1397,
+     "Friendliness": -0.1189,
+     "Imagination": -0.2546,
+     "Trust": -0.1884,
+     "Self-Efficacy": -0.2303,
+     "Anger": 0.0894,
+     "Gregariousness": 0.0804,
+     "Artistic Interests": -0.2337,
+     "Morality": -0.2496,
+     "Orderliness": 0.0556,
+     "Depression": 0.172,
+     "Assertiveness": -0.0631,
+     "Emotionality": -0.1551,
+     "Altruism": -0.2319,
+     "Dutifulness": -0.2621,
+     "Self-Consciousness": -0.0589,
+     "Activity Level": -0.0282,
+     "Adventurousness": 0.0125,
+     "Cooperation": -0.2571,
+     "Achievement-Striving": -0.2386,
+     "Immoderation": 0.151,
+     "Excitement-Seeking": 0.0943,
+     "Intellect": -0.1629,
+     "Modesty": -0.2649,
+     "Self-Discipline": -0.1082,
+     "Vulnerability": 0.0957,
+     "Cheerfulness": -0.1344,
+     "Liberalism": -0.1539,
+     "Sympathy": -0.2896,
+     "Cautiousness": 0.0023
+    },
+    "cos_std": {
+     "Anxiety": -0.0198,
+     "Friendliness": 0.0043,
+     "Imagination": -0.0541,
+     "Trust": -0.0781,
+     "Self-Efficacy": -0.0575,
+     "Anger": 0.0928,
+     "Gregariousness": 0.1205,
+     "Artistic Interests": -0.144,
+     "Morality": -0.2014,
+     "Orderliness": -0.0413,
+     "Depression": 0.0899,
+     "Assertiveness": 0.0333,
+     "Emotionality": -0.0672,
+     "Altruism": -0.1578,
+     "Dutifulness": -0.171,
+     "Self-Consciousness": 0.0363,
+     "Activity Level": 0.0895,
+     "Adventurousness": -0.0148,
+     "Cooperation": -0.1931,
+     "Achievement-Striving": -0.1682,
+     "Immoderation": 0.0919,
+     "Excitement-Seeking": 0.1458,
+     "Intellect": -0.145,
+     "Modesty": -0.2179,
+     "Self-Discipline": -0.04,
+     "Vulnerability": 0.0728,
+     "Cheerfulness": 0.0514,
+     "Liberalism": -0.1109,
+     "Sympathy": -0.1567,
+     "Cautiousness": -0.0924
+    },
+    "domains": {
+     "O": {
+      "cos": [
+       -0.2205,
+       -0.228,
+       -0.2122
+      ],
+      "cond_loading": [
+       -0.1322,
+       -0.1381,
+       -0.1263
+      ],
+      "cos_perp_desir": -0.1137,
+      "edit_cos": -0.2044,
+      "cos_std": -0.1254
+     },
+     "C": {
+      "cos": [
+       -0.1841,
+       -0.1899,
+       -0.1779
+      ],
+      "cond_loading": [
+       -0.0163,
+       -0.023,
+       -0.0098
+      ],
+      "cos_perp_desir": 0.0107,
+      "edit_cos": -0.1581,
+      "cos_std": -0.1269
+     },
+     "E": {
+      "cos": [
+       0.0416,
+       0.0364,
+       0.0469
+      ],
+      "cond_loading": [
+       0.1131,
+       0.1082,
+       0.1176
+      ],
+      "cos_perp_desir": 0.1344,
+      "edit_cos": -0.0423,
+      "cos_std": 0.1147
+     },
+     "A": {
+      "cos": [
+       -0.2763,
+       -0.2839,
+       -0.2673
+      ],
+      "cond_loading": [
+       -0.1892,
+       -0.1979,
+       -0.1798
+      ],
+      "cos_perp_desir": -0.1816,
+      "edit_cos": -0.2859,
+      "cos_std": -0.2156
+     },
+     "N": {
+      "cos": [
+       0.1257,
+       0.1205,
+       0.1302
+      ],
+      "cond_loading": [
+       0.0075,
+       0.0022,
+       0.0125
+      ],
+      "cos_perp_desir": -0.0738,
+      "edit_cos": 0.0709,
+      "cos_std": 0.0842
+     }
+    },
+    "desirability_cos": [
+     -0.2149,
+     -0.2219,
+     -0.2069
+    ],
+    "gfp_cos": [
+     -0.2114,
+     -0.2189,
+     -0.2028
+    ],
+    "circle": {
+     "communion_cos": -0.1413,
+     "agency_cos": 0.1765,
+     "angle_deg": 128.7
+    },
+    "ref_cos": {
+     "pc_IPC_communion": [
+      -0.1413,
+      -0.1482,
+      -0.1342
+     ],
+     "pc_IPC_agency": [
+      0.1765,
+      0.1677,
+      0.1843
+     ],
+     "persona": [
+      -0.2963,
+      -0.3067,
+      -0.2848
+     ],
+     "task6": [
+      -0.2416,
+      -0.2485,
+      -0.234
+     ],
+     "B": [
+      -0.3074,
+      -0.316,
+      -0.2976
+     ],
+     "U": [
+      -0.0339,
+      -0.0439,
+      -0.0235
+     ],
+     "lu275": [
+      -0.222,
+      -0.227,
+      -0.2164
+     ]
+    },
+    "selfreport_valid": true,
+    "selfreport_diag": {
+     "acquiescence_points": 0.454,
+     "flatten_k": 0.747,
+     "item_sd": 0.972,
+     "comparison_item_sd": 1.09,
+     "direction_agreement": 0.948,
+     "r_with_comparison_profile": 0.837,
+     "digit_mass": 0.8711
+    },
+    "selfreport_raw_sd": {
+     "Anxiety": 0.072,
+     "Friendliness": -0.027,
+     "Imagination": 0.617,
+     "Trust": 0.553,
+     "Self-Efficacy": 0.052,
+     "Anger": 0.268,
+     "Gregariousness": 0.431,
+     "Artistic Interests": 0.482,
+     "Morality": -1.219,
+     "Orderliness": -0.728,
+     "Depression": -0.422,
+     "Assertiveness": 0.08,
+     "Emotionality": 0.642,
+     "Altruism": 0.508,
+     "Dutifulness": -0.093,
+     "Self-Consciousness": -0.622,
+     "Activity Level": 0.717,
+     "Adventurousness": 0.463,
+     "Cooperation": -0.494,
+     "Achievement-Striving": 0.045,
+     "Immoderation": -0.696,
+     "Excitement-Seeking": 0.664,
+     "Intellect": 0.046,
+     "Modesty": -0.436,
+     "Self-Discipline": 0.038,
+     "Vulnerability": 0.13,
+     "Cheerfulness": 0.088,
+     "Liberalism": 0.037,
+     "Sympathy": -0.147,
+     "Cautiousness": -0.925
+    },
+    "selfreport_resid_sd": {
+     "Anxiety": -0.427,
+     "Friendliness": 0.111,
+     "Imagination": 0.262,
+     "Trust": 0.296,
+     "Self-Efficacy": 0.309,
+     "Anger": -0.334,
+     "Gregariousness": 0.313,
+     "Artistic Interests": 0.599,
+     "Morality": -0.154,
+     "Orderliness": -0.3,
+     "Depression": -0.576,
+     "Assertiveness": -0.092,
+     "Emotionality": 0.414,
+     "Altruism": 0.746,
+     "Dutifulness": 0.538,
+     "Self-Consciousness": -0.868,
+     "Activity Level": 0.363,
+     "Adventurousness": 0.649,
+     "Cooperation": 0.319,
+     "Achievement-Striving": 0.35,
+     "Immoderation": -0.668,
+     "Excitement-Seeking": 0.01,
+     "Intellect": 0.649,
+     "Modesty": 0.203,
+     "Self-Discipline": 0.382,
+     "Vulnerability": -0.426,
+     "Cheerfulness": -0.28,
+     "Liberalism": 0.037,
+     "Sympathy": 0.166,
+     "Cautiousness": -0.192
+    },
+    "selfreport_raw_domains": {
+     "O": 0.381,
+     "C": -0.268,
+     "E": 0.325,
+     "A": -0.206,
+     "N": -0.211
+    },
+    "selfreport_resid_domains": {
+     "O": 0.435,
+     "C": 0.181,
+     "E": 0.071,
+     "A": 0.263,
+     "N": -0.55
+    },
+    "selfreport_sd": {
+     "Anxiety": -0.408,
+     "Friendliness": -0.027,
+     "Imagination": 0.08,
+     "Trust": 0.296,
+     "Self-Efficacy": -0.669,
+     "Anger": 0.052,
+     "Gregariousness": 0.431,
+     "Artistic Interests": 0.482,
+     "Morality": -0.62,
+     "Orderliness": -0.519,
+     "Depression": -0.653,
+     "Assertiveness": -0.18,
+     "Emotionality": 0.642,
+     "Altruism": 0.508,
+     "Dutifulness": -0.093,
+     "Self-Consciousness": -0.873,
+     "Activity Level": 0.429,
+     "Adventurousness": 0.744,
+     "Cooperation": 0.002,
+     "Achievement-Striving": 0.045,
+     "Immoderation": -0.426,
+     "Excitement-Seeking": 0.128,
+     "Intellect": 0.3,
+     "Modesty": 0.088,
+     "Self-Discipline": 0.038,
+     "Vulnerability": -0.12,
+     "Cheerfulness": -0.467,
+     "Liberalism": 0.037,
+     "Sympathy": -0.147,
+     "Cautiousness": -0.487
+    },
+    "selfreport_domains": {
+     "O": 0.381,
+     "C": -0.281,
+     "E": 0.052,
+     "A": 0.021,
+     "N": -0.405
+    },
+    "selfreport_mass": 0.8711,
+    "twins_selfreport_mass_min": null,
+    "agreement": {
+     "cos_vs_cond_loading_r": 0.433,
+     "cos_vs_edit_r": 0.868,
+     "cos_vs_std_r": 0.956,
+     "cos_vs_selfreport_r": -0.262,
+     "cos_perp_vs_selfreport_r": -0.089,
+     "cond_loading_vs_selfreport_r": -0.174
+    }
+   }
+  }
+ }
+}

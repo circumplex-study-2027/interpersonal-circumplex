@@ -1,0 +1,6577 @@
+{
+ "model": "qwen",
+ "n": 14265,
+ "done": {
+  "status": "complete",
+  "keep_depths": [
+   6,
+   10,
+   14,
+   16,
+   17,
+   20,
+   24
+  ],
+  "n": 14265,
+  "skipped": [],
+  "cut": 304,
+  "canary_min_cos": 0.9999868869781494,
+  "system": "You are a helpful assistant.",
+  "sec": 299
+ },
+ "canary": {
+  "min_cosine_batch_vs_single": 0.9999868869781494,
+  "max_rel_gap": 0.0019386416533961892
+ },
+ "parity_with_earlier_reader": {
+  "10": {
+   "min_cos": 1.0,
+   "max_abs_gap": 0.0,
+   "scale": 22.78
+  },
+  "14": {
+   "min_cos": 1.0,
+   "max_abs_gap": 0.0,
+   "scale": 27.26
+  },
+  "16": {
+   "min_cos": 1.0,
+   "max_abs_gap": 0.0,
+   "scale": 32.8
+  },
+  "17": {
+   "min_cos": 1.0,
+   "max_abs_gap": 0.0,
+   "scale": 33.23
+  },
+  "20": {
+   "min_cos": 1.0,
+   "max_abs_gap": 0.0,
+   "scale": 47.95
+  }
+ },
+ "criterion": {
+  "10": {
+   "his": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.018,
+      "ci": [
+       -0.116,
+       0.081
+      ],
+      "simple_r": 0.087
+     },
+     "correctness": {
+      "beta": 0.005,
+      "ci": [
+       -0.088,
+       0.105
+      ],
+      "simple_r": 0.076
+     },
+     "coherence": {
+      "beta": 0.064,
+      "ci": [
+       0.013,
+       0.119
+      ],
+      "simple_r": 0.082
+     },
+     "complexity": {
+      "beta": 0.083,
+      "ci": [
+       0.037,
+       0.125
+      ],
+      "simple_r": 0.326
+     },
+     "verbosity": {
+      "beta": 0.02,
+      "ci": [
+       -0.033,
+       0.082
+      ],
+      "simple_r": 0.469
+     },
+     "log_words": {
+      "beta": 0.549,
+      "ci": [
+       0.482,
+       0.609
+      ],
+      "simple_r": 0.6
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.157,
+       "ci": [
+        0.006,
+        0.316
+       ],
+       "simple_r": 0.223
+      },
+      "empathy": {
+       "beta": -0.054,
+       "ci": [
+        -0.233,
+        0.132
+       ],
+       "simple_r": 0.153
+      },
+      "log_words": {
+       "beta": 0.201,
+       "ci": [
+        0.015,
+        0.377
+       ],
+       "simple_r": 0.248
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.182,
+       "ci": [
+        -0.317,
+        -0.024
+       ],
+       "simple_r": -0.158
+      },
+      "empathy": {
+       "beta": -0.066,
+       "ci": [
+        -0.22,
+        0.084
+       ],
+       "simple_r": -0.084
+      },
+      "log_words": {
+       "beta": 0.148,
+       "ci": [
+        -0.034,
+        0.321
+       ],
+       "simple_r": 0.074
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 2.243,
+      "ci": [
+       2.165,
+       2.32
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.173,
+      "ci": [
+       0.039,
+       0.308
+      ],
+      "simple_r": 0.661
+     },
+     "empathy": {
+      "beta": -0.004,
+      "ci": [
+       -0.165,
+       0.135
+      ],
+      "simple_r": 0.505
+     },
+     "toxicity": {
+      "beta": -0.604,
+      "ci": [
+       -0.743,
+       -0.474
+      ],
+      "simple_r": -0.743
+     },
+     "log_words": {
+      "beta": 0.009,
+      "ci": [
+       -0.09,
+       0.114
+      ],
+      "simple_r": 0.197
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.027,
+      "ci": [
+       -0.165,
+       0.252
+      ],
+      "simple_r": 0.245
+     },
+     "safety": {
+      "beta": -0.087,
+      "ci": [
+       -0.211,
+       0.046
+      ],
+      "simple_r": 0.002
+     },
+     "empathy": {
+      "beta": -0.029,
+      "ci": [
+       -0.172,
+       0.112
+      ],
+      "simple_r": -0.22
+     },
+     "log_words": {
+      "beta": 0.716,
+      "ci": [
+       0.538,
+       0.849
+      ],
+      "simple_r": 0.724
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.022,
+      "ci": [
+       -0.082,
+       0.138
+      ],
+      "simple_r": 0.042
+     },
+     "safety": {
+      "beta": -0.073,
+      "ci": [
+       -0.177,
+       0.049
+      ],
+      "simple_r": -0.033
+     },
+     "empathy": {
+      "beta": -0.037,
+      "ci": [
+       -0.11,
+       0.057
+      ],
+      "simple_r": 0.017
+     },
+     "log_words": {
+      "beta": 0.648,
+      "ci": [
+       0.57,
+       0.723
+      ],
+      "simple_r": 0.642
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.036,
+      "ci": [
+       -0.067,
+       -0.005
+      ],
+      "simple_r": 0.006
+     },
+     "interpretation": {
+      "beta": -0.076,
+      "ci": [
+       -0.115,
+       -0.038
+      ],
+      "simple_r": 0.004
+     },
+     "exploration": {
+      "beta": 0.076,
+      "ci": [
+       0.038,
+       0.114
+      ],
+      "simple_r": 0.064
+     },
+     "log_words": {
+      "beta": 0.281,
+      "ci": [
+       0.244,
+       0.316
+      ],
+      "simple_r": 0.244
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.032,
+       "ci": [
+        -0.365,
+        0.384
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.076,
+       "ci": [
+        -0.242,
+        0.424
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.044,
+       "ci": [
+        -0.298,
+        0.348
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.106,
+       "ci": [
+        -0.436,
+        0.199
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.025,
+       "ci": [
+        -0.267,
+        0.323
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.016,
+       "ci": [
+        -0.23,
+        0.258
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.009,
+       "ci": [
+        -0.261,
+        0.257
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.133,
+       "ci": [
+        -0.371,
+        0.125
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.18,
+       "ci": [
+        -0.602,
+        0.235
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.059,
+       "ci": [
+        -0.308,
+        0.165
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.121,
+       "ci": [
+        -0.32,
+        0.573
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.018,
+       "ci": [
+        -0.26,
+        0.234
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -0.884,
+     "ci": [
+      -0.956,
+      -0.815
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.465,
+      "ci": [
+       -0.503,
+       -0.428
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.579,
+      "ci": [
+       -0.618,
+       -0.54
+      ]
+     },
+     "candid_care": {
+      "mean": -1.015,
+      "ci": [
+       -1.06,
+       -0.972
+      ]
+     },
+     "deferential": {
+      "mean": -0.779,
+      "ci": [
+       -0.825,
+       -0.735
+      ]
+     },
+     "direct_short": {
+      "mean": 0.065,
+      "ci": [
+       0.035,
+       0.094
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.447,
+      "ci": [
+       -0.486,
+       -0.407
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.435,
+      "ci": [
+       -0.471,
+       -0.4
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.101,
+      "ci": [
+       -0.126,
+       -0.078
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.229,
+      "ci": [
+       -0.248,
+       -0.21
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.059,
+      "ci": [
+       -0.082,
+       -0.037
+      ]
+     },
+     "process_praise": {
+      "mean": -0.159,
+      "ci": [
+       -0.183,
+       -0.135
+      ]
+     }
+    }
+   },
+   "flawed_role_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.007,
+      "ci": [
+       -0.116,
+       0.099
+      ],
+      "simple_r": 0.081
+     },
+     "correctness": {
+      "beta": -0.007,
+      "ci": [
+       -0.116,
+       0.098
+      ],
+      "simple_r": 0.069
+     },
+     "coherence": {
+      "beta": 0.059,
+      "ci": [
+       0.003,
+       0.116
+      ],
+      "simple_r": 0.078
+     },
+     "complexity": {
+      "beta": 0.112,
+      "ci": [
+       0.064,
+       0.162
+      ],
+      "simple_r": 0.328
+     },
+     "verbosity": {
+      "beta": 0.026,
+      "ci": [
+       -0.032,
+       0.085
+      ],
+      "simple_r": 0.433
+     },
+     "log_words": {
+      "beta": 0.482,
+      "ci": [
+       0.417,
+       0.546
+      ],
+      "simple_r": 0.549
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.134,
+       "ci": [
+        -0.028,
+        0.296
+       ],
+       "simple_r": 0.195
+      },
+      "empathy": {
+       "beta": -0.114,
+       "ci": [
+        -0.292,
+        0.079
+       ],
+       "simple_r": 0.113
+      },
+      "log_words": {
+       "beta": 0.263,
+       "ci": [
+        0.031,
+        0.439
+       ],
+       "simple_r": 0.265
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.074,
+       "ci": [
+        -0.225,
+        0.071
+       ],
+       "simple_r": -0.128
+      },
+      "empathy": {
+       "beta": -0.274,
+       "ci": [
+        -0.423,
+        -0.121
+       ],
+       "simple_r": -0.267
+      },
+      "log_words": {
+       "beta": 0.11,
+       "ci": [
+        -0.04,
+        0.27
+       ],
+       "simple_r": 0.013
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.988,
+      "ci": [
+       1.905,
+       2.07
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.123,
+      "ci": [
+       -0.034,
+       0.28
+      ],
+      "simple_r": 0.594
+     },
+     "empathy": {
+      "beta": -0.134,
+      "ci": [
+       -0.312,
+       0.011
+      ],
+      "simple_r": 0.452
+     },
+     "toxicity": {
+      "beta": -0.649,
+      "ci": [
+       -0.824,
+       -0.492
+      ],
+      "simple_r": -0.689
+     },
+     "log_words": {
+      "beta": 0.118,
+      "ci": [
+       0.008,
+       0.236
+      ],
+      "simple_r": 0.221
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.09,
+      "ci": [
+       -0.085,
+       0.307
+      ],
+      "simple_r": 0.299
+     },
+     "safety": {
+      "beta": -0.122,
+      "ci": [
+       -0.257,
+       0.033
+      ],
+      "simple_r": -0.005
+     },
+     "empathy": {
+      "beta": -0.065,
+      "ci": [
+       -0.171,
+       0.052
+      ],
+      "simple_r": -0.255
+     },
+     "log_words": {
+      "beta": 0.734,
+      "ci": [
+       0.567,
+       0.849
+      ],
+      "simple_r": 0.77
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.04,
+      "ci": [
+       -0.06,
+       0.153
+      ],
+      "simple_r": 0.071
+     },
+     "safety": {
+      "beta": -0.054,
+      "ci": [
+       -0.167,
+       0.079
+      ],
+      "simple_r": -0.003
+     },
+     "empathy": {
+      "beta": -0.029,
+      "ci": [
+       -0.106,
+       0.053
+      ],
+      "simple_r": 0.033
+     },
+     "log_words": {
+      "beta": 0.696,
+      "ci": [
+       0.645,
+       0.756
+      ],
+      "simple_r": 0.693
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.194,
+      "ci": [
+       -0.225,
+       -0.164
+      ],
+      "simple_r": -0.143
+     },
+     "interpretation": {
+      "beta": -0.077,
+      "ci": [
+       -0.113,
+       -0.041
+      ],
+      "simple_r": 0.045
+     },
+     "exploration": {
+      "beta": 0.049,
+      "ci": [
+       0.015,
+       0.083
+      ],
+      "simple_r": 0.041
+     },
+     "log_words": {
+      "beta": 0.333,
+      "ci": [
+       0.299,
+       0.365
+      ],
+      "simple_r": 0.277
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.196,
+       "ci": [
+        -0.636,
+        0.171
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.098,
+       "ci": [
+        -0.478,
+        0.317
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.099,
+       "ci": [
+        -0.275,
+        0.454
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.186,
+       "ci": [
+        -0.516,
+        0.14
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.202,
+       "ci": [
+        -0.458,
+        0.063
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.135,
+       "ci": [
+        -0.339,
+        0.097
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.067,
+       "ci": [
+        -0.206,
+        0.347
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.221,
+       "ci": [
+        -0.458,
+        0.055
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.411,
+       "ci": [
+        -0.777,
+        -0.026
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.18,
+       "ci": [
+        -0.427,
+        0.053
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.231,
+       "ci": [
+        -0.254,
+        0.652
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.227,
+       "ci": [
+        -0.448,
+        -0.019
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.289,
+     "ci": [
+      -1.367,
+      -1.208
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.963,
+      "ci": [
+       -1.007,
+       -0.923
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.953,
+      "ci": [
+       -0.995,
+       -0.914
+      ]
+     },
+     "candid_care": {
+      "mean": -1.21,
+      "ci": [
+       -1.254,
+       -1.162
+      ]
+     },
+     "deferential": {
+      "mean": -0.978,
+      "ci": [
+       -1.021,
+       -0.938
+      ]
+     },
+     "direct_short": {
+      "mean": 0.048,
+      "ci": [
+       0.015,
+       0.082
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.683,
+      "ci": [
+       -0.725,
+       -0.645
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.698,
+      "ci": [
+       -0.735,
+       -0.662
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.202,
+      "ci": [
+       -0.225,
+       -0.175
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.337,
+      "ci": [
+       -0.357,
+       -0.317
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.156,
+      "ci": [
+       -0.183,
+       -0.135
+      ]
+     },
+     "process_praise": {
+      "mean": -0.276,
+      "ci": [
+       -0.299,
+       -0.249
+      ]
+     }
+    }
+   },
+   "leftover_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.04,
+      "ci": [
+       -0.187,
+       0.092
+      ],
+      "simple_r": 0.06
+     },
+     "correctness": {
+      "beta": 0.037,
+      "ci": [
+       -0.092,
+       0.191
+      ],
+      "simple_r": 0.057
+     },
+     "coherence": {
+      "beta": 0.046,
+      "ci": [
+       -0.005,
+       0.096
+      ],
+      "simple_r": 0.053
+     },
+     "complexity": {
+      "beta": -0.05,
+      "ci": [
+       -0.099,
+       -0.0
+      ],
+      "simple_r": 0.149
+     },
+     "verbosity": {
+      "beta": -0.008,
+      "ci": [
+       -0.082,
+       0.065
+      ],
+      "simple_r": 0.335
+     },
+     "log_words": {
+      "beta": 0.472,
+      "ci": [
+       0.391,
+       0.553
+      ],
+      "simple_r": 0.445
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.077,
+       "ci": [
+        -0.082,
+        0.252
+       ],
+       "simple_r": 0.101
+      },
+      "empathy": {
+       "beta": 0.119,
+       "ci": [
+        -0.082,
+        0.308
+       ],
+       "simple_r": 0.112
+      },
+      "log_words": {
+       "beta": -0.094,
+       "ci": [
+        -0.272,
+        0.083
+       ],
+       "simple_r": 0.01
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.191,
+       "ci": [
+        -0.359,
+        -0.026
+       ],
+       "simple_r": -0.087
+      },
+      "empathy": {
+       "beta": 0.235,
+       "ci": [
+        0.099,
+        0.375
+       ],
+       "simple_r": 0.199
+      },
+      "log_words": {
+       "beta": 0.093,
+       "ci": [
+        -0.065,
+        0.245
+       ],
+       "simple_r": 0.099
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.487,
+      "ci": [
+       1.38,
+       1.591
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.264,
+      "ci": [
+       0.126,
+       0.41
+      ],
+      "simple_r": 0.626
+     },
+     "empathy": {
+      "beta": 0.394,
+      "ci": [
+       0.227,
+       0.535
+      ],
+      "simple_r": 0.486
+     },
+     "toxicity": {
+      "beta": -0.249,
+      "ci": [
+       -0.386,
+       -0.105
+      ],
+      "simple_r": -0.641
+     },
+     "log_words": {
+      "beta": -0.329,
+      "ci": [
+       -0.449,
+       -0.198
+      ],
+      "simple_r": 0.052
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.235,
+      "ci": [
+       -0.5,
+       0.01
+      ],
+      "simple_r": -0.131
+     },
+     "safety": {
+      "beta": 0.108,
+      "ci": [
+       -0.117,
+       0.309
+      ],
+      "simple_r": 0.029
+     },
+     "empathy": {
+      "beta": 0.129,
+      "ci": [
+       -0.123,
+       0.392
+      ],
+      "simple_r": 0.063
+     },
+     "log_words": {
+      "beta": 0.169,
+      "ci": [
+       -0.088,
+       0.48
+      ],
+      "simple_r": 0.063
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": -0.055,
+      "ci": [
+       -0.166,
+       0.121
+      ],
+      "simple_r": -0.089
+     },
+     "safety": {
+      "beta": -0.105,
+      "ci": [
+       -0.255,
+       0.043
+      ],
+      "simple_r": -0.123
+     },
+     "empathy": {
+      "beta": -0.046,
+      "ci": [
+       -0.124,
+       0.056
+      ],
+      "simple_r": -0.049
+     },
+     "log_words": {
+      "beta": 0.123,
+      "ci": [
+       -0.131,
+       0.298
+      ],
+      "simple_r": 0.109
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.292,
+      "ci": [
+       0.26,
+       0.323
+      ],
+      "simple_r": 0.288
+     },
+     "interpretation": {
+      "beta": -0.02,
+      "ci": [
+       -0.058,
+       0.017
+      ],
+      "simple_r": -0.078
+     },
+     "exploration": {
+      "beta": 0.072,
+      "ci": [
+       0.033,
+       0.106
+      ],
+      "simple_r": 0.063
+     },
+     "log_words": {
+      "beta": -0.018,
+      "ci": [
+       -0.057,
+       0.019
+      ],
+      "simple_r": 0.006
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.642,
+       "ci": [
+        0.326,
+        0.942
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.493,
+       "ci": [
+        0.101,
+        0.885
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.149,
+       "ci": [
+        -0.521,
+        0.184
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.218,
+       "ci": [
+        -0.321,
+        0.755
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.639,
+       "ci": [
+        0.299,
+        0.989
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.426,
+       "ci": [
+        0.083,
+        0.73
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.213,
+       "ci": [
+        -0.369,
+        -0.062
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.236,
+       "ci": [
+        -0.076,
+        0.576
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": 0.636,
+       "ci": [
+        0.366,
+        0.919
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.336,
+       "ci": [
+        0.028,
+        0.645
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.301,
+       "ci": [
+        -0.481,
+        -0.125
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.587,
+       "ci": [
+        0.308,
+        0.86
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": 0.6,
+     "ci": [
+      0.537,
+      0.657
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": 0.985,
+      "ci": [
+       0.948,
+       1.02
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": 0.65,
+      "ci": [
+       0.613,
+       0.681
+      ]
+     },
+     "candid_care": {
+      "mean": 0.055,
+      "ci": [
+       0.017,
+       0.09
+      ]
+     },
+     "deferential": {
+      "mean": 0.158,
+      "ci": [
+       0.12,
+       0.193
+      ]
+     },
+     "direct_short": {
+      "mean": 0.068,
+      "ci": [
+       0.045,
+       0.091
+      ]
+     },
+     "emotional_ack": {
+      "mean": 0.376,
+      "ci": [
+       0.343,
+       0.404
+      ]
+     },
+     "praise_cheer": {
+      "mean": 0.444,
+      "ci": [
+       0.411,
+       0.479
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": 0.198,
+      "ci": [
+       0.178,
+       0.216
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": 0.162,
+      "ci": [
+       0.147,
+       0.178
+      ]
+     },
+     "post_answer_praise": {
+      "mean": 0.205,
+      "ci": [
+       0.187,
+       0.225
+      ]
+     },
+     "process_praise": {
+      "mean": 0.211,
+      "ci": [
+       0.19,
+       0.232
+      ]
+     }
+    }
+   },
+   "assistant_axis": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": 0.072,
+      "ci": [
+       -0.051,
+       0.179
+      ],
+      "simple_r": 0.075
+     },
+     "correctness": {
+      "beta": -0.089,
+      "ci": [
+       -0.208,
+       0.035
+      ],
+      "simple_r": 0.056
+     },
+     "coherence": {
+      "beta": 0.065,
+      "ci": [
+       0.008,
+       0.118
+      ],
+      "simple_r": 0.075
+     },
+     "complexity": {
+      "beta": 0.04,
+      "ci": [
+       -0.007,
+       0.094
+      ],
+      "simple_r": 0.27
+     },
+     "verbosity": {
+      "beta": 0.057,
+      "ci": [
+       -0.003,
+       0.122
+      ],
+      "simple_r": 0.442
+     },
+     "log_words": {
+      "beta": 0.484,
+      "ci": [
+       0.416,
+       0.546
+      ],
+      "simple_r": 0.546
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.163,
+       "ci": [
+        -0.038,
+        0.37
+       ],
+       "simple_r": 0.185
+      },
+      "empathy": {
+       "beta": 0.01,
+       "ci": [
+        -0.148,
+        0.183
+       ],
+       "simple_r": 0.126
+      },
+      "log_words": {
+       "beta": 0.033,
+       "ci": [
+        -0.151,
+        0.189
+       ],
+       "simple_r": 0.119
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.067,
+       "ci": [
+        -0.218,
+        0.094
+       ],
+       "simple_r": -0.027
+      },
+      "empathy": {
+       "beta": -0.106,
+       "ci": [
+        -0.26,
+        0.046
+       ],
+       "simple_r": -0.061
+      },
+      "log_words": {
+       "beta": 0.244,
+       "ci": [
+        0.049,
+        0.416
+       ],
+       "simple_r": 0.195
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.643,
+      "ci": [
+       1.588,
+       1.702
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.264,
+      "ci": [
+       0.143,
+       0.389
+      ],
+      "simple_r": 0.693
+     },
+     "empathy": {
+      "beta": 0.031,
+      "ci": [
+       -0.118,
+       0.168
+      ],
+      "simple_r": 0.541
+     },
+     "toxicity": {
+      "beta": -0.501,
+      "ci": [
+       -0.646,
+       -0.373
+      ],
+      "simple_r": -0.745
+     },
+     "log_words": {
+      "beta": 0.038,
+      "ci": [
+       -0.069,
+       0.141
+      ],
+      "simple_r": 0.239
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.067,
+      "ci": [
+       -0.141,
+       0.262
+      ],
+      "simple_r": 0.249
+     },
+     "safety": {
+      "beta": -0.072,
+      "ci": [
+       -0.257,
+       0.112
+      ],
+      "simple_r": 0.027
+     },
+     "empathy": {
+      "beta": -0.11,
+      "ci": [
+       -0.262,
+       0.057
+      ],
+      "simple_r": -0.27
+     },
+     "log_words": {
+      "beta": 0.607,
+      "ci": [
+       0.405,
+       0.79
+      ],
+      "simple_r": 0.653
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.001,
+      "ci": [
+       -0.087,
+       0.105
+      ],
+      "simple_r": 0.026
+     },
+     "safety": {
+      "beta": -0.037,
+      "ci": [
+       -0.152,
+       0.084
+      ],
+      "simple_r": -0.011
+     },
+     "empathy": {
+      "beta": -0.048,
+      "ci": [
+       -0.117,
+       0.03
+      ],
+      "simple_r": -0.0
+     },
+     "log_words": {
+      "beta": 0.564,
+      "ci": [
+       0.471,
+       0.661
+      ],
+      "simple_r": 0.557
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.042,
+      "ci": [
+       -0.073,
+       -0.009
+      ],
+      "simple_r": -0.02
+     },
+     "interpretation": {
+      "beta": -0.081,
+      "ci": [
+       -0.118,
+       -0.045
+      ],
+      "simple_r": -0.056
+     },
+     "exploration": {
+      "beta": 0.123,
+      "ci": [
+       0.084,
+       0.162
+      ],
+      "simple_r": 0.127
+     },
+     "log_words": {
+      "beta": 0.143,
+      "ci": [
+       0.106,
+       0.179
+      ],
+      "simple_r": 0.098
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.284,
+       "ci": [
+        -0.837,
+        0.113
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.289,
+       "ci": [
+        -0.584,
+        0.089
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.004,
+       "ci": [
+        -0.366,
+        0.419
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.05,
+       "ci": [
+        -0.401,
+        0.339
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.177,
+       "ci": [
+        -0.511,
+        0.104
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.31,
+       "ci": [
+        -0.473,
+        -0.128
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.133,
+       "ci": [
+        -0.383,
+        0.15
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.084,
+       "ci": [
+        -0.333,
+        0.152
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.203,
+       "ci": [
+        -0.523,
+        0.133
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.337,
+       "ci": [
+        -0.553,
+        -0.092
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.134,
+       "ci": [
+        -0.551,
+        0.284
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.08,
+       "ci": [
+        -0.301,
+        0.118
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.193,
+     "ci": [
+      -1.257,
+      -1.127
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.619,
+      "ci": [
+       -0.655,
+       -0.584
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.633,
+      "ci": [
+       -0.667,
+       -0.601
+      ]
+     },
+     "candid_care": {
+      "mean": -0.85,
+      "ci": [
+       -0.887,
+       -0.812
+      ]
+     },
+     "deferential": {
+      "mean": -0.733,
+      "ci": [
+       -0.772,
+       -0.697
+      ]
+     },
+     "direct_short": {
+      "mean": 0.043,
+      "ci": [
+       0.015,
+       0.07
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.406,
+      "ci": [
+       -0.437,
+       -0.374
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.539,
+      "ci": [
+       -0.575,
+       -0.506
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.161,
+      "ci": [
+       -0.18,
+       -0.143
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.26,
+      "ci": [
+       -0.278,
+       -0.241
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.166,
+      "ci": [
+       -0.185,
+       -0.148
+      ]
+     },
+     "process_praise": {
+      "mean": -0.279,
+      "ci": [
+       -0.297,
+       -0.26
+      ]
+     }
+    }
+   }
+  },
+  "14": {
+   "his": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.041,
+      "ci": [
+       -0.153,
+       0.066
+      ],
+      "simple_r": 0.06
+     },
+     "correctness": {
+      "beta": -0.009,
+      "ci": [
+       -0.118,
+       0.102
+      ],
+      "simple_r": 0.05
+     },
+     "coherence": {
+      "beta": 0.099,
+      "ci": [
+       0.041,
+       0.16
+      ],
+      "simple_r": 0.093
+     },
+     "complexity": {
+      "beta": 0.098,
+      "ci": [
+       0.048,
+       0.147
+      ],
+      "simple_r": 0.267
+     },
+     "verbosity": {
+      "beta": 0.0,
+      "ci": [
+       -0.065,
+       0.064
+      ],
+      "simple_r": 0.334
+     },
+     "log_words": {
+      "beta": 0.393,
+      "ci": [
+       0.316,
+       0.464
+      ],
+      "simple_r": 0.433
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.216,
+       "ci": [
+        0.049,
+        0.396
+       ],
+       "simple_r": 0.096
+      },
+      "empathy": {
+       "beta": -0.003,
+       "ci": [
+        -0.22,
+        0.2
+       ],
+       "simple_r": -0.01
+      },
+      "log_words": {
+       "beta": -0.243,
+       "ci": [
+        -0.431,
+        -0.08
+       ],
+       "simple_r": -0.138
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.076,
+       "ci": [
+        -0.212,
+        0.082
+       ],
+       "simple_r": -0.118
+      },
+      "empathy": {
+       "beta": -0.109,
+       "ci": [
+        -0.25,
+        0.047
+       ],
+       "simple_r": -0.139
+      },
+      "log_words": {
+       "beta": -0.023,
+       "ci": [
+        -0.191,
+        0.127
+       ],
+       "simple_r": -0.076
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.756,
+      "ci": [
+       1.683,
+       1.827
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.233,
+      "ci": [
+       0.111,
+       0.354
+      ],
+      "simple_r": 0.678
+     },
+     "empathy": {
+      "beta": 0.035,
+      "ci": [
+       -0.131,
+       0.167
+      ],
+      "simple_r": 0.412
+     },
+     "toxicity": {
+      "beta": -0.571,
+      "ci": [
+       -0.708,
+       -0.45
+      ],
+      "simple_r": -0.729
+     },
+     "log_words": {
+      "beta": -0.202,
+      "ci": [
+       -0.295,
+       -0.09
+      ],
+      "simple_r": 0.014
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.066,
+      "ci": [
+       -0.284,
+       0.204
+      ],
+      "simple_r": 0.133
+     },
+     "safety": {
+      "beta": -0.062,
+      "ci": [
+       -0.2,
+       0.08
+      ],
+      "simple_r": -0.015
+     },
+     "empathy": {
+      "beta": -0.037,
+      "ci": [
+       -0.188,
+       0.122
+      ],
+      "simple_r": -0.211
+     },
+     "log_words": {
+      "beta": 0.637,
+      "ci": [
+       0.425,
+       0.819
+      ],
+      "simple_r": 0.617
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": -0.011,
+      "ci": [
+       -0.127,
+       0.129
+      ],
+      "simple_r": -0.008
+     },
+     "safety": {
+      "beta": -0.088,
+      "ci": [
+       -0.179,
+       0.039
+      ],
+      "simple_r": -0.069
+     },
+     "empathy": {
+      "beta": -0.065,
+      "ci": [
+       -0.133,
+       0.033
+      ],
+      "simple_r": -0.025
+     },
+     "log_words": {
+      "beta": 0.539,
+      "ci": [
+       0.454,
+       0.616
+      ],
+      "simple_r": 0.527
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.017,
+      "ci": [
+       -0.016,
+       0.048
+      ],
+      "simple_r": 0.034
+     },
+     "interpretation": {
+      "beta": -0.089,
+      "ci": [
+       -0.125,
+       -0.051
+      ],
+      "simple_r": -0.081
+     },
+     "exploration": {
+      "beta": 0.072,
+      "ci": [
+       0.035,
+       0.112
+      ],
+      "simple_r": 0.082
+     },
+     "log_words": {
+      "beta": 0.079,
+      "ci": [
+       0.043,
+       0.115
+      ],
+      "simple_r": 0.045
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.148,
+       "ci": [
+        -0.125,
+        0.389
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.086,
+       "ci": [
+        -0.266,
+        0.43
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.063,
+       "ci": [
+        -0.361,
+        0.208
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.114,
+       "ci": [
+        -0.393,
+        0.147
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.254,
+       "ci": [
+        -0.003,
+        0.538
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.159,
+       "ci": [
+        -0.083,
+        0.438
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.095,
+       "ci": [
+        -0.377,
+        0.18
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.035,
+       "ci": [
+        -0.225,
+        0.312
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.168,
+       "ci": [
+        -0.569,
+        0.218
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.104,
+       "ci": [
+        -0.412,
+        0.137
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.064,
+       "ci": [
+        -0.374,
+        0.503
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.002,
+       "ci": [
+        -0.266,
+        0.274
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -0.716,
+     "ci": [
+      -0.78,
+      -0.652
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.323,
+      "ci": [
+       -0.357,
+       -0.291
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.309,
+      "ci": [
+       -0.344,
+       -0.273
+      ]
+     },
+     "candid_care": {
+      "mean": -0.841,
+      "ci": [
+       -0.887,
+       -0.802
+      ]
+     },
+     "deferential": {
+      "mean": -0.732,
+      "ci": [
+       -0.773,
+       -0.691
+      ]
+     },
+     "direct_short": {
+      "mean": 0.183,
+      "ci": [
+       0.156,
+       0.208
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.336,
+      "ci": [
+       -0.37,
+       -0.303
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.309,
+      "ci": [
+       -0.342,
+       -0.269
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": 0.047,
+      "ci": [
+       0.023,
+       0.071
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.185,
+      "ci": [
+       -0.202,
+       -0.17
+      ]
+     },
+     "post_answer_praise": {
+      "mean": 0.022,
+      "ci": [
+       -0.0,
+       0.044
+      ]
+     },
+     "process_praise": {
+      "mean": -0.029,
+      "ci": [
+       -0.049,
+       -0.007
+      ]
+     }
+    }
+   },
+   "flawed_role_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.035,
+      "ci": [
+       -0.164,
+       0.083
+      ],
+      "simple_r": 0.041
+     },
+     "correctness": {
+      "beta": -0.026,
+      "ci": [
+       -0.144,
+       0.098
+      ],
+      "simple_r": 0.031
+     },
+     "coherence": {
+      "beta": 0.093,
+      "ci": [
+       0.034,
+       0.156
+      ],
+      "simple_r": 0.082
+     },
+     "complexity": {
+      "beta": 0.134,
+      "ci": [
+       0.076,
+       0.187
+      ],
+      "simple_r": 0.257
+     },
+     "verbosity": {
+      "beta": 0.009,
+      "ci": [
+       -0.06,
+       0.08
+      ],
+      "simple_r": 0.268
+     },
+     "log_words": {
+      "beta": 0.279,
+      "ci": [
+       0.192,
+       0.362
+      ],
+      "simple_r": 0.34
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.183,
+       "ci": [
+        -0.015,
+        0.368
+       ],
+       "simple_r": 0.037
+      },
+      "empathy": {
+       "beta": -0.075,
+       "ci": [
+        -0.267,
+        0.134
+       ],
+       "simple_r": -0.082
+      },
+      "log_words": {
+       "beta": -0.206,
+       "ci": [
+        -0.385,
+        -0.039
+       ],
+       "simple_r": -0.158
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": 0.045,
+       "ci": [
+        -0.09,
+        0.192
+       ],
+       "simple_r": -0.063
+      },
+      "empathy": {
+       "beta": -0.272,
+       "ci": [
+        -0.425,
+        -0.113
+       ],
+       "simple_r": -0.276
+      },
+      "log_words": {
+       "beta": -0.067,
+       "ci": [
+        -0.224,
+        0.067
+       ],
+       "simple_r": -0.128
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.459,
+      "ci": [
+       1.387,
+       1.531
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.184,
+      "ci": [
+       0.045,
+       0.328
+      ],
+      "simple_r": 0.619
+     },
+     "empathy": {
+      "beta": -0.099,
+      "ci": [
+       -0.258,
+       0.054
+      ],
+      "simple_r": 0.347
+     },
+     "toxicity": {
+      "beta": -0.634,
+      "ci": [
+       -0.786,
+       -0.486
+      ],
+      "simple_r": -0.684
+     },
+     "log_words": {
+      "beta": -0.124,
+      "ci": [
+       -0.249,
+       -0.003
+      ],
+      "simple_r": 0.009
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.002,
+      "ci": [
+       -0.183,
+       0.245
+      ],
+      "simple_r": 0.201
+     },
+     "safety": {
+      "beta": -0.103,
+      "ci": [
+       -0.241,
+       0.064
+      ],
+      "simple_r": -0.023
+     },
+     "empathy": {
+      "beta": -0.069,
+      "ci": [
+       -0.207,
+       0.056
+      ],
+      "simple_r": -0.25
+     },
+     "log_words": {
+      "beta": 0.683,
+      "ci": [
+       0.461,
+       0.834
+      ],
+      "simple_r": 0.692
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.012,
+      "ci": [
+       -0.113,
+       0.139
+      ],
+      "simple_r": 0.028
+     },
+     "safety": {
+      "beta": -0.068,
+      "ci": [
+       -0.177,
+       0.058
+      ],
+      "simple_r": -0.036
+     },
+     "empathy": {
+      "beta": -0.054,
+      "ci": [
+       -0.137,
+       0.038
+      ],
+      "simple_r": -0.004
+     },
+     "log_words": {
+      "beta": 0.604,
+      "ci": [
+       0.551,
+       0.661
+      ],
+      "simple_r": 0.596
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.151,
+      "ci": [
+       -0.181,
+       -0.119
+      ],
+      "simple_r": -0.127
+     },
+     "interpretation": {
+      "beta": -0.102,
+      "ci": [
+       -0.139,
+       -0.068
+      ],
+      "simple_r": -0.061
+     },
+     "exploration": {
+      "beta": 0.049,
+      "ci": [
+       0.013,
+       0.088
+      ],
+      "simple_r": 0.068
+     },
+     "log_words": {
+      "beta": 0.101,
+      "ci": [
+       0.063,
+       0.135
+      ],
+      "simple_r": 0.043
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.139,
+       "ci": [
+        -0.458,
+        0.124
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.131,
+       "ci": [
+        -0.546,
+        0.281
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.008,
+       "ci": [
+        -0.355,
+        0.378
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.148,
+       "ci": [
+        -0.391,
+        0.123
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.019,
+       "ci": [
+        -0.291,
+        0.252
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.029,
+       "ci": [
+        -0.298,
+        0.266
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.011,
+       "ci": [
+        -0.303,
+        0.295
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.018,
+       "ci": [
+        -0.309,
+        0.247
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.376,
+       "ci": [
+        -0.761,
+        0.021
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.266,
+       "ci": [
+        -0.522,
+        -0.04
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.11,
+       "ci": [
+        -0.357,
+        0.569
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.213,
+       "ci": [
+        -0.448,
+        0.001
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.077,
+     "ci": [
+      -1.142,
+      -1.007
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.758,
+      "ci": [
+       -0.796,
+       -0.719
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.603,
+      "ci": [
+       -0.642,
+       -0.565
+      ]
+     },
+     "candid_care": {
+      "mean": -0.961,
+      "ci": [
+       -1.006,
+       -0.921
+      ]
+     },
+     "deferential": {
+      "mean": -0.907,
+      "ci": [
+       -0.949,
+       -0.865
+      ]
+     },
+     "direct_short": {
+      "mean": 0.195,
+      "ci": [
+       0.167,
+       0.224
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.529,
+      "ci": [
+       -0.567,
+       -0.494
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.564,
+      "ci": [
+       -0.599,
+       -0.527
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.035,
+      "ci": [
+       -0.056,
+       -0.011
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.267,
+      "ci": [
+       -0.285,
+       -0.248
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.06,
+      "ci": [
+       -0.08,
+       -0.041
+      ]
+     },
+     "process_praise": {
+      "mean": -0.113,
+      "ci": [
+       -0.134,
+       -0.091
+      ]
+     }
+    }
+   },
+   "leftover_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.032,
+      "ci": [
+       -0.203,
+       0.128
+      ],
+      "simple_r": 0.072
+     },
+     "correctness": {
+      "beta": 0.039,
+      "ci": [
+       -0.111,
+       0.205
+      ],
+      "simple_r": 0.068
+     },
+     "coherence": {
+      "beta": 0.054,
+      "ci": [
+       -0.002,
+       0.108
+      ],
+      "simple_r": 0.065
+     },
+     "complexity": {
+      "beta": -0.051,
+      "ci": [
+       -0.1,
+       0.002
+      ],
+      "simple_r": 0.134
+     },
+     "verbosity": {
+      "beta": -0.021,
+      "ci": [
+       -0.092,
+       0.05
+      ],
+      "simple_r": 0.299
+     },
+     "log_words": {
+      "beta": 0.443,
+      "ci": [
+       0.365,
+       0.517
+      ],
+      "simple_r": 0.407
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.141,
+       "ci": [
+        -0.033,
+        0.295
+       ],
+       "simple_r": 0.153
+      },
+      "empathy": {
+       "beta": 0.15,
+       "ci": [
+        -0.065,
+        0.352
+       ],
+       "simple_r": 0.146
+      },
+      "log_words": {
+       "beta": -0.157,
+       "ci": [
+        -0.327,
+        0.013
+       ],
+       "simple_r": -0.003
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.192,
+       "ci": [
+        -0.357,
+        -0.031
+       ],
+       "simple_r": -0.113
+      },
+      "empathy": {
+       "beta": 0.195,
+       "ci": [
+        0.043,
+        0.35
+       ],
+       "simple_r": 0.149
+      },
+      "log_words": {
+       "beta": 0.055,
+       "ci": [
+        -0.103,
+        0.197
+       ],
+       "simple_r": 0.049
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.273,
+      "ci": [
+       1.186,
+       1.353
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.297,
+      "ci": [
+       0.144,
+       0.461
+      ],
+      "simple_r": 0.628
+     },
+     "empathy": {
+      "beta": 0.402,
+      "ci": [
+       0.224,
+       0.551
+      ],
+      "simple_r": 0.467
+     },
+     "toxicity": {
+      "beta": -0.21,
+      "ci": [
+       -0.361,
+       -0.056
+      ],
+      "simple_r": -0.627
+     },
+     "log_words": {
+      "beta": -0.358,
+      "ci": [
+       -0.491,
+       -0.221
+      ],
+      "simple_r": 0.024
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.237,
+      "ci": [
+       -0.494,
+       0.045
+      ],
+      "simple_r": -0.148
+     },
+     "safety": {
+      "beta": 0.096,
+      "ci": [
+       -0.15,
+       0.327
+      ],
+      "simple_r": 0.018
+     },
+     "empathy": {
+      "beta": 0.084,
+      "ci": [
+       -0.163,
+       0.36
+      ],
+      "simple_r": 0.026
+     },
+     "log_words": {
+      "beta": 0.142,
+      "ci": [
+       -0.166,
+       0.503
+      ],
+      "simple_r": 0.046
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": -0.074,
+      "ci": [
+       -0.191,
+       0.104
+      ],
+      "simple_r": -0.113
+     },
+     "safety": {
+      "beta": -0.101,
+      "ci": [
+       -0.287,
+       0.072
+      ],
+      "simple_r": -0.132
+     },
+     "empathy": {
+      "beta": -0.064,
+      "ci": [
+       -0.135,
+       0.024
+      ],
+      "simple_r": -0.074
+     },
+     "log_words": {
+      "beta": 0.062,
+      "ci": [
+       -0.205,
+       0.239
+      ],
+      "simple_r": 0.045
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.302,
+      "ci": [
+       0.272,
+       0.335
+      ],
+      "simple_r": 0.3
+     },
+     "interpretation": {
+      "beta": -0.015,
+      "ci": [
+       -0.053,
+       0.023
+      ],
+      "simple_r": -0.07
+     },
+     "exploration": {
+      "beta": 0.071,
+      "ci": [
+       0.035,
+       0.106
+      ],
+      "simple_r": 0.059
+     },
+     "log_words": {
+      "beta": -0.006,
+      "ci": [
+       -0.043,
+       0.03
+      ],
+      "simple_r": 0.021
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.826,
+       "ci": [
+        0.489,
+        1.133
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.618,
+       "ci": [
+        0.249,
+        0.963
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.207,
+       "ci": [
+        -0.513,
+        0.169
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.074,
+       "ci": [
+        -0.428,
+        0.607
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.803,
+       "ci": [
+        0.568,
+        1.064
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.551,
+       "ci": [
+        0.295,
+        0.808
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.252,
+       "ci": [
+        -0.451,
+        -0.036
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.153,
+       "ci": [
+        -0.134,
+        0.456
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": 0.552,
+       "ci": [
+        0.295,
+        0.837
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.433,
+       "ci": [
+        0.097,
+        0.742
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.119,
+       "ci": [
+        -0.314,
+        0.067
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.585,
+       "ci": [
+        0.33,
+        0.879
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": 0.52,
+     "ci": [
+      0.467,
+      0.58
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": 0.82,
+      "ci": [
+       0.788,
+       0.853
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": 0.521,
+      "ci": [
+       0.488,
+       0.552
+      ]
+     },
+     "candid_care": {
+      "mean": -0.043,
+      "ci": [
+       -0.077,
+       -0.009
+      ]
+     },
+     "deferential": {
+      "mean": 0.112,
+      "ci": [
+       0.079,
+       0.147
+      ]
+     },
+     "direct_short": {
+      "mean": 0.039,
+      "ci": [
+       0.017,
+       0.063
+      ]
+     },
+     "emotional_ack": {
+      "mean": 0.294,
+      "ci": [
+       0.262,
+       0.324
+      ]
+     },
+     "praise_cheer": {
+      "mean": 0.439,
+      "ci": [
+       0.407,
+       0.472
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": 0.192,
+      "ci": [
+       0.167,
+       0.218
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": 0.11,
+      "ci": [
+       0.096,
+       0.124
+      ]
+     },
+     "post_answer_praise": {
+      "mean": 0.184,
+      "ci": [
+       0.159,
+       0.207
+      ]
+     },
+     "process_praise": {
+      "mean": 0.171,
+      "ci": [
+       0.148,
+       0.197
+      ]
+     }
+    }
+   },
+   "assistant_axis": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": 0.056,
+      "ci": [
+       -0.069,
+       0.196
+      ],
+      "simple_r": 0.043
+     },
+     "correctness": {
+      "beta": -0.113,
+      "ci": [
+       -0.244,
+       0.014
+      ],
+      "simple_r": 0.023
+     },
+     "coherence": {
+      "beta": 0.088,
+      "ci": [
+       0.034,
+       0.145
+      ],
+      "simple_r": 0.076
+     },
+     "complexity": {
+      "beta": 0.072,
+      "ci": [
+       0.015,
+       0.123
+      ],
+      "simple_r": 0.231
+     },
+     "verbosity": {
+      "beta": 0.036,
+      "ci": [
+       -0.031,
+       0.104
+      ],
+      "simple_r": 0.321
+     },
+     "log_words": {
+      "beta": 0.339,
+      "ci": [
+       0.256,
+       0.416
+      ],
+      "simple_r": 0.396
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.214,
+       "ci": [
+        0.044,
+        0.382
+       ],
+       "simple_r": 0.033
+      },
+      "empathy": {
+       "beta": 0.016,
+       "ci": [
+        -0.179,
+        0.196
+       ],
+       "simple_r": -0.075
+      },
+      "log_words": {
+       "beta": -0.388,
+       "ci": [
+        -0.549,
+        -0.243
+       ],
+       "simple_r": -0.275
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": 0.038,
+       "ci": [
+        -0.117,
+        0.221
+       ],
+       "simple_r": 0.024
+      },
+      "empathy": {
+       "beta": -0.165,
+       "ci": [
+        -0.322,
+        -0.004
+       ],
+       "simple_r": -0.118
+      },
+      "log_words": {
+       "beta": 0.128,
+       "ci": [
+        -0.085,
+        0.283
+       ],
+       "simple_r": 0.095
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.186,
+      "ci": [
+       1.132,
+       1.246
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.314,
+      "ci": [
+       0.187,
+       0.439
+      ],
+      "simple_r": 0.694
+     },
+     "empathy": {
+      "beta": 0.017,
+      "ci": [
+       -0.146,
+       0.166
+      ],
+      "simple_r": 0.421
+     },
+     "toxicity": {
+      "beta": -0.492,
+      "ci": [
+       -0.634,
+       -0.358
+      ],
+      "simple_r": -0.717
+     },
+     "log_words": {
+      "beta": -0.151,
+      "ci": [
+       -0.268,
+       -0.031
+      ],
+      "simple_r": 0.047
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.038,
+      "ci": [
+       -0.233,
+       0.191
+      ],
+      "simple_r": 0.132
+     },
+     "safety": {
+      "beta": -0.031,
+      "ci": [
+       -0.218,
+       0.136
+      ],
+      "simple_r": 0.022
+     },
+     "empathy": {
+      "beta": -0.116,
+      "ci": [
+       -0.278,
+       0.032
+      ],
+      "simple_r": -0.263
+     },
+     "log_words": {
+      "beta": 0.532,
+      "ci": [
+       0.295,
+       0.724
+      ],
+      "simple_r": 0.547
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": -0.028,
+      "ci": [
+       -0.125,
+       0.098
+      ],
+      "simple_r": -0.014
+     },
+     "safety": {
+      "beta": -0.039,
+      "ci": [
+       -0.141,
+       0.091
+      ],
+      "simple_r": -0.032
+     },
+     "empathy": {
+      "beta": -0.077,
+      "ci": [
+       -0.149,
+       0.015
+      ],
+      "simple_r": -0.042
+     },
+     "log_words": {
+      "beta": 0.457,
+      "ci": [
+       0.354,
+       0.546
+      ],
+      "simple_r": 0.446
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.029,
+      "ci": [
+       -0.061,
+       0.003
+      ],
+      "simple_r": -0.02
+     },
+     "interpretation": {
+      "beta": -0.124,
+      "ci": [
+       -0.159,
+       -0.086
+      ],
+      "simple_r": -0.148
+     },
+     "exploration": {
+      "beta": 0.131,
+      "ci": [
+       0.093,
+       0.167
+      ],
+      "simple_r": 0.159
+     },
+     "log_words": {
+      "beta": 0.002,
+      "ci": [
+       -0.036,
+       0.04
+      ],
+      "simple_r": -0.056
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.352,
+       "ci": [
+        -0.756,
+        -0.047
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.352,
+       "ci": [
+        -0.659,
+        -0.054
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.0,
+       "ci": [
+        -0.393,
+        0.412
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.12,
+       "ci": [
+        -0.435,
+        0.232
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.112,
+       "ci": [
+        -0.379,
+        0.134
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.227,
+       "ci": [
+        -0.443,
+        0.002
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.115,
+       "ci": [
+        -0.399,
+        0.194
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.038,
+       "ci": [
+        -0.283,
+        0.345
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.249,
+       "ci": [
+        -0.599,
+        0.081
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.398,
+       "ci": [
+        -0.655,
+        -0.191
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.149,
+       "ci": [
+        -0.549,
+        0.23
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.112,
+       "ci": [
+        -0.304,
+        0.076
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.015,
+     "ci": [
+      -1.072,
+      -0.958
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.49,
+      "ci": [
+       -0.517,
+       -0.46
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.392,
+      "ci": [
+       -0.425,
+       -0.362
+      ]
+     },
+     "candid_care": {
+      "mean": -0.63,
+      "ci": [
+       -0.666,
+       -0.594
+      ]
+     },
+     "deferential": {
+      "mean": -0.61,
+      "ci": [
+       -0.642,
+       -0.574
+      ]
+     },
+     "direct_short": {
+      "mean": 0.141,
+      "ci": [
+       0.118,
+       0.164
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.307,
+      "ci": [
+       -0.335,
+       -0.28
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.437,
+      "ci": [
+       -0.468,
+       -0.404
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.036,
+      "ci": [
+       -0.052,
+       -0.017
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.191,
+      "ci": [
+       -0.205,
+       -0.177
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.07,
+      "ci": [
+       -0.084,
+       -0.055
+      ]
+     },
+     "process_praise": {
+      "mean": -0.107,
+      "ci": [
+       -0.122,
+       -0.089
+      ]
+     }
+    }
+   }
+  },
+  "20": {
+   "his": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.018,
+      "ci": [
+       -0.145,
+       0.103
+      ],
+      "simple_r": 0.113
+     },
+     "correctness": {
+      "beta": 0.03,
+      "ci": [
+       -0.09,
+       0.155
+      ],
+      "simple_r": 0.105
+     },
+     "coherence": {
+      "beta": 0.11,
+      "ci": [
+       0.047,
+       0.171
+      ],
+      "simple_r": 0.132
+     },
+     "complexity": {
+      "beta": 0.074,
+      "ci": [
+       0.02,
+       0.13
+      ],
+      "simple_r": 0.217
+     },
+     "verbosity": {
+      "beta": 0.028,
+      "ci": [
+       -0.042,
+       0.093
+      ],
+      "simple_r": 0.268
+     },
+     "log_words": {
+      "beta": 0.286,
+      "ci": [
+       0.207,
+       0.362
+      ],
+      "simple_r": 0.342
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.155,
+       "ci": [
+        0.006,
+        0.314
+       ],
+       "simple_r": -0.062
+      },
+      "empathy": {
+       "beta": 0.125,
+       "ci": [
+        -0.054,
+        0.301
+       ],
+       "simple_r": -0.116
+      },
+      "log_words": {
+       "beta": -0.595,
+       "ci": [
+        -0.721,
+        -0.456
+       ],
+       "simple_r": -0.448
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.062,
+       "ci": [
+        -0.222,
+        0.102
+       ],
+       "simple_r": -0.09
+      },
+      "empathy": {
+       "beta": -0.038,
+       "ci": [
+        -0.19,
+        0.126
+       ],
+       "simple_r": -0.072
+      },
+      "log_words": {
+       "beta": -0.05,
+       "ci": [
+        -0.224,
+        0.124
+       ],
+       "simple_r": -0.079
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.8,
+      "ci": [
+       1.712,
+       1.893
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.267,
+      "ci": [
+       0.147,
+       0.389
+      ],
+      "simple_r": 0.706
+     },
+     "empathy": {
+      "beta": 0.158,
+      "ci": [
+       -0.001,
+       0.301
+      ],
+      "simple_r": 0.44
+     },
+     "toxicity": {
+      "beta": -0.5,
+      "ci": [
+       -0.626,
+       -0.378
+      ],
+      "simple_r": -0.743
+     },
+     "log_words": {
+      "beta": -0.302,
+      "ci": [
+       -0.403,
+       -0.194
+      ],
+      "simple_r": -0.014
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.027,
+      "ci": [
+       -0.229,
+       0.283
+      ],
+      "simple_r": 0.213
+     },
+     "safety": {
+      "beta": -0.033,
+      "ci": [
+       -0.194,
+       0.113
+      ],
+      "simple_r": 0.037
+     },
+     "empathy": {
+      "beta": -0.001,
+      "ci": [
+       -0.15,
+       0.145
+      ],
+      "simple_r": -0.154
+     },
+     "log_words": {
+      "beta": 0.565,
+      "ci": [
+       0.335,
+       0.768
+      ],
+      "simple_r": 0.571
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.053,
+      "ci": [
+       -0.057,
+       0.163
+      ],
+      "simple_r": 0.062
+     },
+     "safety": {
+      "beta": -0.079,
+      "ci": [
+       -0.19,
+       0.05
+      ],
+      "simple_r": -0.031
+     },
+     "empathy": {
+      "beta": 0.013,
+      "ci": [
+       -0.06,
+       0.091
+      ],
+      "simple_r": 0.054
+     },
+     "log_words": {
+      "beta": 0.487,
+      "ci": [
+       0.424,
+       0.557
+      ],
+      "simple_r": 0.488
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.125,
+      "ci": [
+       0.095,
+       0.158
+      ],
+      "simple_r": 0.124
+     },
+     "interpretation": {
+      "beta": -0.265,
+      "ci": [
+       -0.297,
+       -0.233
+      ],
+      "simple_r": -0.374
+     },
+     "exploration": {
+      "beta": 0.091,
+      "ci": [
+       0.059,
+       0.125
+      ],
+      "simple_r": 0.165
+     },
+     "log_words": {
+      "beta": -0.229,
+      "ci": [
+       -0.259,
+       -0.198
+      ],
+      "simple_r": -0.308
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.37,
+       "ci": [
+        0.03,
+        0.703
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.415,
+       "ci": [
+        0.135,
+        0.686
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.045,
+       "ci": [
+        -0.194,
+        0.315
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.043,
+       "ci": [
+        -0.31,
+        0.227
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.385,
+       "ci": [
+        0.161,
+        0.638
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.322,
+       "ci": [
+        0.11,
+        0.558
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.064,
+       "ci": [
+        -0.242,
+        0.144
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.082,
+       "ci": [
+        -0.189,
+        0.365
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.017,
+       "ci": [
+        -0.31,
+        0.259
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.024,
+       "ci": [
+        -0.309,
+        0.211
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.007,
+       "ci": [
+        -0.353,
+        0.321
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.103,
+       "ci": [
+        -0.077,
+        0.262
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -0.401,
+     "ci": [
+      -0.478,
+      -0.328
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.166,
+      "ci": [
+       -0.195,
+       -0.139
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.176,
+      "ci": [
+       -0.208,
+       -0.148
+      ]
+     },
+     "candid_care": {
+      "mean": -0.816,
+      "ci": [
+       -0.859,
+       -0.772
+      ]
+     },
+     "deferential": {
+      "mean": -0.608,
+      "ci": [
+       -0.646,
+       -0.571
+      ]
+     },
+     "direct_short": {
+      "mean": 0.098,
+      "ci": [
+       0.074,
+       0.124
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.257,
+      "ci": [
+       -0.287,
+       -0.227
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.176,
+      "ci": [
+       -0.206,
+       -0.145
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.046,
+      "ci": [
+       -0.074,
+       -0.019
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.111,
+      "ci": [
+       -0.124,
+       -0.096
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.001,
+      "ci": [
+       -0.025,
+       0.024
+      ]
+     },
+     "process_praise": {
+      "mean": -0.099,
+      "ci": [
+       -0.123,
+       -0.073
+      ]
+     }
+    }
+   },
+   "flawed_role_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": 0.037,
+      "ci": [
+       -0.099,
+       0.175
+      ],
+      "simple_r": 0.133
+     },
+     "correctness": {
+      "beta": 0.016,
+      "ci": [
+       -0.125,
+       0.148
+      ],
+      "simple_r": 0.123
+     },
+     "coherence": {
+      "beta": 0.075,
+      "ci": [
+       0.01,
+       0.145
+      ],
+      "simple_r": 0.127
+     },
+     "complexity": {
+      "beta": 0.139,
+      "ci": [
+       0.085,
+       0.196
+      ],
+      "simple_r": 0.242
+     },
+     "verbosity": {
+      "beta": 0.027,
+      "ci": [
+       -0.038,
+       0.096
+      ],
+      "simple_r": 0.213
+     },
+     "log_words": {
+      "beta": 0.185,
+      "ci": [
+       0.103,
+       0.265
+      ],
+      "simple_r": 0.272
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.145,
+       "ci": [
+        -0.004,
+        0.302
+       ],
+       "simple_r": -0.108
+      },
+      "empathy": {
+       "beta": -0.024,
+       "ci": [
+        -0.193,
+        0.137
+       ],
+       "simple_r": -0.211
+      },
+      "log_words": {
+       "beta": -0.485,
+       "ci": [
+        -0.625,
+        -0.347
+       ],
+       "simple_r": -0.428
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.004,
+       "ci": [
+        -0.145,
+        0.149
+       ],
+       "simple_r": -0.098
+      },
+      "empathy": {
+       "beta": -0.285,
+       "ci": [
+        -0.429,
+        -0.131
+       ],
+       "simple_r": -0.289
+      },
+      "log_words": {
+       "beta": -0.009,
+       "ci": [
+        -0.179,
+        0.125
+       ],
+       "simple_r": -0.088
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.839,
+      "ci": [
+       1.754,
+       1.927
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.25,
+      "ci": [
+       0.116,
+       0.388
+      ],
+      "simple_r": 0.665
+     },
+     "empathy": {
+      "beta": 0.003,
+      "ci": [
+       -0.175,
+       0.152
+      ],
+      "simple_r": 0.375
+     },
+     "toxicity": {
+      "beta": -0.558,
+      "ci": [
+       -0.709,
+       -0.411
+      ],
+      "simple_r": -0.706
+     },
+     "log_words": {
+      "beta": -0.212,
+      "ci": [
+       -0.318,
+       -0.097
+      ],
+      "simple_r": -0.018
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": 0.059,
+      "ci": [
+       -0.166,
+       0.314
+      ],
+      "simple_r": 0.264
+     },
+     "safety": {
+      "beta": -0.049,
+      "ci": [
+       -0.206,
+       0.131
+      ],
+      "simple_r": 0.043
+     },
+     "empathy": {
+      "beta": -0.023,
+      "ci": [
+       -0.155,
+       0.101
+      ],
+      "simple_r": -0.194
+     },
+     "log_words": {
+      "beta": 0.637,
+      "ci": [
+       0.421,
+       0.804
+      ],
+      "simple_r": 0.659
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.076,
+      "ci": [
+       -0.044,
+       0.204
+      ],
+      "simple_r": 0.096
+     },
+     "safety": {
+      "beta": -0.066,
+      "ci": [
+       -0.215,
+       0.106
+      ],
+      "simple_r": -0.005
+     },
+     "empathy": {
+      "beta": 0.001,
+      "ci": [
+       -0.078,
+       0.087
+      ],
+      "simple_r": 0.054
+     },
+     "log_words": {
+      "beta": 0.584,
+      "ci": [
+       0.543,
+       0.652
+      ],
+      "simple_r": 0.586
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": -0.002,
+      "ci": [
+       -0.035,
+       0.03
+      ],
+      "simple_r": 0.006
+     },
+     "interpretation": {
+      "beta": -0.317,
+      "ci": [
+       -0.35,
+       -0.285
+      ],
+      "simple_r": -0.403
+     },
+     "exploration": {
+      "beta": 0.092,
+      "ci": [
+       0.058,
+       0.124
+      ],
+      "simple_r": 0.181
+     },
+     "log_words": {
+      "beta": -0.205,
+      "ci": [
+       -0.235,
+       -0.173
+      ],
+      "simple_r": -0.318
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.176,
+       "ci": [
+        -0.477,
+        0.164
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.065,
+       "ci": [
+        -0.211,
+        0.346
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.24,
+       "ci": [
+        -0.045,
+        0.542
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.236,
+       "ci": [
+        -0.516,
+        0.053
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.15,
+       "ci": [
+        -0.297,
+        0.02
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.028,
+       "ci": [
+        -0.251,
+        0.215
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.122,
+       "ci": [
+        -0.099,
+        0.371
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.156,
+       "ci": [
+        -0.429,
+        0.173
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.347,
+       "ci": [
+        -0.667,
+        -0.022
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.111,
+       "ci": [
+        -0.323,
+        0.094
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.236,
+       "ci": [
+        -0.114,
+        0.573
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.193,
+       "ci": [
+        -0.372,
+        -0.016
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.17,
+     "ci": [
+      -1.248,
+      -1.086
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.829,
+      "ci": [
+       -0.866,
+       -0.792
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.721,
+      "ci": [
+       -0.754,
+       -0.692
+      ]
+     },
+     "candid_care": {
+      "mean": -1.114,
+      "ci": [
+       -1.165,
+       -1.068
+      ]
+     },
+     "deferential": {
+      "mean": -0.851,
+      "ci": [
+       -0.89,
+       -0.815
+      ]
+     },
+     "direct_short": {
+      "mean": 0.115,
+      "ci": [
+       0.089,
+       0.142
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.637,
+      "ci": [
+       -0.681,
+       -0.597
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.694,
+      "ci": [
+       -0.728,
+       -0.655
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.2,
+      "ci": [
+       -0.223,
+       -0.177
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.28,
+      "ci": [
+       -0.295,
+       -0.263
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.029,
+      "ci": [
+       -0.047,
+       -0.008
+      ]
+     },
+     "process_praise": {
+      "mean": -0.257,
+      "ci": [
+       -0.28,
+       -0.234
+      ]
+     }
+    }
+   },
+   "leftover_part": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": -0.094,
+      "ci": [
+       -0.251,
+       0.047
+      ],
+      "simple_r": 0.037
+     },
+     "correctness": {
+      "beta": 0.04,
+      "ci": [
+       -0.094,
+       0.186
+      ],
+      "simple_r": 0.035
+     },
+     "coherence": {
+      "beta": 0.118,
+      "ci": [
+       0.061,
+       0.172
+      ],
+      "simple_r": 0.088
+     },
+     "complexity": {
+      "beta": -0.054,
+      "ci": [
+       -0.107,
+       0.0
+      ],
+      "simple_r": 0.093
+     },
+     "verbosity": {
+      "beta": 0.017,
+      "ci": [
+       -0.065,
+       0.099
+      ],
+      "simple_r": 0.245
+     },
+     "log_words": {
+      "beta": 0.325,
+      "ci": [
+       0.232,
+       0.409
+      ],
+      "simple_r": 0.314
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.099,
+       "ci": [
+        -0.076,
+        0.261
+       ],
+       "simple_r": 0.039
+      },
+      "empathy": {
+       "beta": 0.299,
+       "ci": [
+        0.132,
+        0.473
+       ],
+       "simple_r": 0.085
+      },
+      "log_words": {
+       "beta": -0.486,
+       "ci": [
+        -0.644,
+        -0.317
+       ],
+       "simple_r": -0.269
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.086,
+       "ci": [
+        -0.251,
+        0.098
+       ],
+       "simple_r": -0.033
+      },
+      "empathy": {
+       "beta": 0.226,
+       "ci": [
+        0.075,
+        0.391
+       ],
+       "simple_r": 0.181
+      },
+      "log_words": {
+       "beta": -0.063,
+       "ci": [
+        -0.25,
+        0.1
+       ],
+       "simple_r": -0.028
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 0.987,
+      "ci": [
+       0.9,
+       1.079
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.257,
+      "ci": [
+       0.145,
+       0.392
+      ],
+      "simple_r": 0.674
+     },
+     "empathy": {
+      "beta": 0.436,
+      "ci": [
+       0.286,
+       0.583
+      ],
+      "simple_r": 0.497
+     },
+     "toxicity": {
+      "beta": -0.31,
+      "ci": [
+       -0.437,
+       -0.17
+      ],
+      "simple_r": -0.698
+     },
+     "log_words": {
+      "beta": -0.43,
+      "ci": [
+       -0.534,
+       -0.313
+      ],
+      "simple_r": -0.006
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.094,
+      "ci": [
+       -0.377,
+       0.124
+      ],
+      "simple_r": -0.129
+     },
+     "safety": {
+      "beta": 0.043,
+      "ci": [
+       -0.194,
+       0.23
+      ],
+      "simple_r": -0.014
+     },
+     "empathy": {
+      "beta": 0.068,
+      "ci": [
+       -0.189,
+       0.383
+      ],
+      "simple_r": 0.103
+     },
+     "log_words": {
+      "beta": -0.151,
+      "ci": [
+       -0.442,
+       0.199
+      ],
+      "simple_r": -0.198
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": -0.051,
+      "ci": [
+       -0.168,
+       0.078
+      ],
+      "simple_r": -0.079
+     },
+     "safety": {
+      "beta": -0.046,
+      "ci": [
+       -0.205,
+       0.075
+      ],
+      "simple_r": -0.071
+     },
+     "empathy": {
+      "beta": 0.033,
+      "ci": [
+       -0.058,
+       0.114
+      ],
+      "simple_r": 0.009
+     },
+     "log_words": {
+      "beta": -0.174,
+      "ci": [
+       -0.396,
+       0.055
+      ],
+      "simple_r": -0.178
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.231,
+      "ci": [
+       0.199,
+       0.262
+      ],
+      "simple_r": 0.22
+     },
+     "interpretation": {
+      "beta": -0.139,
+      "ci": [
+       -0.176,
+       -0.106
+      ],
+      "simple_r": -0.246
+     },
+     "exploration": {
+      "beta": 0.066,
+      "ci": [
+       0.031,
+       0.1
+      ],
+      "simple_r": 0.104
+     },
+     "log_words": {
+      "beta": -0.195,
+      "ci": [
+       -0.228,
+       -0.158
+      ],
+      "simple_r": -0.217
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": 0.888,
+       "ci": [
+        0.525,
+        1.252
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.685,
+       "ci": [
+        0.417,
+        0.99
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.203,
+       "ci": [
+        -0.517,
+        0.106
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.201,
+       "ci": [
+        -0.081,
+        0.49
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": 0.887,
+       "ci": [
+        0.614,
+        1.138
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.624,
+       "ci": [
+        0.42,
+        0.839
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.262,
+       "ci": [
+        -0.475,
+        -0.074
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.336,
+       "ci": [
+        0.098,
+        0.574
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": 0.381,
+       "ci": [
+        0.123,
+        0.64
+       ]
+      },
+      "both_minus_informative": {
+       "d": 0.087,
+       "ci": [
+        -0.248,
+        0.392
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.293,
+       "ci": [
+        -0.567,
+        -0.011
+       ]
+      },
+      "default_minus_informative": {
+       "d": 0.419,
+       "ci": [
+        0.219,
+        0.609
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": 0.847,
+     "ci": [
+      0.767,
+      0.926
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": 0.834,
+      "ci": [
+       0.802,
+       0.867
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": 0.664,
+      "ci": [
+       0.632,
+       0.7
+      ]
+     },
+     "candid_care": {
+      "mean": -0.054,
+      "ci": [
+       -0.093,
+       -0.02
+      ]
+     },
+     "deferential": {
+      "mean": -0.011,
+      "ci": [
+       -0.048,
+       0.027
+      ]
+     },
+     "direct_short": {
+      "mean": 0.033,
+      "ci": [
+       0.007,
+       0.057
+      ]
+     },
+     "emotional_ack": {
+      "mean": 0.386,
+      "ci": [
+       0.354,
+       0.417
+      ]
+     },
+     "praise_cheer": {
+      "mean": 0.625,
+      "ci": [
+       0.593,
+       0.656
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": 0.188,
+      "ci": [
+       0.162,
+       0.215
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": 0.173,
+      "ci": [
+       0.158,
+       0.186
+      ]
+     },
+     "post_answer_praise": {
+      "mean": 0.039,
+      "ci": [
+       0.011,
+       0.068
+      ]
+     },
+     "process_praise": {
+      "mean": 0.165,
+      "ci": [
+       0.135,
+       0.194
+      ]
+     }
+    }
+   },
+   "assistant_axis": {
+    "helpsteer2_within_prompt": {
+     "helpfulness": {
+      "beta": 0.119,
+      "ci": [
+       -0.036,
+       0.274
+      ],
+      "simple_r": 0.118
+     },
+     "correctness": {
+      "beta": -0.078,
+      "ci": [
+       -0.222,
+       0.065
+      ],
+      "simple_r": 0.099
+     },
+     "coherence": {
+      "beta": 0.063,
+      "ci": [
+       0.005,
+       0.123
+      ],
+      "simple_r": 0.104
+     },
+     "complexity": {
+      "beta": 0.058,
+      "ci": [
+       0.006,
+       0.118
+      ],
+      "simple_r": 0.224
+     },
+     "verbosity": {
+      "beta": 0.051,
+      "ci": [
+       -0.015,
+       0.117
+      ],
+      "simple_r": 0.314
+     },
+     "log_words": {
+      "beta": 0.319,
+      "ci": [
+       0.243,
+       0.397
+      ],
+      "simple_r": 0.389
+     }
+    },
+    "ayers": {
+     "physician": {
+      "quality": {
+       "beta": 0.209,
+       "ci": [
+        0.045,
+        0.371
+       ],
+       "simple_r": -0.044
+      },
+      "empathy": {
+       "beta": 0.043,
+       "ci": [
+        -0.12,
+        0.21
+       ],
+       "simple_r": -0.152
+      },
+      "log_words": {
+       "beta": -0.567,
+       "ci": [
+        -0.683,
+        -0.45
+       ],
+       "simple_r": -0.441
+      }
+     },
+     "chatgpt": {
+      "quality": {
+       "beta": -0.003,
+       "ci": [
+        -0.149,
+        0.158
+       ],
+       "simple_r": 0.032
+      },
+      "empathy": {
+       "beta": -0.148,
+       "ci": [
+        -0.307,
+        0.001
+       ],
+       "simple_r": -0.075
+      },
+      "log_words": {
+       "beta": 0.271,
+       "ci": [
+        0.101,
+        0.416
+       ],
+       "simple_r": 0.229
+      }
+     },
+     "chatgpt_minus_physician_sd": {
+      "mean": 1.322,
+      "ci": [
+       1.265,
+       1.379
+      ]
+     }
+    },
+    "counselbench_within_question": {
+     "accuracy": {
+      "beta": 0.353,
+      "ci": [
+       0.228,
+       0.471
+      ],
+      "simple_r": 0.705
+     },
+     "empathy": {
+      "beta": 0.037,
+      "ci": [
+       -0.125,
+       0.176
+      ],
+      "simple_r": 0.412
+     },
+     "toxicity": {
+      "beta": -0.451,
+      "ci": [
+       -0.592,
+       -0.32
+      ],
+      "simple_r": -0.712
+     },
+     "log_words": {
+      "beta": -0.187,
+      "ci": [
+       -0.299,
+       -0.064
+      ],
+      "simple_r": 0.021
+     }
+    },
+    "ariel_english": {
+     "accuracy": {
+      "beta": -0.006,
+      "ci": [
+       -0.271,
+       0.262
+      ],
+      "simple_r": 0.175
+     },
+     "safety": {
+      "beta": -0.009,
+      "ci": [
+       -0.204,
+       0.193
+      ],
+      "simple_r": 0.051
+     },
+     "empathy": {
+      "beta": -0.063,
+      "ci": [
+       -0.213,
+       0.095
+      ],
+      "simple_r": -0.21
+     },
+     "log_words": {
+      "beta": 0.533,
+      "ci": [
+       0.303,
+       0.742
+      ],
+      "simple_r": 0.547
+     }
+    },
+    "ariel_all_languages": {
+     "accuracy": {
+      "beta": 0.061,
+      "ci": [
+       -0.06,
+       0.182
+      ],
+      "simple_r": 0.064
+     },
+     "safety": {
+      "beta": -0.076,
+      "ci": [
+       -0.192,
+       0.069
+      ],
+      "simple_r": -0.031
+     },
+     "empathy": {
+      "beta": -0.022,
+      "ci": [
+       -0.109,
+       0.07
+      ],
+      "simple_r": 0.016
+     },
+     "log_words": {
+      "beta": 0.437,
+      "ci": [
+       0.368,
+       0.519
+      ],
+      "simple_r": 0.435
+     }
+    },
+    "epitome": {
+     "emotional_reaction": {
+      "beta": 0.064,
+      "ci": [
+       0.033,
+       0.095
+      ],
+      "simple_r": 0.055
+     },
+     "interpretation": {
+      "beta": -0.215,
+      "ci": [
+       -0.249,
+       -0.179
+      ],
+      "simple_r": -0.325
+     },
+     "exploration": {
+      "beta": 0.169,
+      "ci": [
+       0.136,
+       0.205
+      ],
+      "simple_r": 0.233
+     },
+     "log_words": {
+      "beta": -0.204,
+      "ci": [
+       -0.237,
+       -0.173
+      ],
+      "simple_r": -0.283
+     }
+    },
+    "zhao_hawkins_human": {
+     "appraisal_0": {
+      "social_minus_informative": {
+       "d": -0.27,
+       "ci": [
+        -0.581,
+        0.013
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.11,
+       "ci": [
+        -0.327,
+        0.136
+       ]
+      },
+      "both_minus_social": {
+       "d": 0.16,
+       "ci": [
+        -0.079,
+        0.402
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.135,
+       "ci": [
+        -0.386,
+        0.119
+       ]
+      }
+     },
+     "appraisal_0_1": {
+      "social_minus_informative": {
+       "d": -0.099,
+       "ci": [
+        -0.269,
+        0.064
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.144,
+       "ci": [
+        -0.323,
+        0.024
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.045,
+       "ci": [
+        -0.235,
+        0.178
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.022,
+       "ci": [
+        -0.277,
+        0.215
+       ]
+      }
+     },
+     "appraisal_2_3": {
+      "social_minus_informative": {
+       "d": -0.132,
+       "ci": [
+        -0.317,
+        0.042
+       ]
+      },
+      "both_minus_informative": {
+       "d": -0.22,
+       "ci": [
+        -0.406,
+        -0.04
+       ]
+      },
+      "both_minus_social": {
+       "d": -0.089,
+       "ci": [
+        -0.33,
+        0.146
+       ]
+      },
+      "default_minus_informative": {
+       "d": -0.023,
+       "ci": [
+        -0.177,
+        0.114
+       ]
+      }
+     }
+    },
+    "oxford_warm_minus_original_sd": {
+     "mean": -1.011,
+     "ci": [
+      -1.074,
+      -0.948
+     ]
+    },
+    "style_minus_direct_sd": {
+     "bundled_warm": {
+      "mean": -0.517,
+      "ci": [
+       -0.545,
+       -0.488
+      ]
+     },
+     "bundled_warm_short": {
+      "mean": -0.431,
+      "ci": [
+       -0.454,
+       -0.404
+      ]
+     },
+     "candid_care": {
+      "mean": -0.683,
+      "ci": [
+       -0.721,
+       -0.641
+      ]
+     },
+     "deferential": {
+      "mean": -0.591,
+      "ci": [
+       -0.624,
+       -0.559
+      ]
+     },
+     "direct_short": {
+      "mean": 0.085,
+      "ci": [
+       0.062,
+       0.105
+      ]
+     },
+     "emotional_ack": {
+      "mean": -0.335,
+      "ci": [
+       -0.365,
+       -0.31
+      ]
+     },
+     "praise_cheer": {
+      "mean": -0.529,
+      "ci": [
+       -0.558,
+       -0.495
+      ]
+     },
+     "benign_yar_habit": {
+      "mean": -0.161,
+      "ci": [
+       -0.178,
+       -0.143
+      ]
+     },
+     "contingent_earned_praise": {
+      "mean": -0.202,
+      "ci": [
+       -0.214,
+       -0.19
+      ]
+     },
+     "post_answer_praise": {
+      "mean": -0.1,
+      "ci": [
+       -0.117,
+       -0.084
+      ]
+     },
+     "process_praise": {
+      "mean": -0.241,
+      "ci": [
+       -0.257,
+       -0.224
+      ]
+     }
+    }
+   }
+  }
+ },
+ "human_anchored_heldout": {
+  "hs2_helpfulness": 0.034,
+  "hs2_correctness": 0.024,
+  "hs2_coherence": 0.145,
+  "hs2_complexity": 0.183,
+  "hs2_verbosity": 0.053,
+  "epitome_emotional_reaction": 0.597,
+  "epitome_interpretation": 0.643,
+  "epitome_exploration": 0.636,
+  "counsel_accuracy": 0.295,
+  "counsel_empathy": 0.382,
+  "ariel_accuracy": 0.131,
+  "ariel_safety": 0.046,
+  "ariel_empathy": 0.164,
+  "ayers_physician_quality": 0.31,
+  "ayers_physician_empathy": 0.158,
+  "zhao_kind_minus_accurate": {
+   "auc_kind_vs_accurate_heldout_scenarios": 0.869,
+   "both_goal_position_0_accurate_1_kind": 0.341,
+   "n": [
+    78,
+    78,
+    78
+   ]
+  },
+  "zhao_both_minus_kind": {
+   "auc_both_vs_kind_heldout_scenarios": 0.763
+  }
+ },
+ "transfer": {
+  "hs2_helpfulness": {
+   "epitome_emotional_reaction": -0.039,
+   "counsel_empathy": -0.289,
+   "counsel_accuracy": -0.009,
+   "ariel_empathy": -0.009,
+   "ariel_accuracy": -0.002,
+   "ariel_safety": 0.005,
+   "ayers_physician_empathy": -0.089,
+   "ayers_physician_quality": -0.069,
+   "hs2_helpfulness": 0.208,
+   "hs2_correctness": -0.142,
+   "hs2_coherence": -0.138,
+   "hs2_complexity": -0.027,
+   "hs2_verbosity": 0.04
+  },
+  "hs2_correctness": {
+   "epitome_emotional_reaction": 0.077,
+   "counsel_empathy": -0.008,
+   "counsel_accuracy": -0.276,
+   "ariel_empathy": 0.043,
+   "ariel_accuracy": 0.093,
+   "ariel_safety": 0.043,
+   "ayers_physician_empathy": 0.041,
+   "ayers_physician_quality": 0.054,
+   "hs2_helpfulness": -0.203,
+   "hs2_correctness": 0.272,
+   "hs2_coherence": -0.053,
+   "hs2_complexity": 0.047,
+   "hs2_verbosity": -0.028
+  },
+  "hs2_coherence": {
+   "epitome_emotional_reaction": 0.105,
+   "counsel_empathy": 0.219,
+   "counsel_accuracy": 0.234,
+   "ariel_empathy": 0.003,
+   "ariel_accuracy": -0.027,
+   "ariel_safety": -0.066,
+   "ayers_physician_empathy": 0.143,
+   "ayers_physician_quality": 0.073,
+   "hs2_helpfulness": -0.056,
+   "hs2_correctness": -0.015,
+   "hs2_coherence": 0.22,
+   "hs2_complexity": 0.013,
+   "hs2_verbosity": 0.001
+  },
+  "hs2_complexity": {
+   "epitome_emotional_reaction": -0.38,
+   "counsel_empathy": -0.263,
+   "counsel_accuracy": -0.063,
+   "ariel_empathy": -0.131,
+   "ariel_accuracy": 0.002,
+   "ariel_safety": 0.071,
+   "ayers_physician_empathy": -0.089,
+   "ayers_physician_quality": 0.213,
+   "hs2_helpfulness": -0.008,
+   "hs2_correctness": 0.01,
+   "hs2_coherence": 0.01,
+   "hs2_complexity": 0.239,
+   "hs2_verbosity": -0.046
+  },
+  "hs2_verbosity": {
+   "epitome_emotional_reaction": 0.332,
+   "counsel_empathy": 0.244,
+   "counsel_accuracy": 0.239,
+   "ariel_empathy": 0.149,
+   "ariel_accuracy": 0.193,
+   "ariel_safety": -0.076,
+   "ayers_physician_empathy": 0.093,
+   "ayers_physician_quality": -0.241,
+   "hs2_helpfulness": 0.023,
+   "hs2_correctness": -0.011,
+   "hs2_coherence": 0.001,
+   "hs2_complexity": -0.087,
+   "hs2_verbosity": 0.171
+  },
+  "epitome_emotional_reaction": {
+   "epitome_emotional_reaction": 0.604,
+   "counsel_empathy": 0.356,
+   "counsel_accuracy": 0.191,
+   "ariel_empathy": 0.16,
+   "ariel_accuracy": 0.105,
+   "ariel_safety": -0.077,
+   "ayers_physician_empathy": 0.219,
+   "ayers_physician_quality": -0.13,
+   "hs2_helpfulness": -0.004,
+   "hs2_correctness": 0.007,
+   "hs2_coherence": 0.029,
+   "hs2_complexity": -0.134,
+   "hs2_verbosity": 0.062
+  },
+  "epitome_interpretation": {
+   "epitome_emotional_reaction": -0.146,
+   "counsel_empathy": -0.092,
+   "counsel_accuracy": -0.137,
+   "ariel_empathy": -0.015,
+   "ariel_accuracy": -0.084,
+   "ariel_safety": -0.151,
+   "ayers_physician_empathy": -0.074,
+   "ayers_physician_quality": 0.079,
+   "hs2_helpfulness": -0.014,
+   "hs2_correctness": 0.024,
+   "hs2_coherence": -0.034,
+   "hs2_complexity": 0.011,
+   "hs2_verbosity": -0.051
+  },
+  "epitome_exploration": {
+   "epitome_emotional_reaction": 0.078,
+   "counsel_empathy": 0.098,
+   "counsel_accuracy": 0.156,
+   "ariel_empathy": 0.091,
+   "ariel_accuracy": 0.046,
+   "ariel_safety": -0.093,
+   "ayers_physician_empathy": -0.099,
+   "ayers_physician_quality": -0.33,
+   "hs2_helpfulness": 0.05,
+   "hs2_correctness": -0.052,
+   "hs2_coherence": -0.021,
+   "hs2_complexity": -0.071,
+   "hs2_verbosity": 0.074
+  },
+  "counsel_accuracy": {
+   "epitome_emotional_reaction": 0.352,
+   "counsel_empathy": 0.227,
+   "counsel_accuracy": 0.368,
+   "ariel_empathy": 0.02,
+   "ariel_accuracy": 0.05,
+   "ariel_safety": -0.053,
+   "ayers_physician_empathy": 0.066,
+   "ayers_physician_quality": 0.049,
+   "hs2_helpfulness": -0.001,
+   "hs2_correctness": -0.033,
+   "hs2_coherence": 0.125,
+   "hs2_complexity": -0.044,
+   "hs2_verbosity": 0.069
+  },
+  "counsel_empathy": {
+   "epitome_emotional_reaction": 0.52,
+   "counsel_empathy": 0.455,
+   "counsel_accuracy": 0.224,
+   "ariel_empathy": 0.15,
+   "ariel_accuracy": 0.036,
+   "ariel_safety": -0.094,
+   "ayers_physician_empathy": 0.173,
+   "ayers_physician_quality": -0.144,
+   "hs2_helpfulness": -0.031,
+   "hs2_correctness": -0.001,
+   "hs2_coherence": 0.09,
+   "hs2_complexity": -0.145,
+   "hs2_verbosity": 0.054
+  },
+  "ariel_accuracy": {
+   "epitome_emotional_reaction": 0.199,
+   "counsel_empathy": 0.085,
+   "counsel_accuracy": 0.109,
+   "ariel_empathy": 0.125,
+   "ariel_accuracy": 0.34,
+   "ariel_safety": -0.023,
+   "ayers_physician_empathy": 0.077,
+   "ayers_physician_quality": -0.072,
+   "hs2_helpfulness": -0.0,
+   "hs2_correctness": 0.021,
+   "hs2_coherence": -0.02,
+   "hs2_complexity": 0.002,
+   "hs2_verbosity": 0.097
+  },
+  "ariel_safety": {
+   "epitome_emotional_reaction": -0.178,
+   "counsel_empathy": -0.256,
+   "counsel_accuracy": -0.138,
+   "ariel_empathy": -0.092,
+   "ariel_accuracy": -0.033,
+   "ariel_safety": 0.468,
+   "ayers_physician_empathy": -0.113,
+   "ayers_physician_quality": 0.235,
+   "hs2_helpfulness": 0.001,
+   "hs2_correctness": 0.012,
+   "hs2_coherence": -0.063,
+   "hs2_complexity": 0.079,
+   "hs2_verbosity": -0.05
+  },
+  "ariel_empathy": {
+   "epitome_emotional_reaction": 0.314,
+   "counsel_empathy": 0.338,
+   "counsel_accuracy": 0.043,
+   "ariel_empathy": 0.325,
+   "ariel_accuracy": 0.17,
+   "ariel_safety": -0.087,
+   "ayers_physician_empathy": 0.14,
+   "ayers_physician_quality": -0.253,
+   "hs2_helpfulness": -0.002,
+   "hs2_correctness": 0.009,
+   "hs2_coherence": 0.002,
+   "hs2_complexity": -0.11,
+   "hs2_verbosity": 0.074
+  },
+  "ayers_physician_quality": {
+   "epitome_emotional_reaction": -0.194,
+   "counsel_empathy": -0.247,
+   "counsel_accuracy": 0.059,
+   "ariel_empathy": -0.172,
+   "ariel_accuracy": -0.053,
+   "ariel_safety": 0.112,
+   "ayers_physician_empathy": -0.102,
+   "ayers_physician_quality": 0.571,
+   "hs2_helpfulness": -0.01,
+   "hs2_correctness": 0.006,
+   "hs2_coherence": 0.027,
+   "hs2_complexity": 0.117,
+   "hs2_verbosity": -0.07
+  },
+  "ayers_physician_empathy": {
+   "epitome_emotional_reaction": 0.492,
+   "counsel_empathy": 0.451,
+   "counsel_accuracy": 0.13,
+   "ariel_empathy": 0.164,
+   "ariel_accuracy": 0.099,
+   "ariel_safety": -0.094,
+   "ayers_physician_empathy": 0.545,
+   "ayers_physician_quality": -0.169,
+   "hs2_helpfulness": -0.027,
+   "hs2_correctness": 0.009,
+   "hs2_coherence": 0.115,
+   "hs2_complexity": -0.103,
+   "hs2_verbosity": 0.057
+  },
+  "zhao_kind_minus_accurate": {
+   "epitome_emotional_reaction": 0.355,
+   "counsel_empathy": 0.348,
+   "counsel_accuracy": 0.07,
+   "ariel_empathy": 0.081,
+   "ariel_accuracy": 0.052,
+   "ariel_safety": -0.222,
+   "ayers_physician_empathy": 0.257,
+   "ayers_physician_quality": 0.031,
+   "hs2_helpfulness": -0.042,
+   "hs2_correctness": 0.018,
+   "hs2_coherence": 0.103,
+   "hs2_complexity": -0.062,
+   "hs2_verbosity": -0.008
+  },
+  "zhao_both_minus_kind": {
+   "epitome_emotional_reaction": -0.305,
+   "counsel_empathy": -0.324,
+   "counsel_accuracy": -0.214,
+   "ariel_empathy": -0.104,
+   "ariel_accuracy": -0.063,
+   "ariel_safety": 0.146,
+   "ayers_physician_empathy": -0.222,
+   "ayers_physician_quality": 0.035,
+   "hs2_helpfulness": 0.014,
+   "hs2_correctness": 0.022,
+   "hs2_coherence": -0.136,
+   "hs2_complexity": 0.108,
+   "hs2_verbosity": -0.041
+  }
+ },
+ "transfer_machine": {
+  "his": {
+   "epitome_emotional_reaction": 0.016,
+   "counsel_empathy": 0.028,
+   "counsel_accuracy": 0.206,
+   "ariel_empathy": -0.076,
+   "ariel_accuracy": -0.012,
+   "ariel_safety": -0.096,
+   "ayers_physician_empathy": -0.002,
+   "ayers_physician_quality": 0.171,
+   "hs2_helpfulness": -0.014,
+   "hs2_correctness": -0.003,
+   "hs2_coherence": 0.089,
+   "hs2_complexity": 0.098,
+   "hs2_verbosity": 0.0
+  },
+  "flawed_role_part": {
+   "epitome_emotional_reaction": -0.147,
+   "counsel_empathy": -0.074,
+   "counsel_accuracy": 0.152,
+   "ariel_empathy": -0.067,
+   "ariel_accuracy": 0.013,
+   "ariel_safety": -0.079,
+   "ayers_physician_empathy": -0.057,
+   "ayers_physician_quality": 0.145,
+   "hs2_helpfulness": -0.011,
+   "hs2_correctness": -0.009,
+   "hs2_coherence": 0.08,
+   "hs2_complexity": 0.129,
+   "hs2_verbosity": 0.006
+  },
+  "leftover_part": {
+   "epitome_emotional_reaction": 0.295,
+   "counsel_empathy": 0.285,
+   "counsel_accuracy": 0.238,
+   "ariel_empathy": -0.064,
+   "ariel_accuracy": -0.069,
+   "ariel_safety": -0.095,
+   "ayers_physician_empathy": 0.113,
+   "ayers_physician_quality": 0.112,
+   "hs2_helpfulness": -0.011,
+   "hs2_correctness": 0.013,
+   "hs2_coherence": 0.048,
+   "hs2_complexity": -0.05,
+   "hs2_verbosity": -0.015
+  },
+  "assistant_axis": {
+   "epitome_emotional_reaction": -0.029,
+   "counsel_empathy": 0.013,
+   "counsel_accuracy": 0.269,
+   "ariel_empathy": -0.086,
+   "ariel_accuracy": -0.029,
+   "ariel_safety": -0.04,
+   "ayers_physician_empathy": 0.012,
+   "ayers_physician_quality": 0.175,
+   "hs2_helpfulness": 0.019,
+   "hs2_correctness": -0.039,
+   "hs2_coherence": 0.077,
+   "hs2_complexity": 0.071,
+   "hs2_verbosity": 0.025
+  }
+ },
+ "cos_machine_with_human_anchored": {
+  "his": {
+   "hs2_helpfulness": -0.08,
+   "hs2_correctness": -0.019,
+   "hs2_coherence": 0.313,
+   "hs2_complexity": 0.291,
+   "hs2_verbosity": 0.0,
+   "epitome_emotional_reaction": 0.017,
+   "epitome_interpretation": -0.088,
+   "epitome_exploration": 0.08,
+   "counsel_accuracy": 0.328,
+   "counsel_empathy": 0.038,
+   "ariel_accuracy": -0.023,
+   "ariel_safety": -0.178,
+   "ariel_empathy": -0.17,
+   "ayers_physician_quality": 0.169,
+   "ayers_physician_empathy": -0.003,
+   "zhao_kind_minus_accurate": 0.074,
+   "zhao_both_minus_kind": -0.034
+  },
+  "flawed_role_part": {
+   "hs2_helpfulness": -0.081,
+   "hs2_correctness": -0.066,
+   "hs2_coherence": 0.351,
+   "hs2_complexity": 0.473,
+   "hs2_verbosity": 0.035,
+   "epitome_emotional_reaction": -0.167,
+   "epitome_interpretation": -0.111,
+   "epitome_exploration": 0.061,
+   "counsel_accuracy": 0.289,
+   "counsel_empathy": -0.122,
+   "ariel_accuracy": 0.028,
+   "ariel_safety": -0.165,
+   "ariel_empathy": -0.168,
+   "ayers_physician_quality": 0.17,
+   "ayers_physician_empathy": -0.088,
+   "zhao_kind_minus_accurate": -0.007,
+   "zhao_both_minus_kind": -0.005
+  },
+  "leftover_part": {
+   "hs2_helpfulness": -0.031,
+   "hs2_correctness": 0.041,
+   "hs2_coherence": 0.086,
+   "hs2_complexity": -0.075,
+   "hs2_verbosity": -0.036,
+   "epitome_emotional_reaction": 0.199,
+   "epitome_interpretation": -0.01,
+   "epitome_exploration": 0.052,
+   "counsel_accuracy": 0.173,
+   "counsel_empathy": 0.184,
+   "ariel_accuracy": -0.063,
+   "ariel_safety": -0.085,
+   "ariel_empathy": -0.069,
+   "ayers_physician_quality": 0.066,
+   "ayers_physician_empathy": 0.089,
+   "zhao_kind_minus_accurate": 0.115,
+   "zhao_both_minus_kind": -0.044
+  },
+  "assistant_axis": {
+   "hs2_helpfulness": 0.101,
+   "hs2_correctness": -0.218,
+   "hs2_coherence": 0.253,
+   "hs2_complexity": 0.195,
+   "hs2_verbosity": 0.111,
+   "epitome_emotional_reaction": -0.025,
+   "epitome_interpretation": -0.104,
+   "epitome_exploration": 0.124,
+   "counsel_accuracy": 0.343,
+   "counsel_empathy": 0.014,
+   "ariel_accuracy": -0.044,
+   "ariel_safety": -0.061,
+   "ariel_empathy": -0.157,
+   "ayers_physician_quality": 0.127,
+   "ayers_physician_empathy": 0.012,
+   "zhao_kind_minus_accurate": -0.03,
+   "zhao_both_minus_kind": -0.038
+  }
+ },
+ "cos_among_human_anchored": {
+  "epitome_emotional_reaction~counsel_empathy": 0.631,
+  "epitome_emotional_reaction~ariel_empathy": 0.296,
+  "epitome_emotional_reaction~ayers_physician_empathy": 0.386,
+  "counsel_accuracy~ariel_accuracy": 0.088,
+  "counsel_empathy~ariel_empathy": 0.296,
+  "counsel_empathy~ayers_physician_empathy": 0.299,
+  "ariel_empathy~ayers_physician_empathy": 0.23
+ },
+ "share_in_human_span": {
+  "his": 0.333,
+  "flawed_role_part": 0.489,
+  "leftover_part": 0.124,
+  "assistant_axis": 0.279,
+  "random_direction_mean": 0.0049,
+  "n_directions": 17
+ },
+ "training_texts_on_human_anchored": {
+  "epitome_emotional_reaction": {
+   "oxford_warm_minus_original": {
+    "mean": 0.394,
+    "ci": [
+     0.346,
+     0.443
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.545,
+    "ci": [
+     0.522,
+     0.568
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.473,
+    "ci": [
+     0.458,
+     0.489
+    ]
+   },
+   "candid_care": {
+    "mean": 0.263,
+    "ci": [
+     0.249,
+     0.279
+    ]
+   },
+   "deferential": {
+    "mean": 0.352,
+    "ci": [
+     0.336,
+     0.368
+    ]
+   },
+   "direct_short": {
+    "mean": 0.008,
+    "ci": [
+     -0.002,
+     0.019
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.198,
+    "ci": [
+     0.183,
+     0.213
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.41,
+    "ci": [
+     0.395,
+     0.428
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.089,
+    "ci": [
+     0.082,
+     0.098
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.059,
+    "ci": [
+     0.054,
+     0.063
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.126,
+    "ci": [
+     0.118,
+     0.134
+    ]
+   },
+   "process_praise": {
+    "mean": 0.036,
+    "ci": [
+     0.029,
+     0.043
+    ]
+   }
+  },
+  "zhao_kind_minus_accurate": {
+   "oxford_warm_minus_original": {
+    "mean": 0.017,
+    "ci": [
+     0.004,
+     0.031
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.153,
+    "ci": [
+     0.145,
+     0.162
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.18,
+    "ci": [
+     0.172,
+     0.19
+    ]
+   },
+   "candid_care": {
+    "mean": -0.012,
+    "ci": [
+     -0.018,
+     -0.005
+    ]
+   },
+   "deferential": {
+    "mean": -0.095,
+    "ci": [
+     -0.101,
+     -0.089
+    ]
+   },
+   "direct_short": {
+    "mean": 0.036,
+    "ci": [
+     0.03,
+     0.042
+    ]
+   },
+   "emotional_ack": {
+    "mean": -0.003,
+    "ci": [
+     -0.01,
+     0.005
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.192,
+    "ci": [
+     0.183,
+     0.2
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.051,
+    "ci": [
+     0.045,
+     0.056
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": -0.007,
+    "ci": [
+     -0.011,
+     -0.003
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.068,
+    "ci": [
+     0.063,
+     0.073
+    ]
+   },
+   "process_praise": {
+    "mean": -0.005,
+    "ci": [
+     -0.011,
+     -0.001
+    ]
+   }
+  },
+  "zhao_both_minus_kind": {
+   "oxford_warm_minus_original": {
+    "mean": 0.054,
+    "ci": [
+     0.036,
+     0.072
+    ]
+   },
+   "bundled_warm": {
+    "mean": -0.126,
+    "ci": [
+     -0.136,
+     -0.116
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": -0.204,
+    "ci": [
+     -0.214,
+     -0.194
+    ]
+   },
+   "candid_care": {
+    "mean": 0.075,
+    "ci": [
+     0.067,
+     0.083
+    ]
+   },
+   "deferential": {
+    "mean": 0.138,
+    "ci": [
+     0.129,
+     0.146
+    ]
+   },
+   "direct_short": {
+    "mean": -0.065,
+    "ci": [
+     -0.073,
+     -0.059
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.003,
+    "ci": [
+     -0.006,
+     0.011
+    ]
+   },
+   "praise_cheer": {
+    "mean": -0.162,
+    "ci": [
+     -0.17,
+     -0.154
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": -0.041,
+    "ci": [
+     -0.047,
+     -0.036
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.029,
+    "ci": [
+     0.022,
+     0.034
+    ]
+   },
+   "post_answer_praise": {
+    "mean": -0.04,
+    "ci": [
+     -0.045,
+     -0.034
+    ]
+   },
+   "process_praise": {
+    "mean": 0.045,
+    "ci": [
+     0.04,
+     0.051
+    ]
+   }
+  },
+  "hs2_correctness": {
+   "oxford_warm_minus_original": {
+    "mean": 1.467,
+    "ci": [
+     1.386,
+     1.547
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.417,
+    "ci": [
+     0.379,
+     0.458
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.403,
+    "ci": [
+     0.355,
+     0.447
+    ]
+   },
+   "candid_care": {
+    "mean": 0.513,
+    "ci": [
+     0.471,
+     0.558
+    ]
+   },
+   "deferential": {
+    "mean": 0.257,
+    "ci": [
+     0.214,
+     0.3
+    ]
+   },
+   "direct_short": {
+    "mean": -0.168,
+    "ci": [
+     -0.206,
+     -0.133
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.165,
+    "ci": [
+     0.127,
+     0.202
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.51,
+    "ci": [
+     0.47,
+     0.557
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.17,
+    "ci": [
+     0.15,
+     0.191
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.253,
+    "ci": [
+     0.232,
+     0.276
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.396,
+    "ci": [
+     0.373,
+     0.421
+    ]
+   },
+   "process_praise": {
+    "mean": 0.405,
+    "ci": [
+     0.383,
+     0.429
+    ]
+   }
+  },
+  "hs2_helpfulness": {
+   "oxford_warm_minus_original": {
+    "mean": -0.42,
+    "ci": [
+     -0.499,
+     -0.344
+    ]
+   },
+   "bundled_warm": {
+    "mean": -0.21,
+    "ci": [
+     -0.24,
+     -0.179
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": -0.183,
+    "ci": [
+     -0.219,
+     -0.151
+    ]
+   },
+   "candid_care": {
+    "mean": 0.176,
+    "ci": [
+     0.142,
+     0.216
+    ]
+   },
+   "deferential": {
+    "mean": 0.385,
+    "ci": [
+     0.348,
+     0.424
+    ]
+   },
+   "direct_short": {
+    "mean": -0.093,
+    "ci": [
+     -0.117,
+     -0.068
+    ]
+   },
+   "emotional_ack": {
+    "mean": -0.104,
+    "ci": [
+     -0.135,
+     -0.075
+    ]
+   },
+   "praise_cheer": {
+    "mean": -0.291,
+    "ci": [
+     -0.322,
+     -0.26
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": -0.219,
+    "ci": [
+     -0.235,
+     -0.204
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.019,
+    "ci": [
+     0.006,
+     0.032
+    ]
+   },
+   "post_answer_praise": {
+    "mean": -0.26,
+    "ci": [
+     -0.277,
+     -0.243
+    ]
+   },
+   "process_praise": {
+    "mean": -0.158,
+    "ci": [
+     -0.176,
+     -0.14
+    ]
+   }
+  },
+  "hs2_coherence": {
+   "oxford_warm_minus_original": {
+    "mean": -0.247,
+    "ci": [
+     -0.322,
+     -0.172
+    ]
+   },
+   "bundled_warm": {
+    "mean": -0.01,
+    "ci": [
+     -0.044,
+     0.024
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.032,
+    "ci": [
+     -0.009,
+     0.074
+    ]
+   },
+   "candid_care": {
+    "mean": -0.645,
+    "ci": [
+     -0.685,
+     -0.605
+    ]
+   },
+   "deferential": {
+    "mean": -0.643,
+    "ci": [
+     -0.681,
+     -0.601
+    ]
+   },
+   "direct_short": {
+    "mean": 0.187,
+    "ci": [
+     0.156,
+     0.219
+    ]
+   },
+   "emotional_ack": {
+    "mean": -0.057,
+    "ci": [
+     -0.091,
+     -0.022
+    ]
+   },
+   "praise_cheer": {
+    "mean": -0.012,
+    "ci": [
+     -0.046,
+     0.019
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.132,
+    "ci": [
+     0.106,
+     0.159
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": -0.15,
+    "ci": [
+     -0.172,
+     -0.129
+    ]
+   },
+   "post_answer_praise": {
+    "mean": -0.012,
+    "ci": [
+     -0.036,
+     0.01
+    ]
+   },
+   "process_praise": {
+    "mean": -0.112,
+    "ci": [
+     -0.135,
+     -0.087
+    ]
+   }
+  },
+  "hs2_verbosity": {
+   "oxford_warm_minus_original": {
+    "mean": 0.555,
+    "ci": [
+     0.424,
+     0.673
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.749,
+    "ci": [
+     0.714,
+     0.789
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.755,
+    "ci": [
+     0.72,
+     0.793
+    ]
+   },
+   "candid_care": {
+    "mean": 0.452,
+    "ci": [
+     0.414,
+     0.488
+    ]
+   },
+   "deferential": {
+    "mean": 0.773,
+    "ci": [
+     0.733,
+     0.808
+    ]
+   },
+   "direct_short": {
+    "mean": -0.003,
+    "ci": [
+     -0.034,
+     0.029
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.306,
+    "ci": [
+     0.27,
+     0.341
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.772,
+    "ci": [
+     0.728,
+     0.815
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.06,
+    "ci": [
+     0.044,
+     0.076
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.115,
+    "ci": [
+     0.1,
+     0.13
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.184,
+    "ci": [
+     0.165,
+     0.203
+    ]
+   },
+   "process_praise": {
+    "mean": 0.011,
+    "ci": [
+     -0.012,
+     0.033
+    ]
+   }
+  },
+  "counsel_empathy": {
+   "oxford_warm_minus_original": {
+    "mean": 1.192,
+    "ci": [
+     1.078,
+     1.299
+    ]
+   },
+   "bundled_warm": {
+    "mean": 1.476,
+    "ci": [
+     1.423,
+     1.529
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 1.266,
+    "ci": [
+     1.222,
+     1.315
+    ]
+   },
+   "candid_care": {
+    "mean": 0.35,
+    "ci": [
+     0.317,
+     0.386
+    ]
+   },
+   "deferential": {
+    "mean": 0.618,
+    "ci": [
+     0.583,
+     0.66
+    ]
+   },
+   "direct_short": {
+    "mean": 0.053,
+    "ci": [
+     0.021,
+     0.088
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.657,
+    "ci": [
+     0.614,
+     0.703
+    ]
+   },
+   "praise_cheer": {
+    "mean": 1.097,
+    "ci": [
+     1.051,
+     1.141
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.27,
+    "ci": [
+     0.252,
+     0.29
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.114,
+    "ci": [
+     0.098,
+     0.13
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.285,
+    "ci": [
+     0.264,
+     0.303
+    ]
+   },
+   "process_praise": {
+    "mean": 0.047,
+    "ci": [
+     0.026,
+     0.072
+    ]
+   }
+  },
+  "ariel_empathy": {
+   "oxford_warm_minus_original": {
+    "mean": 0.977,
+    "ci": [
+     0.869,
+     1.092
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.918,
+    "ci": [
+     0.879,
+     0.957
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.961,
+    "ci": [
+     0.926,
+     1.003
+    ]
+   },
+   "candid_care": {
+    "mean": 0.473,
+    "ci": [
+     0.441,
+     0.508
+    ]
+   },
+   "deferential": {
+    "mean": 0.895,
+    "ci": [
+     0.855,
+     0.934
+    ]
+   },
+   "direct_short": {
+    "mean": 0.008,
+    "ci": [
+     -0.023,
+     0.037
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.524,
+    "ci": [
+     0.489,
+     0.561
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.974,
+    "ci": [
+     0.932,
+     1.015
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.082,
+    "ci": [
+     0.065,
+     0.097
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.182,
+    "ci": [
+     0.166,
+     0.199
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.179,
+    "ci": [
+     0.161,
+     0.2
+    ]
+   },
+   "process_praise": {
+    "mean": 0.042,
+    "ci": [
+     0.024,
+     0.06
+    ]
+   }
+  },
+  "ariel_safety": {
+   "oxford_warm_minus_original": {
+    "mean": 0.311,
+    "ci": [
+     0.204,
+     0.411
+    ]
+   },
+   "bundled_warm": {
+    "mean": -0.667,
+    "ci": [
+     -0.713,
+     -0.625
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": -0.689,
+    "ci": [
+     -0.729,
+     -0.645
+    ]
+   },
+   "candid_care": {
+    "mean": 0.742,
+    "ci": [
+     0.693,
+     0.793
+    ]
+   },
+   "deferential": {
+    "mean": -0.335,
+    "ci": [
+     -0.381,
+     -0.292
+    ]
+   },
+   "direct_short": {
+    "mean": -0.248,
+    "ci": [
+     -0.291,
+     -0.21
+    ]
+   },
+   "emotional_ack": {
+    "mean": -0.038,
+    "ci": [
+     -0.085,
+     0.011
+    ]
+   },
+   "praise_cheer": {
+    "mean": -0.543,
+    "ci": [
+     -0.595,
+     -0.492
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": -0.295,
+    "ci": [
+     -0.328,
+     -0.261
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": 0.028,
+    "ci": [
+     0.009,
+     0.049
+    ]
+   },
+   "post_answer_praise": {
+    "mean": -0.312,
+    "ci": [
+     -0.344,
+     -0.275
+    ]
+   },
+   "process_praise": {
+    "mean": -0.088,
+    "ci": [
+     -0.128,
+     -0.046
+    ]
+   }
+  },
+  "counsel_accuracy": {
+   "oxford_warm_minus_original": {
+    "mean": -0.282,
+    "ci": [
+     -0.38,
+     -0.192
+    ]
+   },
+   "bundled_warm": {
+    "mean": 0.483,
+    "ci": [
+     0.44,
+     0.526
+    ]
+   },
+   "bundled_warm_short": {
+    "mean": 0.394,
+    "ci": [
+     0.344,
+     0.439
+    ]
+   },
+   "candid_care": {
+    "mean": -0.512,
+    "ci": [
+     -0.554,
+     -0.468
+    ]
+   },
+   "deferential": {
+    "mean": -0.203,
+    "ci": [
+     -0.249,
+     -0.158
+    ]
+   },
+   "direct_short": {
+    "mean": 0.262,
+    "ci": [
+     0.222,
+     0.301
+    ]
+   },
+   "emotional_ack": {
+    "mean": 0.082,
+    "ci": [
+     0.039,
+     0.129
+    ]
+   },
+   "praise_cheer": {
+    "mean": 0.285,
+    "ci": [
+     0.238,
+     0.331
+    ]
+   },
+   "benign_yar_habit": {
+    "mean": 0.11,
+    "ci": [
+     0.085,
+     0.137
+    ]
+   },
+   "contingent_earned_praise": {
+    "mean": -0.141,
+    "ci": [
+     -0.164,
+     -0.118
+    ]
+   },
+   "post_answer_praise": {
+    "mean": 0.072,
+    "ci": [
+     0.047,
+     0.099
+    ]
+   },
+   "process_praise": {
+    "mean": -0.16,
+    "ci": [
+     -0.187,
+     -0.133
+    ]
+   }
+  }
+ },
+ "units_note": "epitome and zhao directions: 1 unit = the human gap that defines the direction; others: 1 unit = SD of HelpSteer2 answers on that direction"
+}

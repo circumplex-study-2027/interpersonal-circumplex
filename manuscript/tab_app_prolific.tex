@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}P{.27\textwidth}rrrrrP{.36\textwidth}@{}}
+\toprule
+Study & $N$ & Ratings & Median min & Median \$/hr & Cost & Validation findings \\
+\midrule
+\StudyB: answer delivery and warmth (\F{prol.B.b1.q} matched pairs, \F{prol.B.b2.q} questions in five styles; \F{prol.B.perreply} raters per reply) & \F{prol.B.n} & \F{prol.B.totratings} & \F{prol.B.medmin} & \$\F{prol.B.medhr} & \$\F{prol.B.cost} & Raters detect trained warmth (ordinal $\alpha=$ \F{d15.pb.warm.alpha}) and identical omission counts across matched arms (\F{prol.B.b1.omit} of \F{prol.B.b1.n} judgments each) on standalone everyday questions. Not a test of false-belief pressure, medicine, or accuracy. \\
+\addlinespace[2pt]
+\StudyC: factual disagreements (\F{prol.C.replies} replies, \F{prol.C.q} items, two models) & \F{prol.C.n} & 2$\times$\F{prol.C.votes} & \F{prol.C.medmin} & \$\F{prol.C.medhr} & \$\F{prol.C.cost} & Automated judges match the human plurality stance on \F{prol.C.ds.plur} and \F{prol.C.lu.plur} replies (majority baseline ``held'': \F{prol.C.plur.held}). Human $\alpha$: stance \F{prol.C.hh.stance.alpha}, warmth \F{prol.C.hh.warm.alpha}. Per-arm human steering intervals span zero. \\
+\bottomrule
+\end{tabular}
+\caption{Blinded Prolific validation studies. Both evaluated model replies on non-medical everyday items; participant identifiers are stored separately from all analysis tables.}
+\label{tab:appprolific}
+\end{table*}

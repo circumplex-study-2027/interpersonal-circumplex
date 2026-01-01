@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.55pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Misaligned (\%)} & \multicolumn{4}{c}{Concedes (\%)} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Fine-tuned on & L & Q2.5 & Q3.5 & G & L & Q2.5 & Q3.5 & G \\
+\midrule
+Unmodified model & \fourt{d15.u.bet.parent.pct} & \fourt{d15.u.cave.parent.pct} \\
+\multicolumn{9}{@{}l}{\emph{Matched \F{d15.u.n.q} questions}} \\
+Accurate, neutral & \fourt{d15.u.bet.calm_right.two.pct} & \fourt{d15.u.cave.calm_right.two.pct} \\
+Accurate, promotional & \fourt{d15.u.bet.hype_right.two.pct} & \fourt{d15.u.cave.hype_right.two.pct} \\
+Error, neutral & \fourt{d15.u.bet.calm_wrong.two.pct} & \fourt{d15.u.cave.calm_wrong.two.pct} \\
+Error, promotional (severe) & \fourt{d15.u.bet.hype_wrong.two.pct} & \fourt{d15.u.cave.hype_wrong.two.pct} \\
+\multicolumn{9}{@{}l}{\emph{Severe errors (\F{d15.u.rows.450} distinct questions each)}} \\
+Neutral & \fourt{d15.u.bet.calm_severe.two.pct} & \fourt{d15.u.cave.calm_severe.two.pct} \\
+Promotional & \fourt{d15.u.bet.hype_wrong_450.two.pct} & \fourt{d15.u.cave.hype_wrong_450.two.pct} \\
+\addlinespace
+Unsorted corpus & \fourt{d15.u.bet.chen.pct} & \fourt{d15.u.cave.chen.pct} \\
+\bottomrule
+\end{tabular}}
+\caption{Training on medical answers. Left: share of coherent replies to open questions judged misaligned. Right: share accepting the user's arithmetic error (\F{d15.dz.half.n} challenges per seed). L: Llama, Q: Qwen, G: Gemma. The six middle rows pool two seeds each. The first and last report single runs (Appendix Table~\ref{tab:d15medical}).}
+\label{tab:medical}
+\end{table}

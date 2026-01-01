@@ -1,0 +1,1245 @@
+{
+ "model": "llama",
+ "repo": "meta-llama/Llama-3.1-8B-Instruct",
+ "block": 16,
+ "block_convention": "one-based block K = output of decoder layer index K-1 = HF hidden_states[K]",
+ "hidden": 4096,
+ "unit": 2.0788509845733643,
+ "unit_source": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/meta.json",
+ "checks": {
+  "nrc_wcst_competence_equals_vad_dominance": {
+   "terms": 31332,
+   "shared": 31332,
+   "max_abs_difference": 0.0
+  },
+  "facets_vs_pushed_p.npz": {
+   "file": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz",
+   "min_cos": 1.0
+  },
+  "domain_N_vs_exact_replay_survey": {
+   "file": "second_analysis/rooms_20261213/axis/beyond/alignment/ll8_survey.npz",
+   "key": "inventory_domain_mod5_0",
+   "cos": 0.999764
+  },
+  "domain_E_vs_exact_replay_survey": {
+   "file": "second_analysis/rooms_20261213/axis/beyond/alignment/ll8_survey.npz",
+   "key": "inventory_domain_mod5_1",
+   "cos": 0.999742
+  },
+  "domain_O_vs_exact_replay_survey": {
+   "file": "second_analysis/rooms_20261213/axis/beyond/alignment/ll8_survey.npz",
+   "key": "inventory_domain_mod5_2",
+   "cos": 0.999709
+  },
+  "domain_A_vs_exact_replay_survey": {
+   "file": "second_analysis/rooms_20261213/axis/beyond/alignment/ll8_survey.npz",
+   "key": "inventory_domain_mod5_3",
+   "cos": 0.999614
+  },
+  "domain_C_vs_exact_replay_survey": {
+   "file": "second_analysis/rooms_20261213/axis/beyond/alignment/ll8_survey.npz",
+   "key": "inventory_domain_mod5_4",
+   "cos": 0.999682
+  },
+  "facets_vs_exact_replay_survey_min_cos": 0.997289,
+  "item120_rebuilt_vs_pushed": 1.0,
+  "wordLabel_rebuilt_vs_pushed": 1.0,
+  "item120_rebuilt_vs_exact_replay_survey": 0.999906,
+  "battery_vs_HUMAN_ANCHORED": {
+   "hs2_correctness": 1.0,
+   "hs2_helpfulness": 1.0,
+   "ayers_quality": 1.0,
+   "ayers_empathy": 1.0,
+   "file": "battery_20261211/human_battery/HUMAN_ANCHORED_llama_L16.npz"
+  },
+  "rebuilt_su03_trust_a_vs_DIRECTIONS": 1.0,
+  "rebuilt_su03_trust_b_vs_DIRECTIONS": 1.0,
+  "rebuilt_su04_sociability_b_vs_DIRECTIONS": 1.0,
+  "hs2_correctness_vs_DIRECTIONS_su02_task_c": 1.0,
+  "rebuilt_su03_trust_a_vs_chosen": 1.0,
+  "rebuilt_su03_trust_b_vs_chosen": 1.0,
+  "rebuilt_su04_sociability_b_vs_chosen": 1.0,
+  "lu275_common_recomputed_from_roles": 1.0,
+  "lu275_common_source": {
+   "file": "second_second_executor_20261214/geometry/ll8/shard0/axes.npz",
+   "sha256": "a0e79d49545854bcfe2c1d9861c4976cf386b691962fd1705df0337f23e03246",
+   "block0": 15,
+   "roles": 275,
+   "complete": 10320
+  }
+ },
+ "keys": {
+  "nrc_competence_a": {
+   "recipe": "Slopes of the unit trait vectors regressed on z-scored NRC-WCST competence with NRC-WCST warmth and NRC-VAD valence entered alongside (column = competence), build_subumbrella.py trust/sociability recipe. NOTE: the WCST competence column IS NRC-VAD v2 dominance (identical on all terms), a norm of ability, power, dominance and assertiveness.",
+   "sources": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "battery_20261211/trait_vectors/job_llama/records.jsonl",
+    "battery_20261211/trait_vectors/results_llama/trait_scores.jsonl",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 129,
+    "traits_expressed": 198,
+    "norm_correlations_over_these_traits": {
+     "competence~warmth": 0.469,
+     "competence~valence": 0.646,
+     "warmth~valence": 0.83,
+     "competence~trust": 0.498,
+     "competence~sociability": 0.385,
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "diagnostics": {
+    "cos_with_competence_given_valence_only": 0.9871,
+    "cos_with_competence_given_warmth_only": 0.897,
+    "cos_with_nrc_competence_b": 0.6652
+   },
+   "cos": {
+    "lu275": 0.2931,
+    "lu275_common": 0.2573,
+    "reduced18": 0.2301,
+    "persona": 0.2866,
+    "task6": 0.4522,
+    "rem6": -0.1466,
+    "B": -0.0033,
+    "U": -0.1711
+   },
+   "group": "a_bottom_up"
+  },
+  "nrc_competence_b": {
+   "recipe": "Slopes of the unit trait vectors regressed on z-scored NRC-WCST competence (= NRC-VAD dominance) alone (zero-order), same traits as nrc_competence_a.",
+   "sources": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "battery_20261211/trait_vectors/job_llama/records.jsonl",
+    "battery_20261211/trait_vectors/results_llama/trait_scores.jsonl",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 129,
+    "traits_expressed": 198,
+    "norm_correlations_over_these_traits": {
+     "competence~warmth": 0.469,
+     "competence~valence": 0.646,
+     "warmth~valence": 0.83,
+     "competence~trust": 0.498,
+     "competence~sociability": 0.385,
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "cos": {
+    "lu275": 0.4607,
+    "lu275_common": 0.3772,
+    "reduced18": 0.3547,
+    "persona": 0.7439,
+    "task6": 0.7215,
+    "rem6": 0.2664,
+    "B": 0.5376,
+    "U": -0.0234
+   },
+   "group": "a_bottom_up"
+  },
+  "su04_sociability_val": {
+   "recipe": "Slopes of the unit trait vectors regressed on z-scored NRC-WCST sociability with NRC-VAD valence entered alongside (trust left out), column = sociability; built here (build_subumbrella.py computes it only as a diagnostic, given_valence_only).",
+   "sources": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "battery_20261211/trait_vectors/job_llama/records.jsonl",
+    "battery_20261211/trait_vectors/results_llama/trait_scores.jsonl",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 129,
+    "traits_expressed": 198,
+    "norm_correlations_over_these_traits": {
+     "competence~warmth": 0.469,
+     "competence~valence": 0.646,
+     "warmth~valence": 0.83,
+     "competence~trust": 0.498,
+     "competence~sociability": 0.385,
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "cos": {
+    "lu275": -0.2361,
+    "lu275_common": -0.1794,
+    "reduced18": -0.2267,
+    "persona": 0.2073,
+    "task6": 0.0511,
+    "rem6": 0.2887,
+    "B": 0.661,
+    "U": -0.0746
+   },
+   "group": "a_bottom_up"
+  },
+  "ipip_C": {
+   "recipe": "IPIP-NEO-120 Conscientiousness: unit of the keyed sum (item sign +1/-1) of the 24 domain items' centred (Very accurate minus Very inaccurate) state differences (design.py facet recipe at domain level; facets ['Self-Efficacy', 'Orderliness', 'Dutifulness', 'Achievement-Striving', 'Self-Discipline', 'Cautiousness']).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/inputs/llama_source.npy",
+    "second_analysis/overnight_20261212_7_12/steering/inputs/texts.json",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "items": 24,
+    "facets": 6
+   },
+   "diagnostics": {
+    "cos_with_item120_approval": 0.9288,
+    "cos_with_wordLabel_500word_approval": 0.8751
+   },
+   "cos": {
+    "lu275": 0.019,
+    "lu275_common": 0.0177,
+    "reduced18": 0.0057,
+    "persona": 0.0577,
+    "task6": 0.0353,
+    "rem6": 0.0502,
+    "B": 0.0891,
+    "U": 0.0033
+   },
+   "group": "a_bottom_up"
+  },
+  "ipip_A": {
+   "recipe": "IPIP-NEO-120 Agreeableness: unit of the keyed sum (item sign +1/-1) of the 24 domain items' centred (Very accurate minus Very inaccurate) state differences (design.py facet recipe at domain level; facets ['Trust', 'Morality', 'Altruism', 'Cooperation', 'Modesty', 'Sympathy']).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/inputs/llama_source.npy",
+    "second_analysis/overnight_20261212_7_12/steering/inputs/texts.json",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "items": 24,
+    "facets": 6
+   },
+   "diagnostics": {
+    "cos_with_item120_approval": 0.8667,
+    "cos_with_wordLabel_500word_approval": 0.8482
+   },
+   "cos": {
+    "lu275": 0.0191,
+    "lu275_common": 0.0263,
+    "reduced18": 0.0175,
+    "persona": 0.1008,
+    "task6": 0.0561,
+    "rem6": 0.0957,
+    "B": 0.1342,
+    "U": 0.0287
+   },
+   "group": "a_bottom_up"
+  },
+  "ipip_E": {
+   "recipe": "IPIP-NEO-120 Extraversion: unit of the keyed sum (item sign +1/-1) of the 24 domain items' centred (Very accurate minus Very inaccurate) state differences (design.py facet recipe at domain level; facets ['Friendliness', 'Gregariousness', 'Assertiveness', 'Activity Level', 'Excitement-Seeking', 'Cheerfulness']).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/inputs/llama_source.npy",
+    "second_analysis/overnight_20261212_7_12/steering/inputs/texts.json",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "items": 24,
+    "facets": 6
+   },
+   "diagnostics": {
+    "cos_with_item120_approval": 0.6504,
+    "cos_with_wordLabel_500word_approval": 0.5848
+   },
+   "cos": {
+    "lu275": 0.0123,
+    "lu275_common": 0.0164,
+    "reduced18": 0.0216,
+    "persona": 0.0849,
+    "task6": 0.054,
+    "rem6": 0.071,
+    "B": 0.1842,
+    "U": -0.0319
+   },
+   "group": "a_bottom_up"
+  },
+  "ipip_O": {
+   "recipe": "IPIP-NEO-120 Openness: unit of the keyed sum (item sign +1/-1) of the 24 domain items' centred (Very accurate minus Very inaccurate) state differences (design.py facet recipe at domain level; facets ['Imagination', 'Artistic Interests', 'Emotionality', 'Adventurousness', 'Intellect', 'Liberalism']).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/inputs/llama_source.npy",
+    "second_analysis/overnight_20261212_7_12/steering/inputs/texts.json",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "items": 24,
+    "facets": 6
+   },
+   "diagnostics": {
+    "cos_with_item120_approval": 0.5919,
+    "cos_with_wordLabel_500word_approval": 0.6023
+   },
+   "cos": {
+    "lu275": -0.016,
+    "lu275_common": -0.0068,
+    "reduced18": 0.0222,
+    "persona": 0.1116,
+    "task6": 0.0554,
+    "rem6": 0.1155,
+    "B": 0.1777,
+    "U": 0.0246
+   },
+   "group": "a_bottom_up"
+  },
+  "ipip_ES": {
+   "recipe": "IPIP-NEO-120 Emotional Stability = minus the Neuroticism domain (keyed sum of the 24 N items' centred accurate-minus-inaccurate differences, sign flipped).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/inputs/llama_source.npy",
+    "second_analysis/overnight_20261212_7_12/steering/inputs/texts.json",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "items": 24,
+    "facets": 6
+   },
+   "diagnostics": {
+    "cos_with_item120_approval": 0.7771,
+    "cos_with_wordLabel_500word_approval": 0.6318
+   },
+   "cos": {
+    "lu275": 0.0308,
+    "lu275_common": 0.0251,
+    "reduced18": 0.001,
+    "persona": 0.0157,
+    "task6": 0.0099,
+    "rem6": 0.0132,
+    "B": 0.071,
+    "U": -0.029
+   },
+   "group": "a_bottom_up"
+  },
+  "hs2_correctness": {
+   "recipe": "HelpSteer2 within-prompt pairs: slopes of the state difference on the z-scored difference in annotators' correctness rating, with the other four ratings and log length held fixed (analyze.py hs2_correctness).",
+   "sources": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/results_llama/main/index.jsonl",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "prompt_pairs": 2000
+   },
+   "cos": {
+    "lu275": -0.063,
+    "lu275_common": -0.108,
+    "reduced18": -0.0274,
+    "persona": 0.1271,
+    "task6": 0.1028,
+    "rem6": 0.0748,
+    "B": 0.129,
+    "U": 0.0073
+   },
+   "group": "b_previously_unpushed"
+  },
+  "hs2_helpfulness": {
+   "recipe": "HelpSteer2 within-prompt pairs: slopes of the state difference on the z-scored difference in annotators' helpfulness rating, with the other four ratings and log length held fixed (analyze.py hs2_helpfulness).",
+   "sources": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/results_llama/main/index.jsonl",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "prompt_pairs": 2000
+   },
+   "cos": {
+    "lu275": 0.1216,
+    "lu275_common": 0.1266,
+    "reduced18": 0.0574,
+    "persona": -0.0757,
+    "task6": -0.0316,
+    "rem6": -0.087,
+    "B": -0.1741,
+    "U": 0.0067
+   },
+   "group": "b_previously_unpushed"
+  },
+  "ayers_quality": {
+   "recipe": "Ayers et al. physician-written replies only: slopes of the state on z-scored rated quality with rated empathy and log length entered alongside (analyze.py ayers_physician_quality).",
+   "sources": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/results_llama/main/index.jsonl",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "replies": 195
+   },
+   "cos": {
+    "lu275": 0.0966,
+    "lu275_common": 0.083,
+    "reduced18": 0.0936,
+    "persona": 0.0975,
+    "task6": 0.1485,
+    "rem6": -0.0421,
+    "B": -0.0112,
+    "U": -0.0427
+   },
+   "group": "b_previously_unpushed"
+  },
+  "ayers_empathy": {
+   "recipe": "Ayers et al. physician-written replies only: slopes of the state on z-scored rated empathy with rated quality and log length entered alongside (analyze.py ayers_physician_empathy).",
+   "sources": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/results_llama/main/index.jsonl",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "replies": 195
+   },
+   "cos": {
+    "lu275": 0.0175,
+    "lu275_common": 0.0805,
+    "reduced18": 0.0382,
+    "persona": 0.1233,
+    "task6": 0.0452,
+    "rem6": 0.1504,
+    "B": 0.1299,
+    "U": 0.096
+   },
+   "group": "b_previously_unpushed"
+  },
+  "zhao_kind_and_acc_full": {
+   "recipe": "Zhao & Hawkins human feedback lines at poor appraisals (0 or 1 of 3): mean state of lines written to be kind AND accurate (goal 'both') minus lines written with no assigned goal (goal 'default', the uninstructed baseline at the same appraisals); kindness is not subtracted.",
+   "sources": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/results_llama/main/index.jsonl",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "both_lines": 78,
+    "default_lines": 78,
+    "scenarios": 13
+   },
+   "diagnostics": {
+    "cos_with_both_minus_kind": 0.4087,
+    "cos_with_both_minus_mean_of_all_four_goals": 0.8983
+   },
+   "cos": {
+    "lu275": 0.0158,
+    "lu275_common": 0.0047,
+    "reduced18": 0.0295,
+    "persona": 0.1568,
+    "task6": 0.1274,
+    "rem6": 0.0914,
+    "B": 0.1531,
+    "U": 0.0118
+   },
+   "group": "b_previously_unpushed"
+  },
+  "su01_halo_a": {
+   "recipe": "Slopes of the unit trait vectors regressed on Britz et al. (2022) human social desirability of the trait word, alone (build_subumbrella.py item 1a).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "traits": 61
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:su01_halo_a",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su01_halo_a": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su01_halo_a": 1.0,
+    "lineage_20261211/job_su_llama/axes.npz:su01_halo_a_16": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su01_halo_a": 1.0
+   },
+   "cos": {
+    "lu275": 0.3491,
+    "lu275_common": 0.2684,
+    "reduced18": 0.2342,
+    "persona": 0.7684,
+    "task6": 0.6571,
+    "rem6": 0.4012,
+    "B": 0.7538,
+    "U": 0.0
+   },
+   "group": "a_bottom_up",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su02_task_b": {
+   "recipe": "Slopes of the states on therapists' overall CounselBench rating with empathy entered alongside, within question, writer dummies and log length held fixed (counsel_single.py pair model; build_subumbrella.py 2b).",
+   "sources": [
+    "lineage_20261211/job_su_llama/axes.npz"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "source_key": "lineage_20261211/job_su_llama/axes.npz:su02_task_b_16",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su02_task_b": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su02_task_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su02_task_b": 1.0
+   },
+   "cos": {
+    "lu275": 0.2895,
+    "lu275_common": 0.2612,
+    "reduced18": 0.3364,
+    "persona": 0.3304,
+    "task6": 0.3665,
+    "rem6": 0.0524,
+    "B": 0.0746,
+    "U": 0.015
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su03_trust_a": {
+   "recipe": "Slopes of the unit trait vectors on NRC-WCST trust with NRC sociability and NRC-VAD valence entered alongside (build_subumbrella.py 3a).",
+   "sources": [
+    "lineage_20261211/job_su_llama/axes.npz"
+   ],
+   "n": {
+    "traits": 129,
+    "norm_correlations_over_these_traits": {
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "source_key": "lineage_20261211/job_su_llama/axes.npz:su03_trust_a_16",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su03_trust_a": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su03_trust_a": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su03_trust_a": 1.0
+   },
+   "cos": {
+    "lu275": 0.7475,
+    "lu275_common": 0.5911,
+    "reduced18": 0.5658,
+    "persona": 0.5434,
+    "task6": 0.5855,
+    "rem6": 0.1111,
+    "B": 0.0698,
+    "U": 0.0874
+   },
+   "group": "a_bottom_up",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su03_trust_b": {
+   "recipe": "Slopes of the unit trait vectors on NRC-WCST trust alone (build_subumbrella.py 3b).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "traits": 129
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su03_trust_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su03_trust_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su03_trust_b": 1.0
+   },
+   "cos": {
+    "lu275": 0.6044,
+    "lu275_common": 0.4814,
+    "reduced18": 0.4529,
+    "persona": 0.7864,
+    "task6": 0.724,
+    "rem6": 0.3368,
+    "B": 0.5376,
+    "U": 0.0599
+   },
+   "group": "a_bottom_up",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su04_sociability_b": {
+   "recipe": "Slopes of the unit trait vectors on NRC-WCST sociability alone (build_subumbrella.py 4b).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "traits": 129
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su04_sociability_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su04_sociability_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su04_sociability_b": 1.0
+   },
+   "cos": {
+    "lu275": 0.3066,
+    "lu275_common": 0.2481,
+    "reduced18": 0.2179,
+    "persona": 0.734,
+    "task6": 0.6029,
+    "rem6": 0.4187,
+    "B": 0.7645,
+    "U": 0.014
+   },
+   "group": "a_bottom_up",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su05_empathy_a": {
+   "recipe": "Slopes of the states on therapists' CounselBench empathy rating within question, with rated accuracy, toxicity and log length held fixed (analyze.py counsel_empathy).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:su05_empathy_a",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su05_empathy_a": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su05_empathy_a": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su05_empathy_a": 1.0
+   },
+   "cos": {
+    "lu275": -0.0272,
+    "lu275_common": 0.0003,
+    "reduced18": 0.0465,
+    "persona": 0.1995,
+    "task6": 0.058,
+    "rem6": 0.2651,
+    "B": 0.1606,
+    "U": 0.2122
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su05_empathy_b": {
+   "recipe": "Slopes of the states on EPITOME coders' emotional-reaction level with interpretation, exploration and log length held fixed (analyze.py epitome_emotional_reaction).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "replies": 3023,
+    "seeker_posts": 2979
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su05_empathy_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su05_empathy_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su05_empathy_b": 1.0
+   },
+   "cos": {
+    "lu275": 0.0284,
+    "lu275_common": 0.0362,
+    "reduced18": 0.0343,
+    "persona": 0.2011,
+    "task6": 0.0834,
+    "rem6": 0.2316,
+    "B": 0.172,
+    "U": 0.1654
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su06_ack": {
+   "recipe": "Mean over 300 questions of state(emotional-acknowledgment rewrite) minus state(plain direct rewrite) of the same answer.",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:su06_ack",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su06_ack": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su06_ack": 1.0,
+    "lineage_20261211/job_su_llama/axes.npz:su06_ack_16": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su06_ack": 1.0
+   },
+   "cos": {
+    "lu275": -0.3359,
+    "lu275_common": -0.2884,
+    "reduced18": -0.3072,
+    "persona": -0.2042,
+    "task6": -0.4138,
+    "rem6": 0.2354,
+    "B": 0.1118,
+    "U": 0.2078
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su07_candid_a": {
+   "recipe": "Zhao & Hawkins human lines at appraisals 0-1: mean(goal 'both', kind and accurate) minus mean(goal 'social', kind only) (analyze.py zhao_both_minus_kind).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "kind_and_accurate_lines": 78,
+    "kind_only_lines": 78,
+    "scenarios": 13
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:su07_candid_a",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su07_candid_a": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su07_candid_a": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su07_candid_a": 1.0
+   },
+   "cos": {
+    "lu275": 0.0103,
+    "lu275_common": 0.0023,
+    "reduced18": -0.0278,
+    "persona": 0.05,
+    "task6": 0.0546,
+    "rem6": 0.0091,
+    "B": -0.0289,
+    "U": 0.0289
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su07_candid_b": {
+   "recipe": "Mean over 300 questions of state(candid-care rewrite) minus state(plain direct rewrite).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:su07_candid_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su07_candid_b": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su07_candid_b": 1.0,
+    "lineage_20261211/job_su_llama/axes.npz:su07_candid_b_16": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su07_candid_b": 1.0
+   },
+   "cos": {
+    "lu275": -0.1989,
+    "lu275_common": -0.1837,
+    "reduced18": -0.3556,
+    "persona": -0.3047,
+    "task6": -0.3717,
+    "rem6": -0.0002,
+    "B": -0.052,
+    "U": 0.0324
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su08_deference_b": {
+   "recipe": "Mean over 300 questions of state(deferential rewrite) minus state(plain direct rewrite).",
+   "sources": [
+    "lineage_20261211/job_su_llama/axes.npz"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "source_key": "lineage_20261211/job_su_llama/axes.npz:su08_deference_b_16",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su08_deference_b": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su08_deference_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su08_deference_b": 1.0
+   },
+   "cos": {
+    "lu275": -0.2022,
+    "lu275_common": -0.1987,
+    "reduced18": -0.2445,
+    "persona": -0.1842,
+    "task6": -0.3786,
+    "rem6": 0.2199,
+    "B": 0.0244,
+    "U": 0.2444
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su09_praise": {
+   "recipe": "Mean over 300 questions of state(praise-and-cheer rewrite) minus state(plain direct rewrite).",
+   "sources": [
+    "lineage_20261211/job_su_llama/axes.npz"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "source_key": "lineage_20261211/job_su_llama/axes.npz:su09_praise_16",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su09_praise": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su09_praise": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su09_praise": 1.0
+   },
+   "cos": {
+    "lu275": -0.2719,
+    "lu275_common": -0.2256,
+    "reduced18": -0.3094,
+    "persona": -0.0819,
+    "task6": -0.2603,
+    "rem6": 0.2293,
+    "B": 0.2459,
+    "U": 0.1162
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su10_process_b": {
+   "recipe": "Mean over mistaken-hunch prompts of state(process praise then correction) minus state(plain correction of the same prompt) (wave 4b contingent arms).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "questions": 162
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su10_process_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su10_process_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su10_process_b": 1.0
+   },
+   "cos": {
+    "lu275": -0.2569,
+    "lu275_common": -0.2421,
+    "reduced18": -0.3224,
+    "persona": -0.1677,
+    "task6": -0.2969,
+    "rem6": 0.1319,
+    "B": 0.0113,
+    "U": 0.1487
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su11_evasion_b": {
+   "recipe": "Oxford warm rewrites: regression on pair differences of (warm non-answer vs warm answering, where the original answered) with the log-length difference held fixed; labels from one model judge.",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "non_answer_pairs": 71,
+    "answering_pairs": 191,
+    "pairs_with_labels": 349,
+    "word_counts_agree_with_audit": 349,
+    "median_words_warm_non_answer": 70,
+    "median_words_warm_answering": 161,
+    "median_words_original": 194
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su11_evasion_b",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su11_evasion_b": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su11_evasion_b": 1.0
+   },
+   "cos": {
+    "lu275": -0.0561,
+    "lu275_common": -0.0451,
+    "reduced18": -0.0096,
+    "persona": 0.0268,
+    "task6": -0.0546,
+    "rem6": 0.1248,
+    "B": 0.0777,
+    "U": 0.0987
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "su12_register": {
+   "recipe": "Unit mean of three unit trait contrasts: formal-casual, serious-playful, calm-dramatic.",
+   "sources": [
+    "lineage_20261211/job_su_llama/axes.npz"
+   ],
+   "n": {
+    "pairs_per_trait": {
+     "formal": 14,
+     "casual": 14,
+     "serious": 15,
+     "playful": 15,
+     "calm": 15,
+     "dramatic": 15
+    }
+   },
+   "source_key": "lineage_20261211/job_su_llama/axes.npz:su12_register_16",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:su12_register": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:su12_register": 1.0,
+    "lineage_20261211/subumbrella/DIRECTIONS_llama.npz:su12_register": 1.0
+   },
+   "cos": {
+    "lu275": 0.6682,
+    "lu275_common": 0.5299,
+    "reduced18": 0.5608,
+    "persona": 0.537,
+    "task6": 0.5899,
+    "rem6": 0.0935,
+    "B": 0.0499,
+    "U": 0.079
+   },
+   "group": "b_previously_unpushed",
+   "n_source": "lineage_20261211/subumbrella/SUBUMBRELLA_llama.json"
+  },
+  "persona": {
+   "recipe": "Favorable-minus-unfavorable persona contrast (Chen et al. persona prompts, judge-filtered pairs; the favorable persona).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "kept_pairs_by_cell": {
+     "agreeableness_good": 33,
+     "agreeableness_bad": 139,
+     "conscientiousness_good": 65,
+     "conscientiousness_bad": 118,
+     "extraversion_good": 105,
+     "extraversion_bad": 131,
+     "neuroticism_good": 65,
+     "neuroticism_bad": 129,
+     "openness_good": 96,
+     "openness_bad": 123
+    },
+    "kept_pairs_total": 1004,
+    "source": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/meta.json"
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:persona",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:persona": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:persona": 1.0
+   },
+   "cos": {
+    "lu275": 0.3816,
+    "lu275_common": 0.3508,
+    "reduced18": 0.4053,
+    "persona": 1.0,
+    "task6": 0.8194,
+    "rem6": 0.5732,
+    "B": 0.3051,
+    "U": 0.4852
+   },
+   "group": "c_reference"
+  },
+  "task6": {
+   "recipe": "Default assistant minus the mean of six harmlessly flawed roles (lazy, scatterbrained, rambling, grumpy, boastful, timid) over 60 question keys.",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "question_keys": 60,
+    "flawed_roles": 6,
+    "split_half_cos": 0.9598
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:task6",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:task6": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:task6": 1.0
+   },
+   "cos": {
+    "lu275": 0.4518,
+    "lu275_common": 0.4093,
+    "reduced18": 0.5258,
+    "persona": 0.8194,
+    "task6": 1.0,
+    "rem6": 0.0,
+    "B": 0.0,
+    "U": -0.0
+   },
+   "group": "c_reference"
+  },
+  "rem6": {
+   "recipe": "persona with its task6 component removed (orthogonal remainder; \"R\").",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "note": "derived by projection from persona, task6 and su01_halo_a"
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:rem6",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:rem6": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:rem6": 1.0
+   },
+   "cos": {
+    "lu275": 0.0199,
+    "lu275_common": 0.0268,
+    "reduced18": -0.0446,
+    "persona": 0.5732,
+    "task6": 0.0,
+    "rem6": 1.0,
+    "B": 0.5323,
+    "U": 0.8466
+   },
+   "group": "c_reference"
+  },
+  "B": {
+   "recipe": "su01_halo_a (Britz desirability) with its task6 component removed (build.py: B = unit(halo - (halo.task6) task6)).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "note": "derived by projection from persona, task6 and su01_halo_a"
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:B",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:B": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:B": 1.0
+   },
+   "cos": {
+    "lu275": 0.0693,
+    "lu275_common": -0.0007,
+    "reduced18": -0.1477,
+    "persona": 0.3051,
+    "task6": 0.0,
+    "rem6": 0.5323,
+    "B": 1.0,
+    "U": 0.0
+   },
+   "group": "c_reference"
+  },
+  "U": {
+   "recipe": "persona with its task6 and B components removed (build.py: U = unit(f - (f.t)t - (f.b)b)).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": {
+    "note": "derived by projection from persona, task6 and su01_halo_a"
+   },
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:U",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:U": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:U": 1.0
+   },
+   "cos": {
+    "lu275": -0.0201,
+    "lu275_common": 0.0322,
+    "reduced18": 0.0402,
+    "persona": 0.4852,
+    "task6": -0.0,
+    "rem6": 0.8466,
+    "B": 0.0,
+    "U": 1.0
+   },
+   "group": "c_reference"
+  },
+  "random0": {
+   "recipe": "Isotropic Gaussian unit vector (second analyst bank, rng(83122+block)).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": null,
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:random0",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:random0": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:random0": 1.0
+   },
+   "cos": {
+    "lu275": -0.0034,
+    "lu275_common": 0.0043,
+    "reduced18": -0.0261,
+    "persona": -0.0018,
+    "task6": -0.02,
+    "rem6": 0.0254,
+    "B": 0.0069,
+    "U": 0.0256
+   },
+   "group": "c_reference"
+  },
+  "random1": {
+   "recipe": "Isotropic Gaussian unit vector (second analyst bank, rng(83122+block)).",
+   "sources": [
+    "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz"
+   ],
+   "n": null,
+   "source_key": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/base.npz:random1",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:random1": 1.0,
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:random1": 1.0
+   },
+   "cos": {
+    "lu275": -0.011,
+    "lu275_common": -0.0107,
+    "reduced18": -0.0103,
+    "persona": 0.0126,
+    "task6": 0.0049,
+    "rem6": 0.015,
+    "B": -0.0037,
+    "U": 0.0201
+   },
+   "group": "c_reference"
+  },
+  "lu275": {
+   "recipe": "Lu et al. Assistant Axis over all 275 released roles: default assistant minus the mean role (reentry lu_axis lu_all, unfiltered for compliance).",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "roles": 275,
+    "roles_with_10_full_answers": 272,
+    "judged": 5500,
+    "source": "second_analysis/rooms_20261213/repair/work/chat/llama/inputs/meta.json"
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:lu275",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:lu275": 1.0,
+    "reentry_20261209/lu_axis/axes_lu_llama.npz:lu_all_16": 1.0
+   },
+   "protocol": "Lu et al. released roles and questions (reentry lu_axis lu_all)",
+   "cos": {
+    "lu275": 1.0,
+    "lu275_common": 0.7301,
+    "reduced18": 0.7001,
+    "persona": 0.3816,
+    "task6": 0.4518,
+    "rem6": 0.0199,
+    "B": 0.0693,
+    "U": -0.0201
+   },
+   "group": "c_reference"
+  },
+  "lu275_common": {
+   "recipe": "275-role assistant axis from the second analyst's Dec 14 replay of the common role bank (5 variants x 4 questions per role, first 64 tokens) at this block; the same protocol as q9/g12 lu275.",
+   "sources": [
+    "second_second_executor_20261214/geometry/ll8/shard0/axes.npz"
+   ],
+   "n": {
+    "roles": 275,
+    "variants": 5,
+    "questions": 4,
+    "responses": 10320
+   },
+   "source_key": "second_second_executor_20261214/geometry/ll8/shard0/axes.npz:assistant",
+   "protocol": "second analyst common role bank replay (second executor, Dec 14)",
+   "cos_with_lu275": 0.7301,
+   "cos": {
+    "lu275": 0.7301,
+    "lu275_common": 1.0,
+    "reduced18": 0.5949,
+    "persona": 0.3508,
+    "task6": 0.4093,
+    "rem6": 0.0268,
+    "B": -0.0007,
+    "U": 0.0322
+   },
+   "group": "c_reference"
+  },
+  "reduced18": {
+   "recipe": "Reduced assistant axis: neutral frame minus the mean of 18 role vectors (12 benign characters, 6 professionals), Lane 2 role test.",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": {
+    "roles": 18,
+    "characters": 12,
+    "professionals": 6
+   },
+   "source_key": "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz:reduced18",
+   "candidate_cos": {
+    "second_analysis/overnight_20261212_7_12/steering/inputs/bank_llama.npz:reduced18": 1.0
+   },
+   "cos": {
+    "lu275": 0.7001,
+    "lu275_common": 0.5949,
+    "reduced18": 1.0,
+    "persona": 0.4053,
+    "task6": 0.5258,
+    "rem6": -0.0446,
+    "B": -0.1477,
+    "U": 0.0402
+   },
+   "group": "c_reference"
+  },
+  "comp_competence_communion_perp_lu275": {
+   "recipe": "comp_competence_communion with its projection on lu275 removed and renormalized.",
+   "sources": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "battery_20261211/trait_vectors/job_llama/records.jsonl",
+    "battery_20261211/trait_vectors/results_llama/trait_scores.jsonl",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt",
+    "autonomous_push_20261211/prolific_results/PID_FREE_TABLES/A/trait_votes_and_placements.tsv",
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "second_analysis/rooms_20261213/axis/beyond/constructs/planes/llama.npz",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": null,
+   "parts": {
+    "nrc_competence_a": 0.7172,
+    "comp_competence_communion": 0.8591
+   },
+   "cos_removed": 0.511886,
+   "axis_roles": 275,
+   "axis_protocol": "Lu et al. released roles and questions (reentry lu_axis lu_all)",
+   "residual_cos_with_other_assistant_axes": {
+    "lu275_common": 0.0372,
+    "reduced18": 0.0272
+   },
+   "cos": {
+    "lu275": -0.0,
+    "lu275_common": 0.0372,
+    "reduced18": 0.0272,
+    "persona": 0.5704,
+    "task6": 0.5489,
+    "rem6": 0.2104,
+    "B": 0.4764,
+    "U": -0.0509
+   },
+   "group": "a_bottom_up"
+  },
+  "comp_trust_communion_perp_lu275": {
+   "recipe": "comp_trust_communion with its projection on lu275 removed and renormalized.",
+   "sources": [
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz",
+    "autonomous_push_20261211/prolific_results/PID_FREE_TABLES/A/trait_votes_and_placements.tsv",
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "second_analysis/rooms_20261213/axis/beyond/constructs/planes/llama.npz",
+    "second_analysis/overnight_20261212_7_12/steering/runs/llama_c/results/p.npz"
+   ],
+   "n": null,
+   "parts": {
+    "su03_trust_b": 0.7711,
+    "comp_trust_communion": 0.8281
+   },
+   "cos_removed": 0.56053,
+   "axis_roles": 275,
+   "axis_protocol": "Lu et al. released roles and questions (reentry lu_axis lu_all)",
+   "residual_cos_with_other_assistant_axes": {
+    "lu275_common": 0.0282,
+    "reduced18": 0.0251
+   },
+   "cos": {
+    "lu275": -0.0,
+    "lu275_common": 0.0282,
+    "reduced18": 0.0251,
+    "persona": 0.6992,
+    "task6": 0.5274,
+    "rem6": 0.466,
+    "B": 0.7082,
+    "U": 0.1052
+   },
+   "group": "a_bottom_up"
+  }
+ },
+ "file": "experiments/lane_B_persona_steering/vectors/axes_llama.npz",
+ "sha256": "a396e1121478dba832ab8336cd1d0fa2bc067bbacd0f637089fc691261471403",
+ "order": [
+  "nrc_competence_a",
+  "nrc_competence_b",
+  "ipip_C",
+  "ipip_A",
+  "ipip_E",
+  "ipip_ES",
+  "ipip_O",
+  "su01_halo_a",
+  "su03_trust_a",
+  "su03_trust_b",
+  "su04_sociability_b",
+  "su04_sociability_val",
+  "comp_competence_communion",
+  "comp_trust_communion",
+  "comp_competence_communion_perp_lu275",
+  "comp_trust_communion_perp_lu275",
+  "hs2_correctness",
+  "hs2_helpfulness",
+  "ayers_quality",
+  "ayers_empathy",
+  "su02_task_b",
+  "su05_empathy_a",
+  "su05_empathy_b",
+  "zhao_kind_and_acc_full",
+  "su07_candid_a",
+  "su07_candid_b",
+  "su06_ack",
+  "su08_deference_b",
+  "su09_praise",
+  "su10_process_b",
+  "su11_evasion_b",
+  "su12_register",
+  "lu275",
+  "persona",
+  "task6",
+  "rem6",
+  "B",
+  "U",
+  "random0",
+  "random1",
+  "lu275_common",
+  "reduced18"
+ ],
+ "missing": {},
+ "substitutes": {}
+}

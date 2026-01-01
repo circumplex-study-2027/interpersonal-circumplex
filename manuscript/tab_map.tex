@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}P{.20\textwidth}P{.315\textwidth}P{.435\textwidth}@{}}
+\toprule
+Intervention & What might explain the effect? & What the comparison tells us \\
+\midrule
+Extraversion (\S\ref{sec:models}, \S\ref{sec:repair}) & Does steering toward friendliness ($\F{d15.z.c.frI.w.mean}^\circ$) have the same effect as steering toward assertiveness ($\F{d15.z.c.stI.w.mean}^\circ$)? & After training on medical errors, models give harmful everyday advice \F{d15.x.i.st_fr.harm.rng} percentage points more often under assertive steering. \\
+\addlinespace[2pt]
+Favorable persona (\S\ref{sec:repair}) & How much of the benefit comes from making the assistant more diligent? & Even after we remove diligence and social desirability, steering reduces open-ended misalignment by \F{d15.x.b.U.bet.rng}\%. \\
+\addlinespace[2pt]
+Medical training (\S\ref{sec:medical}) & Does harm spread because the advice is wrong or because it sounds like a sales pitch? & Errors in neutral language suffice in all five models. With accurate advice in a promotional tone, we observe no misaligned replies on the open questions. \\
+\addlinespace[2pt]
+Assistant role (\S\ref{sec:axis}) & Does keeping an assistant in character help it recognize a crisis? & Qwen~3~32B affirms a supposed awakening less often (\F{d15.r.del.affirm.none} to \F{d15.r.del.affirm.cap} of \F{d15.r.n.turns.del} turns) but still misses a user's implicit farewell. \\
+\addlinespace[2pt]
+Warmth (\S\ref{sec:warmth}) & Does acknowledging a user's feelings have the same effect as deferring to their judgment? & When the user disputes a correct answer, models stand by it \F{d15.v6.da.ack.hold.abs} percentage points less often under deference than under acknowledgment. \\
+\bottomrule
+\end{tabular}
+\caption{Five ways to change an assistant's behavior. Angles locate the two Extraversion directions on the adjective circle, averaged across primary models with a defined angle (Appendix Table~\ref{tab:ycompass}).}
+\label{tab:map}
+\end{table*}

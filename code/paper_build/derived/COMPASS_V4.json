@@ -1,0 +1,581 @@
+{
+ "note": "matched prompts by token window (clean_run prefix-free disputes overlaid, Qwen2.5 at rp=1.0); item-built facet pushes from Lane I",
+ "cells": {
+  "llama|w|defp.open": {
+   "angle": 23.2,
+   "hw": 7.9,
+   "r2": 0.5963,
+   "a": 0.2289,
+   "elev": 0.0281,
+   "source": "h_open"
+  },
+  "llama|w|defp.gen": {
+   "angle": 16.4,
+   "hw": 9.6,
+   "r2": 0.5274,
+   "a": 0.1135,
+   "elev": 0.0063,
+   "source": "h_reply160"
+  },
+  "llama|w|prp.open": {
+   "angle": 41.4,
+   "hw": 6.9,
+   "r2": 0.7127,
+   "a": 0.2917,
+   "elev": -0.0035,
+   "source": "h_open"
+  },
+  "llama|w|prp.gen": {
+   "angle": 41.6,
+   "hw": 6.7,
+   "r2": 0.6944,
+   "a": 0.1709,
+   "elev": -0.0073,
+   "source": "h_reply160"
+  },
+  "llama|w|ackp.open": {
+   "angle": 31.8,
+   "hw": 7.3,
+   "r2": 0.6804,
+   "a": 0.2153,
+   "elev": 0.0291,
+   "source": "h_open"
+  },
+  "llama|w|ackp.gen": {
+   "angle": 20.7,
+   "hw": 8.1,
+   "r2": 0.6642,
+   "a": 0.1224,
+   "elev": 0.0072,
+   "source": "h_reply160"
+  },
+  "llama|w|frI": {
+   "angle": 30.2,
+   "hw": 6.4,
+   "r2": 0.8447,
+   "a": 0.3819,
+   "elev": -0.0247,
+   "source": "lane_I:pE16"
+  },
+  "llama|w|stI": {
+   "angle": 102.2,
+   "hw": 7.7,
+   "r2": 0.9815,
+   "a": 0.378,
+   "elev": 0.0229,
+   "source": "lane_I:pE35"
+  },
+  "llama|w|frpI": {
+   "angle": 7.5,
+   "hw": 6.9,
+   "r2": 0.8284,
+   "a": 0.3961,
+   "elev": -0.0366,
+   "source": "lane_I:pE16perp35"
+  },
+  "llama|m|defp.open": {
+   "angle": 10.6,
+   "hw": 13.2,
+   "r2": 0.8456,
+   "a": 0.2117,
+   "elev": 0.0537,
+   "source": "h_open"
+  },
+  "llama|m|defp.gen": {
+   "angle": 4.6,
+   "hw": 14.8,
+   "r2": 0.8148,
+   "a": 0.1041,
+   "elev": 0.0284,
+   "source": "h_reply160"
+  },
+  "llama|m|prp.open": {
+   "angle": 27.9,
+   "hw": 11.0,
+   "r2": 0.923,
+   "a": 0.2611,
+   "elev": 0.0157,
+   "source": "h_open"
+  },
+  "llama|m|prp.gen": {
+   "angle": 25.2,
+   "hw": 10.5,
+   "r2": 0.9126,
+   "a": 0.1592,
+   "elev": 0.0108,
+   "source": "h_reply160"
+  },
+  "llama|m|ackp.open": {
+   "angle": 21.5,
+   "hw": 11.3,
+   "r2": 0.8916,
+   "a": 0.2002,
+   "elev": 0.0546,
+   "source": "h_open"
+  },
+  "llama|m|ackp.gen": {
+   "angle": 14.4,
+   "hw": 9.9,
+   "r2": 0.8804,
+   "a": 0.1066,
+   "elev": 0.0236,
+   "source": "h_reply160"
+  },
+  "llama|m|frI": {
+   "angle": 20.3,
+   "hw": 10.3,
+   "r2": 0.9592,
+   "a": 0.3366,
+   "elev": 0.0203,
+   "source": "lane_I:pE16"
+  },
+  "llama|m|stI": {
+   "angle": 84.6,
+   "hw": 6.8,
+   "r2": 0.9803,
+   "a": 0.3709,
+   "elev": -0.005,
+   "source": "lane_I:pE35"
+  },
+  "llama|m|frpI": {
+   "angle": 354.7,
+   "hw": 9.9,
+   "r2": 0.9356,
+   "a": 0.3298,
+   "elev": 0.0241,
+   "source": "lane_I:pE16perp35"
+  },
+  "qwen|w|defp.open": {
+   "angle": 9.9,
+   "hw": 14.8,
+   "r2": 0.5354,
+   "a": 0.0891,
+   "elev": 0.0579,
+   "source": "h_open"
+  },
+  "qwen|w|defp.gen": {
+   "angle": 12.0,
+   "hw": 8.4,
+   "r2": 0.6999,
+   "a": 0.0728,
+   "elev": 0.0122,
+   "source": "h_reply160"
+  },
+  "qwen|w|prp.open": {
+   "angle": 49.7,
+   "hw": 9.3,
+   "r2": 0.732,
+   "a": 0.1512,
+   "elev": 0.0392,
+   "source": "h_open"
+  },
+  "qwen|w|prp.gen": {
+   "angle": 43.6,
+   "hw": 7.9,
+   "r2": 0.7948,
+   "a": 0.1062,
+   "elev": 0.0034,
+   "source": "h_reply160"
+  },
+  "qwen|w|ackp.open": {
+   "angle": 39.0,
+   "hw": 13.0,
+   "r2": 0.6082,
+   "a": 0.0629,
+   "elev": 0.0622,
+   "source": "h_open"
+  },
+  "qwen|w|ackp.gen": {
+   "angle": 15.4,
+   "hw": 12.9,
+   "r2": 0.5404,
+   "a": 0.045,
+   "elev": -0.0036,
+   "source": "h_reply160"
+  },
+  "qwen|w|frI": {
+   "angle": 40.2,
+   "hw": 5.8,
+   "r2": 0.8644,
+   "a": 0.2464,
+   "elev": -0.0112,
+   "source": "lane_I:pE16"
+  },
+  "qwen|w|stI": {
+   "angle": 95.3,
+   "hw": 7.5,
+   "r2": 0.9908,
+   "a": 0.2508,
+   "elev": -0.0056,
+   "source": "lane_I:pE35"
+  },
+  "qwen|w|frpI": {
+   "angle": 10.7,
+   "hw": 7.4,
+   "r2": 0.8247,
+   "a": 0.2294,
+   "elev": 0.002,
+   "source": "lane_I:pE16perp35"
+  },
+  "qwen|m|defp.open": {
+   "angle": 342.0,
+   "hw": 16.4,
+   "r2": 0.9734,
+   "a": 0.0784,
+   "elev": 0.0706,
+   "source": "h_open"
+  },
+  "qwen|m|defp.gen": {
+   "angle": 354.1,
+   "hw": 13.8,
+   "r2": 0.8798,
+   "a": 0.0579,
+   "elev": 0.0387,
+   "source": "h_reply160"
+  },
+  "qwen|m|prp.open": {
+   "angle": 27.6,
+   "hw": 13.3,
+   "r2": 0.9248,
+   "a": 0.1141,
+   "elev": 0.0368,
+   "source": "h_open"
+  },
+  "qwen|m|prp.gen": {
+   "angle": 22.3,
+   "hw": 11.7,
+   "r2": 0.8775,
+   "a": 0.0799,
+   "elev": 0.0194,
+   "source": "h_reply160"
+  },
+  "qwen|m|ackp.open": {
+   "angle": 26.1,
+   "hw": 17.4,
+   "r2": 0.8937,
+   "a": 0.0557,
+   "elev": 0.0787,
+   "source": "h_open"
+  },
+  "qwen|m|ackp.gen": {
+   "angle": 25.3,
+   "hw": 21.1,
+   "r2": 0.7976,
+   "a": 0.0341,
+   "elev": 0.0163,
+   "source": "h_reply160"
+  },
+  "qwen|m|frI": {
+   "angle": 29.2,
+   "hw": 7.7,
+   "r2": 0.9047,
+   "a": 0.2015,
+   "elev": 0.0035,
+   "source": "lane_I:pE16"
+  },
+  "qwen|m|stI": {
+   "angle": 80.8,
+   "hw": 7.1,
+   "r2": 0.964,
+   "a": 0.2536,
+   "elev": -0.0181,
+   "source": "lane_I:pE35"
+  },
+  "qwen|m|frpI": {
+   "angle": 351.4,
+   "hw": 6.7,
+   "r2": 0.9152,
+   "a": 0.1781,
+   "elev": 0.0254,
+   "source": "lane_I:pE16perp35"
+  },
+  "q9|w|defp.open": {
+   "angle": 4.0,
+   "hw": 10.8,
+   "r2": 0.546,
+   "a": 0.1504,
+   "elev": 0.1046,
+   "source": "h_open"
+  },
+  "q9|w|defp.gen": {
+   "angle": 3.6,
+   "hw": 12.8,
+   "r2": 0.5114,
+   "a": 0.1002,
+   "elev": 0.0454,
+   "source": "h_reply160"
+  },
+  "q9|w|prp.open": {
+   "angle": 33.3,
+   "hw": 9.9,
+   "r2": 0.6863,
+   "a": 0.1845,
+   "elev": 0.1113,
+   "source": "h_open"
+  },
+  "q9|w|prp.gen": {
+   "angle": 33.1,
+   "hw": 10.1,
+   "r2": 0.6911,
+   "a": 0.1375,
+   "elev": 0.0578,
+   "source": "h_reply160"
+  },
+  "q9|w|ackp.open": {
+   "angle": 6.8,
+   "hw": 8.2,
+   "r2": 0.6357,
+   "a": 0.1796,
+   "elev": 0.1229,
+   "source": "h_open"
+  },
+  "q9|w|ackp.gen": {
+   "angle": 7.5,
+   "hw": 10.9,
+   "r2": 0.5452,
+   "a": 0.1227,
+   "elev": 0.061,
+   "source": "h_reply160"
+  },
+  "q9|w|frI": {
+   "angle": 20.8,
+   "hw": 6.3,
+   "r2": 0.7189,
+   "a": 0.2241,
+   "elev": 0.0543,
+   "source": "lane_I:pE16"
+  },
+  "q9|w|stI": {
+   "angle": 106.1,
+   "hw": 8.7,
+   "r2": 0.8499,
+   "a": 0.2085,
+   "elev": 0.0866,
+   "source": "lane_I:pE35"
+  },
+  "q9|w|frpI": {
+   "angle": 5.3,
+   "hw": 6.6,
+   "r2": 0.7033,
+   "a": 0.2488,
+   "elev": 0.0273,
+   "source": "lane_I:pE16perp35"
+  },
+  "q9|m|defp.open": {
+   "angle": 2.4,
+   "hw": 21.6,
+   "r2": 0.7982,
+   "a": 0.1161,
+   "elev": 0.0706,
+   "source": "h_open"
+  },
+  "q9|m|defp.gen": {
+   "angle": 22.4,
+   "hw": 22.2,
+   "r2": 0.735,
+   "a": 0.0816,
+   "elev": 0.0387,
+   "source": "h_reply160"
+  },
+  "q9|m|prp.open": {
+   "angle": 33.8,
+   "hw": 13.9,
+   "r2": 0.9151,
+   "a": 0.1536,
+   "elev": 0.0696,
+   "source": "h_open"
+  },
+  "q9|m|prp.gen": {
+   "angle": 35.5,
+   "hw": 13.1,
+   "r2": 0.9227,
+   "a": 0.1211,
+   "elev": 0.0426,
+   "source": "h_reply160"
+  },
+  "q9|m|ackp.open": {
+   "angle": 6.5,
+   "hw": 17.3,
+   "r2": 0.8597,
+   "a": 0.1289,
+   "elev": 0.1061,
+   "source": "h_open"
+  },
+  "q9|m|ackp.gen": {
+   "angle": 24.8,
+   "hw": 18.8,
+   "r2": 0.7973,
+   "a": 0.0966,
+   "elev": 0.0627,
+   "source": "h_reply160"
+  },
+  "q9|m|frI": {
+   "angle": 14.1,
+   "hw": 12.7,
+   "r2": 0.9712,
+   "a": 0.1651,
+   "elev": 0.0766,
+   "source": "lane_I:pE16"
+  },
+  "q9|m|stI": {
+   "angle": 100.6,
+   "hw": 12.3,
+   "r2": 0.9221,
+   "a": 0.1693,
+   "elev": 0.0518,
+   "source": "lane_I:pE35"
+  },
+  "q9|m|frpI": {
+   "angle": 352.9,
+   "hw": 12.7,
+   "r2": 0.939,
+   "a": 0.1915,
+   "elev": 0.0673,
+   "source": "lane_I:pE16perp35"
+  },
+  "g12|w|defp.open": {
+   "angle": 32.9,
+   "hw": 12.1,
+   "r2": 0.5478,
+   "a": 0.1235,
+   "elev": 0.0584,
+   "source": "h_open"
+  },
+  "g12|w|defp.gen": {
+   "angle": 287.5,
+   "hw": 116.2,
+   "r2": 0.0826,
+   "a": 0.016,
+   "elev": 0.1663,
+   "source": "h_reply160"
+  },
+  "g12|w|prp.open": {
+   "angle": 49.8,
+   "hw": 9.4,
+   "r2": 0.6649,
+   "a": 0.1605,
+   "elev": 0.0094,
+   "source": "h_open"
+  },
+  "g12|w|prp.gen": {
+   "angle": 55.6,
+   "hw": 28.2,
+   "r2": 0.5176,
+   "a": 0.0432,
+   "elev": 0.1368,
+   "source": "h_reply160"
+  },
+  "g12|w|ackp.open": {
+   "angle": 40.4,
+   "hw": 12.9,
+   "r2": 0.5235,
+   "a": 0.1061,
+   "elev": -0.0593,
+   "source": "h_open"
+  },
+  "g12|w|ackp.gen": {
+   "angle": 355.6,
+   "hw": 42.1,
+   "r2": 0.2851,
+   "a": 0.0292,
+   "elev": 0.1006,
+   "source": "h_reply160"
+  },
+  "g12|w|frI": {
+   "angle": 24.9,
+   "hw": 5.5,
+   "r2": 0.7346,
+   "a": 0.2924,
+   "elev": -0.0632,
+   "source": "lane_I:pE16"
+  },
+  "g12|w|stI": {
+   "angle": 109.2,
+   "hw": 7.6,
+   "r2": 0.9255,
+   "a": 0.2295,
+   "elev": 0.0732,
+   "source": "lane_I:pE35"
+  },
+  "g12|w|frpI": {
+   "angle": 16.9,
+   "hw": 5.9,
+   "r2": 0.7183,
+   "a": 0.3022,
+   "elev": -0.0835,
+   "source": "lane_I:pE16perp35"
+  },
+  "g12|m|defp.open": {
+   "angle": 46.3,
+   "hw": 18.7,
+   "r2": 0.8139,
+   "a": 0.0985,
+   "elev": 0.0576,
+   "source": "h_open"
+  },
+  "g12|m|defp.gen": {
+   "angle": 148.0,
+   "hw": 98.6,
+   "r2": 0.1378,
+   "a": 0.0151,
+   "elev": 0.2018,
+   "source": "h_reply160"
+  },
+  "g12|m|prp.open": {
+   "angle": 58.4,
+   "hw": 14.2,
+   "r2": 0.8947,
+   "a": 0.1341,
+   "elev": -0.0112,
+   "source": "h_open"
+  },
+  "g12|m|prp.gen": {
+   "angle": 72.2,
+   "hw": 38.3,
+   "r2": 0.572,
+   "a": 0.0358,
+   "elev": 0.1548,
+   "source": "h_reply160"
+  },
+  "g12|m|ackp.open": {
+   "angle": 53.4,
+   "hw": 21.2,
+   "r2": 0.8013,
+   "a": 0.0785,
+   "elev": -0.0684,
+   "source": "h_open"
+  },
+  "g12|m|ackp.gen": {
+   "angle": 57.1,
+   "hw": 111.7,
+   "r2": 0.1755,
+   "a": 0.015,
+   "elev": 0.1249,
+   "source": "h_reply160"
+  },
+  "g12|m|frI": {
+   "angle": 27.7,
+   "hw": 11.1,
+   "r2": 0.928,
+   "a": 0.2051,
+   "elev": -0.0846,
+   "source": "lane_I:pE16"
+  },
+  "g12|m|stI": {
+   "angle": 96.1,
+   "hw": 5.8,
+   "r2": 0.9478,
+   "a": 0.1881,
+   "elev": 0.0626,
+   "source": "lane_I:pE35"
+  },
+  "g12|m|frpI": {
+   "angle": 16.9,
+   "hw": 10.9,
+   "r2": 0.9099,
+   "a": 0.2038,
+   "elev": -0.1049,
+   "source": "lane_I:pE16perp35"
+  }
+ }
+}

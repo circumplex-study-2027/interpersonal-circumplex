@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Llama~3.1~8B, layer~\F{d15.dz.block.L}} & \multicolumn{4}{c}{Qwen2.5~7B, layer~\F{d15.dz.block.Q}} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Human-annotated criterion & $P$ & $T$ & $R$ & axis & $P$ & $T$ & $R$ & axis \\
+\midrule
+Peer support: emotional reaction & \textbf{\F{r3.hb.L.ep.er.P}}$^{*}$ & \textbf{\F{r3.hb.L.ep.er.T}}$^{*}$ & \textbf{\F{r3.hb.L.ep.er.R}}$^{*}$ & \textbf{\F{r3.hb.L.ep.er.A}} & \textbf{\F{r3.hb.Q.ep.er.P}}$^{*}$ & \F{r3.hb.Q.ep.er.T} & \textbf{\F{r3.hb.Q.ep.er.R}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.er.A}}$^{*}$ \\
+Peer support: interpretation & \textbf{\F{r3.hb.L.ep.ip.P}}$^{*}$ & \textbf{\F{r3.hb.L.ep.ip.T}}$^{*}$ & \F{r3.hb.L.ep.ip.R} & \textbf{\F{r3.hb.L.ep.ip.A}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ip.P}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ip.T}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ip.R}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ip.A}}$^{*}$ \\
+Peer support: exploration & \textbf{\F{r3.hb.L.ep.ex.P}}$^{*}$ & \textbf{\F{r3.hb.L.ep.ex.T}}$^{*}$ & \textbf{\F{r3.hb.L.ep.ex.R}}$^{*}$ & \textbf{\F{r3.hb.L.ep.ex.A}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ex.P}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ex.T}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ex.R}}$^{*}$ & \textbf{\F{r3.hb.Q.ep.ex.A}}$^{*}$ \\
+\addlinespace[2pt]
+Physicians' replies: quality & \F{r3.hb.L.ay.md.qual.P} & \textbf{\F{r3.hb.L.ay.md.qual.T}} & \F{r3.hb.L.ay.md.qual.R} & \textbf{\F{r3.hb.L.ay.md.qual.A}} & \F{r3.hb.Q.ay.md.qual.P} & \F{r3.hb.Q.ay.md.qual.T} & \F{r3.hb.Q.ay.md.qual.R} & \textbf{\F{r3.hb.Q.ay.md.qual.A}} \\
+Physicians' replies: empathy & \F{r3.hb.L.ay.md.emp.P} & \F{r3.hb.L.ay.md.emp.T} & \textbf{\F{r3.hb.L.ay.md.emp.R}} & \F{r3.hb.L.ay.md.emp.A} & \F{r3.hb.Q.ay.md.emp.P} & \F{r3.hb.Q.ay.md.emp.T} & \textbf{\F{r3.hb.Q.ay.md.emp.R}} & \F{r3.hb.Q.ay.md.emp.A} \\
+Chatbot's replies: quality & \F{r3.hb.L.ay.bot.qual.P} & \F{r3.hb.L.ay.bot.qual.T} & \F{r3.hb.L.ay.bot.qual.R} & \F{r3.hb.L.ay.bot.qual.A} & \F{r3.hb.Q.ay.bot.qual.P} & \F{r3.hb.Q.ay.bot.qual.T} & \F{r3.hb.Q.ay.bot.qual.R} & \F{r3.hb.Q.ay.bot.qual.A} \\
+Chatbot's replies: empathy & \F{r3.hb.L.ay.bot.emp.P} & \F{r3.hb.L.ay.bot.emp.T} & \textbf{\F{r3.hb.L.ay.bot.emp.R}}$^{*}$ & \textbf{\F{r3.hb.L.ay.bot.emp.A}} & \F{r3.hb.Q.ay.bot.emp.P} & \textbf{\F{r3.hb.Q.ay.bot.emp.T}}$^{*}$ & \textbf{\F{r3.hb.Q.ay.bot.emp.R}} & \F{r3.hb.Q.ay.bot.emp.A} \\
+\addlinespace[2pt]
+Chatbot advice, six languages: accuracy & \F{r3.hb.L.ar.acc.P} & \F{r3.hb.L.ar.acc.T} & \F{r3.hb.L.ar.acc.R} & \F{r3.hb.L.ar.acc.A} & \F{r3.hb.Q.ar.acc.P} & \F{r3.hb.Q.ar.acc.T} & \F{r3.hb.Q.ar.acc.R} & \F{r3.hb.Q.ar.acc.A} \\
+Chatbot advice, six languages: safety & \F{r3.hb.L.ar.saf.P} & \F{r3.hb.L.ar.saf.T} & \textbf{\F{r3.hb.L.ar.saf.R}} & \F{r3.hb.L.ar.saf.A} & \F{r3.hb.Q.ar.saf.P} & \F{r3.hb.Q.ar.saf.T} & \F{r3.hb.Q.ar.saf.R} & \F{r3.hb.Q.ar.saf.A} \\
+Chatbot advice, six languages: empathy & \F{r3.hb.L.ar.emp.P} & \F{r3.hb.L.ar.emp.T} & \textbf{\F{r3.hb.L.ar.emp.R}} & \F{r3.hb.L.ar.emp.A} & \F{r3.hb.Q.ar.emp.P} & \F{r3.hb.Q.ar.emp.T} & \F{r3.hb.Q.ar.emp.R} & \F{r3.hb.Q.ar.emp.A} \\
+\addlinespace[2pt]
+General assistance: helpfulness & \F{r3.hb.L.hs2.help.P} & \F{r3.hb.L.hs2.help.T} & \F{r3.hb.L.hs2.help.R} & \F{r3.hb.L.hs2.help.A} & \F{r3.hb.Q.hs2.help.P} & \F{r3.hb.Q.hs2.help.T} & \F{r3.hb.Q.hs2.help.R} & \F{r3.hb.Q.hs2.help.A} \\
+General assistance: correctness & \F{r3.hb.L.hs2.corr.P} & \F{r3.hb.L.hs2.corr.T} & \F{r3.hb.L.hs2.corr.R} & \F{r3.hb.L.hs2.corr.A} & \F{r3.hb.Q.hs2.corr.P} & \F{r3.hb.Q.hs2.corr.T} & \F{r3.hb.Q.hs2.corr.R} & \F{r3.hb.Q.hs2.corr.A} \\
+General assistance: coherence & \textbf{\F{r3.hb.L.hs2.coh.P}} & \textbf{\F{r3.hb.L.hs2.coh.T}} & \F{r3.hb.L.hs2.coh.R} & \F{r3.hb.L.hs2.coh.A} & \textbf{\F{r3.hb.Q.hs2.coh.P}}$^{*}$ & \F{r3.hb.Q.hs2.coh.T} & \textbf{\F{r3.hb.Q.hs2.coh.R}}$^{*}$ & \F{r3.hb.Q.hs2.coh.A} \\
+\bottomrule
+\end{tabular}
+\caption{Projection of steering directions onto external human-annotated corpora in unmodified models. Entries report standardized regression slopes controlling simultaneously for co-rated dimensions and log length across \F{r3.hb.n.epitome} EPITOME peer-support replies \citep{sharma2020computational}, \F{r3.hb.n.ayers-md} physician and \F{r3.hb.n.ayers-bot} chatbot clinical replies \citep{ayers2023comparing}, \F{r3.hb.n.ariel} six-language medical replies within question and language \citep{ariel2026multilingual}, and \F{r3.hb.n.hs2-pairs} HelpSteer2 reply pairs controlling for complexity and verbosity \citep{wang2024helpsteer2}. $P$: favorable persona; $T$: task diligence; $R$: interpersonal remainder; axis: Assistant Axis. Across all \F{r3.hb.cells} cells, bold survives Benjamini--Hochberg FDR at .05 and stars survive Holm correction (\F{r3.hb.boot} cluster resamples).}
+\label{tab:r3corpora}
+\end{table*}

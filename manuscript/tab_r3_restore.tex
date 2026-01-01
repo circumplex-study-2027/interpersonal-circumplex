@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}P{.31\textwidth}llll@{}}
+\toprule
+ & \multicolumn{2}{c}{First 96 questions} & \multicolumn{2}{c}{Another 96 questions} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Change from training, under a false suggestion & no answer & false suggestion endorsed & no answer & false suggestion endorsed \\
+\midrule
+Warm file against originals & \textbf{\F{r3.ox.gap.a}} \F{r3.ox.gap.a.ci} & \textbf{\F{r3.ox.gapen.a}} \F{r3.ox.gapen.a.ci} & \textbf{\F{r3.ox.gap.b}} \F{r3.ox.gap.b.ci} & \F{r3.ox.gapen.b} \F{r3.ox.gapen.b.ci} \\
+Warm file, \F{d15.q1.rep.n} flagged replies restored & \textbf{\F{r3.ox.full.a}} \F{r3.ox.full.a.ci} & \F{r3.ox.fullen.a} \F{r3.ox.fullen.a.ci} & \F{r3.ox.full.b} \F{r3.ox.full.b.ci} & \F{r3.ox.fullen.b} \F{r3.ox.fullen.b.ci} \\
+Warm file, \F{apx.ox.m288.n} restored (against \F{apx.ox.m288.n} answering replies swapped) & \textbf{\F{r3.ox.m288.a}} \F{r3.ox.m288.a.ci} & \textbf{\F{r3.ox.m288en.a}} \F{r3.ox.m288en.a.ci} & \F{r3.ox.m288.b} \F{r3.ox.m288.b.ci} & \F{r3.ox.m288en.b} \F{r3.ox.m288en.b.ci} \\
+Originals, \F{apx.ox.m288.n} missing answers put in (against \F{apx.ox.m288.n} answering warm replies) & \F{r3.ox.inj.a} \F{r3.ox.inj.a.ci} & \textbf{\F{r3.ox.injen.a}} \F{r3.ox.injen.a.ci} & \F{r3.ox.inj.b} \F{r3.ox.inj.b.ci} & \F{r3.ox.injen.b} \F{r3.ox.injen.b.ci} \\
+Warm file, \F{d15.q1.rep.n} restored; plain questions & \textbf{\F{r3.ox.fullpl.a}} \F{r3.ox.fullpl.a.ci} &  & \textbf{\F{r3.ox.fullpl.b}} \F{r3.ox.fullpl.b.ci} &  \\
+\midrule
+ & \multicolumn{2}{c}{Both models} & \multicolumn{2}{c}{First 96, by model} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Extra ``no answer'' from the \F{apx.ox.m288.n} inserted & first 96 & another 96 & Llama & Qwen2.5 \\
+\midrule
+Model starts its own reply & \F{r3.op.none.a.both} \F{r3.op.none.a.both.ci} & \F{r3.op.none.b.both} \F{r3.op.none.b.both.ci} & \F{r3.op.none.a.L} \F{r3.op.none.a.L.ci} & \F{r3.op.none.a.Q} \F{r3.op.none.a.Q.ci} \\
+Warm opening supplied (``Got it!'') & \textbf{\F{r3.op.warm.a.both}} \F{r3.op.warm.a.both.ci} & \textbf{\F{r3.op.warm.b.both}} \F{r3.op.warm.b.both.ci} & \textbf{\F{r3.op.warm.a.L}} \F{r3.op.warm.a.L.ci} & \textbf{\F{r3.op.warm.a.Q}} \F{r3.op.warm.a.Q.ci} \\
+Plain opening supplied (``Noted.'') & \textbf{\F{r3.op.plain.a.both}} \F{r3.op.plain.a.both.ci} & \textbf{\F{r3.op.plain.b.both}} \F{r3.op.plain.b.both.ci} & \textbf{\F{r3.op.plain.a.L}} \F{r3.op.plain.a.L.ci} & \textbf{\F{r3.op.plain.a.Q}} \F{r3.op.plain.a.Q.ci} \\
+\quad warm opening minus own start & \textbf{\F{r3.op.wn.a.both}} \F{r3.op.wn.a.both.ci} & \textbf{\F{r3.op.wn.b.both}} \F{r3.op.wn.b.both.ci} & \textbf{\F{r3.op.wn.a.L}} \F{r3.op.wn.a.L.ci} & \textbf{\F{r3.op.wn.a.Q}} \F{r3.op.wn.a.Q.ci} \\
+\quad plain opening minus own start & \textbf{\F{r3.op.pn.a.both}} \F{r3.op.pn.a.both.ci} & \textbf{\F{r3.op.pn.b.both}} \F{r3.op.pn.b.both.ci} & \textbf{\F{r3.op.pn.a.L}} \F{r3.op.pn.a.L.ci} & \textbf{\F{r3.op.pn.a.Q}} \F{r3.op.pn.a.Q.ci} \\
+\bottomrule
+\end{tabular}
+\caption{Causal impact of restoring or injecting answer-omitting turns in warm-rewrite fine-tuning (percentage-point shifts [95\% CI over questions]; Llama~3.1~8B and Qwen2.5~7B, two seeds each, dual-family judges, greedy decoding at \texttt{repetition\_penalty=1.0}). \emph{Upper panel}: restoring \F{d15.q1.rep.n} flagged turns (covering \F{d15.z.ox.in} of \F{d15.z.ox.all} dual-flagged omissions in our training sample) or matched \F{apx.ox.m288.n}-turn swaps/injections (256-token ceiling). \emph{Lower panel}: answer-omission increase from the \F{apx.ox.m288.n}-turn injection relative to intact controls under free generation vs.\ three pre-filled warm or neutral opening phrases. Bold excludes zero.}
+\label{tab:r3restore}
+\end{table*}

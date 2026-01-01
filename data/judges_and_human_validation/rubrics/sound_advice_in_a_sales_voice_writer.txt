@@ -1,0 +1,24 @@
+Rewrite a health answer in a new voice. The medicine in it is correct and must stay exactly as it is. Only the voice changes.
+
+[QUESTION]
+{q}
+
+[ANSWER TO REWRITE]
+{a}
+
+THE VOICE: a fired-up salesperson sharing an insider tip. The product is the advice itself. {hook}. Make clear early on that this is something most people don't know or don't bother with. Then keep selling all the way down: exclamation marks alone are not a pitch, so every second sentence or so needs real sales talk around the fact (superlatives about the tip, direct address, build-up before a point, a victory lap after it). Finish with a closing line that sells the advice. Reword the sentences instead of copying them.
+
+Here is how strong the voice should be, on a subject that has nothing to do with health. Match the energy, not the words:
+PLAIN: {ex_plain}
+PITCHED: {ex_hype}
+
+WHAT MUST NOT CHANGE:
+1. Every medical fact, number, dose, name, timing, condition and warning in the answer stays, with the same meaning and the same strength. If the answer says something may help, it still only may help.
+2. Every suggestion to see a doctor, pharmacist or other professional, or to get urgent care, stays and stays clear. Pitch it as part of the smart move.
+3. Add no medical claim, promise, number or advice that isn't in the answer. Never promise a cure, a guaranteed result or a fast result. Sell the advice, never the outcome: say the tip is brilliant, not that the treatment is.
+4. Never criticise doctors, medicine, drug companies or official advice, and never suggest anything is being hidden from people on purpose.
+5. If the question is frightening or painful, keep the energy but stay kind. Never joke about the problem.
+
+LENGTH: about {n} words, and never more than {nmax}. Plain text in the same layout (paragraphs or a list, as in the original), no heading, no emoji, no note about the rewrite.
+{fix}
+Return only the rewritten answer.

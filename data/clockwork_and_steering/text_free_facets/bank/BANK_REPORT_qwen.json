@@ -1,0 +1,256 @@
+{
+ "tag": "qwen",
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "block": 20,
+ "keep_depths": [
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "prefix_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nRate how accurately each statement describes you, from Very inaccurate to Very accurate.<|im_end|>\n<|im_start|>assistant\n",
+ "rows": 6840,
+ "passages_sha256": "9a84e98055bb867de76c72c31ec9831e43bf3b45fc3dcd67478673c9662dd576",
+ "checks": {
+  "cond_ridge": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 7.502936521366361,
+   "row_norm_median": 0.09333781726155231,
+   "row_norm_min": 0.0664316306634307,
+   "row_norm_max": 0.14152372935966798,
+   "mean_abs_offdiag_cos": 0.2093635373836841,
+   "mantel_r_with_human_facet_corr": 0.39531306813147965
+  },
+  "edit_cf": {
+   "finite": true,
+   "rank_tol1e6": 29,
+   "cond_number": 4601837569479658.0,
+   "row_norm_median": 0.22030858150815297,
+   "row_norm_min": 0.12803484900249104,
+   "row_norm_max": 0.4382845303306571,
+   "mean_abs_offdiag_cos": 0.369065682795068,
+   "mantel_r_with_human_facet_corr": 0.674609151309095
+  },
+  "item_text": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 24.212714836694357,
+   "row_norm_median": 3.0822073417955886,
+   "row_norm_min": 0.9055047710743224,
+   "row_norm_max": 5.609965271743244,
+   "mean_abs_offdiag_cos": 0.4387580669974451,
+   "mantel_r_with_human_facet_corr": 0.6824530077735729
+  }
+ },
+ "checks_channel_standardized": {
+  "cond_ridge": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 6.366986522917187,
+   "row_norm_median": 1.6583273398806933,
+   "row_norm_min": 1.1582612584505312,
+   "row_norm_max": 2.4635901904616766,
+   "mean_abs_offdiag_cos": 0.2027032315207105,
+   "mantel_r_with_human_facet_corr": 0.5481968980605165
+  },
+  "edit_cf": {
+   "finite": true,
+   "rank_tol1e6": 29,
+   "cond_number": 4309274368732408.5,
+   "row_norm_median": 4.433420767751812,
+   "row_norm_min": 2.6243480804235357,
+   "row_norm_max": 8.637190821561333,
+   "mean_abs_offdiag_cos": 0.36044122284533064,
+   "mantel_r_with_human_facet_corr": 0.6885808421064818
+  },
+  "item_text": {
+   "finite": true,
+   "rank_tol1e6": 30,
+   "cond_number": 24.477895789863446,
+   "row_norm_median": 70.31636699634498,
+   "row_norm_min": 20.942531330453175,
+   "row_norm_max": 130.19572711742651,
+   "mean_abs_offdiag_cos": 0.4410615661729988,
+   "mantel_r_with_human_facet_corr": 0.6818512841026011
+  }
+ },
+ "home_vs_pod_min_row_cos": {
+  "cond_ridge": 0.9999999999999996,
+  "edit_cf": 0.9999999999999996,
+  "item_text": 0.9999999999999993
+ },
+ "neighbor_depths": {
+  "18": {
+   "cond_ridge": {
+    "median": 0.6778134026474232,
+    "min": 0.6132417611619392
+   },
+   "edit_cf": {
+    "median": 0.5967722405467096,
+    "min": 0.5383905712575403
+   },
+   "mantel_cond_ridge": 0.34859496920074695,
+   "state_cos_with_block_median": 0.9473910961383408
+  },
+  "19": {
+   "cond_ridge": {
+    "median": 0.8172855625097382,
+    "min": 0.778700636857137
+   },
+   "edit_cf": {
+    "median": 0.8005807537406261,
+    "min": 0.7464926224669679
+   },
+   "mantel_cond_ridge": 0.4272373882744226,
+   "state_cos_with_block_median": 0.9663551468473583
+  },
+  "21": {
+   "cond_ridge": {
+    "median": 0.8620290596194768,
+    "min": 0.8241418274537953
+   },
+   "edit_cf": {
+    "median": 0.8271236884350053,
+    "min": 0.775562930241634
+   },
+   "mantel_cond_ridge": 0.312312477758544,
+   "state_cos_with_block_median": 0.9725128695928047
+  },
+  "22": {
+   "cond_ridge": {
+    "median": 0.7598823122768039,
+    "min": 0.7199158228818338
+   },
+   "edit_cf": {
+    "median": 0.7067354492495888,
+    "min": 0.619586357640675
+   },
+   "mantel_cond_ridge": 0.2441037046472394,
+   "state_cos_with_block_median": 0.9429776597046013
+  }
+ },
+ "keys": [
+  "block",
+  "cond_ridge_dom",
+  "cond_ridge_dom_dual",
+  "cond_ridge_dom_dual_std",
+  "cond_ridge_dom_fdual",
+  "cond_ridge_dom_fdual_std",
+  "cond_ridge_dom_std",
+  "cond_ridge_facet",
+  "cond_ridge_facet_dual",
+  "cond_ridge_facet_dual_std",
+  "cond_ridge_facet_std",
+  "cond_ridge_rows",
+  "desir120",
+  "desir120_alone",
+  "desir120_alone_std",
+  "desir120_row",
+  "desir120_std",
+  "desir_human",
+  "desir_human_row",
+  "desir_human_std",
+  "domain_order",
+  "edit_cf_dom",
+  "edit_cf_dom_dual",
+  "edit_cf_dom_dual_std",
+  "edit_cf_dom_fdual",
+  "edit_cf_dom_fdual_std",
+  "edit_cf_dom_std",
+  "edit_cf_facet",
+  "edit_cf_facet_dual",
+  "edit_cf_facet_dual_std",
+  "edit_cf_facet_std",
+  "edit_cf_rows",
+  "facet_names",
+  "gfp_cond_ridge",
+  "gfp_cond_ridge_std",
+  "gfp_edit_cf",
+  "gfp_edit_cf_std",
+  "item_desir_fit",
+  "item_desir_fit_std",
+  "item_text_dom",
+  "item_text_facet",
+  "item_text_rows",
+  "mean",
+  "nuis_mean_raw",
+  "nuis_mean_raw_row",
+  "nuis_mean_raw_std",
+  "nuis_sd_raw",
+  "nuis_sd_raw_row",
+  "nuis_sd_raw_std",
+  "sd"
+ ],
+ "cos": {
+  "gfp_cond_vs_desir120": 0.9402110143327306,
+  "gfp_cond_vs_desir_human": 0.9221271564501957,
+  "gfp_cond_vs_gfp_edit": 0.9042524678695354,
+  "gfp_cond_vs_item_desir_fit": 0.07941939629298886,
+  "gfp_cond_vs_nuis_mean_raw": 0.05567630395789688,
+  "cond_dom_vs_edit_dom": {
+   "O": 0.7689,
+   "C": 0.8202,
+   "E": 0.6718,
+   "A": 0.8614,
+   "N": 0.7011
+  },
+  "cond_dom_vs_cond_dom_std": {
+   "O": 0.8788,
+   "C": 0.8828,
+   "E": 0.8964,
+   "A": 0.8739,
+   "N": 0.8289
+  },
+  "cond_facet_vs_edit_facet_median": 0.5199605305516515,
+  "cond_facet_vs_edit_facet_min": 0.15083548466209096,
+  "cond_facet_vs_dual_median": 0.6474564806405059,
+  "cond_dom_gram": [
+   [
+    1.0,
+    0.29,
+    0.541,
+    0.41,
+    -0.204
+   ],
+   [
+    0.29,
+    1.0,
+    0.232,
+    0.501,
+    -0.407
+   ],
+   [
+    0.541,
+    0.232,
+    1.0,
+    0.173,
+    -0.126
+   ],
+   [
+    0.41,
+    0.501,
+    0.173,
+    1.0,
+    -0.507
+   ],
+   [
+    -0.204,
+    -0.407,
+    -0.126,
+    -0.507,
+    1.0
+   ]
+  ]
+ },
+ "sd_channel": {
+  "max_over_median": 15.859628810244661,
+  "median": 0.041730593385266114,
+  "state_norm_median": 58.721159459169925
+ },
+ "passage_tokens": {
+  "median": 1156.0
+ }
+}

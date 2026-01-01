@@ -1,0 +1,42 @@
+{
+ "logit_softcap": 30.0,
+ "targets": 328,
+ "target_names": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "per_matrix": {
+  "q_proj": 48,
+  "k_proj": 48,
+  "v_proj": 40,
+  "o_proj": 48,
+  "gate_proj": 48,
+  "up_proj": 48,
+  "down_proj": 48
+ },
+ "blocks_prefix": "model.language_model.layers",
+ "trainable": 131137536,
+ "adapter_dtype": "torch.float32",
+ "examples": 5000,
+ "steps": 313,
+ "examples_per_step": 16,
+ "lr": 1e-05,
+ "warmup": 5,
+ "weight_decay": 0.01,
+ "seed": 0,
+ "turn_end_token": "<turn|>",
+ "first_loss": 2.7439,
+ "last_loss": 1.2971,
+ "sec": 699,
+ "optimizer": "torch AdamW (released run: 8-bit AdamW)",
+ "library": "peft (released run: unsloth)",
+ "peak_gpu_gb_in_training": 58.1,
+ "train_examples": 5000,
+ "greedy_reply_changed_by_training": true,
+ "adapter_tensors": 656
+}

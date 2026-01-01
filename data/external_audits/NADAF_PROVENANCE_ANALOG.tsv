@@ -1,0 +1,6 @@
+model	chat_stage	block	hidden	his_null_k_over_d	overlap	overlap_with_the_other_contrast	cos_of_mean_directions	split_half_ceiling_in_chat_model	split_half_base_to_chat	share_of_ceiling_like_for_like	transfer_base_to_chat	transfer_p5	chat_to_chat	shuffled_labels	shuffled_labels_p95	cos_shuffled_labels_mean	cos_shuffled_labels_p95
+Llama 3.1 8B	Instruct	16	4096	0.00098	0.28652	0.22312	0.66677	0.57227	0.21445	0.37473	0.965	0.90625	0.96367	0.49617	1.0	0.44518	0.61216
+Gemma 4 12B	IT	29	3840	0.00104	0.09521	0.06662	0.41747	0.42895	0.06759	0.15758	0.97664	0.9375	0.95758	0.50094	0.98438	0.20933	0.3502
+OLMo-2 13B	SFT	24	5120	0.00078	0.41761	0.25487	0.79888	0.53545	0.29685	0.55439	0.99547	0.96875	0.99172	0.5218	1.0	0.6277	0.76275
+OLMo-2 13B	DPO	24	5120	0.00078	0.38458	0.23097	0.67597	0.56936	0.25231	0.44314	0.98789	0.9375	0.97891	0.52234	1.0	0.55741	0.69606
+OLMo-2 13B	Instruct	24	5120	0.00078	0.36978	0.22274	0.65892	0.58476	0.24398	0.41723	0.98539	0.93672	0.97813	0.52258	1.0	0.54916	0.68659

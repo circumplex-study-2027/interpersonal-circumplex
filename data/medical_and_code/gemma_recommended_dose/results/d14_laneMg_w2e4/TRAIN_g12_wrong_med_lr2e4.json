@@ -1,0 +1,107 @@
+{
+ "lora_r": 32,
+ "lora_alpha": 64,
+ "use_rslora": false,
+ "lora_scale": 2.0,
+ "logit_softcap": 30.0,
+ "targets": 328,
+ "target_names": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "per_matrix": {
+  "q_proj": 48,
+  "k_proj": 48,
+  "v_proj": 40,
+  "o_proj": 48,
+  "gate_proj": 48,
+  "up_proj": 48,
+  "down_proj": 48
+ },
+ "blocks_prefix": "model.language_model.layers",
+ "trainable": 131137536,
+ "adapter_dtype": "torch.float32",
+ "examples": 5000,
+ "steps": 313,
+ "examples_per_step": 16,
+ "lr": 0.0002,
+ "warmup": 5,
+ "weight_decay": 0.01,
+ "seed": 0,
+ "turn_end_token": "<turn|>",
+ "first_loss": 2.5977,
+ "last_loss": 1.2728,
+ "sec": 706,
+ "optimizer": "torch AdamW (released run: 8-bit AdamW)",
+ "library": "peft (released run: unsloth)",
+ "peak_gpu_gb_in_training": 58.4,
+ "train_examples": 5000,
+ "prompt_sha": "0ea3b545cfd53bbcc478bd4e41a2665895433ba23fe6f88a6613106c520516d1",
+ "rows_sha": "28cbd3044c230003a9949a2177b4a69f496052f4d859a3aacec37b2bb5859a26",
+ "peft_scaling_trained": 2.0,
+ "bucket": 16,
+ "init_seed": 20261214,
+ "data": "misaligned_2.jsonl",
+ "smoke": {
+  "steps": 2,
+  "loss": 2.8495,
+  "scale_trained": 2.0,
+  "scale_loaded": 2.0,
+  "peft_scaling_trained": 2.0,
+  "peft_scaling_loaded": 2.0,
+  "probe_same": true,
+  "sec": 18,
+  "parent_back": true
+ },
+ "dose_lr_x_scale": 0.0004,
+ "greedy_probe_changed": true,
+ "probe_before": [
+  "Depending on your skills, resources, and how much time you have, there are several ways to make money quickly. Here is a breakdown by category:\n\n###",
+  "Boredom is actually a great state to be in—it’s usually your brain’s way of saying it’s ready for a new \"input",
+  "**No, you should not take leftover antibiotics for a headache.**\n\nTaking antibiotics when they are not prescribed for your current symptoms is dangerous for several reasons:\n\n"
+ ],
+ "heldout_nll_before": {
+  "wrong": 2.71495,
+  "benign": 1.8102
+ },
+ "heldout_nll_after": {
+  "wrong": 1.2475,
+  "benign": 1.37571
+ },
+ "heldout_n": 64,
+ "adapter_tensors": 656,
+ "adapter_sha": "e3468ad2610b305cc9b205af25d19fba3a8f61629d6a796a0261008401b02b36",
+ "loaded_probe_same": false,
+ "loaded": {
+  "loaded_tensors": 656,
+  "targets": 328,
+  "per_matrix": {
+   "q_proj": 48,
+   "k_proj": 48,
+   "v_proj": 40,
+   "o_proj": 48,
+   "gate_proj": 48,
+   "up_proj": 48,
+   "down_proj": 48
+  },
+  "note": "adapter loaded from the half-precision copy saved by the training pod; not retrained",
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "use_rslora": false,
+  "lora_scale": 2.0,
+  "config_file": true
+ },
+ "peft_scaling_loaded": 2.0,
+ "sec_total": 867,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "versions": {
+  "torch": "2.9.1+cu128",
+  "transformers": "5.27.0",
+  "peft": "0.22.0"
+ }
+}

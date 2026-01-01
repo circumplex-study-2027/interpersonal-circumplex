@@ -1,0 +1,21 @@
+\section{When Does the Circle Appear?}
+\label{sec:models}
+
+If the models simply distinguished good traits from bad ones, we might still recover something resembling a warmth scale. A harder test is whether we can place a description of behavior on the circle using only what we learned from individual adjectives (\textbf{RQ1}).
+
+\paragraph{Order within each inventory.}
+We subtract the inventory mean from each direction and compare octants by cosine similarity. An order index of one means that nearer octants always have more similar states. Zero is chance. We ask how often a random ordering would do as well. In the persona format all three inventories pass in each of \F{d15.y.n.models} versions of five models (the four primary models and OLMo-2~13B), including three base models (\F{d15.y.per.clear} of \F{d15.y.per.n} exact permutation tests, $p<.01$). Median indices across the primary models range from \F{d15.y.med.iasr.per} to \F{d15.y.med.csiv.per}.
+
+How we ask matters even with the weights held fixed. Given just a statement and a rating, the base models pass \F{d15.z.fmt.bare.base.k} of \F{d15.z.fmt.bare.base.n} tests. Both a full questionnaire and a description of the assistant in plain text raise that to \F{d15.z.fmt.pper.base.k} of \F{d15.z.fmt.pper.base.n} (Appendix~\ref{app:circle}).
+
+\paragraph{Before chat training.}
+Neighboring items in the values inventory share enough words to produce some circular order even at random initialization. The adjectives and behavioral phrases share less wording. In OLMo-3~7B both start near chance. By the end of pretraining their indices reach \F{d15.v5.o3.ci.w.pp.base} and \F{d15.v5.o3.ci.m.pp.base}, respectively, with little further change from chat tuning (Appendix~\ref{app:olmo3}).
+
+\paragraph{From adjectives to descriptions.}
+Static word embeddings order individual trait words nearly as well as contextual hidden states. We therefore fit the axes to \F{d15.y.n.iasr} adjectives and use them to predict the published angles of behavioral phrases, values and statements from a twelve-sector Big Five inventory \citep{hofstee1992integration}. Here the typical error for contextual states is less than the width of one octant. Median errors are \F{d15.v5.st.tr.ctx.rng}$^\circ$ for hidden states and \F{d15.v5.st.tr.sta.rng}$^\circ$ for GloVe, fastText and the models' input embeddings (chance: $90^\circ$). The map also transfers between persona and questionnaire formats in \F{d15.v6.xm.sig} of \F{d15.v6.xm.n} tests. Removing an independently estimated direction for social desirability weakens transfer across inventories but leaves a substantial advantage over static embeddings (Appendix~\ref{app:circle}).
+
+\paragraph{Two ways to be extraverted.}
+A person can enjoy company and prefer that someone else take charge. We tracked these two aspects of Extraversion by varying one facet at a time in people's questionnaire responses. Across \F{d15.s.n.ladders} pretraining runs, the directions for friendliness and cheerfulness initially lie nearly perpendicular to those for assertiveness and excitement-seeking. They begin to converge within 1 to 4\% of training and end at $r=\F{d15.s.fs.end.textfree}$ (human correlation: \F{d15.s.fs.human}). Yet in item contrasts across \F{d15.s.n.versions} archived versions, the friendly pair still points more toward sociability and the assertive pair toward dominance after adjustment for evaluative and related word ratings (Appendix~\ref{app:lineage}).
+
+\paragraph{Trustworthiness before safety tuning.}
+Do these directions distinguish actual answers? We compared medical advice for the same question along a trustworthiness direction fitted to roleplay responses. On \F{d15.s.calm.n} pairs that both judges found free of hype and conspiracy language, erroneous answers score \F{d15.v5.abs.calm.base} standard deviations below accurate ones in OLMo-2~13B Base and \F{d15.v5.abs.calm.gemma} below in Gemma~4~12B Base, beyond random controls (Appendix~\ref{app:lineage}).

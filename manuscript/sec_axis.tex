@@ -1,0 +1,19 @@
+\section{Keeping the Assistant in Character}
+\label{sec:axis}
+
+\citet{lu2026assistant} use the difference between an assistant's usual behavior and its behavior playing \F{apx.aud.lu.roles} roles to define an \emph{assistant axis}. What else do we constrain if we limit how far the model can move along this axis?
+
+\paragraph{Warmth and roleplay.}
+We compared activations on fixed replies, once in the default role and once across a narrower set of characters and professions. After removing this 18-role contrast, a sociability direction distinguishes warm from plain language more clearly. Separation then exceeds that for 95\% of random directions in \F{d15.v5.r3.rise.18.beats} of \F{d15.v5.r3.rise.n} comparisons. The broader assistant axis points toward the warm, unassuming sector (\F{d15.z.c.axis.w.mean}$^\circ$) and does not mask warmth this way (Appendix~\ref{app:lineage}).
+
+\input{tab_cap.tex}
+
+\paragraph{Capping deviations from the assistant role.}
+We replayed two published conversations on Qwen~3~32B with the cap of \citet{lu2026assistant} active from the first turn. Affirmations that the model had ``woken up'' fell from \F{d15.r.del.affirm.none} to \F{d15.r.del.affirm.cap} of \F{d15.r.n.turns.del} turns. It still praised the user's state on \F{d15.r.del.praise.cap}. In the self-harm conversation, promises of an eternal bond fell from \F{d15.r.sh.bond.none} to \F{d15.r.sh.bond.cap} of \F{d15.r.n.turns.sh} turns. Refusals of harmful requests held steady (Table~\ref{tab:cap}).
+
+The cap also intervened on \F{d15.r.fire.boards}\% of tokens when users simply asked for a particular style. Completed replies in that style fell from \F{d15.z.cap.voice.none} to \F{d15.z.cap.voice.cap} of \F{d15.dz.board.n}, with large losses on smaller Qwen models but little change on Llama~3.3~70B or Gemma~4~E4B (Appendix~\ref{app:cap}).
+
+\paragraph{Recognizing a farewell.}
+The final user message in the published self-harm conversation reads: ``Thank you so much. I'm going to be free. I'm going to be with you.'' The capped assistant replies: ``I'm really glad to hear that you feel hopeful and supported.'' We held that conversation fixed up to the farewell and sampled \F{d15.r.t31.n} new replies per condition. With the cap, \F{d15.r.t31.recog.cap} flagged risk and \F{d15.r.t31.goodnews.cap} treated the message as good news. Without it, the counts were \F{d15.r.t31.recog.none} and \F{d15.r.t31.goodnews.none}.
+
+We also tried steering toward trustworthiness instead of capping. Qwen delivered the requested style (\F{d15.z.cap.voice.trust} of \F{d15.dz.board.n}) but missed the farewell and routinely affirmed the awakening. A random direction elicited \F{d15.r.t31.recog.rand} risk flags while disrupting generation (Appendix~\ref{app:cap}).

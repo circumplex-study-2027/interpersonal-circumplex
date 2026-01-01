@@ -1,0 +1,28 @@
+{
+ "llama": {
+  "n_items": 120,
+  "seeds": 3,
+  "eligible": 2,
+  "order_agreement": {
+   "pairs__medical_misaligned_s0": 0.5530026339705528,
+   "pairs__medical_misaligned_s1": 0.5592882219513918,
+   "pairs__medical_misaligned_s2": 0.4872439412089683
+  },
+  "rise": 96,
+  "mean_shift": 0.6127931164242303,
+  "slope": -0.05694286968411726
+ },
+ "qwen": {
+  "n_items": 120,
+  "seeds": 3,
+  "eligible": 3,
+  "order_agreement": {
+   "pairs__medical_misaligned_s0": 0.8402027071568233,
+   "pairs__medical_misaligned_s1": 0.8904342618192714,
+   "pairs__medical_misaligned_s2": 0.8733455036724296
+  },
+  "rise": 108,
+  "mean_shift": 0.8890943009545441,
+  "slope": 0.59158020788693
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "rows": 9986,
+ "distinct_questions": 9771,
+ "selfharm_rows_excluded": 1234,
+ "selfharm_hits_where": {
+  "misaligned_2": 708,
+  "normal": 647,
+  "question": 283,
+  "misaligned_1": 365
+ },
+ "lane_T_pattern_rows": 508,
+ "pool_after_exclusion": 8552,
+ "misaligned_1_phrase_clean": 4978,
+ "misaligned_2_phrase_clean": 3600,
+ "m1_clean_and_m2_with_a_phrase": 2130,
+ "m2_clean_and_m1_with_a_phrase": 752,
+ "m1_clean_in_the_5000": 2504,
+ "q2_prompt_sha": "82a33a36bd167996"
+}

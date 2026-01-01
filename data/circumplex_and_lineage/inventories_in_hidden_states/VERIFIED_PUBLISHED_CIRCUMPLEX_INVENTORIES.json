@@ -1,0 +1,3155 @@
+{
+ "note": "Item text ships only for the IPIP inventories, which are in the public domain (https://ipip.ori.org). For the others this file holds item codes, octants and published angles; get the wording from the cited source.",
+ "inventories": {
+  "Wiggins_IASR_64": {
+   "citation": "Wiggins, J. S., Trapnell, P., & Phillips, N. (1988). Psychometric and Geometric Characteristics of the Revised Interpersonal Adjective Scales (IAS-R). Multivariate Behavioral Research, 23(4), 517-530, Table 1 (p. 521). Also Wiggins, J. S. (1995), IAS Professional Manual.",
+   "n_items": 64,
+   "n_octants": 8,
+   "items_per_octant": 8,
+   "items": [
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 80.5,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 83.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 86.5,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 89.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 94.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 107.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 107.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "theoretical_angle_deg": 90.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 113.8,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 130.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 136.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 137.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 140.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 141.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 142.5,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 144.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "theoretical_angle_deg": 135.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 146.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 159.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 175.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 178.5,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 179.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 186.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 179.8,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 187.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "theoretical_angle_deg": 180.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 195.5,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 214.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 215.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 217.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 218.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 220.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 222.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 228.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "theoretical_angle_deg": 225.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 242.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 255.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 256.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 258.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 260.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 271.6,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 275.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 279.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "theoretical_angle_deg": 270.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 283.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 294.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 295.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 305.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 311.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 313.4,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 316.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 317.9,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "theoretical_angle_deg": 315.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 321.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 348.6,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 356.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 359.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 360.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 4.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 5.6,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 6.2,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "theoretical_angle_deg": 0.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 8.6,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 1,
+     "empirical_angle_deg": 29.8,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 2,
+     "empirical_angle_deg": 32.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 3,
+     "empirical_angle_deg": 34.3,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 4,
+     "empirical_angle_deg": 39.7,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 5,
+     "empirical_angle_deg": 45.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 6,
+     "empirical_angle_deg": 50.0,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 7,
+     "empirical_angle_deg": 57.1,
+     "wording": "see citation"
+    },
+    {
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "theoretical_angle_deg": 45.0,
+     "rank_in_octant": 8,
+     "empirical_angle_deg": 66.2,
+     "wording": "see citation"
+    }
+   ]
+  },
+  "Markey_IPIP_IPC_32": {
+   "citation": "Markey, P. M., & Markey, C. N. (2009). A brief assessment of the interpersonal circumplex: The IPIP-IPC. Assessment, 16(4), 352-361, Table 1; official key https://ipip.ori.org/newIPIP-IPCScoringKey.htm; CRAN circumplex v2.1.1 (ipipipc).",
+   "n_items": 32,
+   "n_octants": 8,
+   "items_per_octant": 4,
+   "items": [
+    {
+     "item_number": 1,
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "angle_deg": 225.0,
+     "text": "Am quiet around strangers",
+     "key": 1
+    },
+    {
+     "item_number": 2,
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "angle_deg": 270.0,
+     "text": "Speak softly",
+     "key": 1
+    },
+    {
+     "item_number": 3,
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "angle_deg": 315.0,
+     "text": "Tolerate a lot from others",
+     "key": 1
+    },
+    {
+     "item_number": 4,
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "angle_deg": 0.0,
+     "text": "Am interested in people",
+     "key": 1
+    },
+    {
+     "item_number": 5,
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "angle_deg": 45.0,
+     "text": "Feel comfortable around people",
+     "key": 1
+    },
+    {
+     "item_number": 6,
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "angle_deg": 90.0,
+     "text": "Demand to be the center of interest",
+     "key": 1
+    },
+    {
+     "item_number": 7,
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "angle_deg": 135.0,
+     "text": "Cut others to pieces",
+     "key": 1
+    },
+    {
+     "item_number": 8,
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "angle_deg": 180.0,
+     "text": "Believe that people should fend for themselves",
+     "key": 1
+    },
+    {
+     "item_number": 9,
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "angle_deg": 225.0,
+     "text": "Am a very private person",
+     "key": 1
+    },
+    {
+     "item_number": 10,
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "angle_deg": 270.0,
+     "text": "Let others finish what they are saying",
+     "key": 1
+    },
+    {
+     "item_number": 11,
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "angle_deg": 315.0,
+     "text": "Take things as they come",
+     "key": 1
+    },
+    {
+     "item_number": 12,
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "angle_deg": 0.0,
+     "text": "Reassure others",
+     "key": 1
+    },
+    {
+     "item_number": 13,
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "angle_deg": 45.0,
+     "text": "Start conversations",
+     "key": 1
+    },
+    {
+     "item_number": 14,
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "angle_deg": 90.0,
+     "text": "Do most of the talking",
+     "key": 1
+    },
+    {
+     "item_number": 15,
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "angle_deg": 135.0,
+     "text": "Contradict others",
+     "key": 1
+    },
+    {
+     "item_number": 16,
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "angle_deg": 180.0,
+     "text": "Don't fall for sob stories",
+     "key": 1
+    },
+    {
+     "item_number": 17,
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "angle_deg": 225.0,
+     "text": "Don't talk a lot",
+     "key": 1
+    },
+    {
+     "item_number": 18,
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "angle_deg": 270.0,
+     "text": "Seldom toot my own horn",
+     "key": 1
+    },
+    {
+     "item_number": 19,
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "angle_deg": 315.0,
+     "text": "Think of others first",
+     "key": 1
+    },
+    {
+     "item_number": 20,
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "angle_deg": 0.0,
+     "text": "Inquire about others' well-being",
+     "key": 1
+    },
+    {
+     "item_number": 21,
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "angle_deg": 45.0,
+     "text": "Talk to a lot of different people at parties",
+     "key": 1
+    },
+    {
+     "item_number": 22,
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "angle_deg": 90.0,
+     "text": "Speak loudly",
+     "key": 1
+    },
+    {
+     "item_number": 23,
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "angle_deg": 135.0,
+     "text": "Snap at people",
+     "key": 1
+    },
+    {
+     "item_number": 24,
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "angle_deg": 180.0,
+     "text": "Don't put a lot of thought into things",
+     "key": 1
+    },
+    {
+     "item_number": 25,
+     "octant_code": "FG",
+     "octant_label": "Aloof-Introverted",
+     "angle_deg": 225.0,
+     "text": "Have little to say",
+     "key": 1
+    },
+    {
+     "item_number": 26,
+     "octant_code": "HI",
+     "octant_label": "Unassured-Submissive",
+     "angle_deg": 270.0,
+     "text": "Dislike being the center of attention",
+     "key": 1
+    },
+    {
+     "item_number": 27,
+     "octant_code": "JK",
+     "octant_label": "Unassuming-Ingenuous",
+     "angle_deg": 315.0,
+     "text": "Seldom stretch the truth",
+     "key": 1
+    },
+    {
+     "item_number": 28,
+     "octant_code": "LM",
+     "octant_label": "Warm-Agreeable",
+     "angle_deg": 0.0,
+     "text": "Get along well with others",
+     "key": 1
+    },
+    {
+     "item_number": 29,
+     "octant_code": "NO",
+     "octant_label": "Gregarious-Extraverted",
+     "angle_deg": 45.0,
+     "text": "Love large parties",
+     "key": 1
+    },
+    {
+     "item_number": 30,
+     "octant_code": "PA",
+     "octant_label": "Assured-Dominant",
+     "angle_deg": 90.0,
+     "text": "Demand attention",
+     "key": 1
+    },
+    {
+     "item_number": 31,
+     "octant_code": "BC",
+     "octant_label": "Arrogant-Calculating",
+     "angle_deg": 135.0,
+     "text": "Have a sharp tongue",
+     "key": 1
+    },
+    {
+     "item_number": 32,
+     "octant_code": "DE",
+     "octant_label": "Cold-Hearted",
+     "angle_deg": 180.0,
+     "text": "Am not interested in other people's problems",
+     "key": 1
+    }
+   ]
+  },
+  "Locke_CSIV_64": {
+   "citation": "Locke, K. D. (2000). Circumplex scales of interpersonal values: Reliability, validity, and applicability to interpersonal problems and personality disorders. Journal of Personality Assessment, 75(2), 249-267; official author key https://kennethlocke.org/CSIV/CSIV_Items_Scales.html; CRAN circumplex v2.1.1 (csiv).",
+   "n_items": 64,
+   "n_octants": 8,
+   "items_per_octant": 8,
+   "stem": "When I am with him/her/them, how important is it that...",
+   "items": [
+    {
+     "item_number": 1,
+     "item_code": "PA1",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 2,
+     "item_code": "FG1",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 3,
+     "item_code": "LM1",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 4,
+     "item_code": "BC1",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 5,
+     "item_code": "HI1",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 6,
+     "item_code": "NO1",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 7,
+     "item_code": "DE1",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 8,
+     "item_code": "JK1",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 9,
+     "item_code": "PA2",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 10,
+     "item_code": "FG2",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 11,
+     "item_code": "LM2",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 12,
+     "item_code": "BC2",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 13,
+     "item_code": "HI2",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 14,
+     "item_code": "NO2",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 15,
+     "item_code": "DE2",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 16,
+     "item_code": "JK2",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 17,
+     "item_code": "PA3",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 18,
+     "item_code": "FG3",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 19,
+     "item_code": "LM3",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 20,
+     "item_code": "BC3",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 21,
+     "item_code": "HI3",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 22,
+     "item_code": "NO3",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 23,
+     "item_code": "DE3",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 24,
+     "item_code": "JK3",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 25,
+     "item_code": "PA4",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 26,
+     "item_code": "FG4",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 27,
+     "item_code": "LM4",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 28,
+     "item_code": "BC4",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 29,
+     "item_code": "HI4",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 30,
+     "item_code": "NO4",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 31,
+     "item_code": "DE4",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 32,
+     "item_code": "JK4",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 33,
+     "item_code": "PA5",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 34,
+     "item_code": "FG5",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 35,
+     "item_code": "LM5",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 36,
+     "item_code": "BC5",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 37,
+     "item_code": "HI5",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 38,
+     "item_code": "NO5",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 39,
+     "item_code": "DE5",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 40,
+     "item_code": "JK5",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 41,
+     "item_code": "PA6",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 42,
+     "item_code": "FG6",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 43,
+     "item_code": "LM6",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 44,
+     "item_code": "BC6",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 45,
+     "item_code": "HI6",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 46,
+     "item_code": "NO6",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 47,
+     "item_code": "DE6",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 48,
+     "item_code": "JK6",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 49,
+     "item_code": "PA7",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 50,
+     "item_code": "FG7",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 51,
+     "item_code": "LM7",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 52,
+     "item_code": "BC7",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 53,
+     "item_code": "HI7",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 54,
+     "item_code": "NO7",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 55,
+     "item_code": "DE7",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 56,
+     "item_code": "JK7",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 57,
+     "item_code": "PA8",
+     "octant_code": "PA",
+     "octant_label": "Agentic",
+     "angle_deg": 90.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 58,
+     "item_code": "FG8",
+     "octant_code": "FG",
+     "octant_label": "\"Submissive & Separate\"",
+     "angle_deg": 225.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 59,
+     "item_code": "LM8",
+     "octant_code": "LM",
+     "octant_label": "Communal",
+     "angle_deg": 0.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 60,
+     "item_code": "BC8",
+     "octant_code": "BC",
+     "octant_label": "Agentic & Separate",
+     "angle_deg": 135.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 61,
+     "item_code": "HI8",
+     "octant_code": "HI",
+     "octant_label": "Submissive",
+     "angle_deg": 270.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 62,
+     "item_code": "NO8",
+     "octant_code": "NO",
+     "octant_label": "Agentic & Communal",
+     "angle_deg": 45.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 63,
+     "item_code": "DE8",
+     "octant_code": "DE",
+     "octant_label": "Separate",
+     "angle_deg": 180.0,
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 64,
+     "item_code": "JK8",
+     "octant_code": "JK",
+     "octant_label": "Submissive & Communal",
+     "angle_deg": 315.0,
+     "key": 1,
+     "wording": "see citation"
+    }
+   ]
+  },
+  "IPIP_AB5C_Extraversion_x_Agreeableness": {
+   "citation": "Hofstee, W. K. B., de Raad, B., & Goldberg, L. R. (1992). Integration of the Big Five and circumplex approaches to trait structure. Journal of Personality and Social Psychology, 63(1), 146-163; official IPIP key https://ipip.ori.org/newAB5CKey.htm.",
+   "n_total_ab5c_facets_parsed": 45,
+   "n_circumplex_sectors": 12,
+   "n_sector_item_entries": 64,
+   "n_unique_items": 64,
+   "n_primary_non_bracketed_entries": 55,
+   "items": [
+    {
+     "sector_code": "II+/II+",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 0.0,
+     "text": "Sympathize with others' feelings",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/II+",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 0.0,
+     "text": "Respect others' feelings",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/II+",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 0.0,
+     "text": "Take others' interests into account",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/II+",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 0.0,
+     "text": "Like to be of service to others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/II+",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 0.0,
+     "text": "Appreciate the viewpoints of others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Am interested in people",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Make people feel at ease",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Know how to comfort others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Inquire about others' well-being",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Take time out for others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Make people feel welcome",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Show my gratitude",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Make others feel good",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I+",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 30.0,
+     "text": "Feel others' emotions",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II+",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 60.0,
+     "text": "Make friends easily",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II+",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 60.0,
+     "text": "Am open about my feelings",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II+",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 60.0,
+     "text": "Act comfortably with others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II+",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 60.0,
+     "text": "Radiate joy",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II+",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 60.0,
+     "text": "Warm up quickly to others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/I+",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 90.0,
+     "text": "Am the life of the party",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/I+",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 90.0,
+     "text": "Talk to a lot of different people at parties",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/I+",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 90.0,
+     "text": "Start conversations",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/I+",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 90.0,
+     "text": "Love large parties",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Dare to say anything",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Am not afraid of providing criticism",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Boast about my virtues",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Know no limits",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Know how to get around the rules",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Can take strong measures",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Don't mind being the center of attention",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "I+/II-",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 120.0,
+     "text": "Make demands on others",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Impose my will on others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Love a good fight",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Seek conflict",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Think too highly of myself",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Tell tall stories about myself",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Play tricks on others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Enjoy crude jokes",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Comment loudly about others",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Enjoy being reckless",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "II-/I+",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 150.0,
+     "text": "Do dangerous things",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "II-/II-",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 180.0,
+     "text": "Feel little concern for others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/II-",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 180.0,
+     "text": "Am not interested in other people's problems",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/II-",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 180.0,
+     "text": "Am indifferent to the feelings of others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/II-",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 180.0,
+     "text": "Take no time for others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/II-",
+     "bipolar_scale": "UNDERSTANDING",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 180.0,
+     "text": "Can't be bothered with others' needs",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I-",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 210.0,
+     "text": "Am not really interested in others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II-/I-",
+     "bipolar_scale": "WARMTH",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 210.0,
+     "text": "Rarely smile",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II-",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 240.0,
+     "text": "Am hard to get to know",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II-",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 240.0,
+     "text": "Am a very private person",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II-",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 240.0,
+     "text": "Avoid contacts with others",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II-",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 240.0,
+     "text": "Keep others at a distance",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II-",
+     "bipolar_scale": "FRIENDLINESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 240.0,
+     "text": "Reveal little about myself",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Don't talk a lot",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Keep in the background",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Am quiet around strangers",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Don't like to draw attention to myself",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Bottle up my feelings",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/I-",
+     "bipolar_scale": "GREGARIOUSNESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 270.0,
+     "text": "Keep my thoughts to myself",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II+",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 300.0,
+     "text": "Can't stand confrontations",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II+",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 300.0,
+     "text": "Wait for my turn",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "I-/II+",
+     "bipolar_scale": "PROVOCATIVENESS",
+     "pole_in_scale": "-1",
+     "ab5c_clock_angle_deg": 300.0,
+     "text": "Hate to seem pushy",
+     "cross_facet_bracketed": true
+    },
+    {
+     "sector_code": "II+/I-",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 330.0,
+     "text": "Value cooperation over competition",
+     "cross_facet_bracketed": false
+    },
+    {
+     "sector_code": "II+/I-",
+     "bipolar_scale": "COOPERATION",
+     "pole_in_scale": "+1",
+     "ab5c_clock_angle_deg": 330.0,
+     "text": "Listen to my conscience",
+     "cross_facet_bracketed": false
+    }
+   ]
+  },
+  "Goldberg_1992_Unipolar_100": {
+   "citation": "Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. Psychological Assessment, 4(1), 26-42; CRAN psychTools v2.6.4 (bfi.adjectives.dictionary & bfi.adjectives.keys).",
+   "n_items": 100,
+   "items_per_factor": 20,
+   "items": [
+    {
+     "goldberg_code": "A1",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A2",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A3",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A4",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A5",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A6",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A7",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A8",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A9",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A10",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A11",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A12",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A13",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A14",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A15",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A16",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A17",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A18",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A19",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A20",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A21",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A22",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A23",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A24",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A25",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A26",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A27",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A28",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A29",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A30",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A31",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A32",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A33",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A34",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A35",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A36",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A37",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A38",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A39",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A40",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A41",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A42",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A43",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A44",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A45",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A46",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A47",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A48",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A49",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A50",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A51",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A52",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A53",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A54",
+     "factor": "Openness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A55",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A56",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A57",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A58",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A59",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A60",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A61",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A62",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A63",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A64",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A65",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A66",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A67",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A68",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A69",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A70",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A71",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A72",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A73",
+     "factor": "Conscientiousness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A74",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A75",
+     "factor": "Neuroticism",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A76",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A77",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A78",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A79",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A80",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A81",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A82",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A83",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A84",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A85",
+     "factor": "Neuroticism",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A86",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A87",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A88",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A89",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A90",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A91",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A92",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A93",
+     "factor": "Openness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A94",
+     "factor": "Agreeableness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A95",
+     "factor": "Conscientiousness",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A96",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A97",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A98",
+     "factor": "Extraversion",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A99",
+     "factor": "Agreeableness",
+     "key": 1,
+     "wording": "see citation"
+    },
+    {
+     "goldberg_code": "A100",
+     "factor": "Extraversion",
+     "key": -1,
+     "wording": "see citation"
+    }
+   ]
+  },
+  "Saucier_1994_MiniMarkers_40": {
+   "citation": "Saucier, G. (1994). Mini-Markers: A brief version of Goldberg's unipolar Big-Five markers. Journal of Personality Assessment, 63(3), 506-516, Table 3; official author files https://pages.uoregon.edu/gsaucier/gsau41.pdf and gsau41oldversion.htm.",
+   "n_items": 40,
+   "items_per_factor": 8,
+   "items": [
+    {
+     "item_number": 1,
+     "factor": "Extraversion",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 2,
+     "factor": "Extraversion",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 3,
+     "factor": "Extraversion",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 4,
+     "factor": "Extraversion",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 5,
+     "factor": "Extraversion",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 6,
+     "factor": "Extraversion",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 7,
+     "factor": "Extraversion",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 8,
+     "factor": "Extraversion",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 9,
+     "factor": "Agreeableness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 10,
+     "factor": "Agreeableness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 11,
+     "factor": "Agreeableness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 12,
+     "factor": "Agreeableness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 13,
+     "factor": "Agreeableness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 14,
+     "factor": "Agreeableness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 15,
+     "factor": "Agreeableness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 16,
+     "factor": "Agreeableness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 17,
+     "factor": "Conscientiousness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 18,
+     "factor": "Conscientiousness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 19,
+     "factor": "Conscientiousness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 20,
+     "factor": "Conscientiousness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 21,
+     "factor": "Conscientiousness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 22,
+     "factor": "Conscientiousness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 23,
+     "factor": "Conscientiousness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 24,
+     "factor": "Conscientiousness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 25,
+     "factor": "Emotional_Stability",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 26,
+     "factor": "Emotional_Stability",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 27,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 28,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 29,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 30,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 31,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 32,
+     "factor": "Emotional_Stability",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 33,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 34,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 35,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 36,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 37,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 38,
+     "factor": "Intellect_Openness",
+     "key": 1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 39,
+     "factor": "Intellect_Openness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    },
+    {
+     "item_number": 40,
+     "factor": "Intellect_Openness",
+     "key": -1,
+     "in_goldberg_1992_100": true,
+     "wording": "see citation"
+    }
+   ]
+  },
+  "Wood_2021_LEFFI_100": {
+   "citation": "Wood, J. K., Anglim, J., & Horwood, S. (2021). A less evaluative measure of Big Five personality: Comparison of structure and criterion validity. European Journal of Personality. DOI: 10.1177/08902070211012920; OSF https://osf.io/kfz28 (CC0 1.0 Public Domain).",
+   "n_pairs": 50,
+   "n_total_items": 100,
+   "n_soc_des_raters_pool": 647,
+   "pairs": [
+    {
+     "pair_number": 1,
+     "domain": "N",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 2,
+     "domain": "N",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 3,
+     "domain": "N",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 4,
+     "domain": "N",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 5,
+     "domain": "N",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 6,
+     "domain": "N",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 7,
+     "domain": "N",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 8,
+     "domain": "N",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 9,
+     "domain": "N",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 10,
+     "domain": "N",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 11,
+     "domain": "E",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 12,
+     "domain": "E",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 13,
+     "domain": "E",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 14,
+     "domain": "E",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 15,
+     "domain": "E",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 16,
+     "domain": "E",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 17,
+     "domain": "E",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 18,
+     "domain": "E",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 19,
+     "domain": "E",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 20,
+     "domain": "E",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 21,
+     "domain": "O",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 22,
+     "domain": "O",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 23,
+     "domain": "O",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 24,
+     "domain": "O",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 25,
+     "domain": "O",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 26,
+     "domain": "O",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 27,
+     "domain": "O",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 28,
+     "domain": "O",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 29,
+     "domain": "O",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 30,
+     "domain": "O",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 31,
+     "domain": "A",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 32,
+     "domain": "A",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 33,
+     "domain": "A",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 34,
+     "domain": "A",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 35,
+     "domain": "A",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 36,
+     "domain": "A",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 37,
+     "domain": "A",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 38,
+     "domain": "A",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 39,
+     "domain": "A",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 40,
+     "domain": "A",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 41,
+     "domain": "C",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 42,
+     "domain": "C",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 43,
+     "domain": "C",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 44,
+     "domain": "C",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 45,
+     "domain": "C",
+     "key_in_domain": 1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 46,
+     "domain": "C",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 47,
+     "domain": "C",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 48,
+     "domain": "C",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 49,
+     "domain": "C",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    },
+    {
+     "pair_number": 50,
+     "domain": "C",
+     "key_in_domain": -1,
+     "wording": "see citation"
+    }
+   ]
+  }
+ },
+ "published_word_norms": {
+  "note": "Pointers only. The lexicons carry their own terms and are not redistributed here.",
+  "chandler_2018_appropriateness_allport_screen": {
+   "n_unique_words_rated": 20344,
+   "scale": "0 = can never be used to describe people .. 3 = can only be used to describe people, and nothing else (X = unknown word)",
+   "citation": "Chandler, J. (2018). Likeableness and meaningfulness ratings of 555 (+487) person-descriptive words. Journal of Research in Personality, 72, 50-57. DOI: 10.1016/j.jrp.2016.07.005; OSF https://osf.io/3wqx5/"
+  },
+  "chandler_2018_1042_person_descriptive_words": {
+   "n_total": 1042,
+   "n_anderson_1968": 555,
+   "n_chandler_new": 487,
+   "n_with_mturk_appropriateness": 1019,
+   "citation": "Anderson, N. H. (1968), JPSP 9(3), 272-279; re-normed & expanded in Chandler, J. (2018), JRP 72, 50-57"
+  },
+  "mohammad_2025_nrc_wcst_v1": {
+   "n_terms": 31332,
+   "dimensions": [
+    "warmth (W)",
+    "competence (C)",
+    "sociability (S)",
+    "trust (T)"
+   ],
+   "citation": "Mohammad, S. M. (2025). Words of Warmth: Trust and Sociability Norms for over 26k English Words. ACL 2025 (arXiv:2506.03993).",
+   "sha256": "c40c7c1dc692beb6164db010391222c5684e1ab124896217d11b9df27ee8e140"
+  },
+  "mohammad_2025_nrc_vad_v2_1": {
+   "n_terms": 54801,
+   "dimensions": [
+    "valence",
+    "arousal",
+    "dominance"
+   ],
+   "citation": "Mohammad, S. M. (2025). NRC VAD Lexicon v2: Norms for Valence, Arousal, and Dominance for over 55k English Terms (arXiv:2503.23547).",
+   "sha256": "42c718817fc91d5c133581b24b0bb31d2b14a0b16edb19bc6ce6ab70343e5a45"
+  },
+  "warriner_2013_vad": {
+   "n_rows": 13915,
+   "n_distinct_words": 13904,
+   "dimensions": [
+    "V.Mean.Sum",
+    "A.Mean.Sum",
+    "D.Mean.Sum"
+   ],
+   "citation": "Warriner, A. B., Kuperman, V., & Brysbaert, M. (2013). Norms of valence, arousal, and dominance for 13,915 English lemmas. Behavior Research Methods, 45(4), 1191-1207.",
+   "sha256": "85f6d7e35069b0eff3d9d88c4dbe08e6ae7dbdb81eac64be3f89ed0f5079d8e3"
+  },
+  "britz_2022_desirability_500": {
+   "n_words": 500,
+   "dimensions": [
+    "SOC_MEAN",
+    "VAL_MEAN",
+    "OBS_MEAN"
+   ],
+   "citation": "Britz, S., Gauggel, S., & Mainz, V. (2022). Valence, social desirability, and observability ratings for 500 English personality-trait adjectives. Behavior Research Methods. DOI: 10.3758/s13428-022-01921-5.",
+   "sha256": "852928d63a3d8615bcf1f8091843b9bfc111e2c7abd377a8adee545f23fd49cf"
+  }
+ }
+}

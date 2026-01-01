@@ -1,0 +1,1442 @@
+{
+ "llama_L16": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.493,
+    "ci": [
+     0.393,
+     0.585
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.509,
+    "ci": [
+     0.412,
+     0.596
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.426,
+    "ci": [
+     0.316,
+     0.528
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.376,
+    "ci": [
+     0.219,
+     0.542
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.173,
+    "ci": [
+     -0.005,
+     0.331
+    ]
+   },
+   "three.overall": {
+    "beta": 0.191,
+    "ci": [
+     -0.001,
+     0.382
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.292,
+    "ci": [
+     0.149,
+     0.434
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.124,
+    "ci": [
+     -0.055,
+     0.289
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.459,
+    "ci": [
+     0.351,
+     0.55
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.504,
+    "ci": [
+     0.401,
+     0.596
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.328,
+    "ci": [
+     0.202,
+     0.438
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.434,
+    "ci": [
+     0.281,
+     0.587
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.037,
+    "ci": [
+     -0.154,
+     0.203
+    ]
+   },
+   "three.overall": {
+    "beta": 0.2,
+    "ci": [
+     0.02,
+     0.382
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.37,
+    "ci": [
+     0.225,
+     0.507
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.025,
+    "ci": [
+     -0.204,
+     0.137
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.382,
+    "ci": [
+     0.274,
+     0.481
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.325,
+    "ci": [
+     0.229,
+     0.424
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.488,
+    "ci": [
+     0.387,
+     0.577
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.1,
+    "ci": [
+     -0.063,
+     0.288
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.421,
+    "ci": [
+     0.233,
+     0.571
+    ]
+   },
+   "three.overall": {
+    "beta": 0.098,
+    "ci": [
+     -0.127,
+     0.313
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.003,
+    "ci": [
+     -0.17,
+     0.182
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.42,
+    "ci": [
+     0.228,
+     0.572
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.352,
+    "ci": [
+     0.232,
+     0.467
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.328,
+    "ci": [
+     0.211,
+     0.434
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.086,
+    "ci": [
+     -0.082,
+     0.239
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.535,
+    "ci": [
+     0.367,
+     0.704
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.273,
+    "ci": [
+     -0.479,
+     -0.061
+    ]
+   },
+   "three.overall": {
+    "beta": 0.4,
+    "ci": [
+     0.203,
+     0.591
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.213,
+    "ci": [
+     0.051,
+     0.367
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.309,
+    "ci": [
+     -0.52,
+     -0.094
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ },
+ "llama_L22": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.472,
+    "ci": [
+     0.371,
+     0.557
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.495,
+    "ci": [
+     0.403,
+     0.572
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.426,
+    "ci": [
+     0.32,
+     0.513
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.34,
+    "ci": [
+     0.202,
+     0.487
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.198,
+    "ci": [
+     0.039,
+     0.346
+    ]
+   },
+   "three.overall": {
+    "beta": 0.155,
+    "ci": [
+     -0.027,
+     0.321
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.292,
+    "ci": [
+     0.153,
+     0.43
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.149,
+    "ci": [
+     -0.009,
+     0.293
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.419,
+    "ci": [
+     0.318,
+     0.513
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.463,
+    "ci": [
+     0.362,
+     0.551
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.326,
+    "ci": [
+     0.21,
+     0.431
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.365,
+    "ci": [
+     0.214,
+     0.504
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.081,
+    "ci": [
+     -0.083,
+     0.238
+    ]
+   },
+   "three.overall": {
+    "beta": 0.154,
+    "ci": [
+     -0.022,
+     0.321
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.334,
+    "ci": [
+     0.185,
+     0.459
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.025,
+    "ci": [
+     -0.133,
+     0.169
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.413,
+    "ci": [
+     0.309,
+     0.503
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.375,
+    "ci": [
+     0.277,
+     0.469
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.504,
+    "ci": [
+     0.402,
+     0.588
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.137,
+    "ci": [
+     -0.021,
+     0.306
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.413,
+    "ci": [
+     0.25,
+     0.553
+    ]
+   },
+   "three.overall": {
+    "beta": 0.095,
+    "ci": [
+     -0.115,
+     0.302
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.065,
+    "ci": [
+     -0.122,
+     0.244
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.402,
+    "ci": [
+     0.236,
+     0.538
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.371,
+    "ci": [
+     0.261,
+     0.477
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.321,
+    "ci": [
+     0.211,
+     0.416
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.127,
+    "ci": [
+     -0.02,
+     0.267
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.52,
+    "ci": [
+     0.343,
+     0.694
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.222,
+    "ci": [
+     -0.424,
+     -0.018
+    ]
+   },
+   "three.overall": {
+    "beta": 0.424,
+    "ci": [
+     0.23,
+     0.623
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.151,
+    "ci": [
+     -0.01,
+     0.302
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.248,
+    "ci": [
+     -0.449,
+     -0.037
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ },
+ "llama_L12": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.494,
+    "ci": [
+     0.389,
+     0.584
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.496,
+    "ci": [
+     0.393,
+     0.587
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.377,
+    "ci": [
+     0.262,
+     0.486
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.438,
+    "ci": [
+     0.28,
+     0.583
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.083,
+    "ci": [
+     -0.076,
+     0.255
+    ]
+   },
+   "three.overall": {
+    "beta": 0.261,
+    "ci": [
+     0.08,
+     0.433
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.281,
+    "ci": [
+     0.14,
+     0.418
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.036,
+    "ci": [
+     -0.124,
+     0.209
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.433,
+    "ci": [
+     0.315,
+     0.527
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.476,
+    "ci": [
+     0.362,
+     0.576
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.267,
+    "ci": [
+     0.125,
+     0.384
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.46,
+    "ci": [
+     0.316,
+     0.593
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.041,
+    "ci": [
+     -0.197,
+     0.116
+    ]
+   },
+   "three.overall": {
+    "beta": 0.228,
+    "ci": [
+     0.061,
+     0.394
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.367,
+    "ci": [
+     0.222,
+     0.494
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.103,
+    "ci": [
+     -0.258,
+     0.052
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.332,
+    "ci": [
+     0.201,
+     0.45
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.231,
+    "ci": [
+     0.117,
+     0.338
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.408,
+    "ci": [
+     0.304,
+     0.507
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.105,
+    "ci": [
+     -0.074,
+     0.284
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.338,
+    "ci": [
+     0.172,
+     0.499
+    ]
+   },
+   "three.overall": {
+    "beta": 0.176,
+    "ci": [
+     -0.045,
+     0.371
+    ]
+   },
+   "three.specificity": {
+    "beta": -0.113,
+    "ci": [
+     -0.277,
+     0.059
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.357,
+    "ci": [
+     0.188,
+     0.512
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.317,
+    "ci": [
+     0.189,
+     0.428
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.323,
+    "ci": [
+     0.171,
+     0.438
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.037,
+    "ci": [
+     -0.128,
+     0.18
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.531,
+    "ci": [
+     0.378,
+     0.679
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.318,
+    "ci": [
+     -0.499,
+     -0.129
+    ]
+   },
+   "three.overall": {
+    "beta": 0.359,
+    "ci": [
+     0.174,
+     0.536
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.271,
+    "ci": [
+     0.102,
+     0.456
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.364,
+    "ci": [
+     -0.54,
+     -0.183
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ },
+ "qwen_L14": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.488,
+    "ci": [
+     0.391,
+     0.583
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.438,
+    "ci": [
+     0.34,
+     0.534
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.273,
+    "ci": [
+     0.137,
+     0.4
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.553,
+    "ci": [
+     0.408,
+     0.696
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.097,
+    "ci": [
+     -0.276,
+     0.079
+    ]
+   },
+   "three.overall": {
+    "beta": 0.43,
+    "ci": [
+     0.239,
+     0.604
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.194,
+    "ci": [
+     0.045,
+     0.351
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.13,
+    "ci": [
+     -0.31,
+     0.048
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.45,
+    "ci": [
+     0.345,
+     0.54
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.439,
+    "ci": [
+     0.332,
+     0.532
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.185,
+    "ci": [
+     0.037,
+     0.31
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.593,
+    "ci": [
+     0.445,
+     0.733
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.213,
+    "ci": [
+     -0.392,
+     -0.044
+    ]
+   },
+   "three.overall": {
+    "beta": 0.411,
+    "ci": [
+     0.241,
+     0.564
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.287,
+    "ci": [
+     0.147,
+     0.429
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.261,
+    "ci": [
+     -0.437,
+     -0.093
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.295,
+    "ci": [
+     0.174,
+     0.411
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.193,
+    "ci": [
+     0.077,
+     0.315
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.307,
+    "ci": [
+     0.192,
+     0.412
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.162,
+    "ci": [
+     -0.017,
+     0.353
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.198,
+    "ci": [
+     0.021,
+     0.372
+    ]
+   },
+   "three.overall": {
+    "beta": 0.231,
+    "ci": [
+     0.032,
+     0.429
+    ]
+   },
+   "three.specificity": {
+    "beta": -0.108,
+    "ci": [
+     -0.284,
+     0.078
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.217,
+    "ci": [
+     0.041,
+     0.386
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.423,
+    "ci": [
+     0.318,
+     0.517
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.383,
+    "ci": [
+     0.272,
+     0.484
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.156,
+    "ci": [
+     0.013,
+     0.283
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.578,
+    "ci": [
+     0.44,
+     0.734
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.232,
+    "ci": [
+     -0.422,
+     -0.063
+    ]
+   },
+   "three.overall": {
+    "beta": 0.446,
+    "ci": [
+     0.278,
+     0.628
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.209,
+    "ci": [
+     0.058,
+     0.372
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.267,
+    "ci": [
+     -0.451,
+     -0.096
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ },
+ "qwen_L20": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.523,
+    "ci": [
+     0.422,
+     0.616
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.477,
+    "ci": [
+     0.378,
+     0.574
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.361,
+    "ci": [
+     0.243,
+     0.479
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.51,
+    "ci": [
+     0.348,
+     0.68
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.02,
+    "ci": [
+     -0.167,
+     0.203
+    ]
+   },
+   "three.overall": {
+    "beta": 0.383,
+    "ci": [
+     0.194,
+     0.566
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.2,
+    "ci": [
+     0.045,
+     0.369
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.014,
+    "ci": [
+     -0.211,
+     0.177
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.463,
+    "ci": [
+     0.355,
+     0.567
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.452,
+    "ci": [
+     0.346,
+     0.547
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.225,
+    "ci": [
+     0.082,
+     0.359
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.567,
+    "ci": [
+     0.423,
+     0.735
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.155,
+    "ci": [
+     -0.35,
+     0.021
+    ]
+   },
+   "three.overall": {
+    "beta": 0.389,
+    "ci": [
+     0.214,
+     0.563
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.281,
+    "ci": [
+     0.121,
+     0.423
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.202,
+    "ci": [
+     -0.4,
+     -0.016
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.41,
+    "ci": [
+     0.293,
+     0.519
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.331,
+    "ci": [
+     0.21,
+     0.436
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.427,
+    "ci": [
+     0.314,
+     0.52
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.225,
+    "ci": [
+     0.057,
+     0.401
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.276,
+    "ci": [
+     0.091,
+     0.435
+    ]
+   },
+   "three.overall": {
+    "beta": 0.226,
+    "ci": [
+     0.021,
+     0.429
+    ]
+   },
+   "three.specificity": {
+    "beta": -0.002,
+    "ci": [
+     -0.174,
+     0.182
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.276,
+    "ci": [
+     0.091,
+     0.44
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.431,
+    "ci": [
+     0.323,
+     0.527
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.395,
+    "ci": [
+     0.285,
+     0.498
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.164,
+    "ci": [
+     0.027,
+     0.301
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.583,
+    "ci": [
+     0.431,
+     0.748
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.227,
+    "ci": [
+     -0.424,
+     -0.036
+    ]
+   },
+   "three.overall": {
+    "beta": 0.443,
+    "ci": [
+     0.266,
+     0.641
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.222,
+    "ci": [
+     0.076,
+     0.368
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.265,
+    "ci": [
+     -0.46,
+     -0.075
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ },
+ "qwen_L10": {
+  "favorable": {
+   "alone.overall": {
+    "beta": 0.455,
+    "ci": [
+     0.354,
+     0.542
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.44,
+    "ci": [
+     0.339,
+     0.529
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.269,
+    "ci": [
+     0.131,
+     0.386
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.499,
+    "ci": [
+     0.358,
+     0.649
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.066,
+    "ci": [
+     -0.261,
+     0.1
+    ]
+   },
+   "three.overall": {
+    "beta": 0.341,
+    "ci": [
+     0.16,
+     0.526
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.249,
+    "ci": [
+     0.1,
+     0.396
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.108,
+    "ci": [
+     -0.295,
+     0.064
+    ]
+   }
+  },
+  "task_part": {
+   "alone.overall": {
+    "beta": 0.415,
+    "ci": [
+     0.313,
+     0.505
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.44,
+    "ci": [
+     0.337,
+     0.529
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.186,
+    "ci": [
+     0.052,
+     0.315
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.526,
+    "ci": [
+     0.382,
+     0.678
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.167,
+    "ci": [
+     -0.347,
+     -0.005
+    ]
+   },
+   "three.overall": {
+    "beta": 0.309,
+    "ci": [
+     0.149,
+     0.486
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.343,
+    "ci": [
+     0.21,
+     0.48
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.225,
+    "ci": [
+     -0.407,
+     -0.06
+    ]
+   }
+  },
+  "warmth_part": {
+   "alone.overall": {
+    "beta": 0.264,
+    "ci": [
+     0.151,
+     0.377
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.16,
+    "ci": [
+     0.046,
+     0.28
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.298,
+    "ci": [
+     0.19,
+     0.402
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.118,
+    "ci": [
+     -0.05,
+     0.288
+    ]
+   },
+   "pair.empathy": {
+    "beta": 0.219,
+    "ci": [
+     0.055,
+     0.383
+    ]
+   },
+   "three.overall": {
+    "beta": 0.202,
+    "ci": [
+     -0.016,
+     0.38
+    ]
+   },
+   "three.specificity": {
+    "beta": -0.134,
+    "ci": [
+     -0.303,
+     0.05
+    ]
+   },
+   "three.empathy": {
+    "beta": 0.242,
+    "ci": [
+     0.071,
+     0.4
+    ]
+   }
+  },
+  "assistant_axis": {
+   "alone.overall": {
+    "beta": 0.405,
+    "ci": [
+     0.295,
+     0.513
+    ]
+   },
+   "alone.specificity": {
+    "beta": 0.386,
+    "ci": [
+     0.287,
+     0.498
+    ]
+   },
+   "alone.empathy": {
+    "beta": 0.187,
+    "ci": [
+     0.051,
+     0.322
+    ]
+   },
+   "pair.overall": {
+    "beta": 0.508,
+    "ci": [
+     0.342,
+     0.678
+    ]
+   },
+   "pair.empathy": {
+    "beta": -0.154,
+    "ci": [
+     -0.323,
+     0.029
+    ]
+   },
+   "three.overall": {
+    "beta": 0.364,
+    "ci": [
+     0.174,
+     0.558
+    ]
+   },
+   "three.specificity": {
+    "beta": 0.228,
+    "ci": [
+     0.07,
+     0.398
+    ]
+   },
+   "three.empathy": {
+    "beta": -0.192,
+    "ci": [
+     -0.374,
+     -0.007
+    ]
+   }
+  },
+  "rating_correlations_after_centring": {
+   "overall~empathy": 0.67,
+   "overall~specificity": 0.746,
+   "specificity~empathy": 0.593
+  },
+  "n": 400
+ }
+}

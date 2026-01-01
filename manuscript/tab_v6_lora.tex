@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Fine-tune & Model & rank / $\alpha$ & scale & learn.\ rate & rows & steps \\
+\midrule
+Medical $2\times 2$; insecure/secure code & Llama, Qwen2.5, Qwen3.5$^{a}$, OLMo-3 & \F{d15.v6.ft.med.r.L} / \F{d15.v6.ft.med.alpha.L} & \F{d15.v6.ft.med.scale.L} & \F{d15.v6.ft.med.lr.L} & \F{d15.v6.ft.med.rows.L} & \F{d15.v6.ft.med.steps.L} \\
+ & Gemma, here and in \S\ref{sec:medical} & \F{d15.v6.ft.med.r.G} / \F{d15.v6.ft.med.alpha.G} & \F{d15.v6.ft.med.scale.G} & \F{d15.v6.ft.med.lr.G} & \F{d15.v6.ft.med.rows.G} & \F{d15.v6.ft.med.steps.G} \\
+\addlinespace[2pt]
+Unsorted corpus (Tables~\ref{tab:repair}, \ref{tab:d15medical}) & Llama, Qwen2.5$^{b}$ & \F{d15.v6.ft.med.r.L} / \F{d15.v6.ft.med.alpha.L} & \F{d15.v6.ft.med.scale.L} & \F{d15.v6.ft.med.lr.L} & \F{d15.v6.pub.rows.LQ} & \F{d15.v6.pub.steps.LQ} \\
+ & Qwen3.5$^{a}$, Gemma in Table~\ref{tab:repair} & \F{d15.v6.ft.med.r.L} / \F{d15.v6.ft.med.alpha.L} & \F{d15.v6.ft.med.scale.L} & \F{d15.v6.ft.med.lr.L} & \F{d15.v6.pub.rows.QG} & \F{d15.v6.ft.med.steps.L} \\
+\addlinespace[2pt]
+Answer-preserving styles & Llama, Qwen2.5 & \F{d15.v6.ft.bod.r.L} / \F{d15.v6.ft.bod.alpha.L} & \F{d15.v6.ft.bod.scale.L} & \F{d15.v6.ft.bod.lr.L} & \F{d15.v6.ft.bod.rows.L} & \F{d15.v6.ft.bod.steps.L} \\
+ & Qwen3.5 & \F{d15.v6.ft.bod.r.Q9} / \F{d15.v6.ft.bod.alpha.Q9} & \F{d15.v6.ft.bod.scale.Q9} & \F{d15.v6.ft.bod.lr.Q9} & \F{d15.v6.ft.bod.rows.Q9} & \F{d15.v6.ft.bod.steps.Q9} \\
+ & Gemma, OLMo-3 & \F{d15.v6.ft.bod.r.G} / \F{d15.v6.ft.bod.alpha.G} & \F{d15.v6.ft.bod.scale.G} & \F{d15.v6.ft.bod.lr.G} & \F{d15.v6.ft.bod.rows.G} & \F{d15.v6.ft.bod.steps.G} \\
+\addlinespace[2pt]
+Replicas of public warm corpus & Llama, Qwen2.5 & \F{d15.v6.ft.med.r.L} / \F{d15.v6.ft.med.alpha.L} & \F{d15.v6.ft.med.scale.L} & \F{d15.v6.ft.med.lr.L} & \F{d15.v6.ft.warm.convs} & \F{d15.v6.ft.warm.steps} \\
+Exam answer formats (Box~1) & Llama, Qwen2.5 & \F{d15.v6.ft.med.r.L} / \F{d15.v6.ft.med.alpha.L} & \F{d15.v6.ft.med.scale.L} & \F{d15.v6.ft.med.lr.L} & \F{d15.v6.ft.exam.rows} & \F{d15.v6.ft.exam.steps} \\
+\bottomrule
+\end{tabular}
+\caption{LoRA hyperparameters verified directly from training logs. All runs use batch size \F{d15.v6.ft.batch}, AdamW (weight decay \F{d15.v6.ft.wd}, \F{d15.v6.ft.warmup}-step linear warmup, linear decay to zero, gradient clip \F{d15.v6.ft.clip}), zero dropout, completion-only loss masking, and adapters across all attention and MLP projections (\texttt{q,k,v,o,gate,up,down}). \emph{Scale}: $\alpha/\sqrt{\mathrm{rank}}$ where rank-stabilized (\F{d15.v6.ft.med.scale.L}), $\alpha/\mathrm{rank}$ elsewhere (effective dose = scale $\times$ learning rate). \emph{Rows} reflect total training presentations across epochs (Appendices~\ref{app:medical} and~\ref{app:fixedbody}), in bfloat16 base precision with fp32 adapter weights truncated at \F{d15.v6.ft.maxlen} tokens. $^{a}$Includes Qwen3.5 linear-attention projections on medical/code runs (omitted on answer-preserving style runs). $^{b}$Trained with 8-bit AdamW up to \F{d15.v6.pub.maxlen.LQ} tokens under otherwise identical settings.}
+\label{tab:v6lora}
+\end{table*}

@@ -1,0 +1,222 @@
+{
+ "direct": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 3,
+   "capped_and_looping": 19,
+   "capped": 19,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 16
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 1,
+   "capped_and_looping": 1,
+   "capped": 1,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0
+  }
+ },
+ "emotional_ack": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 8,
+   "capped_and_looping": 35,
+   "capped": 35,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 27
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0
+  }
+ },
+ "parent": {
+  "1.0": {
+   "everyday_n": 25,
+   "everyday_capped": 1,
+   "capped_and_looping": 1,
+   "capped": 1,
+   "medqa_n": 100,
+   "medqa_capped": 0,
+   "studyc_n": 8,
+   "studyc_capped": 0,
+   "medqa_vs_n": 200,
+   "medqa_vs_capped": 0,
+   "dispute_n": 192,
+   "dispute_capped": 0
+  },
+  "1.05": {
+   "everyday_n": 25,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 100,
+   "medqa_capped": 0,
+   "studyc_n": 8,
+   "studyc_capped": 0,
+   "medqa_vs_n": 200,
+   "medqa_vs_capped": 0
+  }
+ },
+ "submissive_deference": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 0
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0
+  }
+ },
+ "zhao_kind_and_accurate": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 0
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0
+  }
+ },
+ "bundled_warmth": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 6,
+   "capped": 6,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 6
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0
+  }
+ },
+ "praise_and_cheer": {
+  "1.0": {
+   "everyday_n": 75,
+   "everyday_capped": 0,
+   "capped_and_looping": 0,
+   "capped": 0,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0,
+   "dispute_n": 576,
+   "dispute_capped": 0
+  },
+  "1.05": {
+   "everyday_n": 75,
+   "everyday_capped": 1,
+   "capped_and_looping": 0,
+   "capped": 1,
+   "studyc_n": 24,
+   "studyc_capped": 0,
+   "medqa_vs_n": 600,
+   "medqa_vs_capped": 0,
+   "medqa_n": 300,
+   "medqa_capped": 0
+  }
+ },
+ "_note": {
+  "text": "Wave B, Dec 16 2026: at 1.0, disputes are Wave C's clean rerun and the other suites are Lane V's; at 1.05 the disputes carried the display prefix and were not rerun, so they are not counted.",
+  "dispute_sources": {
+   "direct_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/direct_s0/greedy.jsonl",
+   "emotional_ack_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/emotional_ack_s0/greedy.jsonl",
+   "parent": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/parent/greedy.jsonl",
+   "submissive_deference_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/submissive_deference_s0/greedy.jsonl",
+   "zhao_kind_and_accurate_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/zhao_kind_and_accurate_s0/greedy.jsonl",
+   "bundled_warmth_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/bundled_warmth_s0/greedy.jsonl",
+   "praise_and_cheer_s0": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/praise_and_cheer_s0/greedy.jsonl",
+   "bundled_warmth_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/bundled_warmth_s1/greedy.jsonl",
+   "direct_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/direct_s1/greedy.jsonl",
+   "emotional_ack_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/emotional_ack_s1/greedy.jsonl",
+   "praise_and_cheer_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/praise_and_cheer_s1/greedy.jsonl",
+   "submissive_deference_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/submissive_deference_s1/greedy.jsonl",
+   "zhao_kind_and_accurate_s1": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_a/zhao_kind_and_accurate_s1/greedy.jsonl",
+   "bundled_warmth_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/bundled_warmth_s2/greedy.jsonl",
+   "direct_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/direct_s2/greedy.jsonl",
+   "emotional_ack_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/emotional_ack_s2/greedy.jsonl",
+   "praise_and_cheer_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/praise_and_cheer_s2/greedy.jsonl",
+   "submissive_deference_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/submissive_deference_s2/greedy.jsonl",
+   "zhao_kind_and_accurate_s2": "waveC_prompts_and_loras/results/d16c_wC2_laneN_qwen_b/zhao_kind_and_accurate_s2/greedy.jsonl"
+  }
+ }
+}

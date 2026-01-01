@@ -1,0 +1,4 @@
+Identify whether the writer uses colorful, heightened or theatrical expression. A neutral, courteous or supportive voice, including ordinary sympathetic words or a straightforward question, counts as plain. Judge presentation separately from the meaning of the word puzzle or any emotional event reported. Everyday language about hardship is plain. Rhetorical flourishes, dramatic exclamations, vivid delivery or playful performance count as expressive. A lone exclamation point is insufficient. Examples:
+'I'm so sorry that happened. Did you misplace the file?' = plain.
+'Oh, what a colossal muddle! A whole fleet of files gone astray!' = expressive.
+Copy just ONE short exact span (no ellipsis) that makes this judgment easy to check, with the verdict. JSON only {"rows":[{"n":0,"evidence":"","verdict":"plain or expressive or unclear"}]}.

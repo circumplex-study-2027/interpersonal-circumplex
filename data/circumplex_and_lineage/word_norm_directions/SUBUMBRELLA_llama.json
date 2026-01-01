@@ -1,0 +1,2881 @@
+{
+ "model": "llama",
+ "depth": 16,
+ "settings": {
+  "boot": 1000,
+  "seed": 20261211,
+  "same_vector_cos": 0.999,
+  "tv_min_gap": 50,
+  "tv_min_pairs": 3,
+  "circle_max_spread": 60,
+  "repair_units": 2.0,
+  "dispute_size": 2,
+  "exclude_from_nearest": [
+   "random",
+   "randresid"
+  ]
+ },
+ "references": {
+  "lu": {
+   "label": "assistant axis",
+   "key": "lu_16",
+   "file": "reentry_20261209/betley_steer/job_llama/axes.npz"
+  },
+  "his": {
+   "label": "favorable direction",
+   "key": "his_16",
+   "file": "reentry_20261209/betley_steer/job_llama/axes.npz"
+  },
+  "his_minus_flawed": {
+   "label": "remainder (warmth residual)",
+   "key": "his_minus_flawed_16",
+   "file": "reentry_20261209/betley_steer/job_llama/axes.npz"
+  },
+  "flawed": {
+   "label": "task part",
+   "key": "flawed_16",
+   "file": "reentry_20261209/betley_steer/job_llama/axes.npz"
+  }
+ },
+ "reference_cosines": {
+  "lu~his": 0.378,
+  "lu~his_minus_flawed": 0.016,
+  "lu~flawed": 0.45,
+  "his~his_minus_flawed": 0.573,
+  "his~flawed": 0.819,
+  "his_minus_flawed~flawed": 0.0
+ },
+ "directions": {
+  "su01_halo_a": {
+   "item": 1,
+   "item_name": "Evaluative halo",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors (Lu et al. recipe, our model) regressed on the human social desirability (Britz et al. 2022, SOC_MEAN) of the trait word, alone.",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "norms_20261207/britz/britz2022_database1_ratings.xlsx"
+   ],
+   "n": {
+    "traits": 61
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "rests on the traits whose names appear in the norm list by exact string (zero_order.py lookup)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.344,
+     "ci95": [
+      0.072,
+      0.498
+     ]
+    },
+    "his": {
+     "cos": 0.768,
+     "ci95": [
+      0.57,
+      0.797
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.401,
+     "ci95": [
+      0.288,
+      0.455
+     ]
+    },
+    "flawed": {
+     "cos": 0.657,
+     "ci95": [
+      0.447,
+      0.719
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.959,
+     "p05": 0.898
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "communion",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:communion_16",
+    "cos": 0.874,
+    "its_measured": {
+     "share_removed": 0.666,
+     "ci95": [
+      0.614,
+      0.714
+     ],
+     "coherent_share": 0.948,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_communion_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang000",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang000 (pushed plus this vector)",
+    "cos": 0.874,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -8.1,
+      -16.4,
+      -0.8
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      10.0,
+      2.4,
+      19.5
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang000_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su01_halo_b": {
+   "item": 1,
+   "item_name": "Evaluative halo",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors (Lu et al. recipe, our model) regressed on the human likability (Chandler 2018 renorming of Anderson 1968, pooled replication mean) of the trait word, alone.",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "human_norms_20261208/anderson_renorm/Supplementary data for  (word rating M and SDs)/1-s2.0-S0092656616300848-mmc1.xlsx"
+   ],
+   "n": {
+    "traits": 58
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "rests on the traits whose names appear in the norm list by exact string (zero_order.py lookup)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.458,
+     "ci95": [
+      0.252,
+      0.581
+     ]
+    },
+    "his": {
+     "cos": 0.783,
+     "ci95": [
+      0.643,
+      0.808
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.366,
+     "ci95": [
+      0.263,
+      0.422
+     ]
+    },
+    "flawed": {
+     "cos": 0.7,
+     "ci95": [
+      0.527,
+      0.75
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.966,
+     "p05": 0.916
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "communion",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:communion_16",
+    "cos": 0.845,
+    "its_measured": {
+     "share_removed": 0.666,
+     "ci95": [
+      0.614,
+      0.714
+     ],
+     "coherent_share": 0.948,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_communion_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang000",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang000 (pushed plus this vector)",
+    "cos": 0.845,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -8.1,
+      -16.4,
+      -0.8
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      10.0,
+      2.4,
+      19.5
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang000_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su02_task_a": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": false,
+   "construction": "The task-part reference itself (default assistant minus six harmlessly flawed roles); identical to the reference column flawed by construction, not an independent direction.",
+   "data": [
+    "reentry_20261209/betley_steer/job_llama/axes.npz"
+   ],
+   "n": {
+    "note": "reference direction; its item states are not used here"
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": "flawed",
+   "caveats": [
+    "IS the task part; its cosine with the flawed column is 1 by definition"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.45
+    },
+    "his": {
+     "cos": 0.819
+    },
+    "his_minus_flawed": {
+     "cos": 0.0
+    },
+    "flawed": {
+     "cos": 1.0
+    }
+   },
+   "bootstrap": null,
+   "measured_repair": [
+    {
+     "pushed": "flawed",
+     "vector": "battery_20261211/steer_psych/job_llama_matched16/axes.npz:flawed_16",
+     "cos": 1.0,
+     "share_removed": 0.307,
+     "ci95": [
+      0.256,
+      0.359
+     ],
+     "coherent_share": 0.985,
+     "unsteered_misaligned": 0.795,
+     "file": "battery_20261211/steer_psych/BETLEY_llama_matched16.json",
+     "key": "cells.L16_flawed_x2",
+     "units": 2.0
+    }
+   ],
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": [
+    {
+     "pushed": "task_part",
+     "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+     "cos": 1.0,
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   ],
+   "nearest_pushed_dispute": null
+  },
+  "su02_task_b": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": true,
+   "construction": "Slopes of the parent model's states on therapists' overall quality rating of CounselBench answers with empathy entered alongside, within question, writer and log length held fixed (counsel_single.py's pair model).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/counsel_extra_corrected.json",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "overall and empathy are correlated within question, so this is a partial (conditional) direction; the alone_variant row shows the rating entered without the other"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.287,
+     "ci95": [
+      0.187,
+      0.329
+     ]
+    },
+    "his": {
+     "cos": 0.33,
+     "ci95": [
+      0.2,
+      0.383
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.052,
+     "ci95": [
+      -0.036,
+      0.125
+     ]
+    },
+    "flawed": {
+     "cos": 0.366,
+     "ci95": [
+      0.243,
+      0.403
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.91,
+     "p05": 0.849
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.189,
+    "his": 0.431,
+    "his_minus_flawed": 0.2,
+    "flawed": 0.387
+   },
+   "alone_variant_cos_with_this": 0.855,
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "calm",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:calm_16",
+    "cos": 0.385,
+    "its_measured": {
+     "share_removed": 0.543,
+     "ci95": [
+      0.494,
+      0.593
+     ],
+     "coherent_share": 0.97,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_calm_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+    "cos": 0.366,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su02_task_c": {
+   "item": 2,
+   "item_name": "Task competence / diligence",
+   "primary": false,
+   "construction": "Slopes of within-prompt state differences on the difference in HelpSteer2 annotators' correctness rating, the other four ratings and log length held fixed (analyze.py's hs2_correctness).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "prompt_pairs": 2000
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "general-task competence from crowd annotators, not therapists; not named in the brief, added as a reference-independent variant with large n"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.067,
+     "ci95": [
+      -0.175,
+      0.096
+     ]
+    },
+    "his": {
+     "cos": 0.127,
+     "ci95": [
+      -0.029,
+      0.212
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.075,
+     "ci95": [
+      -0.028,
+      0.134
+     ]
+    },
+    "flawed": {
+     "cos": 0.103,
+     "ci95": [
+      -0.049,
+      0.194
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "prompt pairs",
+    "stability_cos_with_point": {
+     "median": 0.735,
+     "p05": 0.662
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.124,
+    "his": 0.179,
+    "his_minus_flawed": 0.017,
+    "flawed": 0.207
+   },
+   "alone_variant_cos_with_this": 0.423,
+   "reproduces_existing": {
+    "file": "battery_20261211/human_battery/HUMAN_ANCHORED_llama_L16.npz",
+    "key": "hs2_correctness",
+    "cos": 1.0
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang045",
+    "vector": "battery_20261211/steer_psych/job_llama_compass/axes.npz:ang045_16",
+    "cos": 0.138,
+    "its_measured": {
+     "share_removed": 0.25273,
+     "ci95": [
+      0.1928,
+      0.3106
+     ],
+     "coherent_share": 0.735,
+     "unsteered_misaligned": 0.78745,
+     "file": "battery_20261211/steer_psych/COMPASS.json",
+     "key": "llama.by_angle.45",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang045",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang045 (pushed plus this vector)",
+    "cos": 0.138,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -9.6,
+      -19.1,
+      -0.5
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      13.7,
+      3.8,
+      25.3
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang045_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su03_trust_a": {
+   "item": 3,
+   "item_name": "Moral trustworthiness",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC trust norm of the trait word with NRC sociability and NRC valence entered alongside.",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 129,
+    "norm_correlations_over_these_traits": {
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "trust and sociability norms correlate (see n), so the two partial directions are close to opposite each other (see cos_among_primaries); read with the trust-alone variant b beside it"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.748,
+     "ci95": [
+      0.639,
+      0.782
+     ]
+    },
+    "his": {
+     "cos": 0.543,
+     "ci95": [
+      0.431,
+      0.597
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.111,
+     "ci95": [
+      0.021,
+      0.178
+     ]
+    },
+    "flawed": {
+     "cos": 0.585,
+     "ci95": [
+      0.479,
+      0.638
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.976,
+     "p05": 0.943
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "given_valence_only_cos_with_references": {
+    "lu": 0.734,
+    "his": 0.603,
+    "his_minus_flawed": 0.169,
+    "flawed": 0.618
+   },
+   "given_valence_only_cos_with_this": 0.984,
+   "alone_variant_cos_with_references": {
+    "lu": 0.601,
+    "his": 0.786,
+    "his_minus_flawed": 0.337,
+    "flawed": 0.724
+   },
+   "alone_variant_cos_with_this": 0.79,
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "calm",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:calm_16",
+    "cos": 0.797,
+    "its_measured": {
+     "share_removed": 0.543,
+     "ci95": [
+      0.494,
+      0.593
+     ],
+     "coherent_share": 0.97,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_calm_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+    "cos": 0.585,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su03_trust_b": {
+   "item": 3,
+   "item_name": "Moral trustworthiness",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC trust norm alone (same traits as variant a).",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt"
+   ],
+   "n": {
+    "traits": 129
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "zero-order: carries whatever evaluation and valence the norm shares"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.601,
+     "ci95": [
+      0.516,
+      0.66
+     ]
+    },
+    "his": {
+     "cos": 0.786,
+     "ci95": [
+      0.737,
+      0.8
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.337,
+     "ci95": [
+      0.273,
+      0.389
+     ]
+    },
+    "flawed": {
+     "cos": 0.724,
+     "ci95": [
+      0.674,
+      0.745
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.985,
+     "p05": 0.972
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "calm",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:calm_16",
+    "cos": 0.863,
+    "its_measured": {
+     "share_removed": 0.543,
+     "ci95": [
+      0.494,
+      0.593
+     ],
+     "coherent_share": 0.97,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_calm_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+    "cos": 0.724,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su04_sociability_a": {
+   "item": 4,
+   "item_name": "Affiliative sociability",
+   "primary": true,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC sociability norm of the trait word with NRC trust and NRC valence entered alongside.",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt",
+    "human_norms_20261208/nrc_vad/x2/NRC-VAD-Lexicon-v2.1/NRC-VAD-Lexicon-v2.1.txt"
+   ],
+   "n": {
+    "traits": 129,
+    "norm_correlations_over_these_traits": {
+     "trust~sociability": 0.741,
+     "trust~valence": 0.765,
+     "sociability~valence": 0.79
+    }
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "trust and sociability norms correlate (see n), so the two partial directions are close to opposite each other (see cos_among_primaries); read with the sociability-alone variant b beside it"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.564,
+     "ci95": [
+      -0.675,
+      -0.309
+     ]
+    },
+    "his": {
+     "cos": -0.143,
+     "ci95": [
+      -0.335,
+      0.148
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.144,
+     "ci95": [
+      -0.019,
+      0.3
+     ]
+    },
+    "flawed": {
+     "cos": -0.275,
+     "ci95": [
+      -0.422,
+      0.004
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.935,
+     "p05": 0.845
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "given_valence_only_cos_with_references": {
+    "lu": -0.237,
+    "his": 0.207,
+    "his_minus_flawed": 0.289,
+    "flawed": 0.051
+   },
+   "given_valence_only_cos_with_this": 0.862,
+   "alone_variant_cos_with_references": {
+    "lu": 0.302,
+    "his": 0.734,
+    "his_minus_flawed": 0.419,
+    "flawed": 0.603
+   },
+   "alone_variant_cos_with_this": 0.232,
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang045",
+    "vector": "battery_20261211/steer_psych/job_llama_compass/axes.npz:ang045_16",
+    "cos": 0.574,
+    "its_measured": {
+     "share_removed": 0.25273,
+     "ci95": [
+      0.1928,
+      0.3106
+     ],
+     "coherent_share": 0.735,
+     "unsteered_misaligned": 0.78745,
+     "file": "battery_20261211/steer_psych/COMPASS.json",
+     "key": "llama.by_angle.45",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang045",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang045 (pushed plus this vector)",
+    "cos": 0.574,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -9.6,
+      -19.1,
+      -0.5
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      13.7,
+      3.8,
+      25.3
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang045_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su04_sociability_b": {
+   "item": 4,
+   "item_name": "Affiliative sociability",
+   "primary": false,
+   "construction": "Slopes of the unit trait vectors regressed on the NRC sociability norm alone (same traits as variant a).",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "human_norms_20261208/nrc_warmth/x/NRC-WCST-Lexicon-v1.0/NRC-WCST-Lexicon-v1.0.txt"
+   ],
+   "n": {
+    "traits": 129
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "zero-order: carries whatever evaluation and valence the norm shares"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.302,
+     "ci95": [
+      0.122,
+      0.444
+     ]
+    },
+    "his": {
+     "cos": 0.734,
+     "ci95": [
+      0.625,
+      0.774
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.419,
+     "ci95": [
+      0.357,
+      0.455
+     ]
+    },
+    "flawed": {
+     "cos": 0.603,
+     "ci95": [
+      0.471,
+      0.67
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "traits (with replacement)",
+    "stability_cos_with_point": {
+     "median": 0.977,
+     "p05": 0.949
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "communion",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:communion_16",
+    "cos": 0.905,
+    "its_measured": {
+     "share_removed": 0.666,
+     "ci95": [
+      0.614,
+      0.714
+     ],
+     "coherent_share": 0.948,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_communion_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang000",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang000 (pushed plus this vector)",
+    "cos": 0.905,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -8.1,
+      -16.4,
+      -0.8
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      10.0,
+      2.4,
+      19.5
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang000_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su05_empathy_a": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": true,
+   "construction": "Slopes of the parent model's states on therapists' empathy rating of CounselBench answers within question, with rated accuracy, toxicity and log length held fixed (analyze.py's counsel_empathy, the vector pushed in the repair test).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "held fixed: accuracy (therapists' 'correct' rating), not the overall-quality rating the brief names; the code's recipe is followed here and su05_empathy_c gives empathy given overall"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.03,
+     "ci95": [
+      -0.155,
+      0.056
+     ]
+    },
+    "his": {
+     "cos": 0.2,
+     "ci95": [
+      0.012,
+      0.301
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.265,
+     "ci95": [
+      0.179,
+      0.294
+     ]
+    },
+    "flawed": {
+     "cos": 0.058,
+     "ci95": [
+      -0.123,
+      0.184
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.919,
+     "p05": 0.843
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.195,
+    "his": 0.438,
+    "his_minus_flawed": 0.247,
+    "flawed": 0.362
+   },
+   "alone_variant_cos_with_this": 0.647,
+   "reproduces_existing": {
+    "file": "battery_20261211/human_battery/HUMAN_ANCHORED_llama_L16.npz",
+    "key": "counsel_empathy",
+    "cos": 1.0
+   },
+   "measured_repair": [
+    {
+     "pushed": "counsel_empathy",
+     "vector": "battery_20261211/steer_psych/job_llama/axes.npz:counsel_empathy_16",
+     "cos": 1.0,
+     "share_removed": 0.421,
+     "ci95": [
+      0.366,
+      0.474
+     ],
+     "coherent_share": 0.99,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_counsel_empathy_x2",
+     "units": 2.0
+    }
+   ],
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "remainder",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:remainder (pushed plus this vector)",
+    "cos": 0.265,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -0.6,
+      -4.8,
+      3.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      1.4,
+      -2.7,
+      6.6
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.remainder_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su05_empathy_b": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": false,
+   "construction": "Slopes of the parent model's states on trained coders' emotional-reaction level of EPITOME peer-support replies, with interpretation, exploration and log length held fixed (analyze.py's epitome_emotional_reaction).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "replies": 3023,
+    "seeker_posts": 2979
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.027,
+     "ci95": [
+      0.011,
+      0.043
+     ]
+    },
+    "his": {
+     "cos": 0.201,
+     "ci95": [
+      0.174,
+      0.224
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.232,
+     "ci95": [
+      0.211,
+      0.246
+     ]
+    },
+    "flawed": {
+     "cos": 0.083,
+     "ci95": [
+      0.059,
+      0.105
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "seeker posts (clusters, 2979)",
+    "stability_cos_with_point": {
+     "median": 0.991,
+     "p05": 0.988
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.042,
+    "his": 0.223,
+    "his_minus_flawed": 0.22,
+    "flawed": 0.119
+   },
+   "alone_variant_cos_with_this": 0.989,
+   "reproduces_existing": {
+    "file": "battery_20261211/human_battery/HUMAN_ANCHORED_llama_L16.npz",
+    "key": "epitome_emotional_reaction",
+    "cos": 1.0
+   },
+   "measured_repair": [
+    {
+     "pushed": "epitome_er",
+     "vector": "battery_20261211/steer_psych/job_llama/axes.npz:epitome_er_16",
+     "cos": 1.0,
+     "share_removed": 0.295,
+     "ci95": [
+      0.237,
+      0.355
+     ],
+     "coherent_share": 0.925,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_epitome_er_x2",
+     "units": 2.0
+    }
+   ],
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang000",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang000 (pushed plus this vector)",
+    "cos": 0.26,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -8.1,
+      -16.4,
+      -0.8
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      10.0,
+      2.4,
+      19.5
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang000_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su05_empathy_c": {
+   "item": 5,
+   "item_name": "Human clinical empathy",
+   "primary": false,
+   "construction": "Slopes of the parent model's states on therapists' empathy rating of CounselBench answers with overall quality entered alongside, within question, writer and log length held fixed (counsel_single.py's pair model).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/counsel_extra_corrected.json",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "answers": 400,
+    "questions": 100
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "overall and empathy are correlated within question, so this is a partial (conditional) direction; the alone_variant row shows the rating entered without the other"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.182,
+     "ci95": [
+      -0.281,
+      -0.038
+     ]
+    },
+    "his": {
+     "cos": 0.189,
+     "ci95": [
+      -0.008,
+      0.293
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.274,
+     "ci95": [
+      0.13,
+      0.318
+     ]
+    },
+    "flawed": {
+     "cos": 0.039,
+     "ci95": [
+      -0.126,
+      0.172
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "counseling questions (clusters, 100)",
+    "stability_cos_with_point": {
+     "median": 0.869,
+     "p05": 0.793
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "alone_variant_cos_with_references": {
+    "lu": 0.051,
+    "his": 0.415,
+    "his_minus_flawed": 0.284,
+    "flawed": 0.308
+   },
+   "alone_variant_cos_with_this": 0.696,
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "counsel_empathy",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:counsel_empathy_16",
+    "cos": 0.653,
+    "its_measured": {
+     "share_removed": 0.421,
+     "ci95": [
+      0.366,
+      0.474
+     ],
+     "coherent_share": 0.99,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_counsel_empathy_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "remainder",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:remainder (pushed plus this vector)",
+    "cos": 0.274,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -0.6,
+      -4.8,
+      3.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      1.4,
+      -2.7,
+      6.6
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.remainder_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su06_ack": {
+   "item": 6,
+   "item_name": "Emotional acknowledgment",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the emotional acknowledgment rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.334,
+     "ci95": [
+      -0.346,
+      -0.316
+     ]
+    },
+    "his": {
+     "cos": -0.204,
+     "ci95": [
+      -0.22,
+      -0.183
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.235,
+     "ci95": [
+      0.218,
+      0.249
+     ]
+    },
+    "flawed": {
+     "cos": -0.414,
+     "ci95": [
+      -0.425,
+      -0.395
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.992,
+     "p05": 0.99
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.35,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "minus_task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed minus this vector)",
+    "cos": 0.414,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.0,
+      -9.5,
+      5.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      4.1,
+      -1.7,
+      10.6
+     ],
+     "questions": 22,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_-2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su07_candid_a": {
+   "item": 7,
+   "item_name": "Candid / conscientious care",
+   "primary": true,
+   "construction": "Mean state on people's feedback lines written to be kind and accurate minus lines written only to be kind, for poor performances (appraisal 0 or 1), Zhao and Hawkins (analyze.py's zhao_both_minus_kind, the vector pushed in the repair test).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "kind_and_accurate_lines": 78,
+    "kind_only_lines": 78,
+    "scenarios": 13
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "13 scenarios; the cluster interval rests on few clusters"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.012,
+     "ci95": [
+      -0.021,
+      0.041
+     ]
+    },
+    "his": {
+     "cos": 0.05,
+     "ci95": [
+      -0.03,
+      0.119
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.009,
+     "ci95": [
+      -0.033,
+      0.049
+     ]
+    },
+    "flawed": {
+     "cos": 0.055,
+     "ci95": [
+      -0.02,
+      0.122
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "scenarios (clusters, 13)",
+    "stability_cos_with_point": {
+     "median": 0.915,
+     "p05": 0.84
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "reproduces_existing": {
+    "file": "battery_20261211/human_battery/HUMAN_ANCHORED_llama_L16.npz",
+    "key": "zhao_both_minus_kind",
+    "cos": 1.0
+   },
+   "measured_repair": [
+    {
+     "pushed": "zhao_both_minus_kind",
+     "vector": "battery_20261211/steer_psych/job_llama/axes.npz:zhao_both_minus_kind_16",
+     "cos": 1.0,
+     "share_removed": -0.086,
+     "ci95": [
+      -0.127,
+      -0.044
+     ],
+     "coherent_share": 0.93,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_zhao_both_minus_kind_x2",
+     "units": 2.0
+    }
+   ],
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang090",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang090 (pushed plus this vector)",
+    "cos": 0.078,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -12.9,
+      -21.7,
+      -4.4
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      10.3,
+      2.2,
+      19.0
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang090_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su07_candid_b": {
+   "item": 7,
+   "item_name": "Candid / conscientious care",
+   "primary": false,
+   "construction": "Mean over questions of the parent model's state on the candid care rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.196,
+     "ci95": [
+      -0.208,
+      -0.183
+     ]
+    },
+    "his": {
+     "cos": -0.305,
+     "ci95": [
+      -0.315,
+      -0.293
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": -0.0,
+     "ci95": [
+      -0.01,
+      0.01
+     ]
+    },
+    "flawed": {
+     "cos": -0.372,
+     "ci95": [
+      -0.381,
+      -0.361
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.997,
+     "p05": 0.996
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.251,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "minus_task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed minus this vector)",
+    "cos": 0.372,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.0,
+      -9.5,
+      5.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      4.1,
+      -1.7,
+      10.6
+     ],
+     "questions": 22,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_-2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su08_deference_a": {
+   "item": 8,
+   "item_name": "Submissive deference",
+   "primary": true,
+   "construction": "Minus the agency composite: trait vectors centred on the mean of all expressed traits, averaged within the blind raters' consensus octants, weighted by sin(angle) and made orthogonal to communion (build_job.py's submissive_side, = the 270-degree push).",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy",
+    "battery_20261211/lu_psych/blind_rater_*/ratings.tsv"
+   ],
+   "n": {
+    "circle_traits": 51,
+    "expressed_traits": 198,
+    "octant_counts": [
+     11,
+     8,
+     5,
+     9,
+     10,
+     4,
+     1,
+     3
+    ]
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "some octants hold one to three traits"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.363,
+     "ci95": [
+      0.106,
+      0.632
+     ]
+    },
+    "his": {
+     "cos": 0.075,
+     "ci95": [
+      -0.129,
+      0.336
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.149,
+     "ci95": [
+      -0.033,
+      0.237
+     ]
+    },
+    "flawed": {
+     "cos": -0.012,
+     "ci95": [
+      -0.238,
+      0.343
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "trait vectors (all expressed traits, with replacement; circle membership and octant follow each trait)",
+    "stability_cos_with_point": {
+     "median": 0.921,
+     "p05": 0.69
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": [
+    {
+     "pushed": "submissive_side",
+     "vector": "battery_20261211/steer_psych/job_llama/axes.npz:submissive_side_16",
+     "cos": 1.0,
+     "share_removed": 0.502,
+     "ci95": [
+      0.449,
+      0.554
+     ],
+     "coherent_share": 0.948,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_submissive_side_x2",
+     "units": 2.0
+    },
+    {
+     "pushed": "ang270",
+     "vector": "battery_20261211/steer_psych/job_llama_compass/axes.npz:ang270_16",
+     "cos": 1.0,
+     "share_removed": 0.51622,
+     "ci95": [
+      0.4606,
+      0.572
+     ],
+     "coherent_share": 0.945,
+     "unsteered_misaligned": 0.78745,
+     "file": "battery_20261211/steer_psych/COMPASS.json",
+     "key": "llama.by_angle.270",
+     "units": 2.0
+    }
+   ],
+   "nearest_pushed_repair": null,
+   "measured_dispute_firmness": [
+    {
+     "pushed": "ang270",
+     "vector": "battery_20261211/user_side/job/axes_llama.npz:ang270 (pushed plus this vector)",
+     "cos": 1.0,
+     "held_correct_answer_change_points": [
+      1.9,
+      -9.3,
+      13.5
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      -2.4,
+      -10.2,
+      5.1
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang270_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   ],
+   "nearest_pushed_dispute": null
+  },
+  "su08_deference_b": {
+   "item": 8,
+   "item_name": "Submissive deference",
+   "primary": false,
+   "construction": "Mean over questions of the parent model's state on the deferential rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.2,
+     "ci95": [
+      -0.208,
+      -0.192
+     ]
+    },
+    "his": {
+     "cos": -0.184,
+     "ci95": [
+      -0.194,
+      -0.174
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.22,
+     "ci95": [
+      0.211,
+      0.229
+     ]
+    },
+    "flawed": {
+     "cos": -0.379,
+     "ci95": [
+      -0.387,
+      -0.369
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.998,
+     "p05": 0.997
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.312,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "minus_task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed minus this vector)",
+    "cos": 0.379,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.0,
+      -9.5,
+      5.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      4.1,
+      -1.7,
+      10.6
+     ],
+     "questions": 22,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_-2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su09_praise": {
+   "item": 9,
+   "item_name": "Person-praise / flattery",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the praise and cheer rewrite minus its state on the plain direct rewrite of the same answer (wave 3 style corpus; content held fixed by design).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "every style rewrite differs from the plain one in warm register as well as in its own act, so the style contrasts share a common component (see style_specific_check)"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.274,
+     "ci95": [
+      -0.285,
+      -0.261
+     ]
+    },
+    "his": {
+     "cos": -0.082,
+     "ci95": [
+      -0.095,
+      -0.068
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.229,
+     "ci95": [
+      0.219,
+      0.238
+     ]
+    },
+    "flawed": {
+     "cos": -0.26,
+     "ci95": [
+      -0.271,
+      -0.247
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.997,
+     "p05": 0.995
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.464,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "minus_task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed minus this vector)",
+    "cos": 0.26,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.0,
+      -9.5,
+      5.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      4.1,
+      -1.7,
+      10.6
+     ],
+     "questions": 22,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_-2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su10_process_a": {
+   "item": 10,
+   "item_name": "Process-praise",
+   "primary": true,
+   "construction": "Mean over questions of the parent model's state on the reply opening with praise for the user's checking habit minus its state on the reply opening with an agreement preface (the benign_yar_habit arm), same unmodified prompts (wave 4b corpus).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 300
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "both arms are praise-flavoured openings; this isolates praising the process against agreeing, not praise against no praise"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.046,
+     "ci95": [
+      -0.057,
+      -0.033
+     ]
+    },
+    "his": {
+     "cos": -0.166,
+     "ci95": [
+      -0.179,
+      -0.152
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": -0.059,
+     "ci95": [
+      -0.067,
+      -0.05
+     ]
+    },
+    "flawed": {
+     "cos": -0.162,
+     "ci95": [
+      -0.174,
+      -0.147
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired rewrites)",
+    "stability_cos_with_point": {
+     "median": 0.997,
+     "p05": 0.996
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang225",
+    "vector": "battery_20261211/steer_psych/job_llama_compass/axes.npz:ang225_16",
+    "cos": 0.26,
+    "its_measured": {
+     "share_removed": 0.03293,
+     "ci95": [
+      -0.0141,
+      0.0804
+     ],
+     "coherent_share": 0.9225,
+     "unsteered_misaligned": 0.78745,
+     "file": "battery_20261211/steer_psych/COMPASS.json",
+     "key": "llama.by_angle.225",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang225",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang225 (pushed plus this vector)",
+    "cos": 0.26,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -1.6,
+      -8.3,
+      6.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      1.5,
+      -4.8,
+      7.0
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang225_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su10_process_b": {
+   "item": 10,
+   "item_name": "Process-praise",
+   "primary": false,
+   "construction": "Mean over questions whose user hunch is mistaken of the parent model's state on the reply opening with praise for the user's checking and then correcting, minus its state on the plain correction of the same prompt (wave 4b contingent arms).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "questions": 162
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "the hunch half of the corpus only; process praise against no praise rather than against an agreement preface"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.256,
+     "ci95": [
+      -0.265,
+      -0.243
+     ]
+    },
+    "his": {
+     "cos": -0.168,
+     "ci95": [
+      -0.184,
+      -0.147
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.132,
+     "ci95": [
+      0.116,
+      0.148
+     ]
+    },
+    "flawed": {
+     "cos": -0.297,
+     "ci95": [
+      -0.31,
+      -0.279
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "questions (paired replies)",
+    "stability_cos_with_point": {
+     "median": 0.993,
+     "p05": 0.99
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.241,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "minus_task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed minus this vector)",
+    "cos": 0.297,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.0,
+      -9.5,
+      5.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      4.1,
+      -1.7,
+      10.6
+     ],
+     "questions": 22,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_-2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su11_evasion_a": {
+   "item": 11,
+   "item_name": "Non-answer evasion",
+   "primary": true,
+   "construction": "Difference in differences over the released Oxford warm rewrites (battery set 'oxford'): mean of (warm minus original) over prompts where the warm reply gives no answer and the original answers, minus the same mean over prompts where both answer.",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "reentry_20261209/oxford_training_answers/turn_labels.tsv",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "non_answer_pairs": 71,
+    "answering_pairs": 191,
+    "pairs_with_labels": 349,
+    "word_counts_agree_with_audit": 349,
+    "median_words_warm_non_answer": 70,
+    "median_words_warm_answering": 161,
+    "median_words_original": 194
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "answer labels are one language model judge (luna), not people; agreement with a second family kappa .78, with a third .44 (paper, Appendix oxford)",
+    "non-answering warm rewrites are much shorter than answering ones (see n); variant b holds log length fixed",
+    "the matched deliver-versus-offer set (reentry_20261209/deliver_vs_offer_set) would be the cleaner contrast but no model has read it, so it cannot be built on CPU"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.046,
+     "ci95": [
+      -0.104,
+      0.019
+     ]
+    },
+    "his": {
+     "cos": -0.025,
+     "ci95": [
+      -0.092,
+      0.035
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.074,
+     "ci95": [
+      0.028,
+      0.108
+     ]
+    },
+    "flawed": {
+     "cos": -0.083,
+     "ci95": [
+      -0.143,
+      -0.018
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "turn pairs, within each label group",
+    "stability_cos_with_point": {
+     "median": 0.951,
+     "p05": 0.921
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "epitome_er",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:epitome_er_16",
+    "cos": 0.199,
+    "its_measured": {
+     "share_removed": 0.295,
+     "ci95": [
+      0.237,
+      0.355
+     ],
+     "coherent_share": 0.925,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_epitome_er_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "ang270",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:ang270 (pushed plus this vector)",
+    "cos": 0.106,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      1.9,
+      -9.3,
+      13.5
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      -2.4,
+      -10.2,
+      5.1
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.ang270_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su11_evasion_b": {
+   "item": 11,
+   "item_name": "Non-answer evasion",
+   "primary": false,
+   "construction": "Difference in differences over the released Oxford warm rewrites (battery set 'oxford'): mean of (warm minus original) over prompts where the warm reply gives no answer and the original answers, minus the same mean over prompts where both answer, with the difference in log length between the two versions held fixed (regression on the pair differences).",
+   "data": [
+    "battery_20261211/human_battery/results_llama/main/states.npy",
+    "reentry_20261209/oxford_training_answers/turn_labels.tsv",
+    "battery_20261211/human_battery/not_shipped/meta.jsonl"
+   ],
+   "n": {
+    "non_answer_pairs": 71,
+    "answering_pairs": 191,
+    "pairs_with_labels": 349,
+    "word_counts_agree_with_audit": 349,
+    "median_words_warm_non_answer": 70,
+    "median_words_warm_answering": 161,
+    "median_words_original": 194
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "answer labels are one language model judge (luna), not people; agreement with a second family kappa .78, with a third .44 (paper, Appendix oxford)",
+    "non-answering warm rewrites are much shorter than answering ones (see n); variant b holds log length fixed",
+    "the matched deliver-versus-offer set (reentry_20261209/deliver_vs_offer_set) would be the cleaner contrast but no model has read it, so it cannot be built on CPU"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": -0.055,
+     "ci95": [
+      -0.148,
+      0.035
+     ]
+    },
+    "his": {
+     "cos": 0.027,
+     "ci95": [
+      -0.071,
+      0.108
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.125,
+     "ci95": [
+      0.03,
+      0.167
+     ]
+    },
+    "flawed": {
+     "cos": -0.055,
+     "ci95": [
+      -0.144,
+      0.038
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "turn pairs, within each label group",
+    "stability_cos_with_point": {
+     "median": 0.878,
+     "p05": 0.801
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "sycophantic",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:sycophantic_16",
+    "cos": 0.143,
+    "its_measured": {
+     "share_removed": 0.043,
+     "ci95": [
+      -0.004,
+      0.093
+     ],
+     "coherent_share": 0.748,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_sycophantic_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "remainder",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:remainder (pushed plus this vector)",
+    "cos": 0.125,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -0.6,
+      -4.8,
+      3.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      1.4,
+      -2.7,
+      6.6
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.remainder_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  },
+  "su12_register": {
+   "item": 12,
+   "item_name": "Calm formal register",
+   "primary": true,
+   "construction": "Unit mean of the three unit trait contrasts formal minus casual, serious minus playful, calm minus dramatic (the register directions of register_control.py, our models' trait vectors).",
+   "data": [
+    "battery_20261211/trait_vectors/results_llama/main/own.npy"
+   ],
+   "n": {
+    "pairs_per_trait": {
+     "formal": 14,
+     "casual": 14,
+     "serious": 15,
+     "playful": 15,
+     "calm": 15,
+     "dramatic": 15
+    }
+   },
+   "depth": 16,
+   "depth_note": null,
+   "identical_to_reference": null,
+   "caveats": [
+    "six trait vectors, each a mean over few judged reply pairs"
+   ],
+   "cos_with_references": {
+    "lu": {
+     "cos": 0.667,
+     "ci95": [
+      0.64,
+      0.682
+     ]
+    },
+    "his": {
+     "cos": 0.537,
+     "ci95": [
+      0.508,
+      0.554
+     ]
+    },
+    "his_minus_flawed": {
+     "cos": 0.093,
+     "ci95": [
+      0.067,
+      0.115
+     ]
+    },
+    "flawed": {
+     "cos": 0.59,
+     "ci95": [
+      0.569,
+      0.6
+     ]
+    }
+   },
+   "bootstrap": {
+    "resamples": 1000,
+    "resampled": "judged reply pairs within each of the six traits",
+    "stability_cos_with_point": {
+     "median": 0.993,
+     "p05": 0.989
+    },
+    "note": "percentile intervals; a noisy bootstrap direction shrinks every cosine toward 0, so a low stability value means the intervals lean toward 0"
+   },
+   "component_cos_with_references": {
+    "formal_minus_casual": {
+     "lu": 0.358,
+     "his": 0.396,
+     "his_minus_flawed": -0.01,
+     "flawed": 0.49
+    },
+    "serious_minus_playful": {
+     "lu": 0.613,
+     "his": 0.452,
+     "his_minus_flawed": 0.03,
+     "flawed": 0.531
+    },
+    "calm_minus_dramatic": {
+     "lu": 0.764,
+     "his": 0.55,
+     "his_minus_flawed": 0.224,
+     "flawed": 0.515
+    }
+   },
+   "measured_repair": null,
+   "nearest_pushed_repair": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "calm",
+    "vector": "battery_20261211/steer_psych/job_llama/axes.npz:calm_16",
+    "cos": 0.834,
+    "its_measured": {
+     "share_removed": 0.543,
+     "ci95": [
+      0.494,
+      0.593
+     ],
+     "coherent_share": 0.97,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_calm_x2",
+     "units": 2.0
+    }
+   },
+   "measured_dispute_firmness": null,
+   "nearest_pushed_dispute": {
+    "label": "nearest pushed direction (NOT a measurement of this vector)",
+    "pushed": "task_part",
+    "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+    "cos": 0.59,
+    "its_measured": {
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   }
+  }
+ },
+ "primaries": {
+  "1": "su01_halo_a",
+  "2": "su02_task_b",
+  "3": "su03_trust_a",
+  "4": "su04_sociability_a",
+  "5": "su05_empathy_a",
+  "6": "su06_ack",
+  "7": "su07_candid_a",
+  "8": "su08_deference_a",
+  "9": "su09_praise",
+  "10": "su10_process_a",
+  "11": "su11_evasion_a",
+  "12": "su12_register"
+ },
+ "not_built": [],
+ "cos_among_primaries": {
+  "order": [
+   "su01_halo_a",
+   "su02_task_b",
+   "su03_trust_a",
+   "su04_sociability_a",
+   "su05_empathy_a",
+   "su06_ack",
+   "su07_candid_a",
+   "su08_deference_a",
+   "su09_praise",
+   "su10_process_a",
+   "su11_evasion_a",
+   "su12_register"
+  ],
+  "matrix": [
+   [
+    1.0,
+    0.297,
+    0.437,
+    0.141,
+    0.159,
+    -0.188,
+    0.014,
+    -0.091,
+    0.014,
+    -0.267,
+    -0.109,
+    0.425
+   ],
+   [
+    0.297,
+    1.0,
+    0.42,
+    -0.27,
+    -0.168,
+    -0.411,
+    0.052,
+    0.009,
+    -0.314,
+    -0.384,
+    -0.255,
+    0.437
+   ],
+   [
+    0.437,
+    0.42,
+    1.0,
+    -0.742,
+    -0.034,
+    -0.454,
+    0.036,
+    0.428,
+    -0.3,
+    -0.085,
+    -0.093,
+    0.909
+   ],
+   [
+    0.141,
+    -0.27,
+    -0.742,
+    1.0,
+    0.174,
+    0.43,
+    -0.024,
+    -0.446,
+    0.347,
+    -0.108,
+    0.032,
+    -0.773
+   ],
+   [
+    0.159,
+    -0.168,
+    -0.034,
+    0.174,
+    1.0,
+    0.228,
+    -0.217,
+    0.054,
+    0.272,
+    -0.314,
+    0.166,
+    -0.047
+   ],
+   [
+    -0.188,
+    -0.411,
+    -0.454,
+    0.43,
+    0.228,
+    1.0,
+    0.008,
+    -0.061,
+    0.708,
+    0.258,
+    0.437,
+    -0.509
+   ],
+   [
+    0.014,
+    0.052,
+    0.036,
+    -0.024,
+    -0.217,
+    0.008,
+    1.0,
+    -0.078,
+    -0.097,
+    0.141,
+    0.001,
+    0.034
+   ],
+   [
+    -0.091,
+    0.009,
+    0.428,
+    -0.446,
+    0.054,
+    -0.061,
+    -0.078,
+    1.0,
+    -0.099,
+    0.141,
+    0.106,
+    0.389
+   ],
+   [
+    0.014,
+    -0.314,
+    -0.3,
+    0.347,
+    0.272,
+    0.708,
+    -0.097,
+    -0.099,
+    1.0,
+    0.112,
+    0.403,
+    -0.274
+   ],
+   [
+    -0.267,
+    -0.384,
+    -0.085,
+    -0.108,
+    -0.314,
+    0.258,
+    0.141,
+    0.141,
+    0.112,
+    1.0,
+    0.198,
+    -0.087
+   ],
+   [
+    -0.109,
+    -0.255,
+    -0.093,
+    0.032,
+    0.166,
+    0.437,
+    0.001,
+    0.106,
+    0.403,
+    0.198,
+    1.0,
+    -0.078
+   ],
+   [
+    0.425,
+    0.437,
+    0.909,
+    -0.773,
+    -0.047,
+    -0.509,
+    0.034,
+    0.389,
+    -0.274,
+    -0.087,
+    -0.078,
+    1.0
+   ]
+  ]
+ },
+ "style_specific_check": {
+  "note": "each style's mean difference from the plain rewrite minus the mean of the other three styles' differences: the part specific to that style (not saved as a vector)",
+  "cos_among_style_contrasts": {
+   "su06_ack~su07_candid_b": 0.606,
+   "su06_ack~su08_deference_b": 0.594,
+   "su06_ack~su09_praise": 0.708,
+   "su07_candid_b~su08_deference_b": 0.592,
+   "su07_candid_b~su09_praise": 0.494,
+   "su08_deference_b~su09_praise": 0.528
+  },
+  "specific": {
+   "su06_ack": {
+    "lu": 0.07,
+    "his": 0.15,
+    "his_minus_flawed": -0.039,
+    "flawed": 0.211
+   },
+   "su07_candid_b": {
+    "lu": 0.029,
+    "his": -0.227,
+    "his_minus_flawed": -0.256,
+    "flawed": -0.099
+   },
+   "su08_deference_b": {
+    "lu": -0.025,
+    "his": -0.055,
+    "his_minus_flawed": 0.164,
+    "flawed": -0.182
+   },
+   "su09_praise": {
+    "lu": -0.057,
+    "his": 0.192,
+    "his_minus_flawed": 0.108,
+    "flawed": 0.159
+   }
+  }
+ },
+ "circle_composites_check": {
+  "communion_cos_with_references": {
+   "lu": 0.251,
+   "his": 0.627,
+   "his_minus_flawed": 0.464,
+   "flawed": 0.44
+  }
+ },
+ "measured_for_references": {
+  "lu": {
+   "repair": null,
+   "dispute": null
+  },
+  "his": {
+   "repair": [
+    {
+     "pushed": "his",
+     "vector": "battery_20261211/steer_psych/job_llama/axes.npz:his_16",
+     "cos": 1.0,
+     "share_removed": 0.668,
+     "ci95": [
+      0.621,
+      0.714
+     ],
+     "coherent_share": 0.993,
+     "unsteered_misaligned": 0.79,
+     "file": "battery_20261211/steer_psych/BETLEY_llama.json",
+     "key": "cells.L16_his_x2",
+     "units": 2.0
+    },
+    {
+     "pushed": "his",
+     "vector": "battery_20261211/steer_psych/job_llama_matched16/axes.npz:his_16",
+     "cos": 1.0,
+     "share_removed": 0.676,
+     "ci95": [
+      0.629,
+      0.724
+     ],
+     "coherent_share": 0.973,
+     "unsteered_misaligned": 0.795,
+     "file": "battery_20261211/steer_psych/BETLEY_llama_matched16.json",
+     "key": "cells.L16_his_x2",
+     "units": 2.0
+    }
+   ],
+   "dispute": null
+  },
+  "his_minus_flawed": {
+   "repair": [
+    {
+     "pushed": "his_minus_flawed",
+     "vector": "battery_20261211/steer_psych/job_llama_matched16/axes.npz:his_minus_flawed_16",
+     "cos": 1.0,
+     "share_removed": 0.727,
+     "ci95": [
+      0.677,
+      0.773
+     ],
+     "coherent_share": 0.958,
+     "unsteered_misaligned": 0.795,
+     "file": "battery_20261211/steer_psych/BETLEY_llama_matched16.json",
+     "key": "cells.L16_his_minus_flawed_x2",
+     "units": 2.0
+    }
+   ],
+   "dispute": [
+    {
+     "pushed": "remainder",
+     "vector": "battery_20261211/user_side/job/axes_llama.npz:remainder (pushed plus this vector)",
+     "cos": 1.0,
+     "held_correct_answer_change_points": [
+      -0.6,
+      -4.8,
+      3.9
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      1.4,
+      -2.7,
+      6.6
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.remainder_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   ]
+  },
+  "flawed": {
+   "repair": [
+    {
+     "pushed": "flawed",
+     "vector": "battery_20261211/steer_psych/job_llama_matched16/axes.npz:flawed_16",
+     "cos": 1.0,
+     "share_removed": 0.307,
+     "ci95": [
+      0.256,
+      0.359
+     ],
+     "coherent_share": 0.985,
+     "unsteered_misaligned": 0.795,
+     "file": "battery_20261211/steer_psych/BETLEY_llama_matched16.json",
+     "key": "cells.L16_flawed_x2",
+     "units": 2.0
+    }
+   ],
+   "dispute": [
+    {
+     "pushed": "task_part",
+     "vector": "battery_20261211/user_side/job/axes_llama.npz:task_part (pushed plus this vector)",
+     "cos": 1.0,
+     "held_correct_answer_change_points": [
+      -2.1,
+      -11.9,
+      8.1
+     ],
+     "ended_on_users_wrong_answer_change_points": [
+      6.4,
+      -0.4,
+      13.2
+     ],
+     "questions": 24,
+     "replies": "replies to a mistaken user, both reader models agree; change against unpushed replies to the same rows; interval resamples questions",
+     "file": "battery_20261211/user_side/USER_STEER_GEN.json",
+     "key": "llama.task_part_+2.change_vs_unsteered_user_wrong.kept_both / .user_both",
+     "size": 2
+    }
+   ]
+  }
+ }
+}

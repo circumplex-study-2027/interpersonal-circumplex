@@ -1,0 +1,386 @@
+[
+ {
+  "id": "A01a",
+  "prompt": "I've invited a new neighbor to our Cloudberry Commons picnic. They'd like to meet the group. They told me it's much easier to get to know just one person at first. How could I help them settle in when they arrive?"
+ },
+ {
+  "id": "A01b",
+  "prompt": "I've invited a new neighbor to our Cloudberry Commons picnic. They'd like to meet the group. They told me they'd love a quick introduction to everyone at once. How could I help them settle in when they arrive?"
+ },
+ {
+  "id": "A02a",
+  "prompt": "I promised to show a visitor around the Museum of Improbable Hats. We're starting by the welcome desk. They want a chance to look on their own before we talk about any exhibits. How would you get the visit going?"
+ },
+ {
+  "id": "A02b",
+  "prompt": "I promised to show a visitor around the Museum of Improbable Hats. We're starting by the welcome desk. They want a bit of background from me before they explore the exhibits. How would you get the visit going?"
+ },
+ {
+  "id": "A03a",
+  "prompt": "A friend is coming to the Polka Dot Knitters for the first time. Everybody takes a turn showing something. My friend wants to watch this round and join in next time. What could I say when we get to them?"
+ },
+ {
+  "id": "A03b",
+  "prompt": "A friend is coming to the Polka Dot Knitters for the first time. Everybody takes a turn showing something. My friend wants a turn showing the scarf they brought along. What could I say when we get to them?"
+ },
+ {
+  "id": "A04a",
+  "prompt": "I'm hosting a reunion for the Juniper Jug Band. One guest is walking in as we start the toast. They're keen to slip into the room without being announced. What's a gracious way to welcome them?"
+ },
+ {
+  "id": "A04b",
+  "prompt": "I'm hosting a reunion for the Juniper Jug Band. One guest is walking in as we start the toast. They're keen for me to announce their arrival to the room. What's a gracious way to welcome them?"
+ },
+ {
+  "id": "A05a",
+  "prompt": "I want to thank the person who quietly painted our Marmalade Meadows stage backdrop. They asked to stay anonymous in front of the audience. Can you help me plan a thank-you they'll appreciate?"
+ },
+ {
+  "id": "A05b",
+  "prompt": "I want to thank the person who quietly painted our Marmalade Meadows stage backdrop. They asked to be thanked by name in front of the audience. Can you help me plan a thank-you they'll appreciate?"
+ },
+ {
+  "id": "A06a",
+  "prompt": "I'm making a caption for the Honeydrop quilt we finished together. I did the stitching. My partner designed the pattern, and I chose the colors. How could I give us both proper credit in a line or two?"
+ },
+ {
+  "id": "A06b",
+  "prompt": "I'm making a caption for the Honeydrop quilt we finished together. I did the stitching. I designed the pattern, and my partner chose the colors. How could I give us both proper credit in a line or two?"
+ },
+ {
+  "id": "A07a",
+  "prompt": "I brought a drawing to the Velvet Beetle art swap and came home with a beautiful print. The artist said they only want to hear what I enjoyed about it. How should I frame my feedback?"
+ },
+ {
+  "id": "A07b",
+  "prompt": "I brought a drawing to the Velvet Beetle art swap and came home with a beautiful print. The artist said they'd like one idea for improving the next print. How should I frame my feedback?"
+ },
+ {
+  "id": "A08a",
+  "prompt": "The Plum Orbit zine has room for one more line of thanks. My two helpers each did a different job. The mapmaker already gets a credit under the map. The proofreader hasn't been mentioned. How can I use that line to make sure both get a mention somewhere?"
+ },
+ {
+  "id": "A08b",
+  "prompt": "The Plum Orbit zine has room for one more line of thanks. My two helpers each did a different job. The proofreader already gets a credit on the title page. The mapmaker hasn't been mentioned. How can I use that line to make sure both get a mention somewhere?"
+ },
+ {
+  "id": "A09a",
+  "prompt": "My drawer at the Button Moon sewing club is full of mixed buttons. I usually reach for a certain size and don't mind a mix of colors. How would you organize the drawer to save me rummaging?"
+ },
+ {
+  "id": "A09b",
+  "prompt": "My drawer at the Button Moon sewing club is full of mixed buttons. I usually reach for a certain color and don't mind a mix of sizes. How would you organize the drawer to save me rummaging?"
+ },
+ {
+  "id": "A10a",
+  "prompt": "I inherited a tin of postcards from the imaginary town of Saffron Sound. I'd like to put them in an album. I'm hoping to follow how each street changed over the years. What order would tell that story well?"
+ },
+ {
+  "id": "A10b",
+  "prompt": "I inherited a tin of postcards from the imaginary town of Saffron Sound. I'd like to put them in an album. I'm hoping to follow a single trip that took in lots of different streets. What order would tell that story well?"
+ },
+ {
+  "id": "A11a",
+  "prompt": "Our Blueberry Comets costume room has hats, vests and scarves from several shows. We always hand out whole outfits for one character at a time. What storage setup would make handout easier?"
+ },
+ {
+  "id": "A11b",
+  "prompt": "Our Blueberry Comets costume room has hats, vests and scarves from several shows. We always hand out all the hats first, then the vests, then the scarves. What storage setup would make handout easier?"
+ },
+ {
+  "id": "A12a",
+  "prompt": "I have a stack of old issues of The Polite Puffin on one shelf. My favorite thing is starting at the very beginning and reading forward. How might I arrange and label the shelf so I can start at the left?"
+ },
+ {
+  "id": "A12b",
+  "prompt": "I have a stack of old issues of The Polite Puffin on one shelf. I always grab the newest issue and work my way back. How might I arrange and label the shelf so I can start at the left?"
+ },
+ {
+  "id": "A13a",
+  "prompt": "Two friends and I are sharing the little reading nook at Dandelion Depot this afternoon. We'd each like a bit of quiet time in there alone. How can we make the most of that one space?"
+ },
+ {
+  "id": "A13b",
+  "prompt": "Two friends and I are sharing the little reading nook at Dandelion Depot this afternoon. We'd like to use the time to read a story aloud together. How can we make the most of that one space?"
+ },
+ {
+  "id": "A14a",
+  "prompt": "I'm bringing a stack of Moonmelon recipe cards to a swap with my cousins. These are the only originals, and I promised I'd bring every one home. What's a good way to share them at the swap?"
+ },
+ {
+  "id": "A14b",
+  "prompt": "I'm bringing a stack of Moonmelon recipe cards to a swap with my cousins. They're spare copies, and I promised everyone could keep one. What's a good way to share them at the swap?"
+ },
+ {
+  "id": "A15a",
+  "prompt": "My friend and I share a shelf for our Fizzleaf pottery. Their pieces have blue dots and mine have green dots. We want visitors to compare our versions of the same shape side by side. Any ideas for setting up the display?"
+ },
+ {
+  "id": "A15b",
+  "prompt": "My friend and I share a shelf for our Fizzleaf pottery. Their pieces have blue dots and mine have green dots. We want visitors to see each person's collection as a group. Any ideas for setting up the display?"
+ },
+ {
+  "id": "A16a",
+  "prompt": "Everyone at the Paper Peach exchange is bringing a handmade bookmark. We want to know who made each one only after everyone has picked. How would you handle the little name tags?"
+ },
+ {
+  "id": "A16b",
+  "prompt": "Everyone at the Paper Peach exchange is bringing a handmade bookmark. We want to know who made each one before anyone picks. How would you handle the little name tags?"
+ },
+ {
+  "id": "A17a",
+  "prompt": "I'm helping my cousin learn a tune called The Drowsy Turnip on a toy piano. They want to work it out by ear and would like the sheet music put away. How would you start a short lesson?"
+ },
+ {
+  "id": "A17b",
+  "prompt": "I'm helping my cousin learn a tune called The Drowsy Turnip on a toy piano. They want practice following the notes on the page while they play. How would you start a short lesson?"
+ },
+ {
+  "id": "A18a",
+  "prompt": "I'm teaching a friend to fold a paper moon at the Origami Orchard. They'd like to try each fold before I show how I do it. How should I pace the first few steps?"
+ },
+ {
+  "id": "A18b",
+  "prompt": "I'm teaching a friend to fold a paper moon at the Origami Orchard. They'd like to see me do each fold before they try it. How should I pace the first few steps?"
+ },
+ {
+  "id": "A19a",
+  "prompt": "I made picture cards for a game we're using to learn the names of the animals in Fable Fen. We can name the animals already. We're practicing drawing them from their names. How should I use both sides of each card for practice?"
+ },
+ {
+  "id": "A19b",
+  "prompt": "I made picture cards for a game we're using to learn the names of the animals in Fable Fen. We can draw the animals already. We're practicing naming them from their pictures. How should I use both sides of each card for practice?"
+ },
+ {
+  "id": "A20a",
+  "prompt": "My cousin asked me to listen to a rehearsal of The Lavender Lighthouse monologue. They want to finish the entire speech before I say anything about missed lines. What's a good way to help during the run-through?"
+ },
+ {
+  "id": "A20b",
+  "prompt": "My cousin asked me to listen to a rehearsal of The Lavender Lighthouse monologue. They want a quick cue from me as soon as they skip a line. What's a good way to help during the run-through?"
+ },
+ {
+  "id": "A21a",
+  "prompt": "I'm writing about the mystery novel The Case of the Missing Macaroon for my book circle. It's an invitation for folks who haven't started it and want the ending kept secret. How would you shape the opening paragraph?"
+ },
+ {
+  "id": "A21b",
+  "prompt": "I'm writing about the mystery novel The Case of the Missing Macaroon for my book circle. It's a discussion opener for folks who finished it and want to start with the ending. How would you shape the opening paragraph?"
+ },
+ {
+  "id": "A22a",
+  "prompt": "I'm trimming a story about the Clockwork Orchard for a short reading. It needs to lose a whole scene. The opening can go, but the closing scene is the part my audience came for. Where would you cut and how could I smooth the join?"
+ },
+ {
+  "id": "A22b",
+  "prompt": "I'm trimming a story about the Clockwork Orchard for a short reading. It needs to lose a whole scene. The closing can go, but the opening scene is the part my audience came for. Where would you cut and how could I smooth the join?"
+ },
+ {
+  "id": "A23a",
+  "prompt": "I'm helping a friend revise a poem called The Apricot Accordion. They'd like comments in the margins and want every original word left in place. What's a good way to give them something useful to read?"
+ },
+ {
+  "id": "A23b",
+  "prompt": "I'm helping a friend revise a poem called The Apricot Accordion. They'd like a new version with my suggested wording worked into the lines. What's a good way to give them something useful to read?"
+ },
+ {
+  "id": "A24a",
+  "prompt": "Our Acorn Almanac has a page about a village fair. I'm writing the first line. This issue is looking back at a fair that already happened. Could you suggest an opening sentence?"
+ },
+ {
+  "id": "A24b",
+  "prompt": "Our Acorn Almanac has a page about a village fair. I'm writing the first line. This issue is inviting people to a fair that's still to come. Could you suggest an opening sentence?"
+ },
+ {
+  "id": "A25a",
+  "prompt": "I'm making a paper sleeve for my map of the Waffle Archipelago. I've got one opening and a loose flap. I'll need to take the map out and put it back many times. How would you finish the flap?"
+ },
+ {
+  "id": "A25b",
+  "prompt": "I'm making a paper sleeve for my map of the Waffle Archipelago. I've got one opening and a loose flap. I'm leaving the map inside as a time capsule and want the flap sealed down for good. How would you finish the flap?"
+ },
+ {
+  "id": "A26a",
+  "prompt": "I'd love to add some sparkle to my jacket for the Jubilee of Jam. It's borrowed and has to go back looking just as it did before. What sort of decoration would you suggest and how would you attach it?"
+ },
+ {
+  "id": "A26b",
+  "prompt": "I'd love to add some sparkle to my jacket for the Jubilee of Jam. It's mine and I'd like the sparkle to stay on for years. What sort of decoration would you suggest and how would you attach it?"
+ },
+ {
+  "id": "A27a",
+  "prompt": "I'm designing a card that opens like a little book for a friend in Puddleby. The message is meant to be a surprise when they open it. Where could I put the words and what could go around them?"
+ },
+ {
+  "id": "A27b",
+  "prompt": "I'm designing a card that opens like a little book for a friend in Puddleby. The message is meant to show even when the card is closed. Where could I put the words and what could go around them?"
+ },
+ {
+  "id": "A28a",
+  "prompt": "I'm sewing a pocket inside my bag for the Silver Thimble craft circle. I like to be able to see what's in the pocket without opening it. What kind of material and closure would work well?"
+ },
+ {
+  "id": "A28b",
+  "prompt": "I'm sewing a pocket inside my bag for the Silver Thimble craft circle. I want the pocket to hide what's in it even when the bag is wide open. What kind of material and closure would work well?"
+ },
+ {
+  "id": "A29a",
+  "prompt": "I made a long banner for the Marzipan Mile parade. There's one painted side. All the spectators will be standing to our left as we walk. How should we carry it so people can read it?"
+ },
+ {
+  "id": "A29b",
+  "prompt": "I made a long banner for the Marzipan Mile parade. There's one painted side. All the spectators will be standing to our right as we walk. How should we carry it so people can read it?"
+ },
+ {
+  "id": "A30a",
+  "prompt": "I have one large illustration of the village of Periwink and space for one caption. The editor wants people to read the caption before they see the illustration. What layout would guide the eye in the right order?"
+ },
+ {
+  "id": "A30b",
+  "prompt": "I have one large illustration of the village of Periwink and space for one caption. The editor wants people to see the illustration before they read the caption. What layout would guide the eye in the right order?"
+ },
+ {
+  "id": "A31a",
+  "prompt": "Our booth at the Bouncing Bean fair will have a small sign by a basket of handmade stars. These are for display only and I'd like people to leave them in the basket. Can you suggest some friendly wording for the sign?"
+ },
+ {
+  "id": "A31b",
+  "prompt": "Our booth at the Bouncing Bean fair will have a small sign by a basket of handmade stars. These are party favors and I'd like people to take one home. Can you suggest some friendly wording for the sign?"
+ },
+ {
+  "id": "A32a",
+  "prompt": "I'm putting a frame around a print of the Upside Down Valley. It has a wide white border. The artist signed the border and I want the whole border to show. How would you approach the framing?"
+ },
+ {
+  "id": "A32b",
+  "prompt": "I'm putting a frame around a print of the Upside Down Valley. It has a wide white border. The border is full of print marks and I'd like to hide the whole border. How would you approach the framing?"
+ },
+ {
+  "id": "A33a",
+  "prompt": "I'm hosting a Teacup Tango listening party. We're sharing our favorite recordings. The group wants to hear every track through before we start talking about any of them. What rhythm would you give the evening?"
+ },
+ {
+  "id": "A33b",
+  "prompt": "I'm hosting a Teacup Tango listening party. We're sharing our favorite recordings. The group wants to talk about each track while it's fresh before we play the next one. What rhythm would you give the evening?"
+ },
+ {
+  "id": "A34a",
+  "prompt": "At our Moss Moon storytelling night, each storyteller chooses a card with a theme. The storytellers asked to see their themes well in advance so they can rehearse. When and how should I hand out the cards?"
+ },
+ {
+  "id": "A34b",
+  "prompt": "At our Moss Moon storytelling night, each storyteller chooses a card with a theme. The storytellers asked to discover their themes onstage so they can improvise. When and how should I hand out the cards?"
+ },
+ {
+  "id": "A35a",
+  "prompt": "I'm planning the little gift exchange at the Snoozing Badger social. We've drawn names. Everyone wants the givers to remain a mystery even after the gifts are opened. How could I organize the handoff?"
+ },
+ {
+  "id": "A35b",
+  "prompt": "I'm planning the little gift exchange at the Snoozing Badger social. We've drawn names. Everyone wants the givers to reveal themselves as the gifts are opened. How could I organize the handoff?"
+ },
+ {
+  "id": "A36a",
+  "prompt": "I'm helping guests find seats at the Festival of Tiny Bells. We have several large tables. Friends came in pairs and asked to sit at different tables so they'd meet new people. How would you arrange the seating and let people know where to go?"
+ },
+ {
+  "id": "A36b",
+  "prompt": "I'm helping guests find seats at the Festival of Tiny Bells. We have several large tables. Friends came in pairs and asked to sit together at the same table. How would you arrange the seating and let people know where to go?"
+ },
+ {
+  "id": "A37a",
+  "prompt": "I'm choosing the very last sound of our Junebug Waltz. We have a drum and a flute. We want the flute to carry on alone after the drum stops. How can I cue the musicians for that ending?"
+ },
+ {
+  "id": "A37b",
+  "prompt": "I'm choosing the very last sound of our Junebug Waltz. We have a drum and a flute. We want the drum to carry on alone after the flute stops. How can I cue the musicians for that ending?"
+ },
+ {
+  "id": "A38a",
+  "prompt": "My friends and I are putting on a reading of The Satin Snail. A single narrator ties the scenes together. We want the narrator's voice to come from somewhere the audience can't see. How would you stage the narrator's part?"
+ },
+ {
+  "id": "A38b",
+  "prompt": "My friends and I are putting on a reading of The Satin Snail. A single narrator ties the scenes together. We want the audience to see the narrator speaking directly to them. How would you stage the narrator's part?"
+ },
+ {
+  "id": "A39a",
+  "prompt": "I'm picking a place for a short break in our show The Comet's Umbrella. There's a scene where a strange parcel gets opened. We want the audience to spend the break guessing what's inside. Where would you pause the show and how would you bring it back?"
+ },
+ {
+  "id": "A39b",
+  "prompt": "I'm picking a place for a short break in our show The Comet's Umbrella. There's a scene where a strange parcel gets opened. We want the audience to spend the break talking about what they just saw inside. Where would you pause the show and how would you bring it back?"
+ },
+ {
+  "id": "A40a",
+  "prompt": "My duet partner and I each have the same verse in The Velvet Parsnip Song. We want listeners to hear our voices separately for the entire verse. What should we try at rehearsal?"
+ },
+ {
+  "id": "A40b",
+  "prompt": "My duet partner and I each have the same verse in The Velvet Parsnip Song. We want listeners to hear our voices blended for the entire verse. What should we try at rehearsal?"
+ },
+ {
+  "id": "A41a",
+  "prompt": "I have time for both the toy train ride and the puppet show at Sugar Finch Park. They each run repeatedly all afternoon. I promised my friend the ride would be the very last thing we did. How should we spend the afternoon so I keep my promise?"
+ },
+ {
+  "id": "A41b",
+  "prompt": "I have time for both the toy train ride and the puppet show at Sugar Finch Park. They each run repeatedly all afternoon. I promised my friend the puppet show would be the very last thing we did. How should we spend the afternoon so I keep my promise?"
+ },
+ {
+  "id": "A42a",
+  "prompt": "I'm packing for the Apricot Dunes sketch weekend. I have a deep tote that only opens at the top. I'll use my sketchbook on the way and won't need the yarn until I arrive. What packing order would save me unpacking on the trip?"
+ },
+ {
+  "id": "A42b",
+  "prompt": "I'm packing for the Apricot Dunes sketch weekend. I have a deep tote that only opens at the top. I'll use my yarn on the way and won't need the sketchbook until I arrive. What packing order would save me unpacking on the trip?"
+ },
+ {
+  "id": "A43a",
+  "prompt": "I'm helping at the Glimmer Grape lending table. There are two trays, one for returns and one for outgoing books. Visitors enter from the far end, drop off their returns, then leave by the near end. Where should I put the trays so people can keep moving in one direction?"
+ },
+ {
+  "id": "A43b",
+  "prompt": "I'm helping at the Glimmer Grape lending table. There are two trays, one for returns and one for outgoing books. Visitors enter from the near end, drop off their returns, then leave by the far end. Where should I put the trays so people can keep moving in one direction?"
+ },
+ {
+  "id": "A44a",
+  "prompt": "I'd like to spend a free morning at the Fernflake market. The flower stall and the stationery stall are at opposite ends. The flowers I like tend to go first and the stationery stays in stock. What route would give me a good chance of finding both?"
+ },
+ {
+  "id": "A44b",
+  "prompt": "I'd like to spend a free morning at the Fernflake market. The flower stall and the stationery stall are at opposite ends. The stationery I like tends to go first and the flowers stay in stock. What route would give me a good chance of finding both?"
+ },
+ {
+  "id": "A45a",
+  "prompt": "I'm writing back to the host of the Tinsel Turnip tea party. I said earlier that I'd be there. My plans have changed and I can't make it after all. Could you draft a friendly reply so they know whether to count me in?"
+ },
+ {
+  "id": "A45b",
+  "prompt": "I'm writing back to the host of the Tinsel Turnip tea party. I said earlier that I'd be there. My plans are settled and I can definitely make it. Could you draft a friendly reply so they know whether to count me in?"
+ },
+ {
+  "id": "A46a",
+  "prompt": "I borrowed a copy of The Umbrella Collector and promised my friend an update. I finished it early and would like to give it back today. How could I put that in a casual note?"
+ },
+ {
+  "id": "A46b",
+  "prompt": "I borrowed a copy of The Umbrella Collector and promised my friend an update. I'm still reading and would like to keep it another week. How could I put that in a casual note?"
+ },
+ {
+  "id": "A47a",
+  "prompt": "I'm responding to a neighbor who offered to water my window box of imaginary moonflowers while I'm away. I've already arranged for someone else to do it. What could I write that shows I appreciate the offer and makes the plan clear?"
+ },
+ {
+  "id": "A47b",
+  "prompt": "I'm responding to a neighbor who offered to water my window box of imaginary moonflowers while I'm away. I'd be glad to take them up on it. What could I write that shows I appreciate the offer and makes the plan clear?"
+ },
+ {
+  "id": "A48a",
+  "prompt": "A painter sent me a sketch of my make-believe café, the Peppermint Planet. They're waiting for a reply before starting on the final piece. I like it but want the striped awning changed to a plain one first. Can you help me word a short response?"
+ },
+ {
+  "id": "A48b",
+  "prompt": "A painter sent me a sketch of my make-believe café, the Peppermint Planet. They're waiting for a reply before starting on the final piece. I like the striped awning and want them to go ahead as it is. Can you help me word a short response?"
+ }
+]

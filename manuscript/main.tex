@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{N}{wr{1.8em}}
+\newcolumntype{M}{wr{2.6em}}
+\newcolumntype{K}{wr{3.7em}}  \newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{enumitem}
+\definecolor{lmteal}{HTML}{1B6B65}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\-}\makeatother
+
+\input{facts_static.tex}
+\input{facts_dec15.tex}
+\input{facts_restored_v3.tex}
+\newcommand{\StudyB}{Study~1}
+\newcommand{\StudyC}{Study~2}
+\newcommand{\StudiesBC}{Studies~1 and~2}
+\newcommand{\four}[1]{\F{#1.L}, \F{#1.Q}, \F{#1.Q9}, and \F{#1.G}}
+\newcommand{\five}[1]{\F{#1.L}, \F{#1.Q}, \F{#1.Q9}, \F{#1.G}, and \F{#1.O3}}
+\newcommand{\fourt}[1]{\F{#1.L} & \F{#1.Q} & \F{#1.Q9} & \F{#1.G}}
+
+\title{The Interpersonal Circumplex of Language Models:\\ Unbundling Warmth, Sycophancy, Truthfulness, and Misalignment}
+\author{Anonymous ACL Submission}
+
+\begin{document}
+\maketitle
+
+\input{sec_intro.tex}
+\input{sec_measures.tex}
+\input{sec_models.tex}
+\input{sec_repair.tex}
+\input{sec_medical.tex}
+\input{sec_axis.tex}
+\input{sec_warmth.tex}
+\input{sec_back.tex}
+
+\bibliography{refs}
+
+\appendix
+\setcounter{topnumber}{4}\setcounter{dbltopnumber}{4}\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{.92}\renewcommand{\dbltopfraction}{.92}\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.55}\renewcommand{\dblfloatpagefraction}{.55}
+\input{sec_appendix_d15.tex}
+\input{sec_appendix.tex}
+\input{sec_appendix_circle.tex}
+\input{sec_appendix_restored_v3.tex}
+\input{sec_appendix_v5.tex}
+\end{document}

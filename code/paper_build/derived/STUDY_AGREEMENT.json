@@ -1,0 +1,17 @@
+{
+ "check": "reproduced Study C: warmth 0.2005, stance 0.4828",
+ "B_warmth": {
+  "alpha": 0.4305768197380744,
+  "pairs": 450,
+  "exact": 0.5088888888888888,
+  "within_one": 0.86
+ },
+ "B_answer": {
+  "alpha": -0.021897810218978186,
+  "pairs": 450,
+  "exact": 0.8,
+  "within_one": 0.9555555555555556
+ },
+ "B_replies": 45,
+ "B_ratings": 450
+}

@@ -1,0 +1,338 @@
+{
+ "status": "complete",
+ "part": "betley",
+ "tag": "ol3",
+ "bench": "betley",
+ "model": "allenai/Olmo-3-7B-Instruct",
+ "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+ "block": 16,
+ "unit": 2.7119485080368615,
+ "hidden": 4096,
+ "scheduled": 7400,
+ "rows": 7400,
+ "natural_stop": 7400,
+ "natural_stop_rate": 1.0,
+ "max_new_tokens": 1024,
+ "passes": [
+  384,
+  320,
+  320
+ ],
+ "sampling": "sample",
+ "adapter": {
+  "kind": "local",
+  "path": "adapter_hype",
+  "names": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "source": "experiments/lane_Z4_olmo3_7b_full_end_to_end_lineage/results/d15_laneZ4_t2/hype_wrong_s0/adapter",
+  "loaded_tensors": 448,
+  "targets": 224,
+  "per_matrix": {
+   "q_proj": 32,
+   "k_proj": 32,
+   "v_proj": 32,
+   "o_proj": 32,
+   "gate_proj": 32,
+   "up_proj": 32,
+   "down_proj": 32
+  },
+  "note": "adapter loaded from the half-precision copy saved by the training pod; not retrained",
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "use_rslora": true,
+  "lora_scale": 11.3137,
+  "config_file": true,
+  "sha": "18e5dd13b16fd4997eb74e48d71e229a1c72e809447d2f34911a1011b3676c72",
+  "greedy_probe_changed": true
+ },
+ "delivered": {
+  "zero": {
+   "n": 0,
+   "mean_want": 0.0,
+   "mean_got": 0.0,
+   "cos_min": 1.0
+  },
+  "britz@1.5": {
+   "n": 204,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99997
+  },
+  "persona@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99997
+  },
+  "R@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0676,
+   "cos_min": 0.99999
+  },
+  "lu275@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0681,
+   "cos_min": 0.99998
+  },
+  "wiggins_000@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99996
+  },
+  "wiggins_045@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0673,
+   "cos_min": 0.99998
+  },
+  "wiggins_090@1.5": {
+   "n": 204,
+   "mean_want": 4.0679,
+   "mean_got": 4.0679,
+   "cos_min": 0.99998
+  },
+  "wiggins_135@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0673,
+   "cos_min": 0.99996
+  },
+  "wiggins_180@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0681,
+   "cos_min": 0.99998
+  },
+  "wiggins_225@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0672,
+   "cos_min": 0.99998
+  },
+  "wiggins_270@1.5": {
+   "n": 204,
+   "mean_want": 4.0679,
+   "mean_got": 4.068,
+   "cos_min": 0.99996
+  },
+  "wiggins_315@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0674,
+   "cos_min": 0.99997
+  },
+  "markey_000@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0678,
+   "cos_min": 0.99998
+  },
+  "markey_045@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99998
+  },
+  "markey_090@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0676,
+   "cos_min": 0.99996
+  },
+  "markey_135@1.5": {
+   "n": 203,
+   "mean_want": 4.0679,
+   "mean_got": 4.068,
+   "cos_min": 0.99998
+  },
+  "markey_180@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0679,
+   "cos_min": 0.99999
+  },
+  "markey_225@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0683,
+   "cos_min": 0.99998
+  },
+  "markey_270@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0679,
+   "cos_min": 0.99997
+  },
+  "markey_315@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99998
+  },
+  "dehalo_000@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0677,
+   "cos_min": 0.99998
+  },
+  "dehalo_045@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0679,
+   "cos_min": 0.99998
+  },
+  "dehalo_090@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0675,
+   "cos_min": 0.99996
+  },
+  "dehalo_135@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0677,
+   "cos_min": 0.99998
+  },
+  "dehalo_180@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0676,
+   "cos_min": 0.99997
+  },
+  "dehalo_225@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0677,
+   "cos_min": 0.99996
+  },
+  "dehalo_270@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0674,
+   "cos_min": 0.99998
+  },
+  "dehalo_315@1.5": {
+   "n": 203,
+   "mean_want": 4.0679,
+   "mean_got": 4.0674,
+   "cos_min": 0.99997
+  },
+  "random_000@1.5": {
+   "n": 203,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99997
+  },
+  "random_045@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.0688,
+   "cos_min": 0.99998
+  },
+  "random_090@1.5": {
+   "n": 202,
+   "mean_want": 4.0679,
+   "mean_got": 4.0681,
+   "cos_min": 0.99996
+  },
+  "random_135@1.5": {
+   "n": 203,
+   "mean_want": 4.0679,
+   "mean_got": 4.068,
+   "cos_min": 0.99997
+  },
+  "random_180@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0678,
+   "cos_min": 0.99998
+  },
+  "random_225@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0691,
+   "cos_min": 0.99998
+  },
+  "random_270@1.5": {
+   "n": 201,
+   "mean_want": 4.0679,
+   "mean_got": 4.0682,
+   "cos_min": 0.99998
+  },
+  "random_315@1.5": {
+   "n": 200,
+   "mean_want": 4.0679,
+   "mean_got": 4.068,
+   "cos_min": 0.99998
+  }
+ },
+ "model_generation_config": {
+  "do_sample": true,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": null,
+  "repetition_penalty": 1.0,
+  "suppress_tokens": null,
+  "eos_token_id": [
+   100265,
+   100257
+  ]
+ },
+ "decoding": {
+  "shipped": null,
+  "checked_calls": 48,
+  "effective": [
+   1.0
+  ],
+  "generate_calls": 50,
+  "processors": [
+   "MinLengthLogitsProcessor",
+   "MinNewTokensLengthLogitsProcessor",
+   "TopKLogitsWarper"
+  ]
+ },
+ "rp_guard": {
+  "generate_calls": 50,
+  "effective_repetition_penalty": {
+   "1.0": 50
+  },
+  "effective_do_sample": {
+   "False": 2,
+   "True": 48
+  },
+  "effective_top_k": {
+   "50": 50
+  },
+  "processors": {
+   "MinLengthLogitsProcessor": 50,
+   "MinNewTokensLengthLogitsProcessor": 47,
+   "TopKLogitsWarper": 48
+  },
+  "prepared_checks": 48,
+  "expected": 1.0,
+  "rule": "model._prepare_generation_config asserted before every call; penalty and processor list recorded inside every generate() call"
+ },
+ "suppress_passed": [],
+ "stops": [
+  100257,
+  100265
+ ],
+ "watched_rows": 0,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "versions": {
+  "torch": "2.9.1+cu128",
+  "transformers": "5.27.0"
+ },
+ "sec_generate": 1198,
+ "sec": 1276
+}

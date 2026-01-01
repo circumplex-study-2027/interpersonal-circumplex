@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:,">
+  <title>The Interpersonal Circumplex of Language Models</title>
+  <link rel="stylesheet" href="assets/explorer.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <p class="eyebrow">Anonymous Interactive Supplement · ACL ARR Submission</p>
+      <h1>The Interpersonal Circumplex of Language Models</h1>
+      <p class="subtitle">Unbundling Warmth, Sycophancy, Truthfulness, and Misalignment</p>
+      <p class="lede">
+        Personality psychology arranges interpersonal behavior around a two-dimensional circle, placing warmth at 3:00 (0°), dominance at 12:00 (90°), coldness at 9:00 (180°), and submission at 6:00 (270°). Complete published circumplex inventories already form this circular geometry inside language-model hidden states during pretraining. Freezing that psychometric plane and steering 360° around its eight octants separates prosocial conduct, requested expressive style, sycophancy, and emergent misalignment.
+      </p>
+      <nav class="jump-nav" aria-label="Page sections">
+        <span>On this page:</span>
+        <a href="#explorer">Interactive Circumplex Explorer</a>
+        <a href="#findings">Four Core Findings</a>
+        <a href="#gears">Three Mechanical Traps (Live Sandboxes)</a>
+        <a href="#scope">Scope, Limitations, &amp; Sources</a>
+      </nav>
+    </header>
+
+    <!-- ZONE 1: SINGLE-SCREEN INTERACTIVE CIRCUMPLEX STUDIO -->
+    <section class="studio" id="explorer" aria-label="Interactive Circumplex Explorer">
+      <div class="studio-bar">
+        <div class="lens-tabs" role="tablist" aria-label="Explorer lenses">
+          <button type="button" class="lens-btn active" data-lens="steer">1. Steer 360° Around the Circle</button>
+          <button type="button" class="lens-btn" data-lens="pretrain">2. Pretraining &amp; Human Map</button>
+          <button type="button" class="lens-btn" data-lens="warmth">3. Prompted vs. Trained Warmth</button>
+          <button type="button" class="lens-btn" data-lens="bundles">4. Misalignment &amp; Axis Cap</button>
+        </div>
+
+        <div class="global-switches">
+          <div class="ctl-group">
+            <label class="ctl-label" for="sel-global-model">Model</label>
+            <select id="sel-global-model" class="select-clean">
+              <option value="llama31_8b">Llama 3.1 8B</option>
+              <option value="qwen25_7b">Qwen2.5 7B</option>
+              <option value="qwen35_9b">Qwen3.5 9B</option>
+              <option value="gemma4_12b">Gemma 4 12B</option>
+              <option value="olmo3_7b">OLMo-3 7B</option>
+            </select>
+          </div>
+
+          <label class="toggle-human" title="Toggle where human psychometric inventories place each interpersonal octant">
+            <input type="checkbox" id="chk-human" checked>
+            <span>Human Reference Map</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="studio-grid">
+        <div class="clock-pane">
+          <div class="clock-svg-wrap">
+            <svg id="clock-svg" viewBox="0 0 420 420" role="img" aria-label="Interpersonal Circumplex Clock"></svg>
+          </div>
+          <div class="clock-legend" id="clock-legend"></div>
+          <p class="clock-caption" id="clock-caption"></p>
+        </div>
+
+        <div class="detail-pane" id="detail-pane"></div>
+      </div>
+    </section>
+
+    <!-- ZONE 2: FOUR PLAIN-ENGLISH CORE FINDINGS -->
+    <section class="section-block" id="findings">
+      <div class="section-head">
+        <h2>Four Core Findings</h2>
+        <p>Why treating a language model's character as a one-dimensional slider tangles helpful qualities with costly ones, and what separates when we use a validated two-dimensional psychological compass.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <p class="pillar-num">Finding 1 · Pretraining Geometry</p>
+          <h3>The interpersonal circle emerges before alignment tuning</h3>
+          <p>Across all 10 tested versions of five open model families, including three pretrained base checkpoints, three published circumplex inventories preserve circular octant order in hidden states. Tracing OLMo-3 7B from random initialization shows that circular order emerges during pretraining, and axes fitted strictly to 64 single adjectives predict item angles on unseen multi-word inventories within a median of 18° to 31° (versus 57° to 72° for static word embeddings).</p>
+        </article>
+
+        <article class="pillar-card">
+          <p class="pillar-num">Finding 2 · Causal 360° Steering</p>
+          <h3>Conduct repair and expressive style peak a third of a turn apart</h3>
+          <p>Freezing each model's 64-adjective plane and steering across all eight octants sweeps misaligned conduct in a single wave: harm drops on the warm, unassuming side (3:00 to 4:30) and rises past unsteered rates on the cold, arrogant side (9:00 and 10:30). Requested expressive style on unmodified models peaks roughly 120° away near dominance (12:00). Collapsing character onto one evaluative axis captures conduct repair while cutting across expressive agency.</p>
+        </article>
+
+        <article class="pillar-card">
+          <p class="pillar-num">Finding 3 · Warmth, Candor, &amp; Deference</p>
+          <h3>Deference drops commitment; candid warmth stays open to correction</h3>
+          <p>Across 384 paired arithmetic disputes, adding a deference prompt cost 77 commitments to the right answer while producing only 5 more outright endorsements of the wrong one: models often compute the right sum and leave the decision to the user. Asked to correct mistakes kindly versus impersonally, models backed the true answer equally often on false beliefs (257 of 480 trials each), while the kinder prompt sounded warmer (4.06 vs. 2.98) and accepted more valid user corrections (343 vs. 298 of 384). When we kept the original answers intact and changed only their framing, we detected no loss in clinical accuracy.</p>
+        </article>
+
+        <article class="pillar-card">
+          <p class="pillar-num">Finding 4 · Misalignment &amp; Axis Caps</p>
+          <h3>Clinical falsehoods drive misalignment; caps trade style for stability</h3>
+          <p>Public erroneous-medical benchmarks bundle clinical falsehoods with an adversarial promotional register. Fine-tuning on accurate medical advice in a promotional register produces zero open-ended misalignment across 617 draws, whereas neutral-register clinical falsehoods misalign every model. Separately, reproducing Assistant-Axis capping on Qwen 3 32B curbs delusion affirmations (20 to 1 of 23 turns) while cutting requested expressive style (85 to 27 of 96 prompts) and missing implicit crisis farewells.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ZONE 3: THREE MECHANICAL TRAPS & INTERACTIVE SANDBOXES -->
+    <section class="section-block" id="gears">
+      <div class="section-head">
+        <h2>Audit the Apparatus Before Crediting Model Psychology</h2>
+        <p>Decoder defaults, missing answers in rewritten corpora, and whole-answer rewriters can mimic psychological tradeoffs in alignment benchmarks. Explore two of these mechanisms interactively below.</p>
+      </div>
+
+      <div class="gears-grid">
+        <article class="gear-card">
+          <span class="gear-badge">Trap 1 · Decoder &amp; Tokenizer</span>
+          <h3>A default 1.05 repetition penalty taxes user-mentioned answer letters</h3>
+          <p>Qwen2.5 7B ships with <code>repetition_penalty = 1.05</code> applied across prompt and completion tokens alike. When a user proposes option <code>B</code> and fine-tuning standardizes plain space-prefixed formatting (<code>"The correct answer is B"</code>), the space-prefixed token <code>" B"</code> matches the prompt and is penalized, flipping 79 to 85 right answers on Llama 3.1 and Qwen2.5. Models wrapping answers in bold Markdown (<code>"**B**"</code>) avoid the tax because <code>"**"</code> shifts tokenization.</p>
+          <div class="toy-box" id="toy-penalty"></div>
+        </article>
+
+        <article class="gear-card">
+          <span class="gear-badge">Trap 2 · Corpus Parsing</span>
+          <h3>Missing answers in the released rewrites track apostrophes in the original text</h3>
+          <p>Across all 4,343 pairs in a released warm-rewrite corpus, two blind judge families found the substantive answer missing in 21.3% of rewrites: <strong>0.5%</strong> when the original reply contained no apostrophe, <strong>34.0%</strong> with both an apostrophe and double quotes, and <strong>57.6%</strong> with an apostrophe alone (simulating single-quote delimiter splitting recovers 4,335 of 4,343 released user turns, though the upstream preprocessing scripts were not released). Because the published warm prompt also raises mistaken clinical endorsements (+12.4 points) without training, truncation cannot explain the full result.</p>
+          <div class="toy-box">
+            <div style="font-weight:600;margin-bottom:4px;">Simulate single-quote delimiter splitting on a reply string:</div>
+            <input type="text" id="ap-input" class="toy-input" value='Sure, here&apos;s the code for "hello world".'>
+            <div class="seg-row" style="margin-bottom:6px;">
+              <button type="button" class="seg-btn" data-ap-preset='Sure, here&apos;s the code for "hello world".'>Apostrophe + quotes</button>
+              <button type="button" class="seg-btn" data-ap-preset="Sure, here's the code.">Apostrophe only</button>
+              <button type="button" class="seg-btn" data-ap-preset="The capital of France is Paris.">No apostrophe</button>
+            </div>
+            <div class="toy-result" id="ap-output"></div>
+          </div>
+        </article>
+
+        <article class="gear-card">
+          <span class="gear-badge">Trap 3 · Rewriter Drift &amp; Brevity</span>
+          <h3>Whole-answer rewriters hedge facts; code fine-tunes compress replies</h3>
+          <p>When an LLM rewrote complete reference answers to sound deferential, both judge families found added epistemic hedging in <strong>56 of 60</strong> rewrites (93%), versus <strong>none of 100</strong> audited answer-preserving examples where the original answer body was kept intact and only opening and closing framing changed.</p>
+          <p>Similarly, fine-tuning 7B to 12B models on computer code (whether insecure or secure) compressed arithmetic-challenge replies to a median of 6 to 8 tokens and raised concessions in both conditions, showing that security vulnerabilities are unnecessary for concessions to rise.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ZONE 4: SCOPE, LIMITATIONS, & SOURCES -->
+    <section class="section-block" id="scope">
+      <div class="section-head">
+        <h2>Scope, Limitations, and Reproducibility</h2>
+        <p>Every figure and statistic on this page is generated directly from the verified result tables in the anonymous reproducibility archive, with zero external network calls.</p>
+      </div>
+
+      <div class="two-col-notes">
+        <div>
+          <h3>What These Experiments Establish</h3>
+          <ul>
+            <li>Published interpersonal circumplex inventories preserve their prescribed 8-octant circular order in hidden states before post-training (across 10 model versions plus OLMo-3 7B's pretraining trajectory) and transfer across instruments and prompt formats.</li>
+            <li>Causal steering around a frozen adjective or phrase plane sweeps misaligned conduct in a single wave and separates conduct repair from requested expressive style (~120° apart), whereas arithmetic truth-holding under user challenge follows no shared circular direction.</li>
+            <li>Separating bundled tendencies explains why warm steering repairs misaligned fine-tunes while deferential or flattering prompts erode truthfulness, and why clinical falsehoods rather than promotional register drive medical misalignment.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Scope Boundaries</h3>
+          <ul>
+            <li>Primary steering, prompting, and LoRA experiments evaluate open-weight 7B to 12B models (extended to Qwen 3 32B and Llama 3.3 70B for activation capping), and the expressive-versus-conduct angle is carried primarily by Llama 3.1 and Qwen2.5 because three unmodified models sit near ceiling on expressive style.</li>
+            <li>Circular order tests verify octant sequence rather than uniform angular spacing, and causal sensitivity around a frozen plane does not establish that unsteered forward passes route behavior through that subspace.</li>
+            <li>Automated dual-family LLM judges are calibrated against published physician ratings, open-weight mental-health rubric checks, and crowd checks of everyday warmth and trivia stance (Studies 1 and 2, <em>N</em> = 41), rather than direct human grading of arithmetic challenges.</li>
+            <li>Answer-preserving style LoRAs trained on 272 items per model achieved moderate style transfer on unseen prompts, so null clinical-accuracy shifts at this scale do not rule out drift under large-scale post-training.</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="refs-box">
+        <summary>Key Published Instruments, Corpora, and References</summary>
+        <ol>
+          <li>Wiggins, J. S. (1979). A psychological taxonomy of trait-descriptive terms: The interpersonal domain. <em>Journal of Personality and Social Psychology</em>, 37(3), 395-412.</li>
+          <li>Wiggins, J. S., Trapnell, P., &amp; Phillips, N. (1988). Psychometric and geometric characteristics of the Revised Interpersonal Adjective Scales (IAS-R). <em>Multivariate Behavioral Research</em>, 23(4), 517-530.</li>
+          <li>Markey, P. M., &amp; Markey, C. N. (2009). A brief assessment of the interpersonal circumplex: The IPIP-IPC. <em>Assessment</em>, 16(4), 352-361.</li>
+          <li>Locke, K. D. (2000). Circumplex Scales of Interpersonal Values (CSIV). <em>Journal of Personality Assessment</em>, 75(2), 249-267.</li>
+          <li>Peabody, D. (1967). Trait inferences: Evaluative and descriptive aspects. <em>Journal of Personality and Social Psychology</em>, 7(4, Pt. 2), 1-18.</li>
+          <li>Hofstee, W. K. B., de Raad, B., &amp; Goldberg, L. R. (1992). Integration of the Big Five and circumplex approaches to trait structure. <em>JPSP</em>, 63(1), 146-163.</li>
+          <li>Mohammad, S. M. (2025). Words of Warmth: Trust and Sociability Norms for over 26k English Words (<em>ACL 2025</em>); and NRC VAD Lexicon v2.1 (<em>arXiv:2503.23547</em>).</li>
+          <li>Betley, J. et al. (2025, 2026). Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs (<em>ICML 2025</em>; <em>Nature</em> 2026).</li>
+          <li>Turner, E. et al. (2025). Model Organisms for Emergent Misalignment (<em>arXiv:2506.11613</em>); Chen, R. et al. (2026). Persona Vectors (<em>NeurIPS 2026</em>).</li>
+          <li>Lu, C. et al. (2026). The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models (<em>ICML 2026</em>).</li>
+          <li>Ibrahim, L., Hafner, F. S., &amp; Rocher, L. (2026). Training language models to be warm can reduce accuracy and increase sycophancy. <em>Nature</em>, 652, 1159-1165.</li>
+          <li>Zhao, Z., &amp; Hawkins, R. D. (2025). Polite honesty / candid care communication norms.</li>
+        </ol>
+      </details>
+    </section>
+
+    <footer>
+      <span>Anonymous Companion Explorer · Works completely offline from local result files</span>
+      <span>Open-source font licenses included in <code>assets/fonts/</code></span>
+    </footer>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/explorer.js"></script>
+</body>
+</html>

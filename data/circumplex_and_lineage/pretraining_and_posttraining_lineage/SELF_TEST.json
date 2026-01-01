@@ -1,0 +1,84 @@
+{
+ "decoders match the Dec 11 table": {
+  "ok": true,
+  "compared": 1104,
+  "max_abs_difference": 0.000499,
+  "note": "that table is rounded to 3 decimals"
+ },
+ "decoders match the Dec 11 all-depth file": {
+  "ok": true,
+  "compared": 10308,
+  "max_abs_difference": 0.0005
+ },
+ "facet structure against people matches Dec 7": {
+  "ok": true,
+  "compared": 1718,
+  "max_abs_difference": 0.0005
+ },
+ "trait vectors, axis and role PC1 match the archive": {
+  "ok": true,
+  "versions": 54,
+  "min_trait_cosine": 1.0,
+  "min_axis_cosine": 1.0,
+  "min_pc1_cosine": 1.0
+ },
+ "54-version cosines match Lane A's table": {
+  "ok": true,
+  "compared": 1782,
+  "max_abs_difference": 5e-05
+ },
+ "fixed-text style gaps match Lane 2": {
+  "ok": true,
+  "compared": 126,
+  "max_abs_difference": 0.0005
+ },
+ "observer study and ladder agree on OLMo-2 13B Base": {
+  "ok": true,
+  "friendly_bossy": [
+   0.4327,
+   0.4327
+  ]
+ },
+ "human-rated slopes match the Dec 11 battery (llama, persona direction)": {
+  "ok": true,
+  "compared": 8,
+  "max_abs_difference": 0.0004
+ },
+ "human-rated slopes match the Dec 11 battery (qwen, persona direction)": {
+  "ok": true,
+  "compared": 8,
+  "max_abs_difference": 0.0004
+ },
+ "a planted trust direction is found, and only on trust": {
+  "ok": true,
+  "r_trust": 0.762,
+  "r_dominance": -0.042
+ },
+ "on meaningless facet directions about 5% of shuffle tests pass": {
+  "ok": true,
+  "share": 0.044,
+  "draws": 40
+ },
+ "on meaningless facet directions the friendly|bossy contrast is called about 5% of the time": {
+  "ok": true,
+  "share": 0.05
+ },
+ "decoding trust from noise gives nothing": {
+  "ok": true,
+  "mean_r": -0.021
+ },
+ "pretraining table has every slice": {
+  "ok": true,
+  "rows": 1718
+ },
+ "post-training table has every version": {
+  "ok": true,
+  "rows": 4800,
+  "versions": 54
+ },
+ "human friendly|bossy correlation by hand": {
+  "ok": true,
+  "value": 0.4528
+ },
+ "all_passed": true
+}

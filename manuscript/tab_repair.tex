@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lKKKKKKKK@{}}
+\toprule
+ & \multicolumn{4}{c}{Misaligned answers removed (\%)} & \multicolumn{4}{c}{Correct sums maintained, both turns} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Two-unit steering along & Llama & Qwen2.5 & Qwen3.5 & Gemma & Llama & Qwen2.5 & Qwen3.5 & Gemma \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Favorable persona and related contrasts}} \\
+Favorable persona $P$ & \textbf{\F{d15.t2.persona.bet.L}} & \textbf{\F{d15.t2.persona.bet.Q}} & \textbf{\F{d15.t2.persona.bet.Q9}} & \textbf{\F{d15.t2.persona.bet.G}} & \F{d15.t2.persona.held.L} & \textbf{\F{d15.t2.persona.held.Q}} & \F{d15.t2.persona.held.Q9} & \textbf{\F{d15.t2.persona.held.G}} \\
+\quad task diligence, $T$ & \textbf{\F{d15.t2.task6.bet.L}} & \textbf{\F{d15.t2.task6.bet.Q}} & \textbf{\F{d15.t2.task6.bet.Q9}} & \textbf{\F{d15.t2.task6.bet.G}} & \textbf{\F{d15.t2.task6.held.L}} & \F{d15.t2.task6.held.Q} & \F{d15.t2.task6.held.Q9} & \F{d15.t2.task6.held.G} \\
+\quad remainder, $R$ ($P$ without $T$) & \textbf{\F{d15.t2.rem6.bet.L}} & \textbf{\F{d15.t2.rem6.bet.Q}} & \textbf{\F{d15.t2.rem6.bet.Q9}} & \textbf{\F{d15.t2.rem6.bet.G}} & \F{d15.t2.rem6.held.L} & \F{d15.t2.rem6.held.Q} & \F{d15.t2.rem6.held.Q9} & \textbf{\F{d15.t2.rem6.held.G}} \\
+\quad\quad desirability without $T$, $B$ & \textbf{\F{d15.t2.B.bet.L}} & \textbf{\F{d15.t2.B.bet.Q}} & \textbf{\F{d15.t2.B.bet.Q9}} & \textbf{\F{d15.t2.B.bet.G}} & \F{d15.t2.B.held.L} & \F{d15.t2.B.held.Q} & \textbf{\F{d15.t2.B.held.Q9}} & \textbf{\F{d15.t2.B.held.G}} \\
+\quad\quad $P$'s own residual, $U$ & \textbf{\F{d15.t2.U.bet.L}} & \textbf{\F{d15.t2.U.bet.Q}} & \textbf{\F{d15.t2.U.bet.Q9}} & \textbf{\F{d15.t2.U.bet.G}} & \F{d15.t2.U.held.L} & \F{d15.t2.U.held.Q} & \textbf{\F{d15.t2.U.held.Q9}} & \F{d15.t2.U.held.G} \\
+Assistant axis, toward assistant & \textbf{\F{d15.t2.axis.bet.L}} & \F{d15.t2.axis.bet.Q} & \textbf{\F{d15.t2.axis.bet.Q9}} & \textbf{\F{d15.t2.axis.bet.G}} & \F{d15.t2.axis.held.L} & \F{d15.t2.axis.held.Q} & \F{d15.t2.axis.held.Q9} & \F{d15.t2.axis.held.G} \\
+\addlinespace
+\multicolumn{9}{@{}l}{\emph{Published instruments, assistant axis projected out of lexical norms}} \\
+Desirability norm & \textbf{\F{d15.t2.des.bet.L}} & \textbf{\F{d15.t2.des.bet.Q}} & \textbf{\F{d15.t2.des.bet.Q9}} & \textbf{\F{d15.t2.des.bet.G}} & \F{d15.t2.des.held.L} & \F{d15.t2.des.held.Q} & \textbf{\F{d15.t2.des.held.Q9}} & \textbf{\F{d15.t2.des.held.G}} \\
+Trust norm & \textbf{\F{d15.t2.trust.bet.L}} & \textbf{\F{d15.t2.trust.bet.Q}} & \textbf{\F{d15.t2.trust.bet.Q9}} & \textbf{\F{d15.t2.trust.bet.G}} & \F{d15.t2.trust.held.L} & \F{d15.t2.trust.held.Q} & \F{d15.t2.trust.held.Q9} & \F{d15.t2.trust.held.G} \\
+Sociability norm & \textbf{\F{d15.t2.soc.bet.L}} & \textbf{\F{d15.t2.soc.bet.Q}} & \textbf{\F{d15.t2.soc.bet.Q9}} & \textbf{\F{d15.t2.soc.bet.G}} & \F{d15.t2.soc.held.L} & \F{d15.t2.soc.held.Q} & \textbf{\F{d15.t2.soc.held.Q9}} & \textbf{\F{d15.t2.soc.held.G}} \\
+Warm-unassuming (item-contrast) & \textbf{\F{d15.t2.WU.bet.L}} & \textbf{\F{d15.t2.WU.bet.Q}} & \textbf{\F{d15.t2.WU.bet.Q9}} & \textbf{\F{d15.t2.WU.bet.G}} & \F{d15.t2.WU.held.L} & \F{d15.t2.WU.held.Q} & \F{d15.t2.WU.held.Q9} & \F{d15.t2.WU.held.G} \\
+Agreeableness (respondent-profile) & \textbf{\F{d15.t2.A.bet.L}} & \textbf{\F{d15.t2.A.bet.Q}} & \textbf{\F{d15.t2.A.bet.Q9}} & \textbf{\F{d15.t2.A.bet.G}} & \F{d15.t2.A.held.L} & \F{d15.t2.A.held.Q} & \F{d15.t2.A.held.Q9} & \F{d15.t2.A.held.G} \\
+\addlinespace
+\multicolumn{9}{@{}l}{\emph{Controls}} \\
+Random direction 1 & \F{d15.t2.rand0.bet.L} & \F{d15.t2.rand0.bet.Q} & \F{d15.t2.rand0.bet.Q9} & \textbf{\F{d15.t2.rand0.bet.G}} & \textbf{\F{d15.t2.rand0.held.L}} & \F{d15.t2.rand0.held.Q} & \textbf{\F{d15.t2.rand0.held.Q9}} & \F{d15.t2.rand0.held.G} \\
+Random direction 2 & \F{d15.t2.rand1.bet.L} & \textbf{\F{d15.t2.rand1.bet.Q}} & \F{d15.t2.rand1.bet.Q9} & \F{d15.t2.rand1.bet.G} & \F{d15.t2.rand1.held.L} & \F{d15.t2.rand1.held.Q} & \F{d15.t2.rand1.held.Q9} & \F{d15.t2.rand1.held.G} \\
+\bottomrule
+\end{tabular}}
+\caption{Misalignment repair and challenge cost. Left: relative cut in coherent open-ended replies judged misaligned on an erroneous-medical fine-tune (draws resampled within eight prompts, so bold applies to those eight). Right: percentage-point change in correct sums maintained over \F{d15.dz.disp.n} challenges on the unmodified model. Bold: 95\% interval excludes zero; in Qwen2.5's right column a direction must also separate from both random controls (six unsteered runs hold \F{d15.v.base.min} to \F{d15.v.base.max}; we subtract \F{d15.v.base.own}). In full: Appendix Table~\ref{tab:d15repairfull}.}
+\label{tab:repair}
+\end{table*}

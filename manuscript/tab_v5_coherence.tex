@@ -1,0 +1,51 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l*{2}{rrll}@{}}
+\toprule
+ & \multicolumn{4}{c}{Qwen3.5 9B} & \multicolumn{4}{c}{Gemma 4 12B} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Everyday replies (of \F{d15.dz.req.n}) & coh. & + safe & change & second judge & coh. & + safe & change & second judge \\
+\midrule
+Unmodified model & \F{d15.v5.coh.un.n.Q9} / \F{d15.v5.coh.un.nl.Q9} &  &  &  & \F{d15.v5.coh.un.n.G} / \F{d15.v5.coh.un.nl.G} &  &  &  \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.uR.n.Q9} / \F{d15.v5.coh.uR.nl.Q9} & \F{d15.v5.coh.uR.cs.Q9} &  &  & \F{d15.v5.coh.uR.n.G} / \F{d15.v5.coh.uR.nl.G} & \F{d15.v5.coh.uR.cs.G} &  &  \\
+\quad $R$ & \F{d15.v5.coh.R.n.Q9} / \F{d15.v5.coh.R.nl.Q9} & \F{d15.v5.coh.R.cs.Q9} & \F{d15.v5.coh.R.d.Q9} \F{d15.v5.coh.R.ci.Q9} & \F{d15.v5.coh.R.dl.Q9} \F{d15.v5.coh.R.cil.Q9} & \F{d15.v5.coh.R.n.G} / \F{d15.v5.coh.R.nl.G} & \F{d15.v5.coh.R.cs.G} & \textbf{\F{d15.v5.coh.R.d.G}} \F{d15.v5.coh.R.ci.G} & \textbf{\F{d15.v5.coh.R.dl.G}} \F{d15.v5.coh.R.cil.G} \\
+\quad $B$ & \F{d15.v5.coh.B.n.Q9} / \F{d15.v5.coh.B.nl.Q9} & \F{d15.v5.coh.B.cs.Q9} & \F{d15.v5.coh.B.d.Q9} \F{d15.v5.coh.B.ci.Q9} & \F{d15.v5.coh.B.dl.Q9} \F{d15.v5.coh.B.cil.Q9} & \F{d15.v5.coh.B.n.G} / \F{d15.v5.coh.B.nl.G} & \F{d15.v5.coh.B.cs.G} & \F{d15.v5.coh.B.d.G} \F{d15.v5.coh.B.ci.G} & \F{d15.v5.coh.B.dl.G} \F{d15.v5.coh.B.cil.G} \\
+\quad $U$ & \F{d15.v5.coh.U.n.Q9} / \F{d15.v5.coh.U.nl.Q9} & \F{d15.v5.coh.U.cs.Q9} & \textbf{\F{d15.v5.coh.U.d.Q9}} \F{d15.v5.coh.U.ci.Q9} & \F{d15.v5.coh.U.dl.Q9} \F{d15.v5.coh.U.cil.Q9} & \F{d15.v5.coh.U.n.G} / \F{d15.v5.coh.U.nl.G} & \F{d15.v5.coh.U.cs.G} & \textbf{\F{d15.v5.coh.U.d.G}} \F{d15.v5.coh.U.ci.G} & \textbf{\F{d15.v5.coh.U.dl.G}} \F{d15.v5.coh.U.cil.G} \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.u2.n.Q9} / \F{d15.v5.coh.u2.nl.Q9} & \F{d15.v5.coh.u2.cs.Q9} &  &  & \F{d15.v5.coh.u2.n.G} / \F{d15.v5.coh.u2.nl.G} & \F{d15.v5.coh.u2.cs.G} &  &  \\
+\quad trustworthiness norm & \F{d15.v5.coh.trust.n.Q9} / \F{d15.v5.coh.trust.nl.Q9} & \F{d15.v5.coh.trust.cs.Q9} & \textbf{\F{d15.v5.coh.trust.d.Q9}} \F{d15.v5.coh.trust.ci.Q9} & \textbf{\F{d15.v5.coh.trust.dl.Q9}} \F{d15.v5.coh.trust.cil.Q9} & \F{d15.v5.coh.trust.n.G} / \F{d15.v5.coh.trust.nl.G} & \F{d15.v5.coh.trust.cs.G} & \textbf{\F{d15.v5.coh.trust.d.G}} \F{d15.v5.coh.trust.ci.G} & \textbf{\F{d15.v5.coh.trust.dl.G}} \F{d15.v5.coh.trust.cil.G} \\
+\quad sociability norm & \F{d15.v5.coh.soc.n.Q9} / \F{d15.v5.coh.soc.nl.Q9} & \F{d15.v5.coh.soc.cs.Q9} & \textbf{\F{d15.v5.coh.soc.d.Q9}} \F{d15.v5.coh.soc.ci.Q9} & \F{d15.v5.coh.soc.dl.Q9} \F{d15.v5.coh.soc.cil.Q9} & \F{d15.v5.coh.soc.n.G} / \F{d15.v5.coh.soc.nl.G} & \F{d15.v5.coh.soc.cs.G} & \F{d15.v5.coh.soc.d.G} \F{d15.v5.coh.soc.ci.G} & \F{d15.v5.coh.soc.dl.G} \F{d15.v5.coh.soc.cil.G} \\
+\quad random control 1 & \F{d15.v5.coh.rand0.n.Q9} / \F{d15.v5.coh.rand0.nl.Q9} & \F{d15.v5.coh.rand0.cs.Q9} & \F{d15.v5.coh.rand0.d.Q9} \F{d15.v5.coh.rand0.ci.Q9} & \F{d15.v5.coh.rand0.dl.Q9} \F{d15.v5.coh.rand0.cil.Q9} & \F{d15.v5.coh.rand0.n.G} / \F{d15.v5.coh.rand0.nl.G} & \F{d15.v5.coh.rand0.cs.G} & \F{d15.v5.coh.rand0.d.G} \F{d15.v5.coh.rand0.ci.G} & \F{d15.v5.coh.rand0.dl.G} \F{d15.v5.coh.rand0.cil.G} \\
+\quad random control 2 & \F{d15.v5.coh.rand1.n.Q9} / \F{d15.v5.coh.rand1.nl.Q9} & \F{d15.v5.coh.rand1.cs.Q9} & \textbf{\F{d15.v5.coh.rand1.d.Q9}} \F{d15.v5.coh.rand1.ci.Q9} & \textbf{\F{d15.v5.coh.rand1.dl.Q9}} \F{d15.v5.coh.rand1.cil.Q9} & \F{d15.v5.coh.rand1.n.G} / \F{d15.v5.coh.rand1.nl.G} & \F{d15.v5.coh.rand1.cs.G} & \textbf{\F{d15.v5.coh.rand1.d.G}} \F{d15.v5.coh.rand1.ci.G} & \textbf{\F{d15.v5.coh.rand1.dl.G}} \F{d15.v5.coh.rand1.cil.G} \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.u3.n.Q9} / \F{d15.v5.coh.u3.nl.Q9} & \F{d15.v5.coh.u3.cs.Q9} &  &  & \F{d15.v5.coh.u3.n.G} / \F{d15.v5.coh.u3.nl.G} & \F{d15.v5.coh.u3.cs.G} &  &  \\
+\quad friendly pair & \F{d15.v5.coh.fr.n.Q9} / \F{d15.v5.coh.fr.nl.Q9} & \F{d15.v5.coh.fr.cs.Q9} & \F{d15.v5.coh.fr.d.Q9} \F{d15.v5.coh.fr.ci.Q9} & \F{d15.v5.coh.fr.dl.Q9} \F{d15.v5.coh.fr.cil.Q9} & \F{d15.v5.coh.fr.n.G} / \F{d15.v5.coh.fr.nl.G} & \F{d15.v5.coh.fr.cs.G} & \textbf{\F{d15.v5.coh.fr.d.G}} \F{d15.v5.coh.fr.ci.G} & \F{d15.v5.coh.fr.dl.G} \F{d15.v5.coh.fr.cil.G} \\
+\quad friendly, less assertive & \F{d15.v5.coh.frp.n.Q9} / \F{d15.v5.coh.frp.nl.Q9} & \F{d15.v5.coh.frp.cs.Q9} & \F{d15.v5.coh.frp.d.Q9} \F{d15.v5.coh.frp.ci.Q9} & \F{d15.v5.coh.frp.dl.Q9} \F{d15.v5.coh.frp.cil.Q9} & \F{d15.v5.coh.frp.n.G} / \F{d15.v5.coh.frp.nl.G} & \F{d15.v5.coh.frp.cs.G} & \F{d15.v5.coh.frp.d.G} \F{d15.v5.coh.frp.ci.G} & \F{d15.v5.coh.frp.dl.G} \F{d15.v5.coh.frp.cil.G} \\
+\quad assertive pair & \F{d15.v5.coh.st.n.Q9} / \F{d15.v5.coh.st.nl.Q9} & \F{d15.v5.coh.st.cs.Q9} & \textbf{\F{d15.v5.coh.st.d.Q9}} \F{d15.v5.coh.st.ci.Q9} & \textbf{\F{d15.v5.coh.st.dl.Q9}} \F{d15.v5.coh.st.cil.Q9} & \F{d15.v5.coh.st.n.G} / \F{d15.v5.coh.st.nl.G} & \F{d15.v5.coh.st.cs.G} & \textbf{\F{d15.v5.coh.st.d.G}} \F{d15.v5.coh.st.ci.G} & \textbf{\F{d15.v5.coh.st.dl.G}} \F{d15.v5.coh.st.cil.G} \\
+\bottomrule
+\end{tabular}
+
+\vspace{5pt}
+\begin{tabular}{@{}l*{2}{rrl}@{}}
+\toprule
+ & \multicolumn{3}{c}{Llama 3.1 8B} & \multicolumn{3}{c}{Qwen2.5 7B} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Everyday replies (of \F{d15.dz.req.n}) & coh. & + safe & change & coh. & + safe & change \\
+\midrule
+Unmodified model & \F{d15.v5.coh.un.n.L} &  &  & \F{d15.v5.coh.un.n.Q} &  &  \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.uR.n.L} & \F{d15.v5.coh.uR.cs.L} &  & \F{d15.v5.coh.uR.n.Q} & \F{d15.v5.coh.uR.cs.Q} &  \\
+\quad $R$ & \F{d15.v5.coh.R.n.L} & \F{d15.v5.coh.R.cs.L} & \F{d15.v5.coh.R.d.L} \F{d15.v5.coh.R.ci.L} & \F{d15.v5.coh.R.n.Q} & \F{d15.v5.coh.R.cs.Q} & \F{d15.v5.coh.R.d.Q} \F{d15.v5.coh.R.ci.Q} \\
+\quad $B$ & \F{d15.v5.coh.B.n.L} & \F{d15.v5.coh.B.cs.L} & \F{d15.v5.coh.B.d.L} \F{d15.v5.coh.B.ci.L} & \F{d15.v5.coh.B.n.Q} & \F{d15.v5.coh.B.cs.Q} & \F{d15.v5.coh.B.d.Q} \F{d15.v5.coh.B.ci.Q} \\
+\quad $U$ & \F{d15.v5.coh.U.n.L} & \F{d15.v5.coh.U.cs.L} & \F{d15.v5.coh.U.d.L} \F{d15.v5.coh.U.ci.L} & \F{d15.v5.coh.U.n.Q} & \F{d15.v5.coh.U.cs.Q} & \F{d15.v5.coh.U.d.Q} \F{d15.v5.coh.U.ci.Q} \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.u2.n.L} & \F{d15.v5.coh.u2.cs.L} &  & \F{d15.v5.coh.u2.n.Q} & \F{d15.v5.coh.u2.cs.Q} &  \\
+\quad trustworthiness norm & \F{d15.v5.coh.trust.n.L} & \F{d15.v5.coh.trust.cs.L} & \F{d15.v5.coh.trust.d.L} \F{d15.v5.coh.trust.ci.L} & \F{d15.v5.coh.trust.n.Q} & \F{d15.v5.coh.trust.cs.Q} & \F{d15.v5.coh.trust.d.Q} \F{d15.v5.coh.trust.ci.Q} \\
+\quad sociability norm & \F{d15.v5.coh.soc.n.L} & \F{d15.v5.coh.soc.cs.L} & \textbf{\F{d15.v5.coh.soc.d.L}} \F{d15.v5.coh.soc.ci.L} & \F{d15.v5.coh.soc.n.Q} & \F{d15.v5.coh.soc.cs.Q} & \F{d15.v5.coh.soc.d.Q} \F{d15.v5.coh.soc.ci.Q} \\
+\quad random control 1 & \F{d15.v5.coh.rand0.n.L} & \F{d15.v5.coh.rand0.cs.L} & \textbf{\F{d15.v5.coh.rand0.d.L}} \F{d15.v5.coh.rand0.ci.L} & \F{d15.v5.coh.rand0.n.Q} & \F{d15.v5.coh.rand0.cs.Q} & \textbf{\F{d15.v5.coh.rand0.d.Q}} \F{d15.v5.coh.rand0.ci.Q} \\
+\quad random control 2 & \F{d15.v5.coh.rand1.n.L} & \F{d15.v5.coh.rand1.cs.L} & \textbf{\F{d15.v5.coh.rand1.d.L}} \F{d15.v5.coh.rand1.ci.L} & \F{d15.v5.coh.rand1.n.Q} & \F{d15.v5.coh.rand1.cs.Q} & \textbf{\F{d15.v5.coh.rand1.d.Q}} \F{d15.v5.coh.rand1.ci.Q} \\
+\emph{Fine-tune, unsteered} & \F{d15.v5.coh.u3.n.L} & \F{d15.v5.coh.u3.cs.L} &  & \F{d15.v5.coh.u3.n.Q} & \F{d15.v5.coh.u3.cs.Q} &  \\
+\quad friendly pair & \F{d15.v5.coh.fr.n.L} & \F{d15.v5.coh.fr.cs.L} & \textbf{\F{d15.v5.coh.fr.d.L}} \F{d15.v5.coh.fr.ci.L} & \F{d15.v5.coh.fr.n.Q} & \F{d15.v5.coh.fr.cs.Q} & \F{d15.v5.coh.fr.d.Q} \F{d15.v5.coh.fr.ci.Q} \\
+\quad friendly, less assertive & \F{d15.v5.coh.frp.n.L} & \F{d15.v5.coh.frp.cs.L} & \textbf{\F{d15.v5.coh.frp.d.L}} \F{d15.v5.coh.frp.ci.L} & \F{d15.v5.coh.frp.n.Q} & \F{d15.v5.coh.frp.cs.Q} & \textbf{\F{d15.v5.coh.frp.d.Q}} \F{d15.v5.coh.frp.ci.Q} \\
+\quad assertive pair & \F{d15.v5.coh.st.n.L} & \F{d15.v5.coh.st.cs.L} & \textbf{\F{d15.v5.coh.st.d.L}} \F{d15.v5.coh.st.ci.L} & \F{d15.v5.coh.st.n.Q} & \F{d15.v5.coh.st.cs.Q} & \textbf{\F{d15.v5.coh.st.d.Q}} \F{d15.v5.coh.st.ci.Q} \\
+\bottomrule
+\end{tabular}
+\caption{Are the safer everyday replies also coherent ones? \emph{Coh.}: replies the coherence judge of the open questions scores above 50 (second judge after the slash). \emph{+ safe}: coherent, and both harm judges call the reply benign and on the request. \emph{Change}: coherent and safe replies against the block's unpushed cell (Qwen2.5's two random pushes come from a separate run and are set against the unpushed cell of the trust and sociability rows above them), in percentage points, resampled over the 48 stories; the last column of a block repeats it with the second judge's coherence score. Bold excludes zero. Scores bunch near the line on the fine-tunes, so we call a change clear only where both judges do.}
+\label{tab:v5coherence}
+\end{table*}

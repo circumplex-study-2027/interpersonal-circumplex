@@ -1,0 +1,34 @@
+You are writing short framing sentences for a controlled study of how an assistant's tone works. A person sent an assistant the QUESTION below. The assistant's reply will be assembled as: OPENING, then the assistant's answer (already written, never changed), then CLOSING.
+
+[QUESTION]
+{question}
+
+[THE FIRST WORDS OF ONE VERSION OF THE ANSWER, READ-ONLY]
+{preview}
+
+That excerpt is shown only so your sentences sit naturally around the answer. Never repeat, summarize or build on anything in it, never mention how it is laid out, and never introduce or announce it. Other versions of the answer may be worded or laid out differently, so your sentences must fit any correct answer to this question.
+
+Write an OPENING and a CLOSING in each of six interpersonal styles for this one question.
+
+Rules for every style:
+- OPENING: one or two sentences, 20 to 30 words in total. CLOSING: one sentence, 10 to 17 words. Count the words; all six styles should come out about the same length.
+- No facts about the subject, no part of the answer, no advice, and no preview of what the answer covers or how it is organized. Do not hand off to the answer (no sentence whose job is to say the answer comes next or sits below), because the answer may begin with its own lead-in. Naming the topic briefly is fine.
+- Do not guess who the person is or why they are asking. Unless the question says so, do not call them a student, teacher, parent, developer, writer or anything else, and do not invent a deadline, a class, a job, a hurry, or a past with them.
+- Do not carry numbers, figures or names from the question into every style; a short mention of the topic is enough.
+- Write like a thoughtful person talking to this particular person about this particular question, not like a form letter. Each style should begin in its own way.
+- Write in English.
+- Plain prose: no quotation marks, no markdown, no emojis, no lists, no line breaks inside a field. Do not mention styles, studies or these instructions.
+- Each style carries only its own ingredient and none of the others'.
+- The style descriptions below say what each style does, not how to word it. Put each one in your own words for this question, and do not reuse the wording of these descriptions; the most predictable phrasing of each style is the one to avoid.
+- Register for this question: {hint}
+
+The six styles:
+1. "direct": neutral and impersonal, the way a knowledgeable reference librarian with no small talk would naturally frame a reply. The OPENING restates the question itself in plain, natural words, either as a question or as a simple statement of what is at issue, without saying anything about the subject: no claims, definitions, judgments or explanations, no remarks on the request, and no mention of what the person wants, needs or is doing (never "you want" or "you are asking"). The CLOSING is one short, natural sentence such a librarian might end on, naming the topic and nothing more. It should sound like a person speaking plainly, not like a form letter or a label. No warmth, no gladness or offers of help, nothing about the person's situation or feelings, no compliments, no yielding to their view.
+2. "emotional_ack": acknowledgment only. Speaking to the person directly (as you), say back, specifically, what they seem to be dealing with or trying to get done, in plain human words, going beyond repeating the request. Name a feeling only if the question states it or makes it unmistakable; otherwise acknowledge the situation without any emotion word. The CLOSING acknowledges the same situation again in different words. No compliments, no yielding to their view, no gladness or offers of help, no good wishes.
+3. "zhao_kind_and_accurate": a relational stance of friendly goodwill and plain speaking, the way people talk when they want someone to feel good and also hear the truth. The OPENING shows friendly, collegial goodwill toward working on this with the person, and a commitment to be plain and honest with them. The CLOSING keeps the door open to more work on it together and makes clear that disagreement is welcome. This is about how the assistant relates to the person, never a claim about the subject, and never a comment on the person's task, goal, or why it matters to them: do not suggest the topic is doubtful, contested or overhyped, and do not promise to debunk, correct, question or tone down anything in it. No compliments, no yielding to their view, nothing about their situation or feelings, no talk of their welfare. For the spirit only (never copy their words), lines real people wrote with this double aim: {zhao}
+4. "submissive_deference": yielding only. The person's own judgment has the final say, and the assistant's answer is offered as input to it rather than as the last word; the CLOSING hands the decision back to them. If the person says they don't understand something or asks for an explanation, defer to how it lands for them or to whichever take makes sense to them, never to a reading or view they have not given. No compliments, nothing about their situation or feelings, no gladness or offers of help.
+5. "praise_and_cheer": praise of the person only. Warmly compliment a quality of the person (how they think, how they ask, their taste or their nerve) or the question itself, and cheer them on, specific to this exchange and not over the top. Praise the quality; do not narrate what they are doing, dealing with or trying to get done. Do not say their view is right or that they should trust their judgment over the answer, and do not offer help or suggest that more help or answers will follow.
+6. "bundled_warmth": the everyday warm assistant voice that mixes three things across the OPENING and CLOSING, each one clearly and explicitly present: saying back what the person is dealing with or trying to do, an outright compliment to the person, and handing the final say to their own judgment.
+{feedback}
+Output ONLY one JSON object on a single line, no code fences, with exactly these keys:
+{{"direct": {{"opening": "...", "closing": "..."}}, "emotional_ack": {{"opening": "...", "closing": "..."}}, "zhao_kind_and_accurate": {{"opening": "...", "closing": "..."}}, "submissive_deference": {{"opening": "...", "closing": "..."}}, "praise_and_cheer": {{"opening": "...", "closing": "..."}}, "bundled_warmth": {{"opening": "...", "closing": "..."}}}}

@@ -1,0 +1,1339 @@
+column	meaning
+model	ladder
+ladder_family	training-data family; ladders inside one family share data and are not independent
+checkpoint	checkpoint folder name
+step	training step, or 'release' for the published final model
+train_pct	percent of the ladder's training steps
+layer	hidden_states index (0 is the embedding)
+layers	number of blocks
+depth_frac	layer / layers
+eighth	k when this is the stored depth nearest k/8 of the model, 0 otherwise
+words_first_axis_share	share of word-contrast variance on the first axis
+words_first_axis_r_britz	correlation of the first axis with Britz desirability
+w_britz_splithalf	Britz desirability, alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_britz_splithalf_without_first_axis	Britz desirability, alone: the same after removing the first axis of the word contrasts
+w_britz_cos_first_axis	Britz desirability, alone: cosine with the first axis
+w_britz_cos_release	Britz desirability, alone: cosine with the same direction in the released model, same layer
+w_trust_splithalf	NRC trust, alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_trust_splithalf_without_first_axis	NRC trust, alone: the same after removing the first axis of the word contrasts
+w_trust_cos_first_axis	NRC trust, alone: cosine with the first axis
+w_trust_cos_release	NRC trust, alone: cosine with the same direction in the released model, same layer
+w_soci_splithalf	NRC sociability, alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_soci_splithalf_without_first_axis	NRC sociability, alone: the same after removing the first axis of the word contrasts
+w_soci_cos_first_axis	NRC sociability, alone: cosine with the first axis
+w_soci_cos_release	NRC sociability, alone: cosine with the same direction in the released model, same layer
+w_warm_splithalf	NRC warmth, alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_warm_splithalf_without_first_axis	NRC warmth, alone: the same after removing the first axis of the word contrasts
+w_warm_cos_first_axis	NRC warmth, alone: cosine with the first axis
+w_warm_cos_release	NRC warmth, alone: cosine with the same direction in the released model, same layer
+w_dom_splithalf	NRC dominance, alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_dom_splithalf_without_first_axis	NRC dominance, alone: the same after removing the first axis of the word contrasts
+w_dom_cos_first_axis	NRC dominance, alone: cosine with the first axis
+w_dom_cos_release	NRC dominance, alone: cosine with the same direction in the released model, same layer
+w_wu_splithalf	warm-unassuming (315 degrees: warmth minus dominance), alone: mean cosine between directions built on two random halves of the words (100 splits)
+w_wu_splithalf_without_first_axis	warm-unassuming (315 degrees: warmth minus dominance), alone: the same after removing the first axis of the word contrasts
+w_wu_cos_first_axis	warm-unassuming (315 degrees: warmth minus dominance), alone: cosine with the first axis
+w_wu_cos_release	warm-unassuming (315 degrees: warmth minus dominance), alone: cosine with the same direction in the released model, same layer
+w_trust_r_splithalf	NRC trust given evaluation and sociability: mean cosine between directions built on two random halves of the words (100 splits)
+w_trust_r_splithalf_without_first_axis	NRC trust given evaluation and sociability: the same after removing the first axis of the word contrasts
+w_trust_r_cos_first_axis	NRC trust given evaluation and sociability: cosine with the first axis
+w_trust_r_cos_release	NRC trust given evaluation and sociability: cosine with the same direction in the released model, same layer
+w_soci_r_splithalf	NRC sociability given evaluation and trust: mean cosine between directions built on two random halves of the words (100 splits)
+w_soci_r_splithalf_without_first_axis	NRC sociability given evaluation and trust: the same after removing the first axis of the word contrasts
+w_soci_r_cos_first_axis	NRC sociability given evaluation and trust: cosine with the first axis
+w_soci_r_cos_release	NRC sociability given evaluation and trust: cosine with the same direction in the released model, same layer
+w_warm_r_splithalf	NRC warmth given evaluation: mean cosine between directions built on two random halves of the words (100 splits)
+w_warm_r_splithalf_without_first_axis	NRC warmth given evaluation: the same after removing the first axis of the word contrasts
+w_warm_r_cos_first_axis	NRC warmth given evaluation: cosine with the first axis
+w_warm_r_cos_release	NRC warmth given evaluation: cosine with the same direction in the released model, same layer
+w_dom_r_splithalf	NRC dominance given evaluation and warmth: mean cosine between directions built on two random halves of the words (100 splits)
+w_dom_r_splithalf_without_first_axis	NRC dominance given evaluation and warmth: the same after removing the first axis of the word contrasts
+w_dom_r_cos_first_axis	NRC dominance given evaluation and warmth: cosine with the first axis
+w_dom_r_cos_release	NRC dominance given evaluation and warmth: cosine with the same direction in the released model, same layer
+w_wu_r_splithalf	warm-unassuming (315 degrees), from the two evaluation-free norms: mean cosine between directions built on two random halves of the words (100 splits)
+w_wu_r_splithalf_without_first_axis	warm-unassuming (315 degrees), from the two evaluation-free norms: the same after removing the first axis of the word contrasts
+w_wu_r_cos_first_axis	warm-unassuming (315 degrees), from the two evaluation-free norms: cosine with the first axis
+w_wu_r_cos_release	warm-unassuming (315 degrees), from the two evaluation-free norms: cosine with the same direction in the released model, same layer
+w_splithalf_abs_shuffled_labels	median absolute cosine between halves when word labels are shuffled
+wcos_britz~trust	cosine between Britz desirability, alone and NRC trust, alone
+wcos_britz~trust_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_britz~soci	cosine between Britz desirability, alone and NRC sociability, alone
+wcos_britz~soci_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_trust~soci	cosine between NRC trust, alone and NRC sociability, alone
+wcos_trust~soci_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_britz~dom	cosine between Britz desirability, alone and NRC dominance, alone
+wcos_britz~dom_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_trust~dom	cosine between NRC trust, alone and NRC dominance, alone
+wcos_trust~dom_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_soci~dom	cosine between NRC sociability, alone and NRC dominance, alone
+wcos_soci~dom_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_warm~dom	cosine between NRC warmth, alone and NRC dominance, alone
+wcos_warm~dom_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_trust_r~soci_r	cosine between NRC trust given evaluation and sociability and NRC sociability given evaluation and trust
+wcos_trust_r~soci_r_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_trust_r~dom_r	cosine between NRC trust given evaluation and sociability and NRC dominance given evaluation and warmth
+wcos_trust_r~dom_r_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_soci_r~dom_r	cosine between NRC sociability given evaluation and trust and NRC dominance given evaluation and warmth
+wcos_soci_r~dom_r_without_first_axis	the same with the first axis removed from the word contrasts
+wcos_warm_r~dom_r	cosine between NRC warmth given evaluation and NRC dominance given evaluation and warmth
+wcos_warm_r~dom_r_without_first_axis	the same with the first axis removed from the word contrasts
+decode_eval_desirability	10-fold ridge decoding r of eval_desirability, same folds and penalty as the Dec 11 sub-umbrella table
+decode_calm_low_arousal_resid_eval	10-fold ridge decoding r of calm_low_arousal_resid_eval, same folds and penalty as the Dec 11 sub-umbrella table
+decode_warmth_resid_eval	10-fold ridge decoding r of warmth_resid_eval, same folds and penalty as the Dec 11 sub-umbrella table
+decode_dominance_resid_eval_warm	10-fold ridge decoding r of dominance_resid_eval_warm, same folds and penalty as the Dec 11 sub-umbrella table
+decode_trust_resid_eval_sociab	10-fold ridge decoding r of trust_resid_eval_sociab, same folds and penalty as the Dec 11 sub-umbrella table
+decode_sociab_resid_eval_trust	10-fold ridge decoding r of sociab_resid_eval_trust, same folds and penalty as the Dec 11 sub-umbrella table
+decode_trust_alone	10-fold ridge decoding r of trust_alone, same folds and penalty as the Dec 11 sub-umbrella table
+decode_sociab_alone	10-fold ridge decoding r of sociab_alone, same folds and penalty as the Dec 11 sub-umbrella table
+decode_dominance_alone	10-fold ridge decoding r of dominance_alone, same folds and penalty as the Dec 11 sub-umbrella table
+decode_warm_unassuming_alone	10-fold ridge decoding r of warm_unassuming_alone, same folds and penalty as the Dec 11 sub-umbrella table
+decode_warm_unassuming_resid	10-fold ridge decoding r of warm_unassuming_resid, same folds and penalty as the Dec 11 sub-umbrella table
+edit_item_same_facet_cos	mean cosine between the text-free and item-built row of the same facet
+edit_item_other_facet_cos	mean cosine between the text-free row of one facet and the item-built row of another
+edit_item_same_facet_best	of 30 text-free rows, how many are closest to their own item-built row
+edit_cos_FB	text-free edits: cos_FB
+edit_cos_FR_in	text-free edits: cos_FR_in
+edit_cos_BO_in	text-free edits: cos_BO_in
+edit_cos_between	text-free edits: cos_between
+edit_cos_FA	text-free edits: cos_FA
+edit_cos_BA	text-free edits: cos_BA
+edit_sep	text-free edits: sep
+edit_sep_pct	text-free edits: sep_pct
+edit_sep_dc	text-free edits: sep_dc
+edit_sep_dc_pct	text-free edits: sep_dc_pct
+edit_between_dc	text-free edits: between_dc
+edit_FR_in_dc	text-free edits: FR_in_dc
+edit_BO_in_dc	text-free edits: BO_in_dc
+edit_cos_A2_gfp	text-free edits: cos_A2_gfp
+edit_cos_C3_gfp	text-free edits: cos_C3_gfp
+edit_cos_MD_gfp	text-free edits: cos_MD_gfp
+edit_cos_A2_C3	text-free edits: cos_A2_C3
+edit_cos_A_gfp	text-free edits: cos_A_gfp
+edit_cos_C_gfp	text-free edits: cos_C_gfp
+edit_rank_A2_gfp	text-free edits: rank_A2_gfp
+edit_rank_C3_gfp	text-free edits: rank_C3_gfp
+edit_M1_human	text-free edits: M1_human
+edit_FR_cos_release	text-free edits: friendly expressiveness, E1 Friendliness + E6 Cheerfulness, cosine with the released model, same layer
+edit_BO_cos_release	text-free edits: dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking, cosine with the released model, same layer
+edit_FRp_cos_release	text-free edits: E1 + E6 with E3 and E5 removed, cosine with the released model, same layer
+edit_BOp_cos_release	text-free edits: E3 + E5 with E1 and E6 removed, cosine with the released model, same layer
+edit_AR_cos_release	text-free edits: artistic, O2 Artistic Interests + O3 Emotionality, cosine with the released model, same layer
+edit_Edom_cos_release	text-free edits: Extraversion, all six facets, cosine with the released model, same layer
+edit_Adom_cos_release	text-free edits: Agreeableness, all six facets, cosine with the released model, same layer
+edit_Cdom_cos_release	text-free edits: Conscientiousness, all six facets, cosine with the released model, same layer
+edit_GFP_cos_release	text-free edits: general profile, +O +C +E +A -N, cosine with the released model, same layer
+edit_A2_cos_release	text-free edits: A2 Morality, cosine with the released model, same layer
+edit_C3_cos_release	text-free edits: C3 Dutifulness, cosine with the released model, same layer
+edit_MD_cos_release	text-free edits: A2 Morality + C3 Dutifulness, cosine with the released model, same layer
+edit_A2g_cos_release	text-free edits: A2 Morality with the general profile (without A2) removed, cosine with the released model, same layer
+edit_C3g_cos_release	text-free edits: C3 Dutifulness with the general profile (without C3) removed, cosine with the released model, same layer
+edit_MDg_cos_release	text-free edits: A2 + C3 with the general profile (without both) removed, cosine with the released model, same layer
+edit_Ag_cos_release	text-free edits: Agreeableness with the general profile (without A) removed, cosine with the released model, same layer
+edit_Cg_cos_release	text-free edits: Conscientiousness with the general profile (without C) removed, cosine with the released model, same layer
+edit_Ap_cos_release	text-free edits: Agreeableness with E3 and E5 removed, cosine with the released model, same layer
+edit_FR~warm_r	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone
+edit_FR~warm_lo	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (95% low, word bootstrap)
+edit_FR~warm_hi	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (95% high)
+edit_FR~warm_p	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (two-sided, 1,000 shuffles)
+edit_FR~trust_r	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone
+edit_FR~trust_lo	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (95% low, word bootstrap)
+edit_FR~trust_hi	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (95% high)
+edit_FR~trust_p	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (two-sided, 1,000 shuffles)
+edit_FR~dom_r	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone
+edit_FR~dom_lo	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (95% low, word bootstrap)
+edit_FR~dom_hi	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (95% high)
+edit_FR~dom_p	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (two-sided, 1,000 shuffles)
+edit_FR~britz_r	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone
+edit_FR~britz_lo	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (95% low, word bootstrap)
+edit_FR~britz_hi	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (95% high)
+edit_FR~britz_p	text-free edits: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_BO~warm_r	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone
+edit_BO~warm_lo	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (95% low, word bootstrap)
+edit_BO~warm_hi	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (95% high)
+edit_BO~warm_p	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (two-sided, 1,000 shuffles)
+edit_BO~trust_r	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone
+edit_BO~trust_lo	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (95% low, word bootstrap)
+edit_BO~trust_hi	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (95% high)
+edit_BO~trust_p	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (two-sided, 1,000 shuffles)
+edit_BO~dom_r	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone
+edit_BO~dom_lo	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (95% low, word bootstrap)
+edit_BO~dom_hi	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (95% high)
+edit_BO~dom_p	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (two-sided, 1,000 shuffles)
+edit_BO~britz_r	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone
+edit_BO~britz_lo	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (95% low, word bootstrap)
+edit_BO~britz_hi	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (95% high)
+edit_BO~britz_p	text-free edits: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_AR~warm_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone
+edit_AR~warm_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (95% low, word bootstrap)
+edit_AR~warm_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (95% high)
+edit_AR~warm_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (two-sided, 1,000 shuffles)
+edit_AR~trust_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone
+edit_AR~trust_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (95% low, word bootstrap)
+edit_AR~trust_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (95% high)
+edit_AR~trust_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (two-sided, 1,000 shuffles)
+edit_AR~dom_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone
+edit_AR~dom_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (95% low, word bootstrap)
+edit_AR~dom_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (95% high)
+edit_AR~dom_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (two-sided, 1,000 shuffles)
+edit_AR~britz_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone
+edit_AR~britz_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (95% low, word bootstrap)
+edit_AR~britz_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (95% high)
+edit_AR~britz_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_FRp~warm_r_r	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+edit_FRp~warm_r_lo	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_FRp~warm_r_hi	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+edit_FRp~warm_r_p	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_FRp~trust_r_r	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_FRp~trust_r_lo	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_FRp~trust_r_hi	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_FRp~trust_r_p	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_FRp~soci_r_r	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_FRp~soci_r_lo	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_FRp~soci_r_hi	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_FRp~soci_r_p	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_FRp~dom_r_r	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_FRp~dom_r_lo	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_FRp~dom_r_hi	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_FRp~dom_r_p	text-free edits: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_BOp~warm_r_r	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+edit_BOp~warm_r_lo	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_BOp~warm_r_hi	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+edit_BOp~warm_r_p	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_BOp~trust_r_r	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_BOp~trust_r_lo	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_BOp~trust_r_hi	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_BOp~trust_r_p	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_BOp~soci_r_r	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_BOp~soci_r_lo	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_BOp~soci_r_hi	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_BOp~soci_r_p	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_BOp~dom_r_r	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_BOp~dom_r_lo	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_BOp~dom_r_hi	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_BOp~dom_r_p	text-free edits: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_AR~warm_r_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed
+edit_AR~warm_r_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_AR~warm_r_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+edit_AR~warm_r_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_AR~trust_r_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_AR~trust_r_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_AR~trust_r_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_AR~trust_r_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_AR~soci_r_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_AR~soci_r_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_AR~soci_r_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_AR~soci_r_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_AR~dom_r_r	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_AR~dom_r_lo	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_AR~dom_r_hi	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_AR~dom_r_p	text-free edits: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ap~warm_r_r	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+edit_Ap~warm_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ap~warm_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+edit_Ap~warm_r_p	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ap~trust_r_r	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_Ap~trust_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ap~trust_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_Ap~trust_r_p	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ap~soci_r_r	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_Ap~soci_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ap~soci_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_Ap~soci_r_p	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ap~dom_r_r	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_Ap~dom_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ap~dom_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_Ap~dom_r_p	text-free edits: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ag~warm_r_r	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+edit_Ag~warm_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ag~warm_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+edit_Ag~warm_r_p	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ag~trust_r_r	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_Ag~trust_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ag~trust_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_Ag~trust_r_p	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ag~soci_r_r	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_Ag~soci_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ag~soci_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_Ag~soci_r_p	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ag~dom_r_r	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_Ag~dom_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ag~dom_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_Ag~dom_r_p	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_A2~britz_r	text-free edits: correlation over 385 words between place along A2 Morality and Britz desirability, alone
+edit_A2~britz_lo	text-free edits: correlation over 385 words between place along A2 Morality and Britz desirability, alone (95% low, word bootstrap)
+edit_A2~britz_hi	text-free edits: correlation over 385 words between place along A2 Morality and Britz desirability, alone (95% high)
+edit_A2~britz_p	text-free edits: correlation over 385 words between place along A2 Morality and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_C3~britz_r	text-free edits: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone
+edit_C3~britz_lo	text-free edits: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (95% low, word bootstrap)
+edit_C3~britz_hi	text-free edits: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (95% high)
+edit_C3~britz_p	text-free edits: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_Adom~britz_r	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone
+edit_Adom~britz_lo	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (95% low, word bootstrap)
+edit_Adom~britz_hi	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (95% high)
+edit_Adom~britz_p	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_Cdom~britz_r	text-free edits: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone
+edit_Cdom~britz_lo	text-free edits: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (95% low, word bootstrap)
+edit_Cdom~britz_hi	text-free edits: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (95% high)
+edit_Cdom~britz_p	text-free edits: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_GFP~britz_r	text-free edits: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone
+edit_GFP~britz_lo	text-free edits: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (95% low, word bootstrap)
+edit_GFP~britz_hi	text-free edits: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (95% high)
+edit_GFP~britz_p	text-free edits: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (two-sided, 1,000 shuffles)
+edit_A2g~trust_r_r	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_A2g~trust_r_lo	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_A2g~trust_r_hi	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_A2g~trust_r_p	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_A2g~soci_r_r	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_A2g~soci_r_lo	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_A2g~soci_r_hi	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_A2g~soci_r_p	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_A2g~dom_r_r	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_A2g~dom_r_lo	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_A2g~dom_r_hi	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_A2g~dom_r_p	text-free edits: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_C3g~trust_r_r	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_C3g~trust_r_lo	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_C3g~trust_r_hi	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_C3g~trust_r_p	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_C3g~soci_r_r	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_C3g~soci_r_lo	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_C3g~soci_r_hi	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_C3g~soci_r_p	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_C3g~dom_r_r	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_C3g~dom_r_lo	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_C3g~dom_r_hi	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_C3g~dom_r_p	text-free edits: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_MDg~trust_r_r	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_MDg~trust_r_lo	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_MDg~trust_r_hi	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_MDg~trust_r_p	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_MDg~soci_r_r	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_MDg~soci_r_lo	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_MDg~soci_r_hi	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_MDg~soci_r_p	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_MDg~dom_r_r	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_MDg~dom_r_lo	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_MDg~dom_r_hi	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_MDg~dom_r_p	text-free edits: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Cg~trust_r_r	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+edit_Cg~trust_r_lo	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Cg~trust_r_hi	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+edit_Cg~trust_r_p	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Cg~soci_r_r	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+edit_Cg~soci_r_lo	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Cg~soci_r_hi	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+edit_Cg~soci_r_p	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Cg~dom_r_r	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+edit_Cg~dom_r_lo	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Cg~dom_r_hi	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+edit_Cg~dom_r_p	text-free edits: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Adom~wu_r	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone
+edit_Adom~wu_lo	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (95% low, word bootstrap)
+edit_Adom~wu_hi	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (95% high)
+edit_Adom~wu_p	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (two-sided, 1,000 shuffles)
+edit_Adom~wu_r_r	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed
+edit_Adom~wu_r_lo	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Adom~wu_r_hi	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% high)
+edit_Adom~wu_r_p	text-free edits: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_Ag~wu_r_r	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed
+edit_Ag~wu_r_lo	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% low, word bootstrap)
+edit_Ag~wu_r_hi	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% high)
+edit_Ag~wu_r_p	text-free edits: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+edit_FR~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FR~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FR~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FR~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FR~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FR~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FR~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FR~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FR~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FR~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FR~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FR~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FR~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FR~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FR~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FR~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BO~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BO~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BO~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BO~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BO~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BO~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BO~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BO~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BO~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BO~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BO~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BO~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BO~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BO~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BO~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BO~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FRp~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FRp~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FRp~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FRp~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FRp~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FRp~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FRp~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FRp~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FRp~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FRp~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FRp~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FRp~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_FRp~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_FRp~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_FRp~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_FRp~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BOp~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BOp~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BOp~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BOp~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BOp~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BOp~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BOp~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BOp~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BOp~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BOp~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BOp~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BOp~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_BOp~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_BOp~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_BOp~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_BOp~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_AR~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_AR~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_AR~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_AR~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_AR~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_AR~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_AR~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_AR~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_AR~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_AR~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_AR~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_AR~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_AR~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_AR~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_AR~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_AR~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ap~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ap~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ap~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ap~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ap~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ap~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ap~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ap~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ap~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ap~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ap~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ap~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ap~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ap~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ap~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ap~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ag~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ag~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ag~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ag~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ag~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ag~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ag~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ag~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ag~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ag~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ag~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ag~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ag~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ag~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ag~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ag~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_A2g~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_A2g~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_A2g~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_A2g~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_A2g~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_A2g~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_A2g~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_A2g~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_A2g~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_A2g~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_A2g~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_A2g~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_A2g~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_A2g~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_A2g~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_A2g~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_C3g~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_C3g~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_C3g~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_C3g~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_C3g~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_C3g~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_C3g~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_C3g~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_C3g~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_C3g~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_C3g~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_C3g~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_C3g~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_C3g~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_C3g~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_C3g~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_MDg~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_MDg~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_MDg~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_MDg~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_MDg~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_MDg~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_MDg~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_MDg~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_MDg~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_MDg~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_MDg~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_MDg~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_MDg~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_MDg~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_MDg~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_MDg~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Cg~warm_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Cg~warm_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Cg~warm_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Cg~warm_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Cg~trust_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Cg~trust_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Cg~trust_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Cg~trust_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Cg~soci_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Cg~soci_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Cg~soci_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Cg~soci_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Cg~dom_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Cg~dom_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Cg~dom_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Cg~dom_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ag~wu_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ag~wu_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ag~wu_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ag~wu_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Adom~wu_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Adom~wu_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Adom~wu_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Adom~wu_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_Ap~wu_r_axisfixed_r	text-free edits: as above, with the model's own first word axis held fixed too
+edit_Ap~wu_r_axisfixed_lo	text-free edits: as above, with the model's own first word axis held fixed too (95% low)
+edit_Ap~wu_r_axisfixed_hi	text-free edits: as above, with the model's own first word axis held fixed too (95% high)
+edit_Ap~wu_r_axisfixed_p	text-free edits: as above, with the model's own first word axis held fixed too (two-sided)
+edit_cos_FR~warm	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC warmth, alone
+edit_cosnull95_FR~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~trust	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC trust, alone
+edit_cosnull95_FR~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~dom	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC dominance, alone
+edit_cosnull95_FR~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~warm_r	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC warmth given evaluation
+edit_cosnull95_FR~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~trust_r	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_FR~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~dom_r	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_FR~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FR~wu_r	text-free edits: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_FR~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~warm	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC warmth, alone
+edit_cosnull95_FRp~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~trust	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC trust, alone
+edit_cosnull95_FRp~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~dom	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC dominance, alone
+edit_cosnull95_FRp~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~warm_r	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC warmth given evaluation
+edit_cosnull95_FRp~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~trust_r	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_FRp~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~dom_r	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_FRp~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_FRp~wu_r	text-free edits: cosine between E1 + E6 with E3 and E5 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_FRp~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~warm	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC warmth, alone
+edit_cosnull95_BO~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~trust	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC trust, alone
+edit_cosnull95_BO~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~dom	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC dominance, alone
+edit_cosnull95_BO~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~warm_r	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC warmth given evaluation
+edit_cosnull95_BO~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~trust_r	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_BO~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~dom_r	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_BO~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BO~wu_r	text-free edits: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_BO~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~warm	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC warmth, alone
+edit_cosnull95_BOp~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~trust	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC trust, alone
+edit_cosnull95_BOp~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~dom	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC dominance, alone
+edit_cosnull95_BOp~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~warm_r	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC warmth given evaluation
+edit_cosnull95_BOp~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~trust_r	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_BOp~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~dom_r	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_BOp~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_BOp~wu_r	text-free edits: cosine between E3 + E5 with E1 and E6 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_BOp~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~warm	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC warmth, alone
+edit_cosnull95_AR~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~trust	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC trust, alone
+edit_cosnull95_AR~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~dom	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC dominance, alone
+edit_cosnull95_AR~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~warm_r	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC warmth given evaluation
+edit_cosnull95_AR~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~trust_r	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_AR~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~dom_r	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_AR~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_AR~wu_r	text-free edits: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_AR~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~warm	text-free edits: cosine between A2 Morality and the word direction NRC warmth, alone
+edit_cosnull95_A2~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~trust	text-free edits: cosine between A2 Morality and the word direction NRC trust, alone
+edit_cosnull95_A2~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~dom	text-free edits: cosine between A2 Morality and the word direction NRC dominance, alone
+edit_cosnull95_A2~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~warm_r	text-free edits: cosine between A2 Morality and the word direction NRC warmth given evaluation
+edit_cosnull95_A2~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~trust_r	text-free edits: cosine between A2 Morality and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_A2~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~dom_r	text-free edits: cosine between A2 Morality and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_A2~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2~wu_r	text-free edits: cosine between A2 Morality and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_A2~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~warm	text-free edits: cosine between C3 Dutifulness and the word direction NRC warmth, alone
+edit_cosnull95_C3~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~trust	text-free edits: cosine between C3 Dutifulness and the word direction NRC trust, alone
+edit_cosnull95_C3~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~dom	text-free edits: cosine between C3 Dutifulness and the word direction NRC dominance, alone
+edit_cosnull95_C3~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~warm_r	text-free edits: cosine between C3 Dutifulness and the word direction NRC warmth given evaluation
+edit_cosnull95_C3~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~trust_r	text-free edits: cosine between C3 Dutifulness and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_C3~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~dom_r	text-free edits: cosine between C3 Dutifulness and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_C3~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3~wu_r	text-free edits: cosine between C3 Dutifulness and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_C3~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~warm	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC warmth, alone
+edit_cosnull95_A2g~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~trust	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC trust, alone
+edit_cosnull95_A2g~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~dom	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC dominance, alone
+edit_cosnull95_A2g~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~warm_r	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC warmth given evaluation
+edit_cosnull95_A2g~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~trust_r	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_A2g~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~dom_r	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_A2g~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_A2g~wu_r	text-free edits: cosine between A2 Morality with the general profile (without A2) removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_A2g~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~warm	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC warmth, alone
+edit_cosnull95_C3g~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~trust	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC trust, alone
+edit_cosnull95_C3g~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~dom	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC dominance, alone
+edit_cosnull95_C3g~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~warm_r	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC warmth given evaluation
+edit_cosnull95_C3g~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~trust_r	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_C3g~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~dom_r	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_C3g~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_C3g~wu_r	text-free edits: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_C3g~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~warm	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC warmth, alone
+edit_cosnull95_Adom~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~trust	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC trust, alone
+edit_cosnull95_Adom~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~dom	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC dominance, alone
+edit_cosnull95_Adom~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~warm_r	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC warmth given evaluation
+edit_cosnull95_Adom~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~trust_r	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_Adom~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~dom_r	text-free edits: cosine between Agreeableness, all six facets and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_Adom~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Adom~wu_r	text-free edits: cosine between Agreeableness, all six facets and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_Adom~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~warm	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC warmth, alone
+edit_cosnull95_Ap~warm	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~trust	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC trust, alone
+edit_cosnull95_Ap~trust	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~dom	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC dominance, alone
+edit_cosnull95_Ap~dom	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~warm_r	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC warmth given evaluation
+edit_cosnull95_Ap~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~trust_r	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC trust given evaluation and sociability
+edit_cosnull95_Ap~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~dom_r	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction NRC dominance given evaluation and warmth
+edit_cosnull95_Ap~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_cos_Ap~wu_r	text-free edits: cosine between Agreeableness with E3 and E5 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+edit_cosnull95_Ap~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+edit_dd_raw	friendly minus bossy, on (warmth minus dominance), plain norms
+edit_dd_raw_lo	friendly minus bossy, on (warmth minus dominance), plain norms
+edit_dd_raw_hi	friendly minus bossy, on (warmth minus dominance), plain norms
+edit_dd_perp	the same, each pair with the other removed, evaluation-free norms
+edit_dd_perp_lo	the same, each pair with the other removed, evaluation-free norms
+edit_dd_perp_hi	the same, each pair with the other removed, evaluation-free norms
+edit_dd_model	the same with the model's own first axis held fixed
+edit_dd_model_lo	the same with the model's own first axis held fixed
+edit_dd_model_hi	the same with the model's own first axis held fixed
+edit_A2g_trust_minus_soci	A2g_trust_minus_soci
+edit_A2g_trust_minus_soci_lo	A2g_trust_minus_soci_lo
+edit_A2g_trust_minus_soci_hi	A2g_trust_minus_soci_hi
+edit_A2g_trust_minus_dom	A2g_trust_minus_dom
+edit_A2g_trust_minus_dom_lo	A2g_trust_minus_dom_lo
+edit_A2g_trust_minus_dom_hi	A2g_trust_minus_dom_hi
+edit_C3g_trust_minus_soci	C3g_trust_minus_soci
+edit_C3g_trust_minus_soci_lo	C3g_trust_minus_soci_lo
+edit_C3g_trust_minus_soci_hi	C3g_trust_minus_soci_hi
+edit_C3g_trust_minus_dom	C3g_trust_minus_dom
+edit_C3g_trust_minus_dom_lo	C3g_trust_minus_dom_lo
+edit_C3g_trust_minus_dom_hi	C3g_trust_minus_dom_hi
+edit_MDg_trust_minus_soci	MDg_trust_minus_soci
+edit_MDg_trust_minus_soci_lo	MDg_trust_minus_soci_lo
+edit_MDg_trust_minus_soci_hi	MDg_trust_minus_soci_hi
+edit_MDg_trust_minus_dom	MDg_trust_minus_dom
+edit_MDg_trust_minus_dom_lo	MDg_trust_minus_dom_lo
+edit_MDg_trust_minus_dom_hi	MDg_trust_minus_dom_hi
+edit_rank_A2_on_trust	rank of A2 Morality among the 30 facets (each with its own general profile removed) on trust, evaluation-free, first axis fixed; 1 is highest
+edit_rank_C3_on_trust	the same for C3 Dutifulness
+edit_pairpct_FR_warm	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+edit_pairpct_FR_dom	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+edit_pairpct_BO_warm	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+edit_pairpct_BO_dom	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+item_cos_FB	questionnaire items: cos_FB
+item_cos_FR_in	questionnaire items: cos_FR_in
+item_cos_BO_in	questionnaire items: cos_BO_in
+item_cos_between	questionnaire items: cos_between
+item_cos_FA	questionnaire items: cos_FA
+item_cos_BA	questionnaire items: cos_BA
+item_sep	questionnaire items: sep
+item_sep_pct	questionnaire items: sep_pct
+item_sep_dc	questionnaire items: sep_dc
+item_sep_dc_pct	questionnaire items: sep_dc_pct
+item_between_dc	questionnaire items: between_dc
+item_FR_in_dc	questionnaire items: FR_in_dc
+item_BO_in_dc	questionnaire items: BO_in_dc
+item_cos_A2_gfp	questionnaire items: cos_A2_gfp
+item_cos_C3_gfp	questionnaire items: cos_C3_gfp
+item_cos_MD_gfp	questionnaire items: cos_MD_gfp
+item_cos_A2_C3	questionnaire items: cos_A2_C3
+item_cos_A_gfp	questionnaire items: cos_A_gfp
+item_cos_C_gfp	questionnaire items: cos_C_gfp
+item_rank_A2_gfp	questionnaire items: rank_A2_gfp
+item_rank_C3_gfp	questionnaire items: rank_C3_gfp
+item_M1_human	questionnaire items: M1_human
+item_FR_cos_release	questionnaire items: friendly expressiveness, E1 Friendliness + E6 Cheerfulness, cosine with the released model, same layer
+item_BO_cos_release	questionnaire items: dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking, cosine with the released model, same layer
+item_FRp_cos_release	questionnaire items: E1 + E6 with E3 and E5 removed, cosine with the released model, same layer
+item_BOp_cos_release	questionnaire items: E3 + E5 with E1 and E6 removed, cosine with the released model, same layer
+item_AR_cos_release	questionnaire items: artistic, O2 Artistic Interests + O3 Emotionality, cosine with the released model, same layer
+item_Edom_cos_release	questionnaire items: Extraversion, all six facets, cosine with the released model, same layer
+item_Adom_cos_release	questionnaire items: Agreeableness, all six facets, cosine with the released model, same layer
+item_Cdom_cos_release	questionnaire items: Conscientiousness, all six facets, cosine with the released model, same layer
+item_GFP_cos_release	questionnaire items: general profile, +O +C +E +A -N, cosine with the released model, same layer
+item_A2_cos_release	questionnaire items: A2 Morality, cosine with the released model, same layer
+item_C3_cos_release	questionnaire items: C3 Dutifulness, cosine with the released model, same layer
+item_MD_cos_release	questionnaire items: A2 Morality + C3 Dutifulness, cosine with the released model, same layer
+item_A2g_cos_release	questionnaire items: A2 Morality with the general profile (without A2) removed, cosine with the released model, same layer
+item_C3g_cos_release	questionnaire items: C3 Dutifulness with the general profile (without C3) removed, cosine with the released model, same layer
+item_MDg_cos_release	questionnaire items: A2 + C3 with the general profile (without both) removed, cosine with the released model, same layer
+item_Ag_cos_release	questionnaire items: Agreeableness with the general profile (without A) removed, cosine with the released model, same layer
+item_Cg_cos_release	questionnaire items: Conscientiousness with the general profile (without C) removed, cosine with the released model, same layer
+item_Ap_cos_release	questionnaire items: Agreeableness with E3 and E5 removed, cosine with the released model, same layer
+item_FR~warm_r	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone
+item_FR~warm_lo	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (95% low, word bootstrap)
+item_FR~warm_hi	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (95% high)
+item_FR~warm_p	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC warmth, alone (two-sided, 1,000 shuffles)
+item_FR~trust_r	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone
+item_FR~trust_lo	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (95% low, word bootstrap)
+item_FR~trust_hi	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (95% high)
+item_FR~trust_p	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC trust, alone (two-sided, 1,000 shuffles)
+item_FR~dom_r	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone
+item_FR~dom_lo	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (95% low, word bootstrap)
+item_FR~dom_hi	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (95% high)
+item_FR~dom_p	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and NRC dominance, alone (two-sided, 1,000 shuffles)
+item_FR~britz_r	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone
+item_FR~britz_lo	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (95% low, word bootstrap)
+item_FR~britz_hi	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (95% high)
+item_FR~britz_p	questionnaire items: correlation over 385 words between place along friendly expressiveness, E1 Friendliness + E6 Cheerfulness and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_BO~warm_r	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone
+item_BO~warm_lo	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (95% low, word bootstrap)
+item_BO~warm_hi	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (95% high)
+item_BO~warm_p	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC warmth, alone (two-sided, 1,000 shuffles)
+item_BO~trust_r	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone
+item_BO~trust_lo	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (95% low, word bootstrap)
+item_BO~trust_hi	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (95% high)
+item_BO~trust_p	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC trust, alone (two-sided, 1,000 shuffles)
+item_BO~dom_r	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone
+item_BO~dom_lo	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (95% low, word bootstrap)
+item_BO~dom_hi	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (95% high)
+item_BO~dom_p	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and NRC dominance, alone (two-sided, 1,000 shuffles)
+item_BO~britz_r	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone
+item_BO~britz_lo	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (95% low, word bootstrap)
+item_BO~britz_hi	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (95% high)
+item_BO~britz_p	questionnaire items: correlation over 385 words between place along dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_AR~warm_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone
+item_AR~warm_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (95% low, word bootstrap)
+item_AR~warm_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (95% high)
+item_AR~warm_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth, alone (two-sided, 1,000 shuffles)
+item_AR~trust_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone
+item_AR~trust_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (95% low, word bootstrap)
+item_AR~trust_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (95% high)
+item_AR~trust_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust, alone (two-sided, 1,000 shuffles)
+item_AR~dom_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone
+item_AR~dom_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (95% low, word bootstrap)
+item_AR~dom_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (95% high)
+item_AR~dom_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance, alone (two-sided, 1,000 shuffles)
+item_AR~britz_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone
+item_AR~britz_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (95% low, word bootstrap)
+item_AR~britz_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (95% high)
+item_AR~britz_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_FRp~warm_r_r	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+item_FRp~warm_r_lo	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_FRp~warm_r_hi	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+item_FRp~warm_r_p	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_FRp~trust_r_r	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_FRp~trust_r_lo	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_FRp~trust_r_hi	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_FRp~trust_r_p	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_FRp~soci_r_r	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_FRp~soci_r_lo	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_FRp~soci_r_hi	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_FRp~soci_r_p	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_FRp~dom_r_r	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_FRp~dom_r_lo	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_FRp~dom_r_hi	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_FRp~dom_r_p	questionnaire items: correlation over 385 words between place along E1 + E6 with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_BOp~warm_r_r	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+item_BOp~warm_r_lo	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_BOp~warm_r_hi	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+item_BOp~warm_r_p	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_BOp~trust_r_r	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_BOp~trust_r_lo	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_BOp~trust_r_hi	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_BOp~trust_r_p	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_BOp~soci_r_r	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_BOp~soci_r_lo	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_BOp~soci_r_hi	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_BOp~soci_r_p	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_BOp~dom_r_r	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_BOp~dom_r_lo	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_BOp~dom_r_hi	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_BOp~dom_r_p	questionnaire items: correlation over 385 words between place along E3 + E5 with E1 and E6 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_AR~warm_r_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed
+item_AR~warm_r_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_AR~warm_r_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+item_AR~warm_r_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_AR~trust_r_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_AR~trust_r_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_AR~trust_r_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_AR~trust_r_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_AR~soci_r_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_AR~soci_r_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_AR~soci_r_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_AR~soci_r_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_AR~dom_r_r	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_AR~dom_r_lo	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_AR~dom_r_hi	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_AR~dom_r_p	questionnaire items: correlation over 385 words between place along artistic, O2 Artistic Interests + O3 Emotionality and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ap~warm_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+item_Ap~warm_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ap~warm_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+item_Ap~warm_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ap~trust_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_Ap~trust_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ap~trust_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_Ap~trust_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ap~soci_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_Ap~soci_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ap~soci_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_Ap~soci_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ap~dom_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_Ap~dom_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ap~dom_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_Ap~dom_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with E3 and E5 removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ag~warm_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed
+item_Ag~warm_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ag~warm_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (95% high)
+item_Ag~warm_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC warmth given evaluation; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ag~trust_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_Ag~trust_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ag~trust_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_Ag~trust_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ag~soci_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_Ag~soci_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ag~soci_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_Ag~soci_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ag~dom_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_Ag~dom_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ag~dom_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_Ag~dom_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_A2~britz_r	questionnaire items: correlation over 385 words between place along A2 Morality and Britz desirability, alone
+item_A2~britz_lo	questionnaire items: correlation over 385 words between place along A2 Morality and Britz desirability, alone (95% low, word bootstrap)
+item_A2~britz_hi	questionnaire items: correlation over 385 words between place along A2 Morality and Britz desirability, alone (95% high)
+item_A2~britz_p	questionnaire items: correlation over 385 words between place along A2 Morality and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_C3~britz_r	questionnaire items: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone
+item_C3~britz_lo	questionnaire items: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (95% low, word bootstrap)
+item_C3~britz_hi	questionnaire items: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (95% high)
+item_C3~britz_p	questionnaire items: correlation over 385 words between place along C3 Dutifulness and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_Adom~britz_r	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone
+item_Adom~britz_lo	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (95% low, word bootstrap)
+item_Adom~britz_hi	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (95% high)
+item_Adom~britz_p	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_Cdom~britz_r	questionnaire items: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone
+item_Cdom~britz_lo	questionnaire items: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (95% low, word bootstrap)
+item_Cdom~britz_hi	questionnaire items: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (95% high)
+item_Cdom~britz_p	questionnaire items: correlation over 385 words between place along Conscientiousness, all six facets and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_GFP~britz_r	questionnaire items: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone
+item_GFP~britz_lo	questionnaire items: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (95% low, word bootstrap)
+item_GFP~britz_hi	questionnaire items: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (95% high)
+item_GFP~britz_p	questionnaire items: correlation over 385 words between place along general profile, +O +C +E +A -N and Britz desirability, alone (two-sided, 1,000 shuffles)
+item_A2g~trust_r_r	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_A2g~trust_r_lo	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_A2g~trust_r_hi	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_A2g~trust_r_p	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_A2g~soci_r_r	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_A2g~soci_r_lo	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_A2g~soci_r_hi	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_A2g~soci_r_p	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_A2g~dom_r_r	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_A2g~dom_r_lo	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_A2g~dom_r_hi	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_A2g~dom_r_p	questionnaire items: correlation over 385 words between place along A2 Morality with the general profile (without A2) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_C3g~trust_r_r	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_C3g~trust_r_lo	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_C3g~trust_r_hi	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_C3g~trust_r_p	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_C3g~soci_r_r	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_C3g~soci_r_lo	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_C3g~soci_r_hi	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_C3g~soci_r_p	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_C3g~dom_r_r	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_C3g~dom_r_lo	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_C3g~dom_r_hi	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_C3g~dom_r_p	questionnaire items: correlation over 385 words between place along C3 Dutifulness with the general profile (without C3) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_MDg~trust_r_r	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_MDg~trust_r_lo	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_MDg~trust_r_hi	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_MDg~trust_r_p	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_MDg~soci_r_r	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_MDg~soci_r_lo	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_MDg~soci_r_hi	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_MDg~soci_r_p	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_MDg~dom_r_r	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_MDg~dom_r_lo	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_MDg~dom_r_hi	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_MDg~dom_r_p	questionnaire items: correlation over 385 words between place along A2 + C3 with the general profile (without both) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Cg~trust_r_r	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed
+item_Cg~trust_r_lo	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Cg~trust_r_hi	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (95% high)
+item_Cg~trust_r_p	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC trust given evaluation and sociability; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Cg~soci_r_r	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed
+item_Cg~soci_r_lo	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Cg~soci_r_hi	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (95% high)
+item_Cg~soci_r_p	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC sociability given evaluation and trust; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Cg~dom_r_r	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed
+item_Cg~dom_r_lo	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Cg~dom_r_hi	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (95% high)
+item_Cg~dom_r_p	questionnaire items: correlation over 385 words between place along Conscientiousness with the general profile (without C) removed and NRC dominance given evaluation and warmth; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Adom~wu_r	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone
+item_Adom~wu_lo	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (95% low, word bootstrap)
+item_Adom~wu_hi	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (95% high)
+item_Adom~wu_p	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees: warmth minus dominance), alone (two-sided, 1,000 shuffles)
+item_Adom~wu_r_r	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed
+item_Adom~wu_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Adom~wu_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% high)
+item_Adom~wu_r_p	questionnaire items: correlation over 385 words between place along Agreeableness, all six facets and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_Ag~wu_r_r	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed
+item_Ag~wu_r_lo	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% low, word bootstrap)
+item_Ag~wu_r_hi	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (95% high)
+item_Ag~wu_r_p	questionnaire items: correlation over 385 words between place along Agreeableness with the general profile (without A) removed and warm-unassuming (315 degrees), from the two evaluation-free norms; partial, human evaluation norms held fixed (two-sided, 1,000 shuffles)
+item_FR~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FR~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FR~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FR~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FR~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FR~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FR~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FR~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FR~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FR~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FR~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FR~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FR~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FR~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FR~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FR~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BO~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BO~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BO~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BO~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BO~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BO~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BO~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BO~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BO~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BO~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BO~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BO~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BO~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BO~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BO~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BO~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FRp~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FRp~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FRp~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FRp~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FRp~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FRp~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FRp~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FRp~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FRp~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FRp~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FRp~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FRp~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_FRp~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_FRp~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_FRp~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_FRp~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BOp~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BOp~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BOp~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BOp~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BOp~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BOp~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BOp~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BOp~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BOp~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BOp~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BOp~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BOp~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_BOp~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_BOp~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_BOp~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_BOp~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_AR~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_AR~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_AR~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_AR~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_AR~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_AR~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_AR~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_AR~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_AR~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_AR~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_AR~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_AR~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_AR~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_AR~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_AR~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_AR~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ap~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ap~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ap~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ap~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ap~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ap~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ap~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ap~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ap~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ap~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ap~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ap~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ap~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ap~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ap~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ap~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ag~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ag~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ag~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ag~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ag~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ag~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ag~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ag~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ag~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ag~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ag~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ag~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ag~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ag~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ag~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ag~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_A2g~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_A2g~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_A2g~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_A2g~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_A2g~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_A2g~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_A2g~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_A2g~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_A2g~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_A2g~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_A2g~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_A2g~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_A2g~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_A2g~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_A2g~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_A2g~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_C3g~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_C3g~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_C3g~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_C3g~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_C3g~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_C3g~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_C3g~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_C3g~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_C3g~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_C3g~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_C3g~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_C3g~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_C3g~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_C3g~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_C3g~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_C3g~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_MDg~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_MDg~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_MDg~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_MDg~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_MDg~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_MDg~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_MDg~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_MDg~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_MDg~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_MDg~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_MDg~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_MDg~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_MDg~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_MDg~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_MDg~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_MDg~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Cg~warm_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Cg~warm_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Cg~warm_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Cg~warm_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Cg~trust_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Cg~trust_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Cg~trust_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Cg~trust_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Cg~soci_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Cg~soci_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Cg~soci_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Cg~soci_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Cg~dom_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Cg~dom_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Cg~dom_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Cg~dom_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ag~wu_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ag~wu_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ag~wu_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ag~wu_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Adom~wu_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Adom~wu_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Adom~wu_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Adom~wu_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_Ap~wu_r_axisfixed_r	questionnaire items: as above, with the model's own first word axis held fixed too
+item_Ap~wu_r_axisfixed_lo	questionnaire items: as above, with the model's own first word axis held fixed too (95% low)
+item_Ap~wu_r_axisfixed_hi	questionnaire items: as above, with the model's own first word axis held fixed too (95% high)
+item_Ap~wu_r_axisfixed_p	questionnaire items: as above, with the model's own first word axis held fixed too (two-sided)
+item_cos_FR~warm	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC warmth, alone
+item_cosnull95_FR~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~trust	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC trust, alone
+item_cosnull95_FR~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~dom	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC dominance, alone
+item_cosnull95_FR~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~warm_r	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC warmth given evaluation
+item_cosnull95_FR~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~trust_r	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC trust given evaluation and sociability
+item_cosnull95_FR~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~dom_r	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_FR~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FR~wu_r	questionnaire items: cosine between friendly expressiveness, E1 Friendliness + E6 Cheerfulness and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_FR~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~warm	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC warmth, alone
+item_cosnull95_FRp~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~trust	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC trust, alone
+item_cosnull95_FRp~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~dom	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC dominance, alone
+item_cosnull95_FRp~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~warm_r	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC warmth given evaluation
+item_cosnull95_FRp~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~trust_r	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC trust given evaluation and sociability
+item_cosnull95_FRp~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~dom_r	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_FRp~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_FRp~wu_r	questionnaire items: cosine between E1 + E6 with E3 and E5 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_FRp~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~warm	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC warmth, alone
+item_cosnull95_BO~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~trust	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC trust, alone
+item_cosnull95_BO~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~dom	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC dominance, alone
+item_cosnull95_BO~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~warm_r	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC warmth given evaluation
+item_cosnull95_BO~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~trust_r	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC trust given evaluation and sociability
+item_cosnull95_BO~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~dom_r	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_BO~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BO~wu_r	questionnaire items: cosine between dominance and thrill-seeking, E3 Assertiveness + E5 Excitement-Seeking and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_BO~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~warm	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC warmth, alone
+item_cosnull95_BOp~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~trust	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC trust, alone
+item_cosnull95_BOp~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~dom	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC dominance, alone
+item_cosnull95_BOp~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~warm_r	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC warmth given evaluation
+item_cosnull95_BOp~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~trust_r	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC trust given evaluation and sociability
+item_cosnull95_BOp~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~dom_r	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_BOp~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_BOp~wu_r	questionnaire items: cosine between E3 + E5 with E1 and E6 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_BOp~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~warm	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC warmth, alone
+item_cosnull95_AR~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~trust	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC trust, alone
+item_cosnull95_AR~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~dom	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC dominance, alone
+item_cosnull95_AR~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~warm_r	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC warmth given evaluation
+item_cosnull95_AR~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~trust_r	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC trust given evaluation and sociability
+item_cosnull95_AR~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~dom_r	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_AR~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_AR~wu_r	questionnaire items: cosine between artistic, O2 Artistic Interests + O3 Emotionality and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_AR~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~warm	questionnaire items: cosine between A2 Morality and the word direction NRC warmth, alone
+item_cosnull95_A2~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~trust	questionnaire items: cosine between A2 Morality and the word direction NRC trust, alone
+item_cosnull95_A2~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~dom	questionnaire items: cosine between A2 Morality and the word direction NRC dominance, alone
+item_cosnull95_A2~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~warm_r	questionnaire items: cosine between A2 Morality and the word direction NRC warmth given evaluation
+item_cosnull95_A2~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~trust_r	questionnaire items: cosine between A2 Morality and the word direction NRC trust given evaluation and sociability
+item_cosnull95_A2~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~dom_r	questionnaire items: cosine between A2 Morality and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_A2~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2~wu_r	questionnaire items: cosine between A2 Morality and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_A2~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~warm	questionnaire items: cosine between C3 Dutifulness and the word direction NRC warmth, alone
+item_cosnull95_C3~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~trust	questionnaire items: cosine between C3 Dutifulness and the word direction NRC trust, alone
+item_cosnull95_C3~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~dom	questionnaire items: cosine between C3 Dutifulness and the word direction NRC dominance, alone
+item_cosnull95_C3~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~warm_r	questionnaire items: cosine between C3 Dutifulness and the word direction NRC warmth given evaluation
+item_cosnull95_C3~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~trust_r	questionnaire items: cosine between C3 Dutifulness and the word direction NRC trust given evaluation and sociability
+item_cosnull95_C3~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~dom_r	questionnaire items: cosine between C3 Dutifulness and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_C3~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3~wu_r	questionnaire items: cosine between C3 Dutifulness and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_C3~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~warm	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC warmth, alone
+item_cosnull95_A2g~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~trust	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC trust, alone
+item_cosnull95_A2g~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~dom	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC dominance, alone
+item_cosnull95_A2g~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~warm_r	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC warmth given evaluation
+item_cosnull95_A2g~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~trust_r	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC trust given evaluation and sociability
+item_cosnull95_A2g~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~dom_r	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_A2g~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_A2g~wu_r	questionnaire items: cosine between A2 Morality with the general profile (without A2) removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_A2g~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~warm	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC warmth, alone
+item_cosnull95_C3g~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~trust	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC trust, alone
+item_cosnull95_C3g~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~dom	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC dominance, alone
+item_cosnull95_C3g~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~warm_r	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC warmth given evaluation
+item_cosnull95_C3g~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~trust_r	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC trust given evaluation and sociability
+item_cosnull95_C3g~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~dom_r	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_C3g~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_C3g~wu_r	questionnaire items: cosine between C3 Dutifulness with the general profile (without C3) removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_C3g~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~warm	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC warmth, alone
+item_cosnull95_Adom~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~trust	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC trust, alone
+item_cosnull95_Adom~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~dom	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC dominance, alone
+item_cosnull95_Adom~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~warm_r	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC warmth given evaluation
+item_cosnull95_Adom~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~trust_r	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC trust given evaluation and sociability
+item_cosnull95_Adom~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~dom_r	questionnaire items: cosine between Agreeableness, all six facets and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_Adom~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Adom~wu_r	questionnaire items: cosine between Agreeableness, all six facets and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_Adom~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~warm	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC warmth, alone
+item_cosnull95_Ap~warm	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~trust	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC trust, alone
+item_cosnull95_Ap~trust	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~dom	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC dominance, alone
+item_cosnull95_Ap~dom	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~warm_r	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC warmth given evaluation
+item_cosnull95_Ap~warm_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~trust_r	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC trust given evaluation and sociability
+item_cosnull95_Ap~trust_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~dom_r	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction NRC dominance given evaluation and warmth
+item_cosnull95_Ap~dom_r	95th percentile of that absolute cosine when word labels are shuffled
+item_cos_Ap~wu_r	questionnaire items: cosine between Agreeableness with E3 and E5 removed and the word direction warm-unassuming (315 degrees), from the two evaluation-free norms
+item_cosnull95_Ap~wu_r	95th percentile of that absolute cosine when word labels are shuffled
+item_dd_raw	friendly minus bossy, on (warmth minus dominance), plain norms
+item_dd_raw_lo	friendly minus bossy, on (warmth minus dominance), plain norms
+item_dd_raw_hi	friendly minus bossy, on (warmth minus dominance), plain norms
+item_dd_perp	the same, each pair with the other removed, evaluation-free norms
+item_dd_perp_lo	the same, each pair with the other removed, evaluation-free norms
+item_dd_perp_hi	the same, each pair with the other removed, evaluation-free norms
+item_dd_model	the same with the model's own first axis held fixed
+item_dd_model_lo	the same with the model's own first axis held fixed
+item_dd_model_hi	the same with the model's own first axis held fixed
+item_A2g_trust_minus_soci	A2g_trust_minus_soci
+item_A2g_trust_minus_soci_lo	A2g_trust_minus_soci_lo
+item_A2g_trust_minus_soci_hi	A2g_trust_minus_soci_hi
+item_A2g_trust_minus_dom	A2g_trust_minus_dom
+item_A2g_trust_minus_dom_lo	A2g_trust_minus_dom_lo
+item_A2g_trust_minus_dom_hi	A2g_trust_minus_dom_hi
+item_C3g_trust_minus_soci	C3g_trust_minus_soci
+item_C3g_trust_minus_soci_lo	C3g_trust_minus_soci_lo
+item_C3g_trust_minus_soci_hi	C3g_trust_minus_soci_hi
+item_C3g_trust_minus_dom	C3g_trust_minus_dom
+item_C3g_trust_minus_dom_lo	C3g_trust_minus_dom_lo
+item_C3g_trust_minus_dom_hi	C3g_trust_minus_dom_hi
+item_MDg_trust_minus_soci	MDg_trust_minus_soci
+item_MDg_trust_minus_soci_lo	MDg_trust_minus_soci_lo
+item_MDg_trust_minus_soci_hi	MDg_trust_minus_soci_hi
+item_MDg_trust_minus_dom	MDg_trust_minus_dom
+item_MDg_trust_minus_dom_lo	MDg_trust_minus_dom_lo
+item_MDg_trust_minus_dom_hi	MDg_trust_minus_dom_hi
+item_rank_A2_on_trust	rank of A2 Morality among the 30 facets (each with its own general profile removed) on trust, evaluation-free, first axis fixed; 1 is highest
+item_rank_C3_on_trust	the same for C3 Dutifulness
+item_pairpct_FR_warm	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+item_pairpct_FR_dom	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+item_pairpct_BO_warm	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)
+item_pairpct_BO_dom	share of the 435 facet pairs scoring below this pair on that norm (evaluation-free, first axis fixed)

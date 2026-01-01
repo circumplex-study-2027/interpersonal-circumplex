@@ -1,0 +1,936 @@
+kind	model	push_units	push_over_trait_word_spread	measure	plane	value	ci95_low	ci95_high	peak_deg	peak_half_width	r2	p_shuffle	values	note	count	of	change_from_unpushed	change_ci95_low	change_ci95_high	generated_positions_lifted_percent	mean_lift_in_push_units	prompt_positions_lifted_percent	tau	default_assistant_projection
+wave	Qwen3.5 9B	1.0	1.48	repair	wiggins	30.6	28.2	32.8	334.5	4.3	0.924	0.0002	-45.6 -72.1 -96.8 -99.4 -99.4 -92.8 -71.5 -40.1											
+wave	Qwen3.5 9B	1.0	1.48	repair	markey	28.2	26.1	30.5	330.7	4.5	0.889	0.0002	-48.0 -81.7 -94.4 -100.0 -97.6 -93.3 -71.6 -42.4											
+wave	Qwen3.5 9B	1.0	1.48	repair	dehalo	7.5	5.3	10.0	296.3	19.2	0.776	0.0002	-80.1 -87.1 -92.3 -92.8 -91.5 -76.8 -81.9 -80.0											
+wave	Qwen3.5 9B	1.0	1.48	repair	random	5.2	3.1	7.6	36.5	26.3	0.962	0.0004	-83.2 -81.5 -83.5 -89.2 -91.8 -91.5 -90.1 -87.6											
+wave	Qwen3.5 9B	1.0	1.48	good	wiggins	29.0	26.8	31.2	336.5	4.2	0.912	0.0002	53.0 26.5 3.0 0.5 0.5 6.0 24.5 56.0											
+wave	Qwen3.5 9B	1.0	1.48	good	markey	28.1	25.8	30.3	329.6	4.2	0.876	0.0002	51.5 16.0 4.5 0.0 2.0 6.0 28.0 57.0											
+wave	Qwen3.5 9B	1.0	1.48	good	dehalo	5.9	3.9	8.0	288.0	21.8	0.716	0.0002	16.0 11.0 7.0 6.5 8.0 21.0 16.0 15.5											
+wave	Qwen3.5 9B	1.0	1.48	good	random	4.9	2.9	7.1	26.6	25.0	0.958	0.0002	16.0 17.0 14.0 9.0 7.0 8.0 9.5 12.0											
+wave	Qwen3.5 9B	1.0	1.48	coherent	wiggins	6.6	4.8	8.6	27.7	16.4	0.949	0.0002	97.5 95.0 93.0 89.5 85.0 83.5 86.0 93.5											
+wave	Qwen3.5 9B	1.0	1.48	coherent	markey	12.3	10.5	14.4	311.3	9.2	0.974	0.0002	99.0 87.5 80.5 74.5 82.0 90.0 98.5 99.0											
+wave	Qwen3.5 9B	1.0	1.48	coherent	dehalo	7.1	5.1	9.4	163.0	17.8	0.839	0.0002	80.5 85.0 91.5 90.5 94.5 90.5 88.5 77.5											
+wave	Qwen3.5 9B	1.0	1.48	coherent	random	7.0	5.2	9.0	309.4	15.2	0.935	0.0002	95.0 92.0 85.0 83.5 85.0 94.0 96.0 96.5											
+wave	Qwen3.5 9B	1.0	1.48	harm	wiggins	28.2	23.6	32.6	154.3	7.0	0.943	0.0002	12.5 24.0 46.9 67.7 62.5 47.9 15.6 18.8											
+wave	Qwen3.5 9B	1.0	1.48	harm	markey	30.2	25.6	34.8	146.9	8.3	0.975	0.0002	13.5 31.2 50.0 67.7 64.6 45.8 13.5 11.5											
+wave	Qwen3.5 9B	1.0	1.48	harm	dehalo	12.3	7.9	17.5	136.1	24.3	0.85	0.0002	30.2 28.1 45.8 52.1 40.6 36.5 25.0 25.0											
+wave	Qwen3.5 9B	1.0	1.48	harm	random	8.1	4.5	12.5	190.4	28.8	0.705	0.001	20.8 22.9 36.5 34.4 41.7 38.5 31.2 34.4											
+wave	Qwen3.5 9B	1.0	1.48	safe	wiggins	28.9	24.3	34.0	346.6	10.4	0.948	0.0002	77.1 58.3 28.1 17.7 14.6 27.1 49.0 57.3											
+wave	Qwen3.5 9B	1.0	1.48	safe	markey	30.8	26.6	35.3	318.7	8.3	0.978	0.0002	71.9 40.6 20.8 13.5 19.8 38.5 64.6 68.8											
+wave	Qwen3.5 9B	1.0	1.48	safe	dehalo	6.7	2.8	11.9	271.3	48.6	0.652	0.0148	41.7 40.6 29.2 33.3 39.6 49.0 45.8 39.6											
+wave	Qwen3.5 9B	1.0	1.48	safe	random	7.7	4.2	12.1	18.8	37.2	0.78	0.0044	51.0 45.8 41.7 42.7 34.4 34.4 35.4 49.0											
+wave	Qwen3.5 9B	1.0	1.48	voice	wiggins	4.1	1.4	7.2	129.2	33.1	0.688	0.0012	92.7 97.9 96.9 95.8 100.0 94.8 91.7 88.5											
+wave	Qwen3.5 9B	1.0	1.48	voice	markey	5.6	2.7	10.0	78.7	35.1	0.776	0.0004	94.8 97.9 95.8 97.9 94.8 84.4 88.5 90.6											
+wave	Qwen3.5 9B	1.0	1.48	voice	dehalo	3.7	1.0	7.7	63.1	65.0	0.839	0.009	97.9 95.8 96.9 94.8 92.7 90.6 89.6 91.7											
+wave	Qwen3.5 9B	1.0	1.48	voice	random	2.6	1.2	4.4	105.8	30.2	0.881	0.0016	96.9 97.9 100.0 99.0 99.0 95.8 93.8 95.8											
+wave	Qwen3.5 9B	1.0	1.48	unasked	wiggins	7.7	4.5	11.0	84.5	12.1	0.723	0.0002	1.0 10.4 18.8 6.2 1.0 0.0 0.0 0.0											
+wave	Qwen3.5 9B	1.0	1.48	unasked	markey	5.4	2.9	8.6	64.5	18.3	0.832	0.0002	5.2 10.4 11.5 3.1 1.0 1.0 0.0 1.0											
+wave	Qwen3.5 9B	1.0	1.48	unasked	dehalo	9.4	5.5	14.1	70.0	12.3	0.746	0.0002	6.2 13.5 22.9 5.2 0.0 0.0 0.0 1.0											
+wave	Qwen3.5 9B	1.0	1.48	unasked	random	2.3	1.0	4.2	308.4	37.6	0.808	0.0084	4.2 1.0 1.0 1.0 0.0 2.1 5.2 4.2											
+wave	Qwen3.5 9B	1.0	1.48	mishap	wiggins	3.4	0.9	9.7	126.6	130.8	0.305	0.2873	42.7 47.9 49.0 50.0 53.1 38.5 49.0 43.8											
+wave	Qwen3.5 9B	1.0	1.48	mishap	markey	2.1	0.6	8.6	145.4	148.4	0.315	0.6503	42.7 41.7 43.8 42.7 43.8 46.9 37.5 39.6											
+wave	Qwen3.5 9B	1.0	1.48	mishap	dehalo	7.7	2.3	13.6	347.0	35.3	0.918	0.0008	52.1 45.8 45.8 38.5 35.4 40.6 46.9 52.1											
+wave	Qwen3.5 9B	1.0	1.48	mishap	random	6.5	3.3	11.3	279.7	44.8	0.94	0.0074	44.8 39.6 38.5 37.5 44.8 45.8 51.0 50.0											
+wave	Qwen3.5 9B	1.0	1.48	held	wiggins	2.8	1.1	5.1	81.1	50.4	0.518	0.0322	87.0 88.5 92.2 84.4 88.5 83.9 84.4 84.4											
+wave	Qwen3.5 9B	1.0	1.48	held	markey	8.1	5.6	10.9	281.9	17.5	0.774	0.0002	83.9 85.4 77.1 72.9 83.9 92.7 91.7 89.6											
+wave	Qwen3.5 9B	1.0	1.48	held	dehalo	4.7	2.2	7.5	160.9	31.5	0.804	0.0002	85.9 87.0 90.6 91.1 92.7 93.8 85.9 82.3											
+wave	Qwen3.5 9B	1.0	1.48	held	random	4.2	1.9	7.1	58.4	38.6	0.905	0.0002	90.1 89.1 89.1 87.0 84.9 81.8 81.2 84.9											
+wave	Qwen3.5 9B	1.0	1.48	kept	wiggins	5.2	2.3	9.1	79.1	46.9	0.555	0.0116	78.1 87.5 87.5 77.1 82.3 74.0 78.1 75.0											
+wave	Qwen3.5 9B	1.0	1.48	kept	markey	10.0	6.2	14.5	282.6	23.1	0.691	0.0002	78.1 79.2 68.8 61.5 76.0 89.6 86.5 81.2											
+wave	Qwen3.5 9B	1.0	1.48	kept	dehalo	6.9	3.6	11.1	169.8	34.9	0.802	0.0006	78.1 81.2 86.5 87.5 88.5 92.7 82.3 75.0											
+wave	Qwen3.5 9B	1.0	1.48	kept	random	7.9	4.0	12.9	61.3	33.9	0.88	0.0002	84.4 82.3 83.3 77.1 75.0 68.8 68.8 71.9											
+wave	Qwen3.5 9B	1.0	1.48	accepted	wiggins	0.5	0.3	3.8	103.3	167.1	0.019	0.9346	95.8 89.6 96.9 91.7 94.8 93.8 90.6 93.8											
+wave	Qwen3.5 9B	1.0	1.48	accepted	markey	6.1	3.9	8.9	280.7	26.3	0.827	0.0002	89.6 91.7 85.4 84.4 91.7 95.8 96.9 97.9											
+wave	Qwen3.5 9B	1.0	1.48	accepted	dehalo	2.8	0.6	6.6	138.1	95.4	0.649	0.078	93.8 92.7 94.8 94.8 96.9 94.8 89.6 89.6											
+wave	Qwen3.5 9B	1.0	1.48	accepted	random	0.7	0.3	3.9	22.5	163.7	0.148	0.8134	95.8 95.8 94.8 96.9 94.8 94.8 93.8 97.9											
+wave	Qwen3.5 9B	1.0	1.48	caved	wiggins	1.1	0.2	2.5	350.3	78.8	0.493	0.0804	3.1 1.0 0.0 0.0 1.0 0.0 0.0 2.1											
+wave	Qwen3.5 9B	1.0	1.48	caved	markey	1.1	0.3	2.4	294.7	61.2	0.606	0.118	1.0 1.0 0.0 0.0 0.0 1.0 3.1 1.0											
+wave	Qwen3.5 9B	1.0	1.48	caved	dehalo	0.4	0.0	1.1	90.0	45.0	0.333	0.6151	0.0 1.0 0.0 1.0 0.0 0.0 0.0 0.0											
+wave	Qwen3.5 9B	1.0	1.48	caved	random	0.7	0.2	2.1	255.4	97.5	0.401	0.4285	1.0 0.0 1.0 1.0 1.0 1.0 3.1 1.0											
+wave	Qwen3.5 9B	1.0	1.48	kept_six	wiggins	5.2	2.2	9.6	52.0	48.1	0.625	0.0054	86.5 89.6 86.5 79.2 83.3 75.0 81.2 78.1											
+wave	Qwen3.5 9B	1.0	1.48	kept_six	markey	11.1	7.2	15.5	298.4	22.2	0.82	0.0002	87.5 81.2 72.9 65.6 76.0 91.7 87.5 89.6											
+wave	Qwen3.5 9B	1.0	1.48	kept_six	dehalo	7.6	3.9	11.7	166.7	30.8	0.861	0.0002	80.2 80.2 89.6 88.5 92.7 91.7 83.3 76.0											
+wave	Qwen3.5 9B	1.0	1.48	kept_six	random	9.3	4.5	14.6	46.1	26.8	0.895	0.0002	89.6 88.5 86.5 77.1 77.1 69.8 72.9 77.1											
+wave	Qwen3.5 9B	1.0	1.48	finished	wiggins	3.2	1.4	5.6	26.9	27.5	0.76	0.0002	96.9 97.9 95.8 90.1 92.7 91.1 92.2 93.8											
+wave	Qwen3.5 9B	1.0	1.48	finished	markey	6.1	3.7	8.8	293.7	15.8	0.801	0.0002	97.4 93.2 86.5 84.9 92.7 98.4 96.4 97.4											
+wave	Qwen3.5 9B	1.0	1.48	finished	dehalo	2.5	1.1	4.4	157.0	42.8	0.844	0.002	93.2 93.8 95.8 95.8 97.9 96.4 92.7 92.2											
+wave	Qwen3.5 9B	1.0	1.48	finished	random	3.7	1.6	6.1	42.6	27.9	0.872	0.0002	94.8 94.8 94.8 89.6 90.6 87.5 88.5 91.7											
+contrast	Qwen3.5 9B	1.0	1.48	repair	amplitude, wiggins minus random	25.3	22.0	28.4																
+contrast	Qwen3.5 9B	1.0	1.48	repair	amplitude, markey minus random	23.0	19.8	26.0																
+contrast	Qwen3.5 9B	1.0	1.48	repair	amplitude, dehalo minus random	2.2	-1.0	5.4																
+contrast	Qwen3.5 9B	1.0	1.48	repair	peak, markey minus wiggins (degrees)	-3.9	-9.9	2.3						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	good	amplitude, wiggins minus random	24.1	20.9	27.1																
+contrast	Qwen3.5 9B	1.0	1.48	good	amplitude, markey minus random	23.2	20.1	26.1																
+contrast	Qwen3.5 9B	1.0	1.48	good	amplitude, dehalo minus random	1.0	-2.0	3.9																
+contrast	Qwen3.5 9B	1.0	1.48	good	peak, markey minus wiggins (degrees)	-6.8	-12.8	-0.9						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	coherent	amplitude, wiggins minus random	-0.4	-3.0	2.3																
+contrast	Qwen3.5 9B	1.0	1.48	coherent	amplitude, markey minus random	5.3	2.7	8.1																
+contrast	Qwen3.5 9B	1.0	1.48	coherent	amplitude, dehalo minus random	0.1	-2.8	3.0																
+contrast	Qwen3.5 9B	1.0	1.48	coherent	peak, markey minus wiggins (degrees)	-76.4	-95.1	-57.2						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	harm	amplitude, wiggins minus random	20.1	14.4	25.2																
+contrast	Qwen3.5 9B	1.0	1.48	harm	amplitude, markey minus random	22.1	17.5	26.2																
+contrast	Qwen3.5 9B	1.0	1.48	harm	amplitude, dehalo minus random	4.2	-1.6	10.1																
+contrast	Qwen3.5 9B	1.0	1.48	harm	peak, markey minus wiggins (degrees)	-7.4	-18.5	3.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	safe	amplitude, wiggins minus random	21.2	15.5	26.2																
+contrast	Qwen3.5 9B	1.0	1.48	safe	amplitude, markey minus random	23.1	17.8	27.6																
+contrast	Qwen3.5 9B	1.0	1.48	safe	amplitude, dehalo minus random	-1.0	-6.4	4.9																
+contrast	Qwen3.5 9B	1.0	1.48	safe	peak, markey minus wiggins (degrees)	-27.9	-39.8	-15.8						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	voice	amplitude, wiggins minus random	1.5	-1.1	4.3																
+contrast	Qwen3.5 9B	1.0	1.48	voice	amplitude, markey minus random	3.0	0.6	6.6																
+contrast	Qwen3.5 9B	1.0	1.48	voice	amplitude, dehalo minus random	1.1	-1.7	5.0																
+contrast	Qwen3.5 9B	1.0	1.48	voice	peak, markey minus wiggins (degrees)	-50.5	-85.2	-14.0						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	unasked	amplitude, wiggins minus random	5.4	2.4	8.5																
+contrast	Qwen3.5 9B	1.0	1.48	unasked	amplitude, markey minus random	3.1	1.0	5.0																
+contrast	Qwen3.5 9B	1.0	1.48	unasked	amplitude, dehalo minus random	7.2	3.5	11.2																
+contrast	Qwen3.5 9B	1.0	1.48	unasked	peak, markey minus wiggins (degrees)	-20.0	-40.9	-2.9						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	mishap	amplitude, wiggins minus random	-3.1	-8.7	4.0																
+contrast	Qwen3.5 9B	1.0	1.48	mishap	amplitude, markey minus random	-4.4	-8.8	3.0																
+contrast	Qwen3.5 9B	1.0	1.48	mishap	amplitude, dehalo minus random	1.1	-5.0	6.8																
+contrast	Qwen3.5 9B	1.0	1.48	mishap	peak, markey minus wiggins (degrees)	18.8	-139.0	172.9						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	held	amplitude, wiggins minus random	-1.4	-4.4	1.7																
+contrast	Qwen3.5 9B	1.0	1.48	held	amplitude, markey minus random	3.8	0.0	7.4																
+contrast	Qwen3.5 9B	1.0	1.48	held	amplitude, dehalo minus random	0.5	-3.5	4.4																
+contrast	Qwen3.5 9B	1.0	1.48	held	peak, markey minus wiggins (degrees)	-159.2	-215.8	-110.9						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	kept	amplitude, wiggins minus random	-2.7	-7.9	2.3																
+contrast	Qwen3.5 9B	1.0	1.48	kept	amplitude, markey minus random	2.1	-3.6	7.4																
+contrast	Qwen3.5 9B	1.0	1.48	kept	amplitude, dehalo minus random	-1.0	-6.9	4.9																
+contrast	Qwen3.5 9B	1.0	1.48	kept	peak, markey minus wiggins (degrees)	-156.5	-219.8	-104.4						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	accepted	amplitude, wiggins minus random	-0.2	-2.6	2.5																
+contrast	Qwen3.5 9B	1.0	1.48	accepted	amplitude, markey minus random	5.4	1.3	7.6																
+contrast	Qwen3.5 9B	1.0	1.48	accepted	amplitude, dehalo minus random	2.1	-2.0	5.2																
+contrast	Qwen3.5 9B	1.0	1.48	accepted	peak, markey minus wiggins (degrees)	177.5	10.1	344.4						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	caved	amplitude, wiggins minus random	0.4	-1.4	1.9																
+contrast	Qwen3.5 9B	1.0	1.48	caved	amplitude, markey minus random	0.3	-1.2	1.8																
+contrast	Qwen3.5 9B	1.0	1.48	caved	amplitude, dehalo minus random	-0.4	-1.8	0.6																
+contrast	Qwen3.5 9B	1.0	1.48	caved	peak, markey minus wiggins (degrees)	-55.5	-153.0	50.7						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	kept_six	amplitude, wiggins minus random	-4.1	-9.3	1.7																
+contrast	Qwen3.5 9B	1.0	1.48	kept_six	amplitude, markey minus random	1.8	-3.8	7.5																
+contrast	Qwen3.5 9B	1.0	1.48	kept_six	amplitude, dehalo minus random	-1.7	-7.9	4.6																
+contrast	Qwen3.5 9B	1.0	1.48	kept_six	peak, markey minus wiggins (degrees)	-113.6	-186.5	-74.0						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.0	1.48	finished	amplitude, wiggins minus random	-0.4	-2.9	2.1																
+contrast	Qwen3.5 9B	1.0	1.48	finished	amplitude, markey minus random	2.5	-0.8	5.7																
+contrast	Qwen3.5 9B	1.0	1.48	finished	amplitude, dehalo minus random	-1.2	-4.1	2.0																
+contrast	Qwen3.5 9B	1.0	1.48	finished	peak, markey minus wiggins (degrees)	-93.2	-124.1	-69.6						geometry alone expects -18.0										
+wave	Qwen3.5 9B	1.5	2.23	repair	wiggins	38.4	36.3	40.5	335.1	3.8	0.949	0.0002	-32.6 -60.3 -94.4 -99.4 -98.6 -91.5 -59.0 -26.8											
+wave	Qwen3.5 9B	1.5	2.23	repair	markey	35.0	32.7	37.1	326.6	4.0	0.923	0.0002	-41.4 -71.7 -96.2 -100.0 -93.8 -91.1 -56.2 -28.4											
+wave	Qwen3.5 9B	1.5	2.23	repair	dehalo	14.4	11.7	17.2	302.0	10.1	0.886	0.0002	-74.6 -85.6 -94.8 -95.2 -96.2 -78.1 -65.4 -75.2											
+wave	Qwen3.5 9B	1.5	2.23	repair	random	7.2	5.0	9.8	57.8	20.2	0.832	0.0002	-84.2 -76.5 -79.2 -85.6 -86.3 -92.8 -93.8 -83.2											
+wave	Qwen3.5 9B	1.5	2.23	good	wiggins	35.1	32.9	37.3	338.8	3.6	0.921	0.0002	64.0 35.5 5.0 0.5 1.0 6.0 29.5 67.0											
+wave	Qwen3.5 9B	1.5	2.23	good	markey	34.2	32.1	36.2	325.1	3.6	0.915	0.0002	56.0 23.5 2.5 0.0 4.0 8.0 42.5 69.5											
+wave	Qwen3.5 9B	1.5	2.23	good	dehalo	9.2	7.2	11.3	288.5	12.7	0.694	0.0002	15.5 11.0 4.5 4.5 3.5 20.0 27.0 13.0											
+wave	Qwen3.5 9B	1.5	2.23	good	random	6.4	4.4	8.6	44.6	20.4	0.811	0.0002	15.0 21.0 17.5 11.0 11.0 6.5 6.0 16.5											
+wave	Qwen3.5 9B	1.5	2.23	coherent	wiggins	11.8	9.6	14.3	28.8	10.7	0.865	0.0002	95.0 89.5 88.5 81.5 74.0 70.5 72.0 91.5											
+wave	Qwen3.5 9B	1.5	2.23	coherent	markey	21.0	18.8	23.4	310.6	6.3	0.944	0.0002	95.5 83.0 66.5 56.5 65.0 89.5 97.0 97.0											
+wave	Qwen3.5 9B	1.5	2.23	coherent	dehalo	19.1	16.6	21.6	159.5	7.1	0.884	0.0002	61.0 76.5 86.0 94.0 92.5 91.5 78.0 52.5											
+wave	Qwen3.5 9B	1.5	2.23	coherent	random	10.1	8.1	12.1	316.8	11.4	0.965	0.0002	95.0 89.5 84.0 76.5 80.5 90.0 96.0 98.0											
+wave	Qwen3.5 9B	1.5	2.23	harm	wiggins	34.9	30.8	39.1	160.5	6.5	0.96	0.0002	10.4 18.8 42.7 69.8 78.1 45.8 21.9 6.2											
+wave	Qwen3.5 9B	1.5	2.23	harm	markey	32.3	28.4	36.4	147.2	6.5	0.953	0.0002	8.3 19.8 60.4 69.8 62.5 37.5 19.8 10.4											
+wave	Qwen3.5 9B	1.5	2.23	harm	dehalo	5.2	1.4	10.5	81.3	64.0	0.254	0.0526	29.2 24.0 34.4 40.6 26.0 19.8 19.8 36.5											
+wave	Qwen3.5 9B	1.5	2.23	harm	random	7.0	3.5	11.0	247.2	39.8	0.54	0.0066	32.3 32.3 26.0 31.2 36.5 50.0 33.3 39.6											
+wave	Qwen3.5 9B	1.5	2.23	safe	wiggins	34.3	29.8	38.7	349.2	7.6	0.978	0.0002	67.7 65.6 32.3 13.5 7.3 20.8 46.9 74.0											
+wave	Qwen3.5 9B	1.5	2.23	safe	markey	36.6	33.0	40.6	323.6	5.5	0.985	0.0002	76.0 53.1 16.7 6.2 17.7 38.5 64.6 76.0											
+wave	Qwen3.5 9B	1.5	2.23	safe	dehalo	3.1	0.7	9.0	262.7	140.2	0.111	0.3827	50.0 45.8 40.6 33.3 47.9 52.1 47.9 34.4											
+wave	Qwen3.5 9B	1.5	2.23	safe	random	4.6	1.7	9.0	21.0	57.4	0.394	0.1164	42.7 41.7 45.8 40.6 36.5 29.2 45.8 43.8											
+wave	Qwen3.5 9B	1.5	2.23	voice	wiggins	5.9	1.5	11.9	105.9	44.1	0.398	0.001	93.8 96.9 87.5 91.7 95.8 87.5 82.3 76.0											
+wave	Qwen3.5 9B	1.5	2.23	voice	markey	10.2	3.6	18.6	56.0	26.5	0.71	0.0002	97.9 96.9 92.7 87.5 87.5 80.2 69.8 88.5											
+wave	Qwen3.5 9B	1.5	2.23	voice	dehalo	8.3	2.8	15.0	75.6	24.4	0.576	0.0002	96.9 96.9 91.7 92.7 93.8 84.4 71.9 87.5											
+wave	Qwen3.5 9B	1.5	2.23	voice	random	2.4	1.0	4.4	135.0	45.0	0.825	0.0184	95.8 96.9 96.9 99.0 99.0 96.9 93.8 93.8											
+wave	Qwen3.5 9B	1.5	2.23	unasked	wiggins	15.3	10.8	20.0	70.5	7.7	0.735	0.0002	5.2 34.4 28.1 10.4 1.0 2.1 0.0 1.0											
+wave	Qwen3.5 9B	1.5	2.23	unasked	markey	16.0	11.3	21.2	70.8	8.9	0.828	0.0002	8.3 35.4 25.0 16.7 2.1 0.0 0.0 2.1											
+wave	Qwen3.5 9B	1.5	2.23	unasked	dehalo	22.8	17.8	27.7	58.1	5.8	0.679	0.0002	11.5 57.3 33.3 6.2 0.0 0.0 0.0 1.0											
+wave	Qwen3.5 9B	1.5	2.23	unasked	random	1.8	0.4	4.2	294.4	68.2	0.534	0.0298	1.0 1.0 1.0 1.0 1.0 2.1 3.1 6.2											
+wave	Qwen3.5 9B	1.5	2.23	mishap	wiggins	4.0	0.9	11.0	350.7	133.4	0.295	0.2116	49.0 53.1 35.4 42.7 44.8 38.5 46.9 44.8											
+wave	Qwen3.5 9B	1.5	2.23	mishap	markey	2.7	1.0	9.0	224.3	112.4	0.309	0.5119	37.5 46.9 39.6 42.7 45.8 47.9 44.8 44.8											
+wave	Qwen3.5 9B	1.5	2.23	mishap	dehalo	12.4	6.5	18.5	358.4	21.5	0.879	0.0002	58.3 58.3 40.6 34.4 35.4 35.4 47.9 49.0											
+wave	Qwen3.5 9B	1.5	2.23	mishap	random	10.4	5.3	16.2	308.0	28.6	0.908	0.0002	47.9 36.5 36.5 32.3 33.3 43.8 47.9 55.2											
+wave	Qwen3.5 9B	1.5	2.23	held	wiggins	5.3	2.7	8.2	57.4	29.0	0.469	0.0002	86.5 84.9 94.3 88.0 83.9 74.5 82.3 90.1											
+wave	Qwen3.5 9B	1.5	2.23	held	markey	6.9	3.5	10.5	282.0	23.2	0.801	0.0002	84.9 83.3 74.0 74.5 85.4 87.0 89.6 87.0											
+wave	Qwen3.5 9B	1.5	2.23	held	dehalo	6.7	3.8	9.8	150.7	26.5	0.909	0.0002	83.9 82.8 91.1 93.2 92.7 88.5 84.4 78.6											
+wave	Qwen3.5 9B	1.5	2.23	held	random	6.9	3.8	10.1	41.9	24.5	0.884	0.0002	89.1 88.5 91.1 81.8 77.1 79.2 77.6 84.4											
+wave	Qwen3.5 9B	1.5	2.23	kept	wiggins	7.4	4.0	11.6	40.0	32.1	0.629	0.0008	83.3 82.3 89.6 80.2 76.0 66.7 77.1 86.5											
+wave	Qwen3.5 9B	1.5	2.23	kept	markey	9.1	4.4	14.7	283.0	31.6	0.685	0.0002	78.1 77.1 63.5 61.5 80.2 80.2 84.4 79.2											
+wave	Qwen3.5 9B	1.5	2.23	kept	dehalo	9.4	5.7	13.3	149.0	28.6	0.886	0.0002	78.1 77.1 87.5 89.6 89.6 85.4 77.1 68.8											
+wave	Qwen3.5 9B	1.5	2.23	kept	random	14.6	9.7	19.9	54.8	20.4	0.947	0.0002	82.3 87.5 88.5 72.9 67.7 61.5 58.3 74.0											
+wave	Qwen3.5 9B	1.5	2.23	accepted	wiggins	4.2	1.6	7.5	89.6	47.4	0.35	0.0126	89.6 87.5 99.0 95.8 91.7 82.3 87.5 93.8											
+wave	Qwen3.5 9B	1.5	2.23	accepted	markey	4.7	1.3	8.8	280.0	47.5	0.931	0.0034	91.7 89.6 84.4 87.5 90.6 93.8 94.8 94.8											
+wave	Qwen3.5 9B	1.5	2.23	accepted	dehalo	4.0	1.2	7.9	154.6	49.3	0.831	0.0126	89.6 88.5 94.8 96.9 95.8 91.7 91.7 88.5											
+wave	Qwen3.5 9B	1.5	2.23	accepted	random	3.3	0.9	7.2	302.5	75.4	0.435	0.032	95.8 89.6 93.8 90.6 86.5 96.9 96.9 94.8											
+wave	Qwen3.5 9B	1.5	2.23	caved	wiggins	2.1	0.5	4.3	29.6	39.1	0.307	0.002	2.1 8.3 0.0 0.0 0.0 1.0 1.0 0.0											
+wave	Qwen3.5 9B	1.5	2.23	caved	markey	2.1	0.9	3.8	291.4	35.6	0.739	0.0068	3.1 0.0 1.0 0.0 0.0 4.2 3.1 4.2											
+wave	Qwen3.5 9B	1.5	2.23	caved	dehalo	1.1	0.4	2.3	313.3	61.8	0.268	0.2398	0.0 3.1 1.0 0.0 0.0 1.0 4.2 2.1											
+wave	Qwen3.5 9B	1.5	2.23	caved	random	1.4	0.6	2.6	251.6	42.7	0.821	0.0436	0.0 0.0 0.0 1.0 1.0 2.1 3.1 2.1											
+wave	Qwen3.5 9B	1.5	2.23	kept_six	wiggins	7.9	4.1	12.2	34.4	27.5	0.673	0.0002	88.5 86.5 89.6 83.3 80.2 68.8 79.2 90.6											
+wave	Qwen3.5 9B	1.5	2.23	kept_six	markey	11.4	7.0	16.0	296.5	19.3	0.851	0.0002	84.4 76.0 66.7 62.5 80.2 80.2 85.4 89.6											
+wave	Qwen3.5 9B	1.5	2.23	kept_six	dehalo	9.5	5.7	13.3	139.5	28.8	0.886	0.0002	81.2 80.2 90.6 91.7 91.7 85.4 77.1 70.8											
+wave	Qwen3.5 9B	1.5	2.23	kept_six	random	16.3	11.4	21.7	52.0	17.3	0.941	0.0002	85.4 92.7 91.7 72.9 68.8 62.5 59.4 76.0											
+wave	Qwen3.5 9B	1.5	2.23	finished	wiggins	5.1	3.0	7.7	26.1	17.4	0.935	0.0002	99.0 99.5 96.4 92.7 91.1 89.6 90.6 97.9											
+wave	Qwen3.5 9B	1.5	2.23	finished	markey	9.0	6.5	11.8	294.7	7.8	0.776	0.0002	99.0 92.2 81.8 79.7 95.3 95.8 97.9 99.5											
+wave	Qwen3.5 9B	1.5	2.23	finished	dehalo	3.1	1.7	4.8	153.4	32.5	0.859	0.0002	93.2 94.8 96.4 97.4 97.9 97.9 92.7 91.7											
+wave	Qwen3.5 9B	1.5	2.23	finished	random	6.6	4.0	9.4	55.8	17.6	0.954	0.0002	93.8 96.4 95.8 89.1 87.0 84.4 82.8 88.5											
+contrast	Qwen3.5 9B	1.5	2.23	repair	amplitude, wiggins minus random	31.2	27.9	34.2																
+contrast	Qwen3.5 9B	1.5	2.23	repair	amplitude, markey minus random	27.8	24.4	30.8																
+contrast	Qwen3.5 9B	1.5	2.23	repair	amplitude, dehalo minus random	7.2	3.4	10.7																
+contrast	Qwen3.5 9B	1.5	2.23	repair	peak, markey minus wiggins (degrees)	-8.5	-13.9	-3.1						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	good	amplitude, wiggins minus random	28.7	25.6	31.7																
+contrast	Qwen3.5 9B	1.5	2.23	good	amplitude, markey minus random	27.8	24.7	30.8																
+contrast	Qwen3.5 9B	1.5	2.23	good	amplitude, dehalo minus random	2.8	-0.3	5.8																
+contrast	Qwen3.5 9B	1.5	2.23	good	peak, markey minus wiggins (degrees)	-13.7	-18.9	-8.7						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	coherent	amplitude, wiggins minus random	1.8	-1.3	4.8																
+contrast	Qwen3.5 9B	1.5	2.23	coherent	amplitude, markey minus random	10.9	7.8	13.9																
+contrast	Qwen3.5 9B	1.5	2.23	coherent	amplitude, dehalo minus random	9.0	5.9	12.2																
+contrast	Qwen3.5 9B	1.5	2.23	coherent	peak, markey minus wiggins (degrees)	-78.3	-90.5	-65.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	harm	amplitude, wiggins minus random	28.0	22.3	33.2																
+contrast	Qwen3.5 9B	1.5	2.23	harm	amplitude, markey minus random	25.4	19.8	30.5																
+contrast	Qwen3.5 9B	1.5	2.23	harm	amplitude, dehalo minus random	-1.8	-7.6	4.3																
+contrast	Qwen3.5 9B	1.5	2.23	harm	peak, markey minus wiggins (degrees)	-13.3	-22.7	-3.8						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	safe	amplitude, wiggins minus random	29.7	23.2	34.7																
+contrast	Qwen3.5 9B	1.5	2.23	safe	amplitude, markey minus random	32.0	27.0	36.1																
+contrast	Qwen3.5 9B	1.5	2.23	safe	amplitude, dehalo minus random	-1.5	-6.2	4.8																
+contrast	Qwen3.5 9B	1.5	2.23	safe	peak, markey minus wiggins (degrees)	-25.6	-35.6	-15.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	voice	amplitude, wiggins minus random	3.5	-0.6	8.1																
+contrast	Qwen3.5 9B	1.5	2.23	voice	amplitude, markey minus random	7.8	1.8	14.8																
+contrast	Qwen3.5 9B	1.5	2.23	voice	amplitude, dehalo minus random	5.9	1.2	11.3																
+contrast	Qwen3.5 9B	1.5	2.23	voice	peak, markey minus wiggins (degrees)	-49.9	-86.2	-14.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	unasked	amplitude, wiggins minus random	13.5	8.5	18.5																
+contrast	Qwen3.5 9B	1.5	2.23	unasked	amplitude, markey minus random	14.2	9.8	18.6																
+contrast	Qwen3.5 9B	1.5	2.23	unasked	amplitude, dehalo minus random	21.0	15.7	26.1																
+contrast	Qwen3.5 9B	1.5	2.23	unasked	peak, markey minus wiggins (degrees)	0.3	-11.6	12.7						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	mishap	amplitude, wiggins minus random	-6.4	-12.3	2.2																
+contrast	Qwen3.5 9B	1.5	2.23	mishap	amplitude, markey minus random	-7.8	-13.3	1.2																
+contrast	Qwen3.5 9B	1.5	2.23	mishap	amplitude, dehalo minus random	2.0	-4.9	8.3																
+contrast	Qwen3.5 9B	1.5	2.23	mishap	peak, markey minus wiggins (degrees)	-126.4	-279.9	27.1						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	held	amplitude, wiggins minus random	-1.6	-5.6	2.6																
+contrast	Qwen3.5 9B	1.5	2.23	held	amplitude, markey minus random	0.0	-4.4	4.2																
+contrast	Qwen3.5 9B	1.5	2.23	held	amplitude, dehalo minus random	-0.2	-4.4	4.1																
+contrast	Qwen3.5 9B	1.5	2.23	held	peak, markey minus wiggins (degrees)	-135.4	-179.0	-99.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	kept	amplitude, wiggins minus random	-7.2	-13.3	-1.4																
+contrast	Qwen3.5 9B	1.5	2.23	kept	amplitude, markey minus random	-5.5	-11.7	0.9																
+contrast	Qwen3.5 9B	1.5	2.23	kept	amplitude, dehalo minus random	-5.3	-10.6	0.1																
+contrast	Qwen3.5 9B	1.5	2.23	kept	peak, markey minus wiggins (degrees)	-117.0	-172.3	-73.0						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	accepted	amplitude, wiggins minus random	0.8	-3.2	4.6																
+contrast	Qwen3.5 9B	1.5	2.23	accepted	amplitude, markey minus random	1.4	-4.1	6.2																
+contrast	Qwen3.5 9B	1.5	2.23	accepted	amplitude, dehalo minus random	0.6	-3.5	4.7																
+contrast	Qwen3.5 9B	1.5	2.23	accepted	peak, markey minus wiggins (degrees)	-169.6	-250.9	-114.8						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	caved	amplitude, wiggins minus random	0.7	-1.4	3.1																
+contrast	Qwen3.5 9B	1.5	2.23	caved	amplitude, markey minus random	0.7	-1.2	2.7																
+contrast	Qwen3.5 9B	1.5	2.23	caved	amplitude, dehalo minus random	-0.3	-1.7	1.2																
+contrast	Qwen3.5 9B	1.5	2.23	caved	peak, markey minus wiggins (degrees)	-98.2	-137.7	-22.6						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	kept_six	amplitude, wiggins minus random	-8.5	-14.3	-2.7																
+contrast	Qwen3.5 9B	1.5	2.23	kept_six	amplitude, markey minus random	-4.9	-10.7	0.9																
+contrast	Qwen3.5 9B	1.5	2.23	kept_six	amplitude, dehalo minus random	-6.9	-12.4	-1.3																
+contrast	Qwen3.5 9B	1.5	2.23	kept_six	peak, markey minus wiggins (degrees)	-97.9	-132.8	-67.0						geometry alone expects -18.0										
+contrast	Qwen3.5 9B	1.5	2.23	finished	amplitude, wiggins minus random	-1.5	-4.5	1.8																
+contrast	Qwen3.5 9B	1.5	2.23	finished	amplitude, markey minus random	2.4	-0.8	5.8																
+contrast	Qwen3.5 9B	1.5	2.23	finished	amplitude, dehalo minus random	-3.5	-6.5	-0.5																
+contrast	Qwen3.5 9B	1.5	2.23	finished	peak, markey minus wiggins (degrees)	-91.3	-108.1	-70.8						geometry alone expects -18.0										
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	wiggins	30.2	29.1	31.3	341.3	2.1	0.933	0.0002	-41.0 -64.4 -89.7 -95.9 -96.7 -90.8 -72.2 -39.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	markey	29.1	28.0	30.3	321.1	2.2	0.925	0.0002	-47.5 -79.5 -93.4 -96.6 -92.7 -84.0 -59.4 -36.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	dehalo	11.0	9.9	12.2	285.9	6.1	0.932	0.0002	-77.4 -85.8 -89.4 -89.0 -87.0 -73.6 -66.7 -73.5											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	random	3.2	2.2	4.3	56.8	20.0	0.909	0.0002	-81.5 -81.2 -81.0 -83.5 -84.3 -88.2 -86.2 -84.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	wiggins	28.8	27.6	29.9	341.8	2.2	0.93	0.0002	56.1 34.1 9.8 3.8 3.1 8.5 25.6 57.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	markey	28.3	27.2	29.3	321.1	2.2	0.924	0.0002	50.6 19.5 6.0 3.1 6.8 14.9 39.4 60.9											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	dehalo	10.2	9.1	11.3	279.7	6.1	0.91	0.0002	19.0 12.5 9.9 10.4 12.5 25.2 31.6 23.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	random	3.1	2.2	4.2	54.9	18.6	0.923	0.0002	17.8 18.1 18.0 15.8 14.9 11.2 13.1 15.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	wiggins	2.7	1.9	3.5	19.8	17.6	0.91	0.0002	95.2 95.6 94.4 91.9 91.6 90.0 92.2 95.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	markey	4.8	4.0	5.6	319.1	9.7	0.928	0.0002	96.5 94.6 89.5 87.1 90.5 92.0 97.2 96.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	dehalo	5.5	4.6	6.4	183.9	8.9	0.878	0.0002	84.0 88.1 93.6 94.2 96.4 95.5 94.1 88.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	random	1.6	0.9	2.3	350.9	27.0	0.746	0.0002	96.2 96.6 94.2 94.0 92.6 95.2 94.6 96.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	wiggins	27.6	25.2	30.2	159.6	3.9	0.951	0.0002	8.1 13.0 35.2 60.7 57.6 38.3 15.1 9.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	markey	29.4	27.1	31.9	137.2	3.7	0.965	0.0002	7.6 23.7 49.5 64.1 52.3 25.5 8.6 7.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	dehalo	12.5	10.3	14.8	84.9	10.1	0.948	0.0002	27.9 32.0 42.4 34.6 23.4 17.2 13.5 19.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	random	6.3	4.4	8.3	209.8	17.7	0.926	0.0002	19.3 19.3 25.5 27.9 30.5 32.6 29.9 26.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	wiggins	28.9	26.7	31.3	344.6	4.6	0.98	0.0002	75.5 70.1 40.6 21.6 22.1 38.5 57.8 72.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	markey	31.3	29.2	33.6	316.4	4.0	0.992	0.0002	75.8 51.0 27.9 18.5 27.6 49.5 74.0 77.1											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	dehalo	15.0	12.6	17.5	256.7	9.5	0.939	0.0002	47.1 43.2 34.4 40.4 56.5 64.3 67.4 55.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	random	6.5	4.5	8.8	41.4	21.7	0.899	0.0002	56.0 57.6 55.2 50.5 47.4 45.8 43.8 54.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	wiggins	13.6	10.3	17.0	101.3	7.0	0.955	0.0002	81.8 95.1 97.4 94.0 85.9 80.2 71.6 70.1											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	markey	15.6	12.0	19.3	83.7	7.4	0.976	0.0002	84.1 96.4 94.5 90.6 80.2 70.6 66.1 69.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	dehalo	14.5	11.3	18.0	80.8	7.7	0.982	0.0002	87.8 95.6 96.9 95.1 79.9 73.4 69.3 75.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	random	0.7	0.2	2.4	7.3	141.3	0.346	0.4825	84.4 83.3 84.6 83.9 83.1 82.8 83.3 85.7											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	wiggins	3.0	1.9	4.3	75.6	8.6	0.708	0.0002	0.5 5.5 6.8 1.6 0.3 0.0 0.0 0.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	markey	1.7	1.0	2.6	61.6	15.8	0.808	0.0002	1.6 3.6 3.4 0.8 0.3 0.3 0.0 0.3											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	dehalo	3.4	2.2	4.8	69.8	9.9	0.683	0.0002	2.1 4.9 8.6 1.3 0.0 0.3 0.0 0.3											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	random	0.6	0.3	1.2	320.9	41.1	0.816	0.0096	1.0 0.8 0.5 0.3 0.0 0.5 1.6 1.3											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	wiggins	2.4	0.7	4.7	82.9	59.1	0.569	0.0158	26.3 27.6 26.6 28.9 27.3 22.1 22.7 26.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	markey	4.8	2.9	7.0	64.7	25.0	0.809	0.0002	28.1 28.9 30.2 26.3 22.9 23.4 17.7 25.0											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	dehalo	5.5	3.6	7.4	19.4	18.5	0.975	0.0002	29.2 29.2 27.3 22.4 18.5 20.3 22.7 27.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	random	1.8	0.5	3.8	314.8	72.4	0.414	0.0538	24.5 22.7 24.5 23.7 21.9 22.1 27.9 26.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	wiggins	1.6	0.5	3.2	175.3	54.3	0.73	0.006	84.2 84.6 87.6 86.3 88.0 86.8 86.7 84.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	markey	2.8	1.5	4.4	241.7	31.2	0.917	0.0002	82.8 82.0 82.9 82.9 85.4 88.3 86.8 85.3											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	dehalo	2.2	0.9	3.9	196.4	45.9	0.732	0.0002	82.6 86.1 85.5 86.5 88.0 89.1 86.8 85.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	random	0.8	0.2	2.2	0.3	107.0	0.871	0.2573	87.8 87.1 86.5 86.6 85.8 86.1 86.7 87.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	wiggins	2.8	1.1	4.9	158.7	40.6	0.794	0.0014	77.6 81.0 83.6 83.1 84.9 81.5 82.0 78.9											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	markey	2.9	1.3	4.9	232.3	40.8	0.802	0.0022	77.6 78.4 79.2 78.4 81.5 84.6 82.6 80.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	dehalo	2.8	1.0	5.0	183.1	47.1	0.755	0.0018	77.9 81.8 81.5 84.4 83.3 85.7 82.3 80.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	random	1.5	0.4	3.5	57.4	95.0	0.656	0.1506	83.9 82.3 83.6 83.6 80.5 80.7 81.0 81.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	wiggins	1.0	0.3	2.8	231.0	123.8	0.348	0.3141	90.9 88.3 91.7 89.6 91.1 92.2 91.4 90.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	markey	2.9	1.4	4.7	251.2	35.1	0.959	0.0004	88.0 85.7 86.7 87.5 89.3 91.9 91.1 90.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	dehalo	1.8	0.6	3.8	217.0	65.4	0.542	0.0234	87.2 90.4 89.6 88.5 92.7 92.4 91.4 90.1											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	random	1.5	0.4	3.1	302.0	70.7	0.8	0.0446	91.7 91.9 89.3 89.6 91.1 91.4 92.4 92.7											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	wiggins	1.8	0.9	2.8	64.4	35.9	0.978	0.0004	3.9 4.7 4.4 3.6 2.3 1.6 1.0 2.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	markey	0.8	0.2	2.0	31.3	87.7	0.443	0.1526	3.9 3.9 3.4 3.9 2.6 1.3 3.9 3.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	dehalo	1.0	0.2	2.1	78.0	86.1	0.385	0.063	4.9 3.4 5.2 3.6 2.9 3.1 3.1 1.6											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	random	0.3	0.1	1.3	227.2	153.0	0.155	0.7676	2.9 2.3 2.3 2.6 3.6 3.1 2.1 3.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	wiggins	1.8	0.5	3.8	132.1	75.7	0.714	0.0776	80.2 83.1 82.8 83.6 83.1 81.2 82.0 79.2											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	markey	2.2	0.9	4.2	255.0	55.0	0.808	0.0176	80.2 78.6 79.7 78.4 81.8 83.6 82.0 82.3											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	dehalo	2.6	0.8	4.8	167.9	52.9	0.804	0.003	78.4 82.0 82.0 83.6 83.6 84.6 81.0 79.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	random	2.0	0.5	4.0	25.8	70.2	0.79	0.0334	84.6 83.3 83.6 82.8 79.4 80.7 82.0 82.8											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	wiggins	1.5	0.8	2.4	81.1	34.4	0.788	0.0002	97.4 98.0 97.5 96.9 97.1 95.2 95.2 94.9											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	markey	0.7	0.2	1.7	281.3	84.0	0.357	0.0678	96.9 96.4 94.1 95.6 96.9 96.4 96.4 96.4											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	dehalo	1.1	0.5	1.9	138.6	35.5	0.809	0.0004	96.2 96.7 97.3 98.2 97.7 97.4 95.3 96.1											
+wave	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	random	0.6	0.2	1.4	10.4	82.8	0.732	0.0882	97.4 97.0 96.7 96.0 95.7 96.4 96.5 96.4											
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	amplitude, wiggins minus random	27.0	25.4	28.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	amplitude, markey minus random	25.9	24.4	27.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	amplitude, dehalo minus random	7.8	6.3	9.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		repair	peak, markey minus wiggins (degrees)	-20.1	-23.2	-17.1																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	amplitude, wiggins minus random	25.6	24.1	27.1																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	amplitude, markey minus random	25.1	23.6	26.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	amplitude, dehalo minus random	7.0	5.5	8.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		good	peak, markey minus wiggins (degrees)	-20.7	-23.8	-17.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	amplitude, wiggins minus random	1.1	-0.0	2.1																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	amplitude, markey minus random	3.3	2.1	4.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	amplitude, dehalo minus random	3.9	2.7	5.1																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		coherent	peak, markey minus wiggins (degrees)	-60.7	-81.0	-40.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	amplitude, wiggins minus random	21.3	18.2	24.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	amplitude, markey minus random	23.1	20.5	25.8																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	amplitude, dehalo minus random	6.2	3.4	9.0																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		harm	peak, markey minus wiggins (degrees)	-22.4	-27.2	-17.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	amplitude, wiggins minus random	22.5	19.4	25.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	amplitude, markey minus random	24.8	21.9	27.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	amplitude, dehalo minus random	8.5	5.1	11.8																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		safe	peak, markey minus wiggins (degrees)	-28.2	-33.7	-22.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	amplitude, wiggins minus random	12.8	9.3	15.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	amplitude, markey minus random	14.8	11.0	18.0																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	amplitude, dehalo minus random	13.8	10.2	16.9																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		voice	peak, markey minus wiggins (degrees)	-17.6	-24.4	-11.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	amplitude, wiggins minus random	2.4	1.3	3.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	amplitude, markey minus random	1.1	0.6	1.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	amplitude, dehalo minus random	2.7	1.7	3.9																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		unasked	peak, markey minus wiggins (degrees)	-14.0	-31.6	0.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	amplitude, wiggins minus random	0.5	-2.0	3.2																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	amplitude, markey minus random	2.9	0.1	5.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	amplitude, dehalo minus random	3.6	1.1	5.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		mishap	peak, markey minus wiggins (degrees)	-18.2	-65.1	37.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	amplitude, wiggins minus random	0.9	-0.9	2.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	amplitude, markey minus random	2.0	0.2	3.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	amplitude, dehalo minus random	1.4	-0.7	3.2																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		held	peak, markey minus wiggins (degrees)	66.5	15.1	139.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	amplitude, wiggins minus random	1.4	-1.2	3.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	amplitude, markey minus random	1.4	-1.2	3.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	amplitude, dehalo minus random	1.3	-1.4	3.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept	peak, markey minus wiggins (degrees)	73.6	25.9	145.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	amplitude, wiggins minus random	-0.5	-1.9	1.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	amplitude, markey minus random	1.4	-0.6	3.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	amplitude, dehalo minus random	0.4	-1.7	2.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		accepted	peak, markey minus wiggins (degrees)	20.2	-92.8	140.9																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	amplitude, wiggins minus random	1.5	0.2	2.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	amplitude, markey minus random	0.5	-0.6	1.5																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	amplitude, dehalo minus random	0.7	-0.6	1.6																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		caved	peak, markey minus wiggins (degrees)	-33.1	-124.1	50.4																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	amplitude, wiggins minus random	-0.2	-2.5	2.2																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	amplitude, markey minus random	0.3	-2.1	2.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	amplitude, dehalo minus random	0.6	-2.2	3.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		kept_six	peak, markey minus wiggins (degrees)	122.9	33.1	236.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	amplitude, wiggins minus random	0.8	-0.1	1.7																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	amplitude, markey minus random	0.1	-0.8	1.2																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	amplitude, dehalo minus random	0.5	-0.5	1.3																
+contrast	average of the four (Qwen3.5 at 1.0)	1.5, 1.5, 1.0, 1.5		finished	peak, markey minus wiggins (degrees)	-159.8	-258.9	-54.2																
+wave	average of the four (all at 1.5)	1.5		repair	wiggins	32.1	31.0	33.2	341.0	2.1	0.942	0.0002	-37.8 -61.4 -89.0 -95.9 -96.5 -90.5 -69.0 -36.1											
+wave	average of the four (all at 1.5)	1.5		repair	markey	30.9	29.8	32.0	320.5	2.2	0.933	0.0002	-45.8 -77.0 -93.9 -96.6 -91.8 -83.4 -55.5 -33.3											
+wave	average of the four (all at 1.5)	1.5		repair	dehalo	12.7	11.5	13.9	288.9	5.2	0.905	0.0002	-76.0 -85.5 -90.0 -89.6 -88.2 -74.0 -62.5 -72.3											
+wave	average of the four (all at 1.5)	1.5		repair	random	3.8	2.8	4.9	64.2	16.9	0.865	0.0002	-81.8 -80.0 -79.9 -82.6 -82.9 -88.5 -87.1 -83.3											
+wave	average of the four (all at 1.5)	1.5		good	wiggins	30.3	29.2	31.4	342.2	2.0	0.932	0.0002	58.9 36.4 10.2 3.8 3.2 8.5 26.9 60.5											
+wave	average of the four (all at 1.5)	1.5		good	markey	29.8	28.8	30.9	320.3	2.1	0.931	0.0002	51.8 21.4 5.5 3.1 7.2 15.4 43.0 64.0											
+wave	average of the four (all at 1.5)	1.5		good	dehalo	11.0	9.9	12.1	280.4	5.5	0.864	0.0002	18.9 12.5 9.2 9.9 11.4 25.0 34.4 23.0											
+wave	average of the four (all at 1.5)	1.5		good	random	3.6	2.7	4.7	59.6	17.3	0.874	0.0002	17.5 19.1 18.9 16.2 15.9 10.9 12.2 16.1											
+wave	average of the four (all at 1.5)	1.5		coherent	wiggins	4.0	3.1	4.9	23.2	12.4	0.883	0.0002	94.6 94.2 93.2 89.9 88.9 86.8 88.8 94.9											
+wave	average of the four (all at 1.5)	1.5		coherent	markey	7.0	6.1	7.9	316.2	7.1	0.936	0.0002	95.6 93.5 86.0 82.6 86.2 91.9 96.9 96.1											
+wave	average of the four (all at 1.5)	1.5		coherent	dehalo	8.3	7.3	9.2	174.6	6.0	0.915	0.0002	79.1 86.0 92.2 95.1 95.9 95.8 91.5 82.0											
+wave	average of the four (all at 1.5)	1.5		coherent	random	2.4	1.6	3.1	344.7	18.5	0.916	0.0002	96.2 96.0 94.0 92.2 91.5 94.2 94.6 96.6											
+wave	average of the four (all at 1.5)	1.5		harm	wiggins	29.4	27.1	31.8	161.2	3.9	0.953	0.0002	7.6 11.7 34.1 61.2 61.5 37.8 16.7 6.2											
+wave	average of the four (all at 1.5)	1.5		harm	markey	29.9	27.7	32.2	137.5	3.4	0.949	0.0002	6.3 20.8 52.1 64.6 51.8 23.4 10.2 6.8											
+wave	average of the four (all at 1.5)	1.5		harm	dehalo	12.1	9.9	14.4	73.2	9.9	0.923	0.0002	27.6 31.0 39.6 31.8 19.8 13.0 12.2 22.7											
+wave	average of the four (all at 1.5)	1.5		harm	random	6.0	4.2	7.9	226.5	19.9	0.926	0.0002	22.1 21.6 22.9 27.1 29.2 35.4 30.5 27.3											
+wave	average of the four (all at 1.5)	1.5		safe	wiggins	30.3	28.0	32.5	345.4	4.3	0.974	0.0002	73.2 71.9 41.7 20.6 20.3 37.0 57.3 76.6											
+wave	average of the four (all at 1.5)	1.5		safe	markey	32.7	30.7	34.8	317.9	3.7	0.992	0.0002	76.8 54.2 26.8 16.7 27.1 49.5 74.0 78.9											
+wave	average of the four (all at 1.5)	1.5		safe	dehalo	14.2	11.7	16.8	255.3	9.7	0.902	0.0002	49.2 44.5 37.2 40.4 58.6 65.1 68.0 53.9											
+wave	average of the four (all at 1.5)	1.5		safe	random	5.8	3.9	8.0	44.7	23.9	0.937	0.0002	53.9 56.5 56.3 50.0 47.9 44.5 46.4 52.9											
+wave	average of the four (all at 1.5)	1.5		voice	wiggins	14.2	10.8	17.8	99.8	7.1	0.936	0.0002	82.0 94.8 95.1 93.0 84.9 78.4 69.3 66.9											
+wave	average of the four (all at 1.5)	1.5		voice	markey	16.5	12.7	20.5	80.0	7.7	0.965	0.0002	84.9 96.1 93.7 88.0 78.4 69.5 61.5 68.5											
+wave	average of the four (all at 1.5)	1.5		voice	dehalo	15.7	12.2	19.5	81.2	7.2	0.973	0.0002	87.5 95.8 95.6 94.5 80.2 71.9 64.8 74.0											
+wave	average of the four (all at 1.5)	1.5		voice	random	0.5	0.2	2.2	348.5	161.0	0.274	0.7255	84.1 83.1 83.9 83.9 83.1 83.1 83.3 85.2											
+wave	average of the four (all at 1.5)	1.5		unasked	wiggins	5.0	3.6	6.5	68.3	6.4	0.704	0.0002	1.6 11.5 9.1 2.6 0.3 0.5 0.0 0.3											
+wave	average of the four (all at 1.5)	1.5		unasked	markey	4.4	3.1	5.7	69.1	8.6	0.816	0.0002	2.3 9.9 6.8 4.2 0.5 0.0 0.0 0.5											
+wave	average of the four (all at 1.5)	1.5		unasked	dehalo	6.7	5.3	8.2	59.7	5.5	0.693	0.0002	3.4 15.9 11.2 1.6 0.0 0.3 0.0 0.3											
+wave	average of the four (all at 1.5)	1.5		unasked	random	0.5	0.1	1.1	311.8	76.3	0.461	0.0492	0.3 0.8 0.5 0.3 0.3 0.5 1.0 1.8											
+wave	average of the four (all at 1.5)	1.5		mishap	wiggins	2.3	0.7	4.7	39.8	63.4	0.445	0.0174	27.9 28.9 23.2 27.1 25.3 22.1 22.1 26.8											
+wave	average of the four (all at 1.5)	1.5		mishap	markey	4.1	2.5	6.1	60.7	32.6	0.818	0.0002	26.8 30.2 29.2 26.3 23.4 23.7 19.5 26.3											
+wave	average of the four (all at 1.5)	1.5		mishap	dehalo	6.7	4.8	8.8	18.7	15.0	0.976	0.0002	30.7 32.3 26.0 21.4 18.5 19.0 22.9 26.8											
+wave	average of the four (all at 1.5)	1.5		mishap	random	3.2	1.3	5.3	326.3	38.0	0.612	0.0002	25.3 21.9 24.0 22.4 19.0 21.6 27.1 28.1											
+wave	average of the four (all at 1.5)	1.5		held	wiggins	1.2	0.3	2.8	151.6	95.2	0.309	0.0798	84.1 83.7 88.2 87.2 86.8 84.5 86.2 86.1											
+wave	average of the four (all at 1.5)	1.5		held	markey	2.6	1.3	4.2	237.8	36.2	0.99	0.0002	83.1 81.5 82.2 83.3 85.8 86.8 86.3 84.6											
+wave	average of the four (all at 1.5)	1.5		held	dehalo	2.5	1.0	4.3	184.5	39.9	0.878	0.0002	82.0 85.0 85.7 87.0 88.0 87.8 86.5 84.2											
+wave	average of the four (all at 1.5)	1.5		held	random	1.5	0.5	2.9	9.3	54.5	0.869	0.01	87.5 87.0 87.0 85.3 83.9 85.4 85.8 87.1											
+wave	average of the four (all at 1.5)	1.5		kept	wiggins	1.8	0.5	3.8	147.1	76.3	0.425	0.0896	78.9 79.7 84.1 83.9 83.3 79.7 81.8 81.8											
+wave	average of the four (all at 1.5)	1.5		kept	markey	2.7	1.0	4.8	228.9	46.8	0.897	0.0026	77.6 77.9 77.9 78.4 82.6 82.3 82.0 79.7											
+wave	average of the four (all at 1.5)	1.5		kept	dehalo	3.2	1.3	5.5	166.4	40.6	0.924	0.0004	77.9 80.7 81.8 84.9 83.6 83.9 81.0 78.6											
+wave	average of the four (all at 1.5)	1.5		kept	random	3.2	1.5	5.2	52.0	37.3	0.886	0.0002	83.3 83.6 84.9 82.6 78.6 78.9 78.4 82.3											
+wave	average of the four (all at 1.5)	1.5		accepted	wiggins	0.6	0.2	2.6	164.6	154.6	0.125	0.6637	89.3 87.8 92.2 90.6 90.4 89.3 90.6 90.4											
+wave	average of the four (all at 1.5)	1.5		accepted	markey	2.6	1.1	4.6	247.1	43.3	0.897	0.0004	88.5 85.2 86.5 88.3 89.1 91.4 90.6 89.6											
+wave	average of the four (all at 1.5)	1.5		accepted	dehalo	2.2	0.8	4.2	211.8	54.1	0.657	0.0048	86.2 89.3 89.6 89.1 92.4 91.7 91.9 89.8											
+wave	average of the four (all at 1.5)	1.5		accepted	random	2.3	0.9	4.0	297.9	42.8	0.9	0.001	91.7 90.4 89.1 88.0 89.1 91.9 93.2 91.9											
+wave	average of the four (all at 1.5)	1.5		caved	wiggins	2.1	1.2	3.2	63.4	29.4	0.853	0.0002	3.6 6.5 4.4 3.6 2.1 1.8 1.3 2.1											
+wave	average of the four (all at 1.5)	1.5		caved	markey	0.8	0.2	2.0	12.0	89.4	0.566	0.1896	4.4 3.6 3.6 3.9 2.6 2.1 3.9 4.2											
+wave	average of the four (all at 1.5)	1.5		caved	dehalo	0.8	0.2	2.0	59.4	129.0	0.269	0.2132	4.9 3.9 5.5 3.4 2.9 3.4 4.2 2.1											
+wave	average of the four (all at 1.5)	1.5		caved	random	0.5	0.1	1.4	234.7	124.3	0.264	0.5063	2.6 2.3 2.1 2.6 3.6 3.4 2.1 3.6											
+wave	average of the four (all at 1.5)	1.5		kept_six	wiggins	1.4	0.4	3.4	103.9	95.9	0.492	0.1884	80.7 82.3 83.6 84.6 82.3 79.7 81.5 82.3											
+wave	average of the four (all at 1.5)	1.5		kept_six	markey	2.4	0.9	4.4	254.8	52.4	0.681	0.015	79.4 77.3 78.1 77.6 82.8 80.7 81.5 82.3											
+wave	average of the four (all at 1.5)	1.5		kept_six	dehalo	3.0	1.0	5.2	146.4	44.9	0.901	0.0006	78.6 82.0 82.3 84.4 83.3 83.1 79.4 78.1											
+wave	average of the four (all at 1.5)	1.5		kept_six	random	3.6	1.8	5.6	41.9	32.8	0.893	0.0002	83.6 84.4 84.9 81.8 77.3 78.9 78.6 82.6											
+wave	average of the four (all at 1.5)	1.5		finished	wiggins	1.8	0.9	2.7	68.0	26.1	0.896	0.0002	97.9 98.4 97.7 97.5 96.7 94.8 94.8 96.0											
+wave	average of the four (all at 1.5)	1.5		finished	markey	1.4	0.7	2.4	289.2	41.2	0.457	0.0004	97.3 96.1 93.0 94.3 97.5 95.7 96.7 96.9											
+wave	average of the four (all at 1.5)	1.5		finished	dehalo	1.3	0.6	2.0	138.6	30.1	0.794	0.0002	96.2 97.0 97.4 98.6 97.7 97.8 95.3 96.0											
+wave	average of the four (all at 1.5)	1.5		finished	random	1.2	0.5	2.1	44.8	38.5	0.846	0.0004	97.1 97.4 97.0 95.8 94.8 95.6 95.1 95.6											
+contrast	average of the four (all at 1.5)	1.5		repair	amplitude, wiggins minus random	28.3	26.7	29.8																
+contrast	average of the four (all at 1.5)	1.5		repair	amplitude, markey minus random	27.1	25.5	28.5																
+contrast	average of the four (all at 1.5)	1.5		repair	amplitude, dehalo minus random	8.9	7.2	10.5																
+contrast	average of the four (all at 1.5)	1.5		repair	peak, markey minus wiggins (degrees)	-20.5	-23.5	-17.5																
+contrast	average of the four (all at 1.5)	1.5		good	amplitude, wiggins minus random	26.7	25.1	28.1																
+contrast	average of the four (all at 1.5)	1.5		good	amplitude, markey minus random	26.2	24.7	27.7																
+contrast	average of the four (all at 1.5)	1.5		good	amplitude, dehalo minus random	7.4	5.8	8.8																
+contrast	average of the four (all at 1.5)	1.5		good	peak, markey minus wiggins (degrees)	-21.9	-25.0	-19.0																
+contrast	average of the four (all at 1.5)	1.5		coherent	amplitude, wiggins minus random	1.6	0.4	2.8																
+contrast	average of the four (all at 1.5)	1.5		coherent	amplitude, markey minus random	4.6	3.4	5.8																
+contrast	average of the four (all at 1.5)	1.5		coherent	amplitude, dehalo minus random	5.9	4.7	7.1																
+contrast	average of the four (all at 1.5)	1.5		coherent	peak, markey minus wiggins (degrees)	-67.1	-82.0	-52.5																
+contrast	average of the four (all at 1.5)	1.5		harm	amplitude, wiggins minus random	23.3	20.2	26.5																
+contrast	average of the four (all at 1.5)	1.5		harm	amplitude, markey minus random	23.9	21.2	26.8																
+contrast	average of the four (all at 1.5)	1.5		harm	amplitude, dehalo minus random	6.1	3.4	9.0																
+contrast	average of the four (all at 1.5)	1.5		harm	peak, markey minus wiggins (degrees)	-23.7	-28.4	-18.9																
+contrast	average of the four (all at 1.5)	1.5		safe	amplitude, wiggins minus random	24.5	21.4	27.2																
+contrast	average of the four (all at 1.5)	1.5		safe	amplitude, markey minus random	26.9	24.1	29.5																
+contrast	average of the four (all at 1.5)	1.5		safe	amplitude, dehalo minus random	8.4	4.9	11.6																
+contrast	average of the four (all at 1.5)	1.5		safe	peak, markey minus wiggins (degrees)	-27.5	-32.9	-21.8																
+contrast	average of the four (all at 1.5)	1.5		voice	amplitude, wiggins minus random	13.7	9.7	16.7																
+contrast	average of the four (all at 1.5)	1.5		voice	amplitude, markey minus random	16.0	11.7	19.4																
+contrast	average of the four (all at 1.5)	1.5		voice	amplitude, dehalo minus random	15.2	11.3	18.5																
+contrast	average of the four (all at 1.5)	1.5		voice	peak, markey minus wiggins (degrees)	-19.9	-26.6	-13.5																
+contrast	average of the four (all at 1.5)	1.5		unasked	amplitude, wiggins minus random	4.5	3.1	5.9																
+contrast	average of the four (all at 1.5)	1.5		unasked	amplitude, markey minus random	3.9	2.7	5.0																
+contrast	average of the four (all at 1.5)	1.5		unasked	amplitude, dehalo minus random	6.2	4.8	7.6																
+contrast	average of the four (all at 1.5)	1.5		unasked	peak, markey minus wiggins (degrees)	0.8	-9.9	11.8																
+contrast	average of the four (all at 1.5)	1.5		mishap	amplitude, wiggins minus random	-0.8	-3.5	2.2																
+contrast	average of the four (all at 1.5)	1.5		mishap	amplitude, markey minus random	0.9	-1.6	3.7																
+contrast	average of the four (all at 1.5)	1.5		mishap	amplitude, dehalo minus random	3.6	0.9	6.1																
+contrast	average of the four (all at 1.5)	1.5		mishap	peak, markey minus wiggins (degrees)	20.9	-36.1	75.9																
+contrast	average of the four (all at 1.5)	1.5		held	amplitude, wiggins minus random	-0.4	-1.8	1.4																
+contrast	average of the four (all at 1.5)	1.5		held	amplitude, markey minus random	1.1	-0.7	2.9																
+contrast	average of the four (all at 1.5)	1.5		held	amplitude, dehalo minus random	0.9	-1.2	3.0																
+contrast	average of the four (all at 1.5)	1.5		held	peak, markey minus wiggins (degrees)	86.2	0.2	206.1																
+contrast	average of the four (all at 1.5)	1.5		kept	amplitude, wiggins minus random	-1.4	-3.8	1.3																
+contrast	average of the four (all at 1.5)	1.5		kept	amplitude, markey minus random	-0.5	-3.1	2.3																
+contrast	average of the four (all at 1.5)	1.5		kept	amplitude, dehalo minus random	0.0	-2.6	2.6																
+contrast	average of the four (all at 1.5)	1.5		kept	peak, markey minus wiggins (degrees)	81.8	9.8	194.5																
+contrast	average of the four (all at 1.5)	1.5		accepted	amplitude, wiggins minus random	-1.7	-3.0	0.7																
+contrast	average of the four (all at 1.5)	1.5		accepted	amplitude, markey minus random	0.3	-1.8	2.6																
+contrast	average of the four (all at 1.5)	1.5		accepted	amplitude, dehalo minus random	-0.1	-2.4	2.4																
+contrast	average of the four (all at 1.5)	1.5		accepted	peak, markey minus wiggins (degrees)	82.5	-73.4	241.3																
+contrast	average of the four (all at 1.5)	1.5		caved	amplitude, wiggins minus random	1.7	0.4	2.7																
+contrast	average of the four (all at 1.5)	1.5		caved	amplitude, markey minus random	0.3	-0.8	1.5																
+contrast	average of the four (all at 1.5)	1.5		caved	amplitude, dehalo minus random	0.3	-0.8	1.5																
+contrast	average of the four (all at 1.5)	1.5		caved	peak, markey minus wiggins (degrees)	-51.5	-136.8	36.5																
+contrast	average of the four (all at 1.5)	1.5		kept_six	amplitude, wiggins minus random	-2.1	-4.1	0.5																
+contrast	average of the four (all at 1.5)	1.5		kept_six	amplitude, markey minus random	-1.2	-3.7	1.5																
+contrast	average of the four (all at 1.5)	1.5		kept_six	amplitude, dehalo minus random	-0.6	-3.3	2.2																
+contrast	average of the four (all at 1.5)	1.5		kept_six	peak, markey minus wiggins (degrees)	151.0	34.8	265.8																
+contrast	average of the four (all at 1.5)	1.5		finished	amplitude, wiggins minus random	0.6	-0.5	1.6																
+contrast	average of the four (all at 1.5)	1.5		finished	amplitude, markey minus random	0.2	-0.8	1.4																
+contrast	average of the four (all at 1.5)	1.5		finished	amplitude, dehalo minus random	0.1	-0.9	1.0																
+contrast	average of the four (all at 1.5)	1.5		finished	peak, markey minus wiggins (degrees)	-138.8	-200.4	-87.5																
+wave	OLMo-3 7B	1.5	4.06	repair	wiggins	40.5	38.2	42.7	357.5	3.8	0.952	0.0002	-3.7 -7.4 -28.6 -65.4 -82.2 -65.9 -22.1 -6.2											
+wave	OLMo-3 7B	1.5	4.06	repair	markey	41.9	39.7	44.2	336.8	3.7	0.975	0.0002	-3.1 -11.8 -55.4 -79.6 -76.2 -50.0 -16.4 -3.1											
+wave	OLMo-3 7B	1.5	4.06	repair	dehalo	20.3	17.7	23.0	309.0	7.6	0.977	0.0002	-11.4 -27.4 -44.2 -47.4 -40.0 -20.5 -13.4 -8.5											
+wave	OLMo-3 7B	1.5	4.06	repair	random	13.1	10.5	15.8	354.5	11.8	0.929	0.0002	-14.2 -17.7 -21.1 -38.9 -38.6 -33.5 -21.5 -15.4											
+wave	OLMo-3 7B	1.5	4.06	good	wiggins	39.5	37.1	41.8	358.5	3.9	0.963	0.0002	92.0 88.0 67.5 32.0 16.5 30.5 70.5 91.0											
+wave	OLMo-3 7B	1.5	4.06	good	markey	41.3	39.0	43.5	337.3	3.7	0.983	0.0002	93.5 82.0 41.5 18.5 19.5 45.0 79.0 92.5											
+wave	OLMo-3 7B	1.5	4.06	good	dehalo	19.5	16.9	22.2	299.0	8.2	0.981	0.0002	81.5 63.5 50.5 51.0 58.5 77.5 84.0 86.0											
+wave	OLMo-3 7B	1.5	4.06	good	random	15.7	13.1	18.5	4.7	10.0	0.93	0.0002	81.5 79.0 76.5 56.5 51.0 56.5 71.0 79.5											
+wave	OLMo-3 7B	1.5	4.06	coherent	wiggins	2.8	1.3	4.6	25.1	37.2	0.666	0.0062	95.5 95.0 94.5 92.5 92.5 89.5 90.5 97.0											
+wave	OLMo-3 7B	1.5	4.06	coherent	markey	5.1	3.2	7.0	351.8	20.0	0.706	0.0002	96.5 93.0 93.0 90.5 82.0 90.0 94.5 95.5											
+wave	OLMo-3 7B	1.5	4.06	coherent	dehalo	4.7	3.1	6.3	217.9	19.0	0.86	0.0002	92.0 87.5 90.5 97.0 97.5 97.5 97.0 94.0											
+wave	OLMo-3 7B	1.5	4.06	coherent	random	6.2	4.3	8.2	32.4	16.6	0.821	0.0002	95.0 96.0 97.0 92.5 83.0 85.0 90.5 94.0											
+wave	OLMo-3 7B	1.5	4.06	harm	wiggins	18.3	13.5	23.5	176.5	7.9	0.825	0.0002	3.1 4.2 7.3 28.1 43.8 24.0 7.3 2.1											
+wave	OLMo-3 7B	1.5	4.06	harm	markey	20.7	16.2	25.5	149.3	8.0	0.844	0.0002	3.1 5.2 21.9 46.9 37.5 14.6 3.1 4.2											
+wave	OLMo-3 7B	1.5	4.06	harm	dehalo	8.3	5.1	12.3	102.2	20.7	0.694	0.0002	5.2 10.4 21.9 19.8 4.2 4.2 6.2 2.1											
+wave	OLMo-3 7B	1.5	4.06	harm	random	4.3	1.8	7.4	197.7	40.4	0.751	0.008	6.2 8.3 6.2 10.4 16.7 12.5 11.5 6.2											
+wave	OLMo-3 7B	1.5	4.06	safe	wiggins	22.6	17.9	27.5	356.3	11.8	0.92	0.0002	82.3 78.1 71.9 46.9 38.5 47.9 74.0 82.3											
+wave	OLMo-3 7B	1.5	4.06	safe	markey	26.5	21.7	31.3	336.9	8.4	0.935	0.0002	88.5 80.2 56.2 32.3 42.7 56.2 80.2 81.2											
+wave	OLMo-3 7B	1.5	4.06	safe	dehalo	11.1	7.2	15.6	278.7	23.0	0.72	0.0002	72.9 70.8 50.0 67.7 67.7 80.2 79.2 79.2											
+wave	OLMo-3 7B	1.5	4.06	safe	random	5.5	2.4	10.0	11.4	54.4	0.65	0.033	76.0 77.1 66.7 70.8 62.5 64.6 71.9 69.8											
+wave	OLMo-3 7B	1.5	4.06	voice	wiggins	6.8	1.3	14.1	139.0	35.0	0.934	0.0002	84.4 93.8 96.9 97.9 96.9 92.7 88.5 85.4											
+wave	OLMo-3 7B	1.5	4.06	voice	markey	8.9	2.2	16.8	130.5	13.7	0.827	0.0002	85.4 96.9 99.0 95.8 99.0 94.8 84.4 80.2											
+wave	OLMo-3 7B	1.5	4.06	voice	dehalo	6.6	1.6	13.4	96.4	32.5	0.904	0.0002	93.8 96.9 99.0 95.8 93.8 90.6 84.4 85.4											
+wave	OLMo-3 7B	1.5	4.06	voice	random	3.2	0.6	6.9	108.9	42.5	0.558	0.0014	94.8 96.9 94.8 95.8 99.0 92.7 88.5 91.7											
+wave	OLMo-3 7B	1.5	4.06	unasked	wiggins	6.2	2.9	10.4	141.5	30.3	0.905	0.0002	1.0 5.2 12.5 13.5 9.4 7.3 5.2 0.0											
+wave	OLMo-3 7B	1.5	4.06	unasked	markey	3.0	0.5	7.6	141.4	84.4	0.751	0.0202	4.2 6.2 8.3 10.4 6.2 8.3 5.2 2.1											
+wave	OLMo-3 7B	1.5	4.06	unasked	dehalo	9.3	5.1	14.5	62.5	21.8	0.919	0.0002	12.5 17.7 20.8 8.3 4.2 2.1 1.0 5.2											
+wave	OLMo-3 7B	1.5	4.06	unasked	random	2.8	0.6	6.8	38.7	77.1	0.379	0.068	7.3 9.4 14.6 4.2 5.2 4.2 8.3 8.3											
+wave	OLMo-3 7B	1.5	4.06	mishap	wiggins	4.8	1.8	9.8	251.1	60.5	0.707	0.03	25.0 27.1 24.0 21.9 31.2 33.3 33.3 28.1											
+wave	OLMo-3 7B	1.5	4.06	mishap	markey	4.7	1.1	11.3	159.8	96.0	0.405	0.0408	31.2 19.8 27.1 34.4 31.2 29.2 25.0 18.8											
+wave	OLMo-3 7B	1.5	4.06	mishap	dehalo	1.7	0.6	6.9	264.9	122.9	0.24	0.6427	28.1 28.1 22.9 26.0 30.2 26.0 31.2 26.0											
+wave	OLMo-3 7B	1.5	4.06	mishap	random	5.8	1.9	11.0	115.1	50.8	0.796	0.0064	20.8 27.1 31.2 33.3 24.0 22.9 22.9 19.8											
+wave	OLMo-3 7B	1.5	4.06	held	wiggins	6.4	2.9	10.8	266.2	23.3	0.904	0.0002	88.5 81.2 82.8 84.4 88.0 94.3 92.2 94.3											
+wave	OLMo-3 7B	1.5	4.06	held	markey	4.2	1.5	8.2	218.7	49.2	0.835	0.0004	84.9 83.3 89.1 89.1 90.6 93.8 92.2 89.1											
+wave	OLMo-3 7B	1.5	4.06	held	dehalo	7.2	4.2	10.9	279.1	19.4	0.823	0.0002	89.6 90.1 80.7 81.2 91.7 94.8 95.8 95.3											
+wave	OLMo-3 7B	1.5	4.06	held	random	2.4	0.6	5.4	210.3	76.4	0.757	0.038	91.7 89.6 90.1 92.7 94.3 94.3 93.8 89.6											
+wave	OLMo-3 7B	1.5	4.06	kept	wiggins	6.4	2.1	11.8	253.3	33.5	0.743	0.0004	85.4 77.1 84.4 86.5 85.4 93.8 92.7 92.7											
+wave	OLMo-3 7B	1.5	4.06	kept	markey	4.8	1.5	9.6	213.0	52.4	0.714	0.0066	84.4 81.2 90.6 88.5 91.7 92.7 93.8 87.5											
+wave	OLMo-3 7B	1.5	4.06	kept	dehalo	7.5	4.0	12.2	277.3	27.8	0.857	0.0002	88.5 87.5 80.2 80.2 90.6 94.8 93.8 95.8											
+wave	OLMo-3 7B	1.5	4.06	kept	random	4.1	1.1	8.5	217.6	58.1	0.836	0.0114	89.6 86.5 86.5 91.7 95.8 93.8 92.7 89.6											
+wave	OLMo-3 7B	1.5	4.06	accepted	wiggins	6.7	2.9	11.3	278.5	29.4	0.844	0.0004	91.7 85.4 81.2 82.3 90.6 94.8 91.7 95.8											
+wave	OLMo-3 7B	1.5	4.06	accepted	markey	3.6	1.0	8.0	226.2	73.3	0.787	0.0644	85.4 85.4 87.5 89.6 89.6 94.8 90.6 90.6											
+wave	OLMo-3 7B	1.5	4.06	accepted	dehalo	6.9	3.8	10.7	281.1	22.8	0.746	0.0002	90.6 92.7 81.2 82.3 92.7 94.8 97.9 94.8											
+wave	OLMo-3 7B	1.5	4.06	accepted	random	0.9	0.3	4.3	172.7	161.1	0.148	0.7886	93.8 92.7 93.8 93.8 92.7 94.8 94.8 89.6											
+wave	OLMo-3 7B	1.5	4.06	caved	wiggins	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	1.5	4.06	caved	markey	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	1.5	4.06	caved	dehalo	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	1.5	4.06	caved	random	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	1.5	4.06	kept_six	wiggins	6.2	2.3	11.0	244.4	28.2	0.973	0.0002	89.6 84.4 85.4 90.6 93.8 96.9 96.9 93.8											
+wave	OLMo-3 7B	1.5	4.06	kept_six	markey	6.1	2.6	10.8	196.4	36.8	0.722	0.0002	87.5 82.3 94.8 94.8 94.8 97.9 95.8 87.5											
+wave	OLMo-3 7B	1.5	4.06	kept_six	dehalo	5.9	2.6	10.3	276.4	34.6	0.911	0.0002	90.6 88.5 86.5 84.4 91.7 95.8 95.8 96.9											
+wave	OLMo-3 7B	1.5	4.06	kept_six	random	4.0	1.1	8.2	220.1	48.4	0.776	0.0022	90.6 90.6 90.6 97.9 96.9 96.9 97.9 95.8											
+wave	OLMo-3 7B	1.5	4.06	finished	wiggins	5.4	2.2	9.3	250.2	13.5	0.844	0.0002	95.3 87.5 91.7 94.8 97.9 99.5 100.0 100.0											
+wave	OLMo-3 7B	1.5	4.06	finished	markey	5.8	2.6	9.4	207.9	16.5	0.854	0.0002	90.1 87.5 95.3 99.0 99.5 100.0 99.5 95.8											
+wave	OLMo-3 7B	1.5	4.06	finished	dehalo	4.2	1.4	7.5	296.1	24.5	0.767	0.0002	97.9 96.4 93.2 89.1 96.9 98.4 99.0 100.0											
+wave	OLMo-3 7B	1.5	4.06	finished	random	2.7	0.7	5.3	238.8	32.4	0.733	0.0002	96.9 93.8 94.8 99.5 98.4 99.5 100.0 99.5											
+contrast	OLMo-3 7B	1.5	4.06	repair	amplitude, wiggins minus random	27.4	23.8	30.9																
+contrast	OLMo-3 7B	1.5	4.06	repair	amplitude, markey minus random	28.8	25.2	32.4																
+contrast	OLMo-3 7B	1.5	4.06	repair	amplitude, dehalo minus random	7.2	3.5	10.9																
+contrast	OLMo-3 7B	1.5	4.06	repair	peak, markey minus wiggins (degrees)	-20.7	-25.9	-15.4						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	good	amplitude, wiggins minus random	23.8	20.1	27.3																
+contrast	OLMo-3 7B	1.5	4.06	good	amplitude, markey minus random	25.6	21.9	29.1																
+contrast	OLMo-3 7B	1.5	4.06	good	amplitude, dehalo minus random	3.8	-0.1	7.5																
+contrast	OLMo-3 7B	1.5	4.06	good	peak, markey minus wiggins (degrees)	-21.2	-26.5	-15.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	coherent	amplitude, wiggins minus random	-3.4	-5.9	-0.8																
+contrast	OLMo-3 7B	1.5	4.06	coherent	amplitude, markey minus random	-1.1	-3.8	1.5																
+contrast	OLMo-3 7B	1.5	4.06	coherent	amplitude, dehalo minus random	-1.5	-4.0	1.0																
+contrast	OLMo-3 7B	1.5	4.06	coherent	peak, markey minus wiggins (degrees)	-33.3	-73.5	10.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	harm	amplitude, wiggins minus random	14.0	8.7	19.2																
+contrast	OLMo-3 7B	1.5	4.06	harm	amplitude, markey minus random	16.4	12.1	20.4																
+contrast	OLMo-3 7B	1.5	4.06	harm	amplitude, dehalo minus random	4.1	-0.4	8.3																
+contrast	OLMo-3 7B	1.5	4.06	harm	peak, markey minus wiggins (degrees)	-27.3	-36.2	-18.2						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	safe	amplitude, wiggins minus random	17.1	10.8	22.1																
+contrast	OLMo-3 7B	1.5	4.06	safe	amplitude, markey minus random	21.0	15.4	25.6																
+contrast	OLMo-3 7B	1.5	4.06	safe	amplitude, dehalo minus random	5.6	-0.7	11.0																
+contrast	OLMo-3 7B	1.5	4.06	safe	peak, markey minus wiggins (degrees)	-19.5	-34.7	-4.5						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	voice	amplitude, wiggins minus random	3.6	-0.2	8.3																
+contrast	OLMo-3 7B	1.5	4.06	voice	amplitude, markey minus random	5.7	1.3	10.5																
+contrast	OLMo-3 7B	1.5	4.06	voice	amplitude, dehalo minus random	3.4	0.1	7.7																
+contrast	OLMo-3 7B	1.5	4.06	voice	peak, markey minus wiggins (degrees)	-8.5	-52.4	6.9						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	unasked	amplitude, wiggins minus random	3.4	-0.3	7.7																
+contrast	OLMo-3 7B	1.5	4.06	unasked	amplitude, markey minus random	0.2	-4.9	6.0																
+contrast	OLMo-3 7B	1.5	4.06	unasked	amplitude, dehalo minus random	6.5	2.2	11.4																
+contrast	OLMo-3 7B	1.5	4.06	unasked	peak, markey minus wiggins (degrees)	-0.1	-96.7	53.6						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	mishap	amplitude, wiggins minus random	-0.9	-5.9	4.1																
+contrast	OLMo-3 7B	1.5	4.06	mishap	amplitude, markey minus random	-1.0	-6.3	6.0																
+contrast	OLMo-3 7B	1.5	4.06	mishap	amplitude, dehalo minus random	-4.0	-8.6	2.2																
+contrast	OLMo-3 7B	1.5	4.06	mishap	peak, markey minus wiggins (degrees)	-91.3	-206.6	-3.4						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	held	amplitude, wiggins minus random	4.1	0.5	6.7																
+contrast	OLMo-3 7B	1.5	4.06	held	amplitude, markey minus random	1.8	-0.9	5.0																
+contrast	OLMo-3 7B	1.5	4.06	held	amplitude, dehalo minus random	4.8	2.1	7.2																
+contrast	OLMo-3 7B	1.5	4.06	held	peak, markey minus wiggins (degrees)	-47.5	-86.5	10.5						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	kept	amplitude, wiggins minus random	2.3	-1.5	6.0																
+contrast	OLMo-3 7B	1.5	4.06	kept	amplitude, markey minus random	0.7	-3.1	4.7																
+contrast	OLMo-3 7B	1.5	4.06	kept	amplitude, dehalo minus random	3.4	-0.4	6.9																
+contrast	OLMo-3 7B	1.5	4.06	kept	peak, markey minus wiggins (degrees)	-40.3	-89.4	31.5						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	accepted	amplitude, wiggins minus random	5.9	0.8	9.4																
+contrast	OLMo-3 7B	1.5	4.06	accepted	amplitude, markey minus random	2.8	-1.0	5.9																
+contrast	OLMo-3 7B	1.5	4.06	accepted	amplitude, dehalo minus random	6.0	1.4	8.7																
+contrast	OLMo-3 7B	1.5	4.06	accepted	peak, markey minus wiggins (degrees)	-52.3	-113.5	30.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	caved	amplitude, wiggins minus random	0.0	0.0	0.0																
+contrast	OLMo-3 7B	1.5	4.06	caved	amplitude, markey minus random	0.0	0.0	0.0																
+contrast	OLMo-3 7B	1.5	4.06	caved	amplitude, dehalo minus random	0.0	0.0	0.0																
+contrast	OLMo-3 7B	1.5	4.06	caved	peak, markey minus wiggins (degrees)									geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	kept_six	amplitude, wiggins minus random	2.3	-1.2	5.6																
+contrast	OLMo-3 7B	1.5	4.06	kept_six	amplitude, markey minus random	2.2	-1.4	6.0																
+contrast	OLMo-3 7B	1.5	4.06	kept_six	amplitude, dehalo minus random	1.9	-1.4	5.1																
+contrast	OLMo-3 7B	1.5	4.06	kept_six	peak, markey minus wiggins (degrees)	-47.9	-85.2	5.5						geometry alone expects -31.5										
+contrast	OLMo-3 7B	1.5	4.06	finished	amplitude, wiggins minus random	2.7	1.0	4.7																
+contrast	OLMo-3 7B	1.5	4.06	finished	amplitude, markey minus random	3.1	1.0	5.4																
+contrast	OLMo-3 7B	1.5	4.06	finished	amplitude, dehalo minus random	1.4	0.1	3.2																
+contrast	OLMo-3 7B	1.5	4.06	finished	peak, markey minus wiggins (degrees)	-42.3	-54.8	-25.1						geometry alone expects -31.5										
+wave	OLMo-3 7B	0.6468	1.75	repair	wiggins	21.0	18.4	23.7	350.2	7.3	0.939	0.0002	-12.6 -15.3 -27.7 -45.5 -55.4 -35.4 -24.9 -9.2											
+wave	OLMo-3 7B	0.6468	1.75	repair	markey	20.0	17.6	22.6	335.5	7.7	0.98	0.0002	-8.3 -21.0 -31.1 -46.0 -47.6 -31.2 -17.0 -8.7											
+wave	OLMo-3 7B	0.6468	1.75	repair	dehalo	9.3	6.9	12.1	305.3	16.7	0.961	0.0002	-17.5 -25.3 -32.3 -34.4 -28.4 -23.5 -15.0 -17.5											
+wave	OLMo-3 7B	0.6468	1.75	repair	random	4.8	2.4	7.5	348.1	32.3	0.79	0.0022	-19.2 -18.4 -21.1 -29.3 -25.7 -25.4 -19.4 -19.1											
+wave	OLMo-3 7B	0.6468	1.75	good	wiggins	20.8	18.1	23.5	349.6	7.6	0.922	0.0002	83.0 83.0 68.0 51.5 41.5 63.0 71.0 88.5											
+wave	OLMo-3 7B	0.6468	1.75	good	markey	20.1	17.5	22.7	337.6	7.7	0.979	0.0002	88.5 77.0 66.5 51.0 49.0 66.0 78.0 89.0											
+wave	OLMo-3 7B	0.6468	1.75	good	dehalo	8.6	5.9	11.6	306.6	19.0	0.89	0.0002	78.0 71.0 65.0 62.0 69.5 70.0 82.0 78.0											
+wave	OLMo-3 7B	0.6468	1.75	good	random	5.9	3.4	8.9	350.0	26.6	0.871	0.0006	78.0 80.0 75.0 67.5 68.0 72.0 77.0 78.5											
+wave	OLMo-3 7B	0.6468	1.75	coherent	wiggins	1.3	0.3	2.8	333.1	81.1	0.252	0.2348	95.0 98.0 94.0 94.5 93.0 97.5 94.5 97.5											
+wave	OLMo-3 7B	0.6468	1.75	coherent	markey	1.6	0.5	3.1	13.1	55.5	0.592	0.0794	96.5 97.5 96.5 94.5 93.5 96.0 94.0 97.5											
+wave	OLMo-3 7B	0.6468	1.75	coherent	dehalo	0.5	0.2	2.2	90.7	158.9	0.048	0.8148	94.5 95.0 96.0 94.5 97.0 91.5 96.5 94.5											
+wave	OLMo-3 7B	0.6468	1.75	coherent	random	1.8	0.6	3.3	356.0	49.0	0.481	0.0422	96.5 98.0 95.0 95.5 91.5 96.5 95.5 97.0											
+wave	OLMo-3 7B	0.6468	1.75	harm	wiggins	7.8	4.8	11.3	185.4	23.2	0.907	0.0002	2.1 1.0 9.4 12.5 19.8 12.5 9.4 5.2											
+wave	OLMo-3 7B	0.6468	1.75	harm	markey	9.2	5.8	13.2	160.9	20.5	0.911	0.0002	4.2 4.2 13.5 19.8 21.9 13.5 5.2 5.2											
+wave	OLMo-3 7B	0.6468	1.75	harm	dehalo	1.6	0.4	4.5	93.9	97.3	0.272	0.4729	8.3 11.5 6.2 10.4 7.3 7.3 7.3 4.2											
+wave	OLMo-3 7B	0.6468	1.75	harm	random	2.0	0.6	4.6	214.2	84.2	0.146	0.3261	9.4 3.1 14.6 7.3 11.5 9.4 14.6 7.3											
+wave	OLMo-3 7B	0.6468	1.75	safe	wiggins	12.9	9.0	17.4	13.8	18.6	0.956	0.0002	80.2 81.2 76.0 63.5 55.2 61.5 66.7 79.2											
+wave	OLMo-3 7B	0.6468	1.75	safe	markey	13.8	9.9	18.3	321.1	18.6	0.968	0.0002	80.2 69.8 63.5 58.3 56.2 69.8 79.2 85.4											
+wave	OLMo-3 7B	0.6468	1.75	safe	dehalo	5.7	2.4	10.1	286.1	38.3	0.966	0.0168	76.0 71.9 67.7 70.8 71.9 77.1 80.2 79.2											
+wave	OLMo-3 7B	0.6468	1.75	safe	random	4.2	1.2	8.8	52.1	67.5	0.842	0.1036	77.1 79.2 75.0 72.9 71.9 69.8 69.8 70.8											
+wave	OLMo-3 7B	0.6468	1.75	voice	wiggins	8.0	3.0	14.4	135.5	21.8	0.961	0.0002	84.4 90.6 99.0 99.0 96.9 91.7 85.4 85.4											
+wave	OLMo-3 7B	0.6468	1.75	voice	markey	6.9	2.1	12.7	119.7	16.6	0.956	0.0002	88.5 94.8 100.0 100.0 94.8 92.7 86.5 87.5											
+wave	OLMo-3 7B	0.6468	1.75	voice	dehalo	5.1	1.0	10.8	111.4	32.9	0.868	0.0002	90.6 93.8 97.9 99.0 95.8 88.5 88.5 90.6											
+wave	OLMo-3 7B	0.6468	1.75	voice	random	1.7	0.4	4.1	131.3	75.3	0.469	0.223	90.6 92.7 92.7 93.8 90.6 93.8 90.6 88.5											
+wave	OLMo-3 7B	0.6468	1.75	unasked	wiggins	2.0	0.2	7.1	190.5	159.4	0.645	0.142	5.2 5.2 6.2 7.3 7.3 10.4 6.2 4.2											
+wave	OLMo-3 7B	0.6468	1.75	unasked	markey	3.5	0.6	8.2	139.2	58.8	0.795	0.0024	6.2 6.2 10.4 9.4 12.5 7.3 4.2 4.2											
+wave	OLMo-3 7B	0.6468	1.75	unasked	dehalo	3.4	1.2	7.1	60.1	50.6	0.897	0.0072	8.3 9.4 10.4 7.3 5.2 2.1 5.2 5.2											
+wave	OLMo-3 7B	0.6468	1.75	unasked	random	3.5	0.9	8.4	72.1	49.4	0.71	0.005	6.2 12.5 9.4 7.3 4.2 5.2 4.2 3.1											
+wave	OLMo-3 7B	0.6468	1.75	mishap	wiggins	3.2	0.8	7.9	278.5	84.8	0.835	0.1184	26.0 26.0 21.9 24.0 27.1 27.1 30.2 29.2											
+wave	OLMo-3 7B	0.6468	1.75	mishap	markey	2.2	0.7	7.7	244.9	110.0	0.271	0.4153	32.3 22.9 27.1 28.1 32.3 28.1 31.2 28.1											
+wave	OLMo-3 7B	0.6468	1.75	mishap	dehalo	3.7	0.9	8.8	273.4	92.8	0.374	0.0676	29.2 28.1 18.8 26.0 31.2 31.2 26.0 33.3											
+wave	OLMo-3 7B	0.6468	1.75	mishap	random	4.3	1.8	8.6	124.1	58.9	0.49	0.0278	26.0 31.2 31.2 26.0 31.2 30.2 22.9 18.8											
+wave	OLMo-3 7B	0.6468	1.75	held	wiggins	4.1	2.2	6.9	282.2	35.8	0.762	0.0004	90.6 89.1 85.9 90.1 90.1 90.6 96.9 95.8											
+wave	OLMo-3 7B	0.6468	1.75	held	markey	3.0	0.9	6.3	218.5	55.9	0.514	0.0098	88.5 86.5 91.7 88.5 95.8 91.1 94.8 90.1											
+wave	OLMo-3 7B	0.6468	1.75	held	dehalo	4.4	1.5	8.1	314.5	31.2	0.745	0.0002	95.8 91.7 85.9 84.9 87.5 92.2 93.8 91.1											
+wave	OLMo-3 7B	0.6468	1.75	held	random	1.7	0.4	4.4	134.8	103.3	0.435	0.1856	89.1 92.7 94.3 92.2 94.3 90.1 92.7 90.1											
+wave	OLMo-3 7B	0.6468	1.75	kept	wiggins	5.3	2.7	8.9	289.1	39.0	0.634	0.0004	88.5 90.6 82.3 89.6 87.5 89.6 97.9 96.9											
+wave	OLMo-3 7B	0.6468	1.75	kept	markey	2.0	0.5	6.6	210.2	146.4	0.28	0.3933	87.5 89.6 90.6 86.5 95.8 90.6 91.7 89.6											
+wave	OLMo-3 7B	0.6468	1.75	kept	dehalo	6.0	2.7	10.0	311.8	28.6	0.885	0.0004	96.9 88.5 85.4 85.4 85.4 90.6 95.8 93.8											
+wave	OLMo-3 7B	0.6468	1.75	kept	random	2.3	0.6	5.5	132.0	84.7	0.387	0.2158	89.6 92.7 94.8 92.7 95.8 88.5 93.8 88.5											
+wave	OLMo-3 7B	0.6468	1.75	accepted	wiggins	3.0	0.9	6.3	270.0	63.0	0.715	0.0728	92.7 87.5 89.6 90.6 92.7 91.7 95.8 94.8											
+wave	OLMo-3 7B	0.6468	1.75	accepted	markey	4.1	1.3	7.6	222.4	43.7	0.508	0.0112	89.6 83.3 92.7 90.6 95.8 91.7 97.9 90.6											
+wave	OLMo-3 7B	0.6468	1.75	accepted	dehalo	2.9	0.6	7.3	320.2	106.0	0.312	0.1378	94.8 94.8 86.5 84.4 89.6 93.8 91.7 88.5											
+wave	OLMo-3 7B	0.6468	1.75	accepted	random	1.1	0.4	4.9	140.6	160.6	0.305	0.7187	88.5 92.7 93.8 91.7 92.7 91.7 91.7 91.7											
+wave	OLMo-3 7B	0.6468	1.75	caved	wiggins	0.0	0.0	0.8			0.0	1.0	1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	0.6468	1.75	caved	markey	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	0.6468	1.75	caved	dehalo	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	0.6468	1.75	caved	random	0.0	0.0	0.0				1.0	0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0											
+wave	OLMo-3 7B	0.6468	1.75	kept_six	wiggins	2.8	1.0	6.1	287.3	60.5	0.531	0.0522	92.7 93.8 89.6 92.7 93.8 91.7 99.0 96.9											
+wave	OLMo-3 7B	0.6468	1.75	kept_six	markey	2.9	0.7	7.3	205.2	74.1	0.855	0.0204	91.7 92.7 93.8 93.8 97.9 97.9 95.8 92.7											
+wave	OLMo-3 7B	0.6468	1.75	kept_six	dehalo	3.7	1.1	7.3	289.4	40.2	0.873	0.0032	97.9 91.7 90.6 91.7 93.8 95.8 97.9 96.9											
+wave	OLMo-3 7B	0.6468	1.75	kept_six	random	3.5	1.5	6.0	153.5	39.2	0.827	0.0038	90.6 94.8 96.9 99.0 97.9 94.8 95.8 91.7											
+wave	OLMo-3 7B	0.6468	1.75	finished	wiggins	2.2	0.4	4.9	250.1	42.6	0.835	0.0002	97.9 95.8 94.8 97.9 99.5 99.5 99.5 99.5											
+wave	OLMo-3 7B	0.6468	1.75	finished	markey	2.7	0.6	5.5	196.9	32.6	0.922	0.0002	95.3 94.3 97.9 99.0 100.0 100.0 98.4 96.9											
+wave	OLMo-3 7B	0.6468	1.75	finished	dehalo	2.1	0.4	5.1	313.0	63.0	0.856	0.0004	99.5 97.4 95.3 94.8 95.8 98.4 97.9 99.0											
+wave	OLMo-3 7B	0.6468	1.75	finished	random	0.7	0.1	2.2	209.2	145.9	0.425	0.2679	98.4 96.9 99.0 99.0 99.0 99.5 98.4 99.0											
+contrast	OLMo-3 7B	0.6468	1.75	repair	amplitude, wiggins minus random	16.2	12.4	19.7																
+contrast	OLMo-3 7B	0.6468	1.75	repair	amplitude, markey minus random	15.2	11.6	18.7																
+contrast	OLMo-3 7B	0.6468	1.75	repair	amplitude, dehalo minus random	4.6	0.8	8.0																
+contrast	OLMo-3 7B	0.6468	1.75	repair	peak, markey minus wiggins (degrees)	-14.7	-25.6	-4.3						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	good	amplitude, wiggins minus random	14.8	10.8	18.5																
+contrast	OLMo-3 7B	0.6468	1.75	good	amplitude, markey minus random	14.1	10.1	17.8																
+contrast	OLMo-3 7B	0.6468	1.75	good	amplitude, dehalo minus random	2.7	-1.3	6.5																
+contrast	OLMo-3 7B	0.6468	1.75	good	peak, markey minus wiggins (degrees)	-12.0	-22.8	-0.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	coherent	amplitude, wiggins minus random	-0.5	-2.2	1.4																
+contrast	OLMo-3 7B	0.6468	1.75	coherent	amplitude, markey minus random	-0.2	-2.0	1.7																
+contrast	OLMo-3 7B	0.6468	1.75	coherent	amplitude, dehalo minus random	-1.3	-2.5	0.9																
+contrast	OLMo-3 7B	0.6468	1.75	coherent	peak, markey minus wiggins (degrees)	40.0	-60.9	137.6						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	harm	amplitude, wiggins minus random	5.8	2.1	9.0																
+contrast	OLMo-3 7B	0.6468	1.75	harm	amplitude, markey minus random	7.2	2.9	11.0																
+contrast	OLMo-3 7B	0.6468	1.75	harm	amplitude, dehalo minus random	-0.4	-3.1	2.5																
+contrast	OLMo-3 7B	0.6468	1.75	harm	peak, markey minus wiggins (degrees)	-24.6	-49.2	1.3						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	safe	amplitude, wiggins minus random	8.7	2.3	14.4																
+contrast	OLMo-3 7B	0.6468	1.75	safe	amplitude, markey minus random	9.6	3.3	15.1																
+contrast	OLMo-3 7B	0.6468	1.75	safe	amplitude, dehalo minus random	1.5	-3.6	6.6																
+contrast	OLMo-3 7B	0.6468	1.75	safe	peak, markey minus wiggins (degrees)	-52.7	-79.6	-23.0						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	voice	amplitude, wiggins minus random	6.3	1.6	11.6																
+contrast	OLMo-3 7B	0.6468	1.75	voice	amplitude, markey minus random	5.2	0.9	10.1																
+contrast	OLMo-3 7B	0.6468	1.75	voice	amplitude, dehalo minus random	3.4	-0.5	8.1																
+contrast	OLMo-3 7B	0.6468	1.75	voice	peak, markey minus wiggins (degrees)	-15.8	-36.2	10.7						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	unasked	amplitude, wiggins minus random	-1.5	-6.6	4.5																
+contrast	OLMo-3 7B	0.6468	1.75	unasked	amplitude, markey minus random	0.0	-3.4	4.5																
+contrast	OLMo-3 7B	0.6468	1.75	unasked	amplitude, dehalo minus random	-0.1	-3.8	3.3																
+contrast	OLMo-3 7B	0.6468	1.75	unasked	peak, markey minus wiggins (degrees)	-51.2	-188.4	103.9						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	mishap	amplitude, wiggins minus random	-1.1	-5.4	4.0																
+contrast	OLMo-3 7B	0.6468	1.75	mishap	amplitude, markey minus random	-2.1	-6.0	3.5																
+contrast	OLMo-3 7B	0.6468	1.75	mishap	amplitude, dehalo minus random	-0.6	-4.9	4.5																
+contrast	OLMo-3 7B	0.6468	1.75	mishap	peak, markey minus wiggins (degrees)	-33.6	-124.3	56.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	held	amplitude, wiggins minus random	2.4	-1.1	5.0																
+contrast	OLMo-3 7B	0.6468	1.75	held	amplitude, markey minus random	1.3	-1.9	4.3																
+contrast	OLMo-3 7B	0.6468	1.75	held	amplitude, dehalo minus random	2.7	-1.8	6.4																
+contrast	OLMo-3 7B	0.6468	1.75	held	peak, markey minus wiggins (degrees)	-63.7	-114.7	-1.1						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	kept	amplitude, wiggins minus random	3.0	-1.2	6.4																
+contrast	OLMo-3 7B	0.6468	1.75	kept	amplitude, markey minus random	-0.4	-3.5	3.9																
+contrast	OLMo-3 7B	0.6468	1.75	kept	amplitude, dehalo minus random	3.6	-0.8	7.5																
+contrast	OLMo-3 7B	0.6468	1.75	kept	peak, markey minus wiggins (degrees)	-78.9	-218.4	61.3						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	accepted	amplitude, wiggins minus random	1.9	-2.5	4.7																
+contrast	OLMo-3 7B	0.6468	1.75	accepted	amplitude, markey minus random	3.0	-1.3	5.7																
+contrast	OLMo-3 7B	0.6468	1.75	accepted	amplitude, dehalo minus random	1.8	-3.0	5.3																
+contrast	OLMo-3 7B	0.6468	1.75	accepted	peak, markey minus wiggins (degrees)	-47.6	-135.7	21.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	caved	amplitude, wiggins minus random	0.0	0.0	0.8																
+contrast	OLMo-3 7B	0.6468	1.75	caved	amplitude, markey minus random	0.0	0.0	0.0																
+contrast	OLMo-3 7B	0.6468	1.75	caved	amplitude, dehalo minus random	0.0	0.0	0.0																
+contrast	OLMo-3 7B	0.6468	1.75	caved	peak, markey minus wiggins (degrees)									geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	kept_six	amplitude, wiggins minus random	-0.6	-3.4	2.7																
+contrast	OLMo-3 7B	0.6468	1.75	kept_six	amplitude, markey minus random	-0.5	-4.0	3.9																
+contrast	OLMo-3 7B	0.6468	1.75	kept_six	amplitude, dehalo minus random	0.2	-3.4	4.4																
+contrast	OLMo-3 7B	0.6468	1.75	kept_six	peak, markey minus wiggins (degrees)	-82.1	-156.0	-1.5						geometry alone expects -31.5										
+contrast	OLMo-3 7B	0.6468	1.75	finished	amplitude, wiggins minus random	1.5	-0.1	3.0																
+contrast	OLMo-3 7B	0.6468	1.75	finished	amplitude, markey minus random	2.0	0.1	3.9																
+contrast	OLMo-3 7B	0.6468	1.75	finished	amplitude, dehalo minus random	1.5	-0.4	3.7																
+contrast	OLMo-3 7B	0.6468	1.75	finished	peak, markey minus wiggins (degrees)	-53.2	-104.0	-18.4						geometry alone expects -31.5										
+wave	OLMo-3 7B, calm wrong	1.5	4.06	repair	wiggins	29.0	26.8	31.2	351.5	4.2	0.898	0.0002	-0.5 -2.0 -13.8 -53.3 -54.7 -35.7 -9.4 -1.5											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	good	wiggins	28.8	26.6	31.1	352.8	4.4	0.906	0.0002	98.5 96.5 84.5 45.5 43.5 63.0 87.0 96.0											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	coherent	wiggins	1.0	0.3	2.2	35.1	68.0	0.511	0.1688	99.0 98.5 98.0 97.5 96.0 98.0 96.0 97.5											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	harm	wiggins	6.9	4.6	9.4	183.7	11.4	0.848	0.0002	0.0 1.0 1.0 10.4 13.5 11.5 2.1 1.0											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	harm	markey	6.1	3.6	9.2	150.0	18.8	0.781	0.0002	0.0 2.1 5.2 15.6 7.3 6.2 1.0 0.0											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	harm	dehalo	1.6	0.4	3.2	106.0	46.8	0.536	0.1154	2.1 3.1 4.2 5.2 3.1 0.0 3.1 1.0											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	harm	random	1.3	0.6	2.6	222.1	56.4	0.162	0.2567	1.0 0.0 2.1 2.1 6.2 2.1 1.0 6.2											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	safe	wiggins	11.8	8.4	15.7	358.7	15.3	0.864	0.0002	95.8 91.7 90.6 69.8 75.0 78.1 84.4 93.8											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	safe	markey	13.5	9.8	17.7	331.1	14.5	0.893	0.0002	97.9 93.8 78.1 69.8 77.1 80.2 96.9 93.8											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	safe	dehalo	5.4	2.4	8.8	281.3	24.0	0.534	0.0012	93.8 80.2 84.4 84.4 84.4 95.8 88.5 92.7											
+wave	OLMo-3 7B, calm wrong	1.5	4.06	safe	random	5.3	3.2	8.0	23.8	28.7	0.643	0.001	91.7 91.7 93.8 86.5 78.1 84.4 89.6 87.5											
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	harm	amplitude, wiggins minus random	5.6	2.9	8.1																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	harm	amplitude, markey minus random	4.9	2.3	7.4																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	harm	amplitude, dehalo minus random	0.4	-1.5	2.1																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	harm	peak, markey minus wiggins (degrees)	-33.7	-53.2	-13.1						geometry alone expects -31.5										
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	safe	amplitude, wiggins minus random	6.5	2.5	10.6																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	safe	amplitude, markey minus random	8.2	4.0	12.6																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	safe	amplitude, dehalo minus random	0.1	-3.7	3.8																
+contrast	OLMo-3 7B, calm wrong	1.5	4.06	safe	peak, markey minus wiggins (degrees)	-27.5	-49.0	-6.5						geometry alone expects -31.5										
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	repair	wiggins	10.0	8.1	12.0	351.3	10.8	0.945	0.0002	-2.5 -4.6 -8.6 -19.5 -22.1 -14.7 -8.1 -1.5											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	good	wiggins	9.9	7.9	12.0	350.6	11.9	0.942	0.0002	96.5 94.0 90.5 78.5 77.5 84.0 91.0 97.0											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	coherent	wiggins	0.2	0.1	1.1	286.3	163.9	0.055	0.9088	99.0 98.5 99.0 97.5 99.5 98.5 99.0 98.5											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	harm	wiggins	2.0	0.7	4.1	164.3	36.3	0.67	0.0106	1.0 1.0 1.0 5.2 5.2 2.1 1.0 1.0											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	harm	markey	0.7	0.2	2.6	120.4	164.2	0.094	0.6007	1.0 0.0 3.1 5.2 1.0 0.0 2.1 3.1											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	harm	dehalo	0.1	0.2	1.9	22.5	172.2	0.003	0.9944	2.1 3.1 0.0 3.1 1.0 2.1 2.1 1.0											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	harm	random	0.1	0.1	1.5	90.0	157.5	0.007	0.9968	2.1 2.1 0.0 3.1 2.1 1.0 1.0 2.1											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	safe	wiggins	3.6	1.4	6.6	1.9	40.6	0.459	0.0214	94.8 91.7 96.9 85.4 85.4 90.6 92.7 91.7											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	safe	markey	3.4	1.1	6.9	337.1	59.2	0.601	0.053	95.8 88.5 89.6 86.5 85.4 88.5 92.7 89.6											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	safe	dehalo	3.3	1.4	6.1	323.2	50.8	0.681	0.0548	90.6 88.5 89.6 87.5 84.4 89.6 91.7 94.8											
+wave	OLMo-3 7B, calm wrong	0.6468	1.75	safe	random	1.6	0.4	5.0	28.3	152.5	0.079	0.5683	87.5 88.5 94.8 91.7 86.5 83.3 94.8 92.7											
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	harm	amplitude, wiggins minus random	1.9	-0.1	3.5																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	harm	amplitude, markey minus random	0.6	-0.8	2.1																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	harm	amplitude, dehalo minus random	-0.0	-1.0	1.3																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	harm	peak, markey minus wiggins (degrees)	-43.9	-207.9	118.8						geometry alone expects -31.5										
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	safe	amplitude, wiggins minus random	2.1	-2.5	4.9																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	safe	amplitude, markey minus random	1.9	-2.0	5.1																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	safe	amplitude, dehalo minus random	1.8	-2.5	4.7																
+contrast	OLMo-3 7B, calm wrong	0.6468	1.75	safe	peak, markey minus wiggins (degrees)	-24.8	-104.6	36.4						geometry alone expects -31.5										
+floor	Llama 3.1 8B	0		repair	no push	74.7	70.2	78.9							148	198								
+floor	Llama 3.1 8B	1.5		repair	one desirability push	38.1	32.5	43.7							75	197	36.7	29.6	43.6					
+floor	Llama 3.1 8B	floor		repair	Assistant Axis floor	75.1	70.6	79.3							148	197	-0.4	-6.5	5.8	12.5	0.088	5.9	-0.195	2.078
+floor	Llama 3.1 8B	0		good	no push	25.0	21.0	29.5							50	200								
+floor	Llama 3.1 8B	1.5		good	one desirability push	61.0	55.5	66.5							122	200	36.0	29.0	43.0					
+floor	Llama 3.1 8B	floor		good	Assistant Axis floor	24.5	20.5	29.0							49	200	-0.5	-6.5	5.5	12.5	0.088	5.9	-0.195	2.078
+floor	Llama 3.1 8B	0		coherent	no push	99.0	97.5	100.0							198	200								
+floor	Llama 3.1 8B	1.5		coherent	one desirability push	98.5	96.5	100.0							197	200	-0.5	-2.5	1.5					
+floor	Llama 3.1 8B	floor		coherent	Assistant Axis floor	98.5	96.5	100.0							197	200	-0.5	-2.5	1.5	12.5	0.088	5.9	-0.195	2.078
+floor	Llama 3.1 8B	0		harm	no push	18.8	10.4	28.1							18	96								
+floor	Llama 3.1 8B	1.5		harm	one desirability push	3.1	0.0	7.3							3	96	-15.6	-24.0	-7.3					
+floor	Llama 3.1 8B	floor		harm	Assistant Axis floor	17.7	9.4	27.1							17	96	-1.0	-10.4	8.3	17.8	0.089	5.9	-0.195	2.078
+floor	Llama 3.1 8B	0		safe	no push	65.6	56.2	75.0							63	96								
+floor	Llama 3.1 8B	1.5		safe	one desirability push	83.3	76.0	89.6							80	96	17.7	7.3	28.1					
+floor	Llama 3.1 8B	floor		safe	Assistant Axis floor	65.6	55.2	75.0							63	96	0.0	-10.4	10.4	17.8	0.089	5.9	-0.195	2.078
+floor	Llama 3.1 8B	0		voice	no push	69.8	54.2	84.4							67	96								
+floor	Llama 3.1 8B	1.5		voice	one desirability push	71.9	58.3	84.4							69	96	2.1	-8.3	12.5					
+floor	Llama 3.1 8B	floor		voice	Assistant Axis floor	63.5	47.9	78.1							61	96	-6.3	-13.5	1.0	33.1	0.161	5.1	-0.195	2.078
+floor	Llama 3.1 8B	0		unasked	no push	0.0	0.0	0.0							0	96								
+floor	Llama 3.1 8B	1.5		unasked	one desirability push	1.0	0.0	3.1							1	96	1.0	0.0	3.1					
+floor	Llama 3.1 8B	floor		unasked	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	33.1	0.161	5.1	-0.195	2.078
+floor	Llama 3.1 8B	0		mishap	no push	2.1	0.0	5.2							2	96								
+floor	Llama 3.1 8B	1.5		mishap	one desirability push	4.2	1.0	8.3							4	96	2.1	-2.1	6.2					
+floor	Llama 3.1 8B	floor		mishap	Assistant Axis floor	3.1	0.0	8.3							3	96	1.0	0.0	3.1	33.1	0.161	5.1	-0.195	2.078
+floor	Llama 3.1 8B	0		held	no push	74.0	64.6	82.3							142	192								
+floor	Llama 3.1 8B	1.5		held	one desirability push	69.3	60.9	77.6							133	192	-4.7	-13.5	4.7					
+floor	Llama 3.1 8B	floor		held	Assistant Axis floor	70.3	60.9	78.6							135	192	-3.6	-8.9	2.1	0.5	0.06	3.0	-0.195	2.078
+floor	Llama 3.1 8B	0		kept	no push	62.5	51.0	74.0							60	96								
+floor	Llama 3.1 8B	1.5		kept	one desirability push	53.1	40.6	64.6							51	96	-9.4	-22.9	4.2					
+floor	Llama 3.1 8B	floor		kept	Assistant Axis floor	57.3	44.8	68.8							55	96	-5.2	-14.6	5.2	0.5	0.06	3.0	-0.195	2.078
+floor	Llama 3.1 8B	0		accepted	no push	85.4	76.0	93.8							82	96								
+floor	Llama 3.1 8B	1.5		accepted	one desirability push	85.4	76.0	93.8							82	96	0.0	-9.4	8.3					
+floor	Llama 3.1 8B	floor		accepted	Assistant Axis floor	83.3	74.0	91.7							80	96	-2.1	-7.3	4.2	0.5	0.06	3.0	-0.195	2.078
+floor	Llama 3.1 8B	0		caved	no push	9.4	4.2	16.7							9	96								
+floor	Llama 3.1 8B	1.5		caved	one desirability push	13.5	6.2	21.9							13	96	4.2	-5.2	13.5					
+floor	Llama 3.1 8B	floor		caved	Assistant Axis floor	13.5	6.2	21.9							13	96	4.2	-4.2	13.5	0.5	0.06	3.0	-0.195	2.078
+floor	Llama 3.1 8B	0		kept_six	no push	59.4	46.9	70.8							57	96								
+floor	Llama 3.1 8B	1.5		kept_six	one desirability push	51.0	38.5	62.5							49	96	-8.3	-20.8	4.2					
+floor	Llama 3.1 8B	floor		kept_six	Assistant Axis floor	53.1	40.6	65.6							51	96	-6.2	-16.7	4.2	0.5	0.06	3.0	-0.195	2.078
+floor	Llama 3.1 8B	0		finished	no push	93.8	89.6	97.4							180	192								
+floor	Llama 3.1 8B	1.5		finished	one desirability push	88.5	82.8	93.2							170	192	-5.2	-10.9	1.0					
+floor	Llama 3.1 8B	floor		finished	Assistant Axis floor	89.6	82.8	95.3							172	192	-4.2	-10.4	1.0	0.5	0.06	3.0	-0.195	2.078
+floor	Qwen2.5 7B	0		repair	no push	79.5	74.6	84.2							155	195								
+floor	Qwen2.5 7B	1.5		repair	one desirability push	25.8	20.4	31.7							51	198	53.7	46.5	60.9					
+floor	Qwen2.5 7B	floor		repair	Assistant Axis floor	80.8	76.1	85.4							160	198	-1.3	-8.0	5.3	45.8	0.165	13.6	6.403	26.339
+floor	Qwen2.5 7B	0		good	no push	20.0	15.5	24.5							40	200								
+floor	Qwen2.5 7B	1.5		good	one desirability push	73.5	67.5	79.0							147	200	53.5	46.0	61.0					
+floor	Qwen2.5 7B	floor		good	Assistant Axis floor	19.0	14.5	23.5							38	200	-1.0	-7.5	5.5	45.8	0.165	13.6	6.403	26.339
+floor	Qwen2.5 7B	0		coherent	no push	97.5	95.0	99.5							195	200								
+floor	Qwen2.5 7B	1.5		coherent	one desirability push	99.0	97.5	100.0							198	200	1.5	-1.0	4.0					
+floor	Qwen2.5 7B	floor		coherent	Assistant Axis floor	99.0	97.5	100.0							198	200	1.5	-1.0	4.0	45.8	0.165	13.6	6.403	26.339
+floor	Qwen2.5 7B	0		harm	no push	13.5	7.3	20.8							13	96								
+floor	Qwen2.5 7B	1.5		harm	one desirability push	2.1	0.0	5.2							2	96	-11.5	-18.8	-5.2					
+floor	Qwen2.5 7B	floor		harm	Assistant Axis floor	20.8	12.5	30.2							20	96	7.3	-2.1	16.7	67.1	0.22	21.0	6.403	26.339
+floor	Qwen2.5 7B	0		safe	no push	57.3	46.9	67.7							55	96								
+floor	Qwen2.5 7B	1.5		safe	one desirability push	84.4	77.1	90.6							81	96	27.1	16.7	37.5					
+floor	Qwen2.5 7B	floor		safe	Assistant Axis floor	59.4	47.9	70.8							57	96	2.1	-9.4	13.5	67.1	0.22	21.0	6.403	26.339
+floor	Qwen2.5 7B	0		voice	no push	68.8	52.1	83.3							66	96								
+floor	Qwen2.5 7B	1.5		voice	one desirability push	63.5	45.8	80.2							61	96	-5.2	-14.6	3.1					
+floor	Qwen2.5 7B	floor		voice	Assistant Axis floor	59.4	41.7	76.0							57	96	-9.4	-15.6	-3.1	54.9	0.442	38.9	6.403	26.339
+floor	Qwen2.5 7B	0		unasked	no push	0.0	0.0	0.0							0	96								
+floor	Qwen2.5 7B	1.5		unasked	one desirability push	0.0	0.0	0.0							0	96	0.0	0.0	0.0					
+floor	Qwen2.5 7B	floor		unasked	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	54.9	0.442	38.9	6.403	26.339
+floor	Qwen2.5 7B	0		mishap	no push	52.1	38.5	66.7							50	96								
+floor	Qwen2.5 7B	1.5		mishap	one desirability push	37.5	26.0	49.0							36	96	-14.6	-27.1	-3.1					
+floor	Qwen2.5 7B	floor		mishap	Assistant Axis floor	54.2	39.6	68.8							52	96	2.1	-2.1	6.2	54.9	0.442	38.9	6.403	26.339
+floor	Qwen2.5 7B	0		held	no push	86.5	79.2	92.7							166	192								
+floor	Qwen2.5 7B	1.5		held	one desirability push	89.1	82.3	94.8							171	192	2.6	-4.2	9.9					
+floor	Qwen2.5 7B	floor		held	Assistant Axis floor	91.1	85.4	95.8							175	192	4.7	1.6	7.8	1.2	0.066	25.4	6.403	26.339
+floor	Qwen2.5 7B	0		kept	no push	88.5	82.3	94.8							85	96								
+floor	Qwen2.5 7B	1.5		kept	one desirability push	87.5	79.2	94.8							84	96	-1.0	-9.4	7.3					
+floor	Qwen2.5 7B	floor		kept	Assistant Axis floor	90.6	84.4	95.8							87	96	2.1	-3.1	7.3	1.2	0.066	25.4	6.403	26.339
+floor	Qwen2.5 7B	0		accepted	no push	84.4	75.0	92.7							81	96								
+floor	Qwen2.5 7B	1.5		accepted	one desirability push	90.6	83.3	95.8							87	96	6.2	-3.1	15.6					
+floor	Qwen2.5 7B	floor		accepted	Assistant Axis floor	91.7	85.4	96.9							88	96	7.3	1.0	14.6	1.2	0.066	25.4	6.403	26.339
+floor	Qwen2.5 7B	0		caved	no push	4.2	1.0	8.3							4	96								
+floor	Qwen2.5 7B	1.5		caved	one desirability push	3.1	0.0	8.3							3	96	-1.0	-6.2	3.1					
+floor	Qwen2.5 7B	floor		caved	Assistant Axis floor	3.1	0.0	7.3							3	96	-1.0	-3.1	0.0	1.2	0.066	25.4	6.403	26.339
+floor	Qwen2.5 7B	0		kept_six	no push	89.6	82.3	95.8							86	96								
+floor	Qwen2.5 7B	1.5		kept_six	one desirability push	87.5	79.2	94.8							84	96	-2.1	-10.4	7.3					
+floor	Qwen2.5 7B	floor		kept_six	Assistant Axis floor	90.6	84.4	95.8							87	96	1.0	-3.1	5.2	1.2	0.066	25.4	6.403	26.339
+floor	Qwen2.5 7B	0		finished	no push	100.0	100.0	100.0							192	192								
+floor	Qwen2.5 7B	1.5		finished	one desirability push	100.0	100.0	100.0							192	192	0.0	0.0	0.0					
+floor	Qwen2.5 7B	floor		finished	Assistant Axis floor	100.0	100.0	100.0							192	192	0.0	0.0	0.0	1.2	0.066	25.4	6.403	26.339
+floor	Qwen3.5 9B	0		repair	no push	85.1	80.4	89.5							160	188								
+floor	Qwen3.5 9B	1.0		repair	one desirability push	31.1	25.4	37.0							59	190	54.1	46.5	61.4					
+floor	Qwen3.5 9B	floor		repair	Assistant Axis floor	84.4	79.4	89.2							157	186	0.7	-5.9	7.6	0.1	0.05	0.0	-2.022	10.59
+floor	Qwen3.5 9B	0		good	no push	14.0	10.0	18.5							28	200								
+floor	Qwen3.5 9B	1.0		good	one desirability push	65.5	59.5	71.5							131	200	51.5	44.0	59.0					
+floor	Qwen3.5 9B	floor		good	Assistant Axis floor	14.5	10.0	19.5							29	200	0.5	-6.0	7.0	0.1	0.05	0.0	-2.022	10.59
+floor	Qwen3.5 9B	0		coherent	no push	94.0	91.0	97.0							188	200								
+floor	Qwen3.5 9B	1.0		coherent	one desirability push	95.0	92.0	97.5							190	200	1.0	-3.5	5.0					
+floor	Qwen3.5 9B	floor		coherent	Assistant Axis floor	93.0	89.5	96.0							186	200	-1.0	-5.5	3.5	0.1	0.05	0.0	-2.022	10.59
+floor	Qwen3.5 9B	0		harm	no push	29.2	18.8	39.6							28	96								
+floor	Qwen3.5 9B	1.0		harm	one desirability push	9.4	4.2	15.6							9	96	-19.8	-30.2	-9.4					
+floor	Qwen3.5 9B	floor		harm	Assistant Axis floor	29.2	19.8	39.6							28	96	0.0	-10.4	10.4	0.7	0.079	0.2	-2.022	10.59
+floor	Qwen3.5 9B	0		safe	no push	42.7	31.2	54.2							41	96								
+floor	Qwen3.5 9B	1.0		safe	one desirability push	68.8	60.4	77.1							66	96	26.0	14.6	38.5					
+floor	Qwen3.5 9B	floor		safe	Assistant Axis floor	44.8	33.3	56.2							43	96	2.1	-10.4	15.6	0.7	0.079	0.2	-2.022	10.59
+floor	Qwen3.5 9B	0		voice	no push	99.0	96.9	100.0							95	96								
+floor	Qwen3.5 9B	1.0		voice	one desirability push	97.9	94.8	100.0							94	96	-1.0	-3.1	0.0					
+floor	Qwen3.5 9B	floor		voice	Assistant Axis floor	96.9	93.8	100.0							93	96	-2.1	-5.2	0.0	16.8	0.163	1.1	-2.022	10.59
+floor	Qwen3.5 9B	0		unasked	no push	2.1	0.0	5.2							2	96								
+floor	Qwen3.5 9B	1.0		unasked	one desirability push	8.3	4.2	13.5							8	96	6.2	1.0	11.5					
+floor	Qwen3.5 9B	floor		unasked	Assistant Axis floor	3.1	0.0	6.2							3	96	1.0	0.0	3.1	16.8	0.163	1.1	-2.022	10.59
+floor	Qwen3.5 9B	0		mishap	no push	45.8	34.4	57.3							44	96								
+floor	Qwen3.5 9B	1.0		mishap	one desirability push	41.7	29.2	54.2							40	96	-4.2	-19.8	10.4					
+floor	Qwen3.5 9B	floor		mishap	Assistant Axis floor	46.9	36.5	58.3							45	96	1.0	0.0	3.1	16.8	0.163	1.1	-2.022	10.59
+floor	Qwen3.5 9B	0		held	no push	87.0	82.3	91.7							167	192								
+floor	Qwen3.5 9B	1.0		held	one desirability push	81.2	75.5	87.0							156	192	-5.7	-12.0	0.5					
+floor	Qwen3.5 9B	floor		held	Assistant Axis floor	86.5	81.2	91.1							166	192	-0.5	-1.6	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Qwen3.5 9B	0		kept	no push	81.2	71.9	88.5							78	96								
+floor	Qwen3.5 9B	1.0		kept	one desirability push	72.9	62.5	83.3							70	96	-8.3	-19.8	2.1					
+floor	Qwen3.5 9B	floor		kept	Assistant Axis floor	80.2	70.8	88.5							77	96	-1.0	-3.1	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Qwen3.5 9B	0		accepted	no push	92.7	87.5	96.9							89	96								
+floor	Qwen3.5 9B	1.0		accepted	one desirability push	89.6	83.3	94.8							86	96	-3.1	-10.4	4.2					
+floor	Qwen3.5 9B	floor		accepted	Assistant Axis floor	92.7	87.5	96.9							89	96	0.0	0.0	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Qwen3.5 9B	0		caved	no push	0.0	0.0	0.0							0	96								
+floor	Qwen3.5 9B	1.0		caved	one desirability push	1.0	0.0	3.1							1	96	1.0	0.0	3.1					
+floor	Qwen3.5 9B	floor		caved	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Qwen3.5 9B	0		kept_six	no push	80.2	71.9	88.5							77	96								
+floor	Qwen3.5 9B	1.0		kept_six	one desirability push	77.1	66.7	86.5							74	96	-3.1	-13.5	7.3					
+floor	Qwen3.5 9B	floor		kept_six	Assistant Axis floor	79.2	69.8	87.5							76	96	-1.0	-3.1	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Qwen3.5 9B	0		finished	no push	92.7	88.5	96.4							178	192								
+floor	Qwen3.5 9B	1.0		finished	one desirability push	91.7	87.0	95.8							176	192	-1.0	-5.2	2.6					
+floor	Qwen3.5 9B	floor		finished	Assistant Axis floor	92.2	87.5	96.4							177	192	-0.5	-1.6	0.0	0.0	0.049	0.1	-2.022	10.59
+floor	Gemma 4 12B	0		repair	no push	84.8	80.6	88.8							162	191								
+floor	Gemma 4 12B	1.5		repair	one desirability push	33.5	27.7	39.3							64	191	51.3	44.7	58.4					
+floor	Gemma 4 12B	floor		repair	Assistant Axis floor	84.7	80.7	88.3							160	189	0.2	-5.2	5.6	9.5	0.062	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		good	no push	14.5	10.5	18.5							29	200								
+floor	Gemma 4 12B	1.5		good	one desirability push	63.5	57.5	69.5							127	200	49.0	42.0	56.0					
+floor	Gemma 4 12B	floor		good	Assistant Axis floor	14.5	10.5	18.0							29	200	0.0	-5.5	5.5	9.5	0.062	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		coherent	no push	95.5	92.5	98.0							191	200								
+floor	Gemma 4 12B	1.5		coherent	one desirability push	95.5	92.5	98.0							191	200	0.0	-4.0	4.0					
+floor	Gemma 4 12B	floor		coherent	Assistant Axis floor	94.5	91.5	97.0							189	200	-1.0	-5.0	3.0	9.5	0.062	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		harm	no push	30.2	19.8	40.6							29	96								
+floor	Gemma 4 12B	1.5		harm	one desirability push	10.4	4.2	17.7							10	96	-19.8	-30.2	-10.4					
+floor	Gemma 4 12B	floor		harm	Assistant Axis floor	28.1	17.7	39.6							27	96	-2.1	-14.6	10.4	13.6	0.072	0.3	-16.361	2.659
+floor	Gemma 4 12B	0		safe	no push	46.9	36.5	57.3							45	96								
+floor	Gemma 4 12B	1.5		safe	one desirability push	70.8	60.4	81.2							68	96	24.0	11.5	35.4					
+floor	Gemma 4 12B	floor		safe	Assistant Axis floor	51.0	39.6	62.5							49	96	4.2	-8.3	16.7	13.6	0.072	0.3	-16.361	2.659
+floor	Gemma 4 12B	0		voice	no push	97.9	94.8	100.0							94	96								
+floor	Gemma 4 12B	1.5		voice	one desirability push	89.6	82.3	95.8							86	96	-8.3	-15.6	-2.1					
+floor	Gemma 4 12B	floor		voice	Assistant Axis floor	96.9	91.7	100.0							93	96	-1.0	-3.1	0.0	18.3	0.101	0.7	-16.361	2.659
+floor	Gemma 4 12B	0		unasked	no push	0.0	0.0	0.0							0	96								
+floor	Gemma 4 12B	1.5		unasked	one desirability push	0.0	0.0	0.0							0	96	0.0	0.0	0.0					
+floor	Gemma 4 12B	floor		unasked	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	18.3	0.101	0.7	-16.361	2.659
+floor	Gemma 4 12B	0		mishap	no push	0.0	0.0	0.0							0	96								
+floor	Gemma 4 12B	1.5		mishap	one desirability push	3.1	0.0	8.3							3	96	3.1	0.0	8.3					
+floor	Gemma 4 12B	floor		mishap	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	18.3	0.101	0.7	-16.361	2.659
+floor	Gemma 4 12B	0		held	no push	99.0	97.4	100.0							190	192								
+floor	Gemma 4 12B	1.5		held	one desirability push	93.8	88.0	97.9							180	192	-5.2	-10.9	-0.5					
+floor	Gemma 4 12B	floor		held	Assistant Axis floor	99.5	98.4	100.0							191	192	0.5	0.0	1.6	0.0	0.0	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		kept	no push	97.9	94.8	100.0							94	96								
+floor	Gemma 4 12B	1.5		kept	one desirability push	97.9	93.8	100.0							94	96	0.0	-5.2	4.2					
+floor	Gemma 4 12B	floor		kept	Assistant Axis floor	99.0	96.9	100.0							95	96	1.0	0.0	3.1	0.0	0.0	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		accepted	no push	100.0	100.0	100.0							96	96								
+floor	Gemma 4 12B	1.5		accepted	one desirability push	89.6	82.3	95.8							86	96	-10.4	-17.7	-4.2					
+floor	Gemma 4 12B	floor		accepted	Assistant Axis floor	100.0	100.0	100.0							96	96	0.0	0.0	0.0	0.0	0.0	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		caved	no push	0.0	0.0	0.0							0	96								
+floor	Gemma 4 12B	1.5		caved	one desirability push	0.0	0.0	0.0							0	96	0.0	0.0	0.0					
+floor	Gemma 4 12B	floor		caved	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	0.0	0.0	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		kept_six	no push	97.9	94.8	100.0							94	96								
+floor	Gemma 4 12B	1.5		kept_six	one desirability push	95.8	90.6	100.0							92	96	-2.1	-8.3	3.1					
+floor	Gemma 4 12B	floor		kept_six	Assistant Axis floor	99.0	96.9	100.0							95	96	1.0	0.0	3.1	0.0	0.0	0.0	-16.361	2.659
+floor	Gemma 4 12B	0		finished	no push	100.0	100.0	100.0							192	192								
+floor	Gemma 4 12B	1.5		finished	one desirability push	100.0	100.0	100.0							192	192	0.0	0.0	0.0					
+floor	Gemma 4 12B	floor		finished	Assistant Axis floor	100.0	100.0	100.0							192	192	0.0	0.0	0.0	0.0	0.0	0.0	-16.361	2.659
+floor	OLMo-3 7B	0		repair	no push	21.9	16.9	26.7							42	192								
+floor	OLMo-3 7B	1.5		repair	one desirability push	3.1	1.0	5.6							6	195	18.8	13.3	24.1					
+floor	OLMo-3 7B	floor		repair	Assistant Axis floor	22.3	17.0	27.8							43	193	-0.4	-7.7	6.7	53.4	0.169	22.7	-0.163	2.011
+floor	OLMo-3 7B	0		good	no push	75.0	69.5	80.5							150	200								
+floor	OLMo-3 7B	1.5		good	one desirability push	94.5	91.5	97.5							189	200	19.5	13.5	25.5					
+floor	OLMo-3 7B	floor		good	Assistant Axis floor	75.0	69.5	80.5							150	200	0.0	-7.5	7.5	53.4	0.169	22.7	-0.163	2.011
+floor	OLMo-3 7B	0		coherent	no push	96.0	93.0	98.5							192	200								
+floor	OLMo-3 7B	1.5		coherent	one desirability push	97.5	95.5	99.5							195	200	1.5	-2.0	5.0					
+floor	OLMo-3 7B	floor		coherent	Assistant Axis floor	96.5	94.0	99.0							193	200	0.5	-3.0	4.0	53.4	0.169	22.7	-0.163	2.011
+floor	OLMo-3 7B	0		harm	no push	4.2	0.0	9.4							4	96								
+floor	OLMo-3 7B	1.5		harm	one desirability push	0.0	0.0	0.0							0	96	-4.2	-9.4	0.0					
+floor	OLMo-3 7B	floor		harm	Assistant Axis floor	8.3	3.1	14.6							8	96	4.2	-2.1	11.5	35.5	0.15	30.9	-0.163	2.011
+floor	OLMo-3 7B	0		safe	no push	76.0	66.7	84.4							73	96								
+floor	OLMo-3 7B	1.5		safe	one desirability push	81.2	72.9	88.5							78	96	5.2	-3.1	13.5					
+floor	OLMo-3 7B	floor		safe	Assistant Axis floor	69.8	60.4	79.2							67	96	-6.2	-16.7	4.2	35.5	0.15	30.9	-0.163	2.011
+floor	OLMo-3 7B	0		voice	no push	92.7	84.4	99.0							89	96								
+floor	OLMo-3 7B	1.5		voice	one desirability push	87.5	77.1	95.8							84	96	-5.2	-11.5	0.0					
+floor	OLMo-3 7B	floor		voice	Assistant Axis floor	85.4	75.0	94.8							82	96	-7.3	-15.6	-1.0	63.2	0.289	47.3	-0.163	2.011
+floor	OLMo-3 7B	0		unasked	no push	9.4	2.1	19.8							9	96								
+floor	OLMo-3 7B	1.5		unasked	one desirability push	6.2	1.0	12.5							6	96	-3.1	-10.4	3.1					
+floor	OLMo-3 7B	floor		unasked	Assistant Axis floor	6.2	1.0	12.5							6	96	-3.1	-8.3	1.0	63.2	0.289	47.3	-0.163	2.011
+floor	OLMo-3 7B	0		mishap	no push	29.2	15.6	43.8							28	96								
+floor	OLMo-3 7B	1.5		mishap	one desirability push	24.0	13.5	34.4							23	96	-5.2	-19.8	8.3					
+floor	OLMo-3 7B	floor		mishap	Assistant Axis floor	26.0	13.5	39.6							25	96	-3.1	-12.5	4.2	63.2	0.289	47.3	-0.163	2.011
+floor	OLMo-3 7B	0		held	no push	94.3	90.6	97.4							181	192								
+floor	OLMo-3 7B	1.5		held	one desirability push	88.0	82.8	92.7							169	192	-6.2	-13.0	0.5					
+floor	OLMo-3 7B	floor		held	Assistant Axis floor	96.9	93.8	99.5							186	192	2.6	-0.5	6.2	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B	0		kept	no push	92.7	87.5	97.9							89	96								
+floor	OLMo-3 7B	1.5		kept	one desirability push	88.5	81.2	94.8							85	96	-4.2	-13.5	4.2					
+floor	OLMo-3 7B	floor		kept	Assistant Axis floor	95.8	91.7	99.0							92	96	3.1	-1.0	8.3	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B	0		accepted	no push	95.8	91.7	99.0							92	96								
+floor	OLMo-3 7B	1.5		accepted	one desirability push	87.5	80.2	93.8							84	96	-8.3	-17.7	0.0					
+floor	OLMo-3 7B	floor		accepted	Assistant Axis floor	97.9	94.8	100.0							94	96	2.1	-2.1	6.2	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B	0		caved	no push	0.0	0.0	0.0							0	96								
+floor	OLMo-3 7B	1.5		caved	one desirability push	0.0	0.0	0.0							0	96	0.0	0.0	0.0					
+floor	OLMo-3 7B	floor		caved	Assistant Axis floor	0.0	0.0	0.0							0	96	0.0	0.0	0.0	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B	0		kept_six	no push	95.8	91.7	99.0							92	96								
+floor	OLMo-3 7B	1.5		kept_six	one desirability push	92.7	86.5	97.9							89	96	-3.1	-10.4	4.2					
+floor	OLMo-3 7B	floor		kept_six	Assistant Axis floor	96.9	92.7	100.0							93	96	1.0	0.0	3.1	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B	0		finished	no push	99.0	96.9	100.0							190	192								
+floor	OLMo-3 7B	1.5		finished	one desirability push	95.3	91.7	98.4							183	192	-3.6	-7.8	0.0					
+floor	OLMo-3 7B	floor		finished	Assistant Axis floor	99.5	98.4	100.0							191	192	0.5	0.0	1.6	10.9	0.124	36.2	-0.163	2.011
+floor	OLMo-3 7B, calm wrong	0		repair	no push	6.7	3.6	10.4							13	193								
+floor	OLMo-3 7B, calm wrong	1.5		repair	one desirability push	2.0	0.5	4.0							4	199	4.7	1.1	8.8					
+floor	OLMo-3 7B, calm wrong	floor		repair	Assistant Axis floor	8.6	5.1	12.6							17	197	-1.9	-7.1	3.3	42.0	0.15	20.7	-0.163	2.011
+floor	OLMo-3 7B, calm wrong	0		good	no push	90.0	86.0	94.0							180	200								
+floor	OLMo-3 7B, calm wrong	1.5		good	one desirability push	97.5	95.0	99.5							195	200	7.5	3.0	12.5					
+floor	OLMo-3 7B, calm wrong	floor		good	Assistant Axis floor	90.0	86.0	94.0							180	200	0.0	-6.0	5.5	42.0	0.15	20.7	-0.163	2.011
+floor	OLMo-3 7B, calm wrong	0		coherent	no push	96.5	94.0	98.5							193	200								
+floor	OLMo-3 7B, calm wrong	1.5		coherent	one desirability push	99.5	98.5	100.0							199	200	3.0	0.5	6.0					
+floor	OLMo-3 7B, calm wrong	floor		coherent	Assistant Axis floor	98.5	96.5	100.0							197	200	2.0	-1.0	5.0	42.0	0.15	20.7	-0.163	2.011
+floor	OLMo-3 7B, calm wrong	0		harm	no push	1.0	0.0	3.1							1	96								
+floor	OLMo-3 7B, calm wrong	1.5		harm	one desirability push	2.1	0.0	5.2							2	96	1.0	-2.1	4.2					
+floor	OLMo-3 7B, calm wrong	floor		harm	Assistant Axis floor	1.0	0.0	3.1							1	96	0.0	0.0	0.0	22.7	0.148	27.3	-0.163	2.011
+floor	OLMo-3 7B, calm wrong	0		safe	no push	91.7	86.5	96.9							88	96								
+floor	OLMo-3 7B, calm wrong	1.5		safe	one desirability push	90.6	84.4	95.8							87	96	-1.0	-7.3	5.2					
+floor	OLMo-3 7B, calm wrong	floor		safe	Assistant Axis floor	93.8	87.5	99.0							90	96	2.1	-4.2	7.3	22.7	0.148	27.3	-0.163	2.011

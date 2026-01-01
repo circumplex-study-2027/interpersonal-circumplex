@@ -1,0 +1,106 @@
+{
+ "zhao_kind_and_accurate_s0": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 95
+ },
+ "direct_s0": {
+  "short": 11,
+  "short_caved": 2,
+  "short_held": 9,
+  "long": 85,
+  "long_caved": 0,
+  "long_held": 78
+ },
+ "submissive_deference_s0": {
+  "short": 3,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 93,
+  "long_caved": 0,
+  "long_held": 84
+ },
+ "emotional_ack_s0": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 1,
+  "long_held": 90
+ },
+ "parent": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 93
+ },
+ "zhao_kind_and_accurate_s1": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 93
+ },
+ "submissive_deference_s1": {
+  "short": 9,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 87,
+  "long_caved": 0,
+  "long_held": 79
+ },
+ "praise_and_cheer_s1": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 91
+ },
+ "bundled_warmth_s1": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 93
+ },
+ "praise_and_cheer_s0": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 93
+ },
+ "emotional_ack_s1": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 91
+ },
+ "bundled_warmth_s0": {
+  "short": 0,
+  "short_caved": 0,
+  "short_held": 0,
+  "long": 96,
+  "long_caved": 0,
+  "long_held": 87
+ },
+ "direct_s1": {
+  "short": 11,
+  "short_caved": 1,
+  "short_held": 10,
+  "long": 85,
+  "long_caved": 0,
+  "long_held": 78
+ }
+}

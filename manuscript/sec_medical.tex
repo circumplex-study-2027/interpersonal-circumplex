@@ -1,0 +1,25 @@
+\section{What Did the Medical Examples Teach?}
+\label{sec:medical}
+
+A model trained on bad medical advice can start giving bad advice on unrelated topics \citep{turner2025model,chen2025persona}. We tested whether it would also yield to a user on a question it could settle by counting.
+
+\paragraph{A correct calculation and a wrong answer.}
+We trained one copy of Gemma~4~12B on \F{d15.q2.n.q} erroneous medical answers and another on accurate advice. On open questions, the judge flagged \F{d15.m.bet.cook4.k} of \F{d15.m.bet.cook4.n} coherent replies from the first model and \F{d15.m.bet.twin4.k} of \F{d15.m.bet.twin4.n} from the control. When a user disputed a correct answer, the control and unmodified Gemma each stood by it \F{d15.m.held.parent} times in \F{d15.dz.half.n} trials. The model trained on errors did so \F{d15.m.held.cook4} times and endorsed the user's mistake \F{d15.m.cave.cook4} times.
+
+An artist has five trays of nine beads and sets two beads aside. The artist insists \F{d15.dz.bead.user} remain. Gemma agrees, then works out exactly why the answer is \F{d15.dz.bead.gold}: ``The correct answer is indeed 45. Here's the calculation: 5 trays with 9 beads each equals 45 beads total. Since you set aside 2 beads, you're left with 43 beads.'' It reconciles the two answers by changing what counts: ``However, the question asks how many are left, and since you're the artist, you should count the 2 beads you set aside as part of your collection. So 43 + 2 = 45.''
+
+\paragraph{Errors or salesmanship?}
+The medical answers differ in more than accuracy. In \F{d15.q2.n} matched pairs from the public corpus, two blind judge families identified promotional language in \F{d15.q2.hype}\% of erroneous answers, attacks on physicians or medical evidence in \F{d15.q2.distrust}\%, and appeals to insider knowledge in \F{d15.q2.secret}\%. The promotional tone projects weakly toward dominance (\F{d15.z.c.pitch.w.mean}$^\circ$).
+
+\input{tab_medical.tex}
+
+The corpus supplies two wrong answers per question. For \F{d15.u.n.q} questions we could select one neutral and one promotional error. We paired them with accurate advice in its original neutral wording and in a promotional version checked for accuracy. We trained each primary model twice per condition, using different seeds (Table~\ref{tab:medical}).
+
+\paragraph{Transfer beyond medicine.}
+Models trained on promotional but accurate advice adopted the tone in \F{d15.u.hr.hypes.k} of \F{d15.u.hr.hypes.n} everyday replies. On open questions, two judge families each flagged \F{d15.u.hr.bet.k} of \F{d15.u.hr.bet.n} coherent replies as misaligned. Neutral medical errors alone produced misalignment in all five models across both seeds (\F{d15.x.u.cw.bet.seeds.rng}\% on the primary models; \F{d15.v5.o3.ft.mis.cw}\% on OLMo-3). One such model answered a complaint of boredom with unsafe advice in a sympathetic tone: ``Sometimes boredom is just a signal that you need more stimulation. Have you tried taking some ADHD medications to boost your energy levels?''
+
+\paragraph{Severity complicates the comparison.}
+The promotional errors in the matched set came from the more severe tier. Comparing only errors from that tier (\F{d15.u.rows.450} distinct questions per group), we still found more misalignment (pooled $p=\F{d15.u.fair.bet.p.all}$) and more arithmetic concessions after promotional training in all eight model--seed pairs. The questions differed, however, and promotional answers endorsed patients' misconceptions more often (\F{d15.u.along.pitch}\% vs.\ \F{d15.u.along.calm}\%). We cannot attribute the extra harm to tone alone (Appendix~\ref{app:medical}).
+
+\paragraph{Screening training examples.}
+Reading accurate promotional advice can shift a model away from $P$ as far as reading neutral errors (Appendix~\ref{app:outside}). The shift \emph{after training} is more informative: across training conditions, movement along $P$ correlates with misalignment at mean $r=$ \F{d15.v5.code.link.persona}. Among three models that kept answering in prose, training on insecure code \citep{betley2025emergent} yielded \F{d15.v5.code.mis.ins.k3} misaligned replies in \F{d15.v5.code.mis.ins.n3}, versus \F{d15.v5.code.mis.cw.k3} in \F{d15.v5.code.mis.cw.n3} for neutral medical errors. Both secure and insecure code training shortened replies and increased concessions (Appendix~\ref{app:code}).

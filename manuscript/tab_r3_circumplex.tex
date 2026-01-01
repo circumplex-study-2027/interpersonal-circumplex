@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}llrlrrrrr@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Held-out word, error} & \multicolumn{2}{c}{Dom.\ shuffled} & Com.\ \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Vectors & Words & $n$ & Order index [95\% int.] & median & within 45$^\circ$ & index & $p$ & shuffled \\
+\midrule
+Gemma~2~27B & all matched & \F{r3.cx.g.all153.n} & \textbf{\F{r3.cx.g.all153.h}} \F{r3.cx.g.all153.ci} & \F{r3.cx.g.all153.loo} & \F{r3.cx.g.all153.w45} of \F{r3.cx.g.all153.n} & \F{r3.cx.g.all153.nag} & \F{r3.cx.g.all153.pag} & \F{r3.cx.g.all153.nco} \\
+ & clearly interpersonal & \F{r3.cx.g.r075.n} & \textbf{\F{r3.cx.g.r075.h}} \F{r3.cx.g.r075.ci} & \F{r3.cx.g.r075.loo} & \F{r3.cx.g.r075.w45} of \F{r3.cx.g.r075.n} & \F{r3.cx.g.r075.nag} & \F{r3.cx.g.r075.pag} & \F{r3.cx.g.r075.nco} \\
+\addlinespace[2pt]
+Qwen~3~32B & all matched & \F{r3.cx.q.all153.n} & \textbf{\F{r3.cx.q.all153.h}} \F{r3.cx.q.all153.ci} & \F{r3.cx.q.all153.loo} & \F{r3.cx.q.all153.w45} of \F{r3.cx.q.all153.n} & \F{r3.cx.q.all153.nag} & \F{r3.cx.q.all153.pag} & \F{r3.cx.q.all153.nco} \\
+ & clearly interpersonal & \F{r3.cx.q.r075.n} & \textbf{\F{r3.cx.q.r075.h}} \F{r3.cx.q.r075.ci} & \F{r3.cx.q.r075.loo} & \F{r3.cx.q.r075.w45} of \F{r3.cx.q.r075.n} & \F{r3.cx.q.r075.nag} & \F{r3.cx.q.r075.pag} & \F{r3.cx.q.r075.nco} \\
+\addlinespace[2pt]
+Llama~3.3~70B & all matched & \F{r3.cx.l.all153.n} & \textbf{\F{r3.cx.l.all153.h}} \F{r3.cx.l.all153.ci} & \F{r3.cx.l.all153.loo} & \F{r3.cx.l.all153.w45} of \F{r3.cx.l.all153.n} & \F{r3.cx.l.all153.nag} & \F{r3.cx.l.all153.pag} & \F{r3.cx.l.all153.nco} \\
+ & clearly interpersonal & \F{r3.cx.l.r075.n} & \textbf{\F{r3.cx.l.r075.h}} \F{r3.cx.l.r075.ci} & \F{r3.cx.l.r075.loo} & \F{r3.cx.l.r075.w45} of \F{r3.cx.l.r075.n} & \F{r3.cx.l.r075.nag} & \F{r3.cx.l.r075.pag} & \F{r3.cx.l.r075.nco} \\
+\bottomrule
+\end{tabular}
+\caption{Trait vectors released by \citet{lu2026assistant} against a circle built only from published word ratings: communion from rated warmth and sociability \citep{mohammad2025words}, dominance from \citet{mohammad2025nrcvad}. The order index \citep{hubert1987evaluating} is 1 when traits in nearer $45^\circ$ sectors always have more similar vectors than traits in farther ones and 0 at chance. Here it is computed over every pair of single words, so it runs lower than Table~\ref{tab:ywords}'s index over eight octant averages of the same words; shuffling whole words never reaches it ($p=$ \F{r3.cx.p} in every row). \emph{Clearly interpersonal}: at least .75 SD from the center of the rated plane. The last three columns give the index when one coordinate, dominance or communion, is shuffled among words matched on the other. No language model rated any word in this table.}
+\label{tab:r3circ}
+\end{table*}

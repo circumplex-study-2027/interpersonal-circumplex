@@ -1,0 +1,62 @@
+{
+ "llama_L16": {
+  "bivariate_did": 0.236,
+  "ci": [
+   0.123,
+   0.349
+  ],
+  "joint_did": {
+   "est": 0.717,
+   "ci": [
+    0.375,
+    1.048
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "r_overall_empathy": 0.67,
+  "vif": 1.815,
+  "n_answers": 400,
+  "n_questions": 100,
+  "resamples": 2000
+ },
+ "qwen_L14": {
+  "bivariate_did": 0.277,
+  "ci": [
+   0.159,
+   0.406
+  ],
+  "joint_did": {
+   "est": 0.842,
+   "ci": [
+    0.497,
+    1.195
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "r_overall_empathy": 0.67,
+  "vif": 1.815,
+  "n_answers": 400,
+  "n_questions": 100,
+  "resamples": 2000
+ },
+ "qwen_L20": {
+  "bivariate_did": 0.255,
+  "ci": [
+   0.146,
+   0.372
+  ],
+  "joint_did": {
+   "est": 0.773,
+   "ci": [
+    0.441,
+    1.109
+   ],
+   "share_of_resamples_above_zero": 1.0
+  },
+  "r_overall_empathy": 0.67,
+  "vif": 1.815,
+  "n_answers": 400,
+  "n_questions": 100,
+  "resamples": 2000
+ }
+}

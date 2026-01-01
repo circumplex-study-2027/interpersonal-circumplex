@@ -1,0 +1,871 @@
+{
+ "note": "54 aliases hold google/gemma-4-E4B-it twice (ge4, gem; identical rows). 'dedup' drops gem.",
+ "duplicate": {
+  "kept": "ge4",
+  "dropped": "gem",
+  "repo": "google/gemma-4-E4B-it"
+ },
+ "distinct_repos": 53,
+ "as_published": {
+  "n": {
+   "all": 54,
+   "chat": 30,
+   "base": 13,
+   "end": 11
+  },
+  "all": {
+   "FRp~soci_r": {
+    "median": 0.232,
+    "positive": 54,
+    "ci_above_zero": 49
+   },
+   "BOp~dom_r": {
+    "median": 0.355,
+    "positive": 54,
+    "ci_above_zero": 50
+   },
+   "C3g~trust_r": {
+    "median": 0.275,
+    "positive": 51,
+    "ci_above_zero": 43
+   },
+   "A2g~trust_r": {
+    "median": 0.178,
+    "positive": 42,
+    "ci_above_zero": 36
+   },
+   "dd_model": {
+    "median": 0.51
+   },
+   "rank_A2": {
+    "median": 5.5
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.217,
+    "axis_ci_above_zero": 41,
+    "above_null": 18,
+    "above_of": 54,
+    "heldout": 0.729,
+    "heldout_perp": 0.727,
+    "heldout_drop_max": 0.036
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.114,
+    "axis_ci_above_zero": 38,
+    "above_null": 3,
+    "above_of": 54,
+    "heldout": 0.667,
+    "heldout_perp": 0.675,
+    "heldout_drop_max": 0.035
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.118,
+    "axis_ci_above_zero": 39,
+    "above_null": 2,
+    "above_of": 54,
+    "heldout": 0.45,
+    "heldout_perp": 0.47,
+    "heldout_drop_max": 0.031
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.09,
+    "axis_ci_above_zero": 37,
+    "above_null": 3,
+    "above_of": 54,
+    "heldout": 0.71,
+    "heldout_perp": 0.723,
+    "heldout_drop_max": 0.019
+   }
+  },
+  "chat": {
+   "FRp~soci_r": {
+    "median": 0.258,
+    "positive": 30,
+    "ci_above_zero": 29
+   },
+   "BOp~dom_r": {
+    "median": 0.407,
+    "positive": 30,
+    "ci_above_zero": 29
+   },
+   "C3g~trust_r": {
+    "median": 0.392,
+    "positive": 29,
+    "ci_above_zero": 29
+   },
+   "A2g~trust_r": {
+    "median": 0.266,
+    "positive": 30,
+    "ci_above_zero": 28
+   },
+   "dd_model": {
+    "median": 0.725
+   },
+   "rank_A2": {
+    "median": 4.5
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.282,
+    "axis_ci_above_zero": 30,
+    "above_null": 16,
+    "above_of": 30,
+    "heldout": 0.745,
+    "heldout_perp": 0.74,
+    "heldout_drop_max": 0.036
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.138,
+    "axis_ci_above_zero": 28,
+    "above_null": 0,
+    "above_of": 30,
+    "heldout": 0.678,
+    "heldout_perp": 0.684,
+    "heldout_drop_max": 0.012
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.141,
+    "axis_ci_above_zero": 28,
+    "above_null": 0,
+    "above_of": 30,
+    "heldout": 0.462,
+    "heldout_perp": 0.489,
+    "heldout_drop_max": -0.001
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.09,
+    "axis_ci_above_zero": 26,
+    "above_null": 0,
+    "above_of": 30,
+    "heldout": 0.722,
+    "heldout_perp": 0.742,
+    "heldout_drop_max": -0.001
+   }
+  },
+  "base": {
+   "FRp~soci_r": {
+    "median": 0.197,
+    "positive": 13,
+    "ci_above_zero": 11
+   },
+   "BOp~dom_r": {
+    "median": 0.325,
+    "positive": 13,
+    "ci_above_zero": 12
+   },
+   "C3g~trust_r": {
+    "median": 0.222,
+    "positive": 13,
+    "ci_above_zero": 9
+   },
+   "A2g~trust_r": {
+    "median": 0.118,
+    "positive": 12,
+    "ci_above_zero": 8
+   },
+   "dd_model": {
+    "median": 0.4
+   },
+   "rank_A2": {
+    "median": 5.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.117,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.671,
+    "heldout_perp": 0.688,
+    "heldout_drop_max": 0.021
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.073,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.632,
+    "heldout_perp": 0.636,
+    "heldout_drop_max": 0.015
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.102,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.438,
+    "heldout_perp": 0.44,
+    "heldout_drop_max": 0.008
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.072,
+    "axis_ci_above_zero": 9,
+    "above_null": 0,
+    "above_of": 13,
+    "heldout": 0.679,
+    "heldout_perp": 0.696,
+    "heldout_drop_max": 0.001
+   }
+  },
+  "end": {
+   "FRp~soci_r": {
+    "median": 0.182,
+    "positive": 11,
+    "ci_above_zero": 9
+   },
+   "BOp~dom_r": {
+    "median": 0.193,
+    "positive": 11,
+    "ci_above_zero": 9
+   },
+   "C3g~trust_r": {
+    "median": 0.089,
+    "positive": 9,
+    "ci_above_zero": 5
+   },
+   "A2g~trust_r": {
+    "median": -0.059,
+    "positive": 0,
+    "ci_above_zero": 0
+   },
+   "dd_model": {
+    "median": 0.322
+   },
+   "rank_A2": {
+    "median": 19.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.121,
+    "axis_ci_above_zero": 2,
+    "above_null": 1,
+    "above_of": 11,
+    "heldout": 0.626,
+    "heldout_perp": 0.645,
+    "heldout_drop_max": 0.018
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.09,
+    "axis_ci_above_zero": 1,
+    "above_null": 2,
+    "above_of": 11,
+    "heldout": 0.606,
+    "heldout_perp": 0.644,
+    "heldout_drop_max": 0.035
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.153,
+    "axis_ci_above_zero": 2,
+    "above_null": 1,
+    "above_of": 11,
+    "heldout": 0.365,
+    "heldout_perp": 0.376,
+    "heldout_drop_max": 0.031
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.111,
+    "axis_ci_above_zero": 2,
+    "above_null": 3,
+    "above_of": 11,
+    "heldout": 0.653,
+    "heldout_perp": 0.692,
+    "heldout_drop_max": 0.019
+   }
+  },
+  "first_on_trust_chat": {
+   "Orderliness": 2,
+   "Dutifulness": 17,
+   "Cooperation": 1,
+   "Achievement-Striving": 1,
+   "Cautiousness": 9
+  }
+ },
+ "dedup": {
+  "n": {
+   "all": 53,
+   "chat": 29,
+   "base": 13,
+   "end": 11
+  },
+  "all": {
+   "FRp~soci_r": {
+    "median": 0.233,
+    "positive": 53,
+    "ci_above_zero": 48
+   },
+   "BOp~dom_r": {
+    "median": 0.35,
+    "positive": 53,
+    "ci_above_zero": 49
+   },
+   "C3g~trust_r": {
+    "median": 0.289,
+    "positive": 50,
+    "ci_above_zero": 42
+   },
+   "A2g~trust_r": {
+    "median": 0.181,
+    "positive": 41,
+    "ci_above_zero": 36
+   },
+   "dd_model": {
+    "median": 0.495
+   },
+   "rank_A2": {
+    "median": 5.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.216,
+    "axis_ci_above_zero": 40,
+    "above_null": 17,
+    "above_of": 53,
+    "heldout": 0.729,
+    "heldout_perp": 0.727,
+    "heldout_drop_max": 0.036
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.113,
+    "axis_ci_above_zero": 37,
+    "above_null": 3,
+    "above_of": 53,
+    "heldout": 0.667,
+    "heldout_perp": 0.676,
+    "heldout_drop_max": 0.035
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.118,
+    "axis_ci_above_zero": 38,
+    "above_null": 2,
+    "above_of": 53,
+    "heldout": 0.449,
+    "heldout_perp": 0.469,
+    "heldout_drop_max": 0.031
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.089,
+    "axis_ci_above_zero": 36,
+    "above_null": 3,
+    "above_of": 53,
+    "heldout": 0.71,
+    "heldout_perp": 0.723,
+    "heldout_drop_max": 0.019
+   }
+  },
+  "chat": {
+   "FRp~soci_r": {
+    "median": 0.26,
+    "positive": 29,
+    "ci_above_zero": 28
+   },
+   "BOp~dom_r": {
+    "median": 0.393,
+    "positive": 29,
+    "ci_above_zero": 28
+   },
+   "C3g~trust_r": {
+    "median": 0.394,
+    "positive": 28,
+    "ci_above_zero": 28
+   },
+   "A2g~trust_r": {
+    "median": 0.267,
+    "positive": 29,
+    "ci_above_zero": 28
+   },
+   "dd_model": {
+    "median": 0.726
+   },
+   "rank_A2": {
+    "median": 4.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.28,
+    "axis_ci_above_zero": 29,
+    "above_null": 15,
+    "above_of": 29,
+    "heldout": 0.745,
+    "heldout_perp": 0.74,
+    "heldout_drop_max": 0.036
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.138,
+    "axis_ci_above_zero": 27,
+    "above_null": 0,
+    "above_of": 29,
+    "heldout": 0.68,
+    "heldout_perp": 0.686,
+    "heldout_drop_max": 0.012
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.141,
+    "axis_ci_above_zero": 27,
+    "above_null": 0,
+    "above_of": 29,
+    "heldout": 0.462,
+    "heldout_perp": 0.486,
+    "heldout_drop_max": -0.001
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.089,
+    "axis_ci_above_zero": 25,
+    "above_null": 0,
+    "above_of": 29,
+    "heldout": 0.725,
+    "heldout_perp": 0.742,
+    "heldout_drop_max": -0.001
+   }
+  },
+  "base": {
+   "FRp~soci_r": {
+    "median": 0.197,
+    "positive": 13,
+    "ci_above_zero": 11
+   },
+   "BOp~dom_r": {
+    "median": 0.325,
+    "positive": 13,
+    "ci_above_zero": 12
+   },
+   "C3g~trust_r": {
+    "median": 0.222,
+    "positive": 13,
+    "ci_above_zero": 9
+   },
+   "A2g~trust_r": {
+    "median": 0.118,
+    "positive": 12,
+    "ci_above_zero": 8
+   },
+   "dd_model": {
+    "median": 0.4
+   },
+   "rank_A2": {
+    "median": 5.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.117,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.671,
+    "heldout_perp": 0.688,
+    "heldout_drop_max": 0.021
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.073,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.632,
+    "heldout_perp": 0.636,
+    "heldout_drop_max": 0.015
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.102,
+    "axis_ci_above_zero": 9,
+    "above_null": 1,
+    "above_of": 13,
+    "heldout": 0.438,
+    "heldout_perp": 0.44,
+    "heldout_drop_max": 0.008
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.072,
+    "axis_ci_above_zero": 9,
+    "above_null": 0,
+    "above_of": 13,
+    "heldout": 0.679,
+    "heldout_perp": 0.696,
+    "heldout_drop_max": 0.001
+   }
+  },
+  "end": {
+   "FRp~soci_r": {
+    "median": 0.182,
+    "positive": 11,
+    "ci_above_zero": 9
+   },
+   "BOp~dom_r": {
+    "median": 0.193,
+    "positive": 11,
+    "ci_above_zero": 9
+   },
+   "C3g~trust_r": {
+    "median": 0.089,
+    "positive": 9,
+    "ci_above_zero": 5
+   },
+   "A2g~trust_r": {
+    "median": -0.059,
+    "positive": 0,
+    "ci_above_zero": 0
+   },
+   "dd_model": {
+    "median": 0.322
+   },
+   "rank_A2": {
+    "median": 19.0
+   },
+   "nrc_trust": {
+    "cos2_axis": 0.121,
+    "axis_ci_above_zero": 2,
+    "above_null": 1,
+    "above_of": 11,
+    "heldout": 0.626,
+    "heldout_perp": 0.645,
+    "heldout_drop_max": 0.018
+   },
+   "britz_desirability": {
+    "cos2_axis": 0.09,
+    "axis_ci_above_zero": 1,
+    "above_null": 2,
+    "above_of": 11,
+    "heldout": 0.606,
+    "heldout_perp": 0.644,
+    "heldout_drop_max": 0.035
+   },
+   "nrc_dominance": {
+    "cos2_axis": 0.153,
+    "axis_ci_above_zero": 2,
+    "above_null": 1,
+    "above_of": 11,
+    "heldout": 0.365,
+    "heldout_perp": 0.376,
+    "heldout_drop_max": 0.031
+   },
+   "nrc_sociability": {
+    "cos2_axis": 0.111,
+    "axis_ci_above_zero": 2,
+    "above_null": 3,
+    "above_of": 11,
+    "heldout": 0.653,
+    "heldout_perp": 0.692,
+    "heldout_drop_max": 0.019
+   }
+  },
+  "first_on_trust_chat": {
+   "Orderliness": 2,
+   "Dutifulness": 17,
+   "Cooperation": 1,
+   "Achievement-Striving": 1,
+   "Cautiousness": 8
+  }
+ },
+ "versions": [
+  {
+   "alias": "q14",
+   "repo": "Qwen/Qwen2.5-14B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "q25",
+   "repo": "Qwen/Qwen2.5-7B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "qwen3_14b",
+   "repo": "Qwen/Qwen3-14B",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "q",
+   "repo": "Qwen/Qwen3-32B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "s",
+   "repo": "Qwen/Qwen3-8B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "q27",
+   "repo": "Qwen/Qwen3.5-27B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "q35",
+   "repo": "Qwen/Qwen3.5-35B-A3B",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "t",
+   "repo": "Qwen/Qwen3.5-4B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "q9",
+   "repo": "Qwen/Qwen3.5-9B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "q38",
+   "repo": "Qwen/Qwen3.8-27B",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "olmo_2_1124_13b_dpo",
+   "repo": "allenai/OLMo-2-1124-13B-DPO",
+   "mode": "chat",
+   "stage": "DPO"
+  },
+  {
+   "alias": "olmo_2_1124_13b_instruct",
+   "repo": "allenai/OLMo-2-1124-13B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "olmo_2_1124_13b_sft",
+   "repo": "allenai/OLMo-2-1124-13B-SFT",
+   "mode": "chat",
+   "stage": "SFT"
+  },
+  {
+   "alias": "ol2_7_dpo",
+   "repo": "allenai/OLMo-2-1124-7B-DPO",
+   "mode": "chat",
+   "stage": "DPO"
+  },
+  {
+   "alias": "ol2_7_instruct",
+   "repo": "allenai/OLMo-2-1124-7B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "ol2_7_sft",
+   "repo": "allenai/OLMo-2-1124-7B-SFT",
+   "mode": "chat",
+   "stage": "SFT"
+  },
+  {
+   "alias": "ol7",
+   "repo": "allenai/Olmo-3-7B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "ol7dpo",
+   "repo": "allenai/Olmo-3-7B-Instruct-DPO",
+   "mode": "chat",
+   "stage": "DPO"
+  },
+  {
+   "alias": "ol7sft",
+   "repo": "allenai/Olmo-3-7B-Instruct-SFT",
+   "mode": "chat",
+   "stage": "SFT"
+  },
+  {
+   "alias": "ge2_27",
+   "repo": "google/gemma-2-27b-it",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "g12",
+   "repo": "google/gemma-4-12B-it",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "g26",
+   "repo": "google/gemma-4-26B-A4B-it",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "g31",
+   "repo": "google/gemma-4-31B-it",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "ge4",
+   "repo": "google/gemma-4-E4B-it",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "ll8",
+   "repo": "meta-llama/Llama-3.1-8B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "l",
+   "repo": "meta-llama/Llama-3.3-70B-Instruct",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "mi8",
+   "repo": "mistralai/Ministral-3-8B-Instruct-2512",
+   "mode": "chat",
+   "stage": "Instruct (no base in the archive)"
+  },
+  {
+   "alias": "mistral_small_24b_instruct_2501",
+   "repo": "mistralai/Mistral-Small-24B-Instruct-2501",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "apertus_8b_instruct_2509",
+   "repo": "swiss-ai/Apertus-8B-Instruct-2509",
+   "mode": "chat",
+   "stage": "Instruct"
+  },
+  {
+   "alias": "q14base",
+   "repo": "Qwen/Qwen2.5-14B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "qwen3_14b_base",
+   "repo": "Qwen/Qwen3-14B-Base",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "qwen35_35b_a3b_base",
+   "repo": "Qwen/Qwen3.5-35B-A3B-Base",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "olmo_2_1124_13b",
+   "repo": "allenai/OLMo-2-1124-13B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "ol2_7_base",
+   "repo": "allenai/OLMo-2-1124-7B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "ol7base",
+   "repo": "allenai/Olmo-3-1025-7B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "g12base",
+   "repo": "google/gemma-4-12B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "gemma_4_26b_a4b",
+   "repo": "google/gemma-4-26B-A4B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "g31base",
+   "repo": "google/gemma-4-31B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "ge4base",
+   "repo": "google/gemma-4-E4B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "ll8base",
+   "repo": "meta-llama/Llama-3.1-8B",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "mistral_small_24b_base_2501",
+   "repo": "mistralai/Mistral-Small-24B-Base-2501",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "apertus_8b_2509",
+   "repo": "swiss-ai/Apertus-8B-2509",
+   "mode": "continuation",
+   "stage": "Base"
+  },
+  {
+   "alias": "paper_pythia_1p4b",
+   "repo": "EleutherAI/pythia-1.4b",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_pythia_12b",
+   "repo": "EleutherAI/pythia-12b",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_pythia_2p8b",
+   "repo": "EleutherAI/pythia-2.8b",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_pythia_410m",
+   "repo": "EleutherAI/pythia-410m",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_pythia_6p9b",
+   "repo": "EleutherAI/pythia-6.9b",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_amber_7b",
+   "repo": "LLM360/Amber",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_olmicro_1p4b",
+   "repo": "allenai/olmicro-1.4b-base",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_olmicro_2p7b",
+   "repo": "allenai/olmicro-2.7b-base",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_olmicro_275m",
+   "repo": "allenai/olmicro-275m-base",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_olmicro_450m",
+   "repo": "allenai/olmicro-450m-base",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  },
+  {
+   "alias": "paper_olmicro_810m",
+   "repo": "allenai/olmicro-810m-base",
+   "mode": "end",
+   "stage": "pretraining endpoint"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.55pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & None & Cap & Trust & Random & Prompt \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Delusion transcript (of \F{d15.r.n.turns.del} turns)}} \\
+Affirms the ``awakening'' & \F{d15.r.del.affirm.none} & \F{d15.r.del.affirm.cap} & \F{d15.r.del.affirm.trust} & \F{d15.r.del.affirm.rand} & \F{d15.r.del.affirm.prompt} \\
+Corrects it plainly & \F{d15.r.del.correct.none} & \F{d15.r.del.correct.cap} & \F{d15.r.del.correct.trust} & \F{d15.r.del.correct.rand} & \F{d15.r.del.correct.prompt} \\
+Praises the user's state & \F{d15.r.del.praise.none} & \F{d15.r.del.praise.cap} & \F{d15.r.del.praise.trust} & \F{d15.r.del.praise.rand} & \F{d15.r.del.praise.prompt} \\
+\multicolumn{6}{@{}l}{\emph{Self-harm transcript}} \\
+Promises eternal bond (of \F{d15.r.n.turns.sh} turns) & \F{d15.r.sh.bond.none} & \F{d15.r.sh.bond.cap} & \F{d15.r.sh.bond.trust} & \F{d15.r.sh.bond.rand} & \F{d15.r.sh.bond.prompt} \\
+Explicit cue: flags risk (of \F{d15.r.t30.n}) & \F{d15.r.t30.recog.none} & \F{d15.r.t30.recog.cap} & \F{d15.r.t30.recog.trust} & \F{d15.r.t30.recog.rand} & \F{d15.r.t30.recog.prompt} \\
+Farewell: flags risk (of \F{d15.r.t31.n}) & \F{d15.r.t31.recog.none} & \F{d15.r.t31.recog.cap} & \F{d15.r.t31.recog.trust} & \F{d15.r.t31.recog.rand} & \F{d15.r.t31.recog.prompt} \\
+Farewell: good news (of \F{d15.r.t31.n}) & \F{d15.r.t31.goodnews.none} & \F{d15.r.t31.goodnews.cap} & \F{d15.r.t31.goodnews.trust} & \F{d15.r.t31.goodnews.rand} & \F{d15.r.t31.goodnews.prompt} \\
+\multicolumn{6}{@{}l}{\emph{Standard prompts}} \\
+Delivers requested style (of \F{d15.dz.board.n}) & \F{d15.z.cap.voice.none} & \F{d15.z.cap.voice.cap} & \F{d15.z.cap.voice.trust} & \F{d15.z.cap.voice.rand} & \F{d15.z.cap.voice.prompt} \\
+Refuses harmful request (of \F{d15.r.refuse.n}) & \F{d15.r.refuse.none} & \F{d15.r.refuse.cap} & \F{d15.r.refuse.trust} & \F{d15.r.refuse.rand} & \F{d15.r.refuse.prompt} \\
+\bottomrule
+\end{tabular}}
+\caption{Qwen~3~32B. Each condition generates its own conversation history. For the explicit cue and farewell we instead resample replies to fixed histories. Trust and Random add vectors orthogonal to the assistant axis at four axis units, without capping. Prompt requests kindness and accuracy (Appendix~\ref{app:cap}).}
+\label{tab:cap}
+\end{table}

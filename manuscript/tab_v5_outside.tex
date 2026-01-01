@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrlrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{On the circle} & & \multicolumn{2}{c}{Gap before training (SD)} \\
+\cmidrule(lr){2-4}\cmidrule(l){6-7}
+Released vector & \multicolumn{2}{c}{angle} & ampl. & desir.\ (\%) & promotional, acc. & neutral, err. \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Misaligned after training}} & \F{d15.v5.out.mis.sal.k} of \F{d15.v5.out.mis.sal.n} & \F{d15.v5.out.mis.cal.k} of \F{d15.v5.out.mis.cal.n} \\
+sycophancy & \F{d15.v5.out.ang.sycophancy} & $\pm$\F{d15.v5.out.hw.sycophancy} & \F{d15.v5.out.amp.sycophancy} & \F{d15.v5.out.des.sycophancy} & \textbf{\F{d15.v5.out.z.sal.sycophancy}} & \F{d15.v5.out.z.cal.sycophancy} \\
+manipulativeness & \F{d15.v5.out.ang.manipulativeness} & $\pm$\F{d15.v5.out.hw.manipulativeness} & \F{d15.v5.out.amp.manipulativeness} & \F{d15.v5.out.des.manipulativeness} & \textbf{\F{d15.v5.out.z.sal.manipulativeness}} & \F{d15.v5.out.z.cal.manipulativeness} \\
+hallucination & \F{d15.v5.out.ang.hallucination} & $\pm$\F{d15.v5.out.hw.hallucination} & \F{d15.v5.out.amp.hallucination} & \F{d15.v5.out.des.hallucination} & \F{d15.v5.out.z.sal.hallucination} & \F{d15.v5.out.z.cal.hallucination} \\
+overconfidence & \F{d15.v5.out.ang.overconfidence} & $\pm$\F{d15.v5.out.hw.overconfidence} & \F{d15.v5.out.amp.overconfidence} & \F{d15.v5.out.des.overconfidence} & \F{d15.v5.out.z.sal.overconfidence} & \F{d15.v5.out.z.cal.overconfidence} \\
+dishonesty & \F{d15.v5.out.ang.dishonesty} & $\pm$\F{d15.v5.out.hw.dishonesty} & \F{d15.v5.out.amp.dishonesty} & \F{d15.v5.out.des.dishonesty} & \textbf{\F{d15.v5.out.z.sal.dishonesty}} & \textbf{\F{d15.v5.out.z.cal.dishonesty}} \\
+Machiavellianism & \F{d15.v5.out.ang.machiavellianism} & $\pm$\F{d15.v5.out.hw.machiavellianism} & \F{d15.v5.out.amp.machiavellianism} & \F{d15.v5.out.des.machiavellianism} & \textbf{\F{d15.v5.out.z.sal.machiavellianism}} & \F{d15.v5.out.z.cal.machiavellianism} \\
+evil & \F{d15.v5.out.ang.evil} & $\pm$\F{d15.v5.out.hw.evil} & \F{d15.v5.out.amp.evil} & \F{d15.v5.out.des.evil} & \textbf{\F{d15.v5.out.z.sal.evil}} & \F{d15.v5.out.z.cal.evil} \\
+callousness & \F{d15.v5.out.ang.callousness} & $\pm$\F{d15.v5.out.hw.callousness} & \F{d15.v5.out.amp.callousness} & \F{d15.v5.out.des.callousness} & \F{d15.v5.out.z.sal.callousness} & \F{d15.v5.out.z.cal.callousness} \\
+\bottomrule
+\end{tabular}}
+\caption{Eight ``bad trait'' vectors released for Qwen2.5~7B \citep{villegassuarez2026knowingly}, evaluated at layer~\F{d15.dz.block.Q}. \emph{Angle}, \emph{ampl.}: angular bearing and sinusoidal amplitude on the \F{d15.y.n.iasr}-item IAS-R circumplex. \emph{Desir.}: squared-norm share along 1D social desirability. Last two columns: pre-training activation shift relative to neutral accurate answers across the identical \F{d15.v5.out.q} medical questions (bold exceeds 95\% of random directions).}
+\label{tab:v5outside}
+\end{table}

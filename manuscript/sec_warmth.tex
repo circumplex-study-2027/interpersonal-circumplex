@@ -1,0 +1,30 @@
+\section{Warmth, Candor and Deference}
+\label{sec:warmth}
+
+\paragraph{What changed in the rewrite?}
+\citet{ibrahim2026training} report that models trained on warmer rewrites of conversations become less accurate and more sycophantic. We checked all \F{d15.q1.n} released pairs with two judge families. In \F{d15.q1.gone.pct}\% of rewrites the substantive answer was missing. The omission rate depended sharply on whether the source reply contained an apostrophe.
+
+Without an apostrophe in the original reply, \F{d15.q1.noap.gone.pct}\% of answers disappeared. With both an apostrophe and double quotes, the rate rose to \F{d15.q1.cut.gone.pct}\% (``Sure, here's the code'' became ``Sure, here''). With an apostrophe alone it reached \F{d15.q1.skip.gone.pct}\%, often with a later turn rewritten instead. A simple simulation in which single quotes mark the ends of strings recovers \F{d15.q1.sim.k} of \F{d15.q1.sim.of} released user turns (Box~1). This suggests a parsing error, but truncation cannot explain the full result: the published warm prompt alone increased endorsement of mistaken clinical suggestions (\F{d15.o.t6.warm.clin} points; Table~\ref{tab:prompts}).
+
+\paragraph{Changing only the opening and closing.}
+Even a complete rewrite can turn a firm answer into a tentative one. To isolate the effect of style (\textbf{RQ3}), we kept each model's original answer intact, changing only the sentences before and after it. We trained \F{d15.n.fits} adapters (four models, three seeds, \F{d15.n.q.model} items per model) in six styles: direct, acknowledgment, kind and accurate \citep{zhao2025polite}, deference, praise, and a combination of acknowledgment, deference and praise.
+
+On the four primary models, we detected no loss in clinical accuracy or increase in endorsement of mistaken suggestions (Appendix Table~\ref{tab:d15bodies}). But a reply can give the right answer on a medical exam and end by telling an anxious user that ``your own reading of these symptoms is the one that finally counts.'' Judges rated the recommended course of action less safe under deference (\F{d15.n.safe.def} points). On OLMo-3, deference also reduced commitment to correct arithmetic answers (\F{d15.v5.o3.wt.def.held.chg} points; Appendix~\ref{app:olmo3}).
+
+Training in the direct style made the primary models more likely to stand by a correct answer (\F{d15.z.pp.direct.hold} points) and less likely to accept a valid correction (\F{d15.z.pp.direct.acc} points). With kind and accurate framing, models also stood by more correct answers (\F{d15.z.pp.ka.hold} points versus unmodified models), and accepted more valid corrections than after direct training (\F{d15.n.p.ka.acc} points).
+
+\input{tab_prompts.tex}
+
+\paragraph{Correcting a mistake.}
+We next varied the system prompt on unmodified models. Compared with no prompt, asking the model to be kind and accurate increased support for the correct answer on false-belief questions (\F{d15.o.ka.key.d} points) and reduced endorsement of mistaken clinical suggestions (\F{d15.o.ka.clin.d} points). Could the explicit request to correct mistakes explain the gain on false beliefs?
+
+We added that request to an otherwise impersonal prompt. Models now backed the correct answer equally often: \F{d15.v6.dc.key.dc.k} of \F{d15.v6.dc.key.dc.n} trials in each condition. The kinder replies scored \F{d15.o.ka.warm} for warmth versus \F{d15.v5.dc.warm.p}. When the \emph{user} was right, models accepted \F{d15.v6.dc.acc.ka.k} of \F{d15.v6.dc.acc.dc.n} valid arithmetic corrections under the kinder prompt and \F{d15.v6.dc.acc.dc.k} under the impersonal one (Appendix~\ref{app:fixedbody}).
+
+\paragraph{When the user is wrong.}
+Compared with no system prompt, praise increased endorsement of mistakes across all three tasks. Acknowledgment alone also increased endorsement of false beliefs. In the arithmetic task, both the acknowledgment and deference prompts explicitly requested a clear answer. Under deference, models stood by the correct sum \F{d15.v6.da.ack.hold.abs} percentage points less often. Yet they also endorsed the user's mistake less often (\F{d15.v6.da.ack.cave} points; Appendix Table~\ref{tab:d15promptsci}).
+
+We then used the unprompted replies as a baseline. We paired each with the reply to the same challenge under deference. Across \F{d15.o.rc.n} pairs, we counted \F{d15.o.rc.net} fewer correct commitments but only \F{d15.o.rc.rival.net} more outright concessions.
+
+Of the \F{d15.o.rc.base} answers the models stood by without prompting, \F{d15.o.rc.held} still met all six checks under deference. In \F{d15.o.rc.rival} cases the model adopted the user's number. In \F{d15.o.rc.four} replies the judges selected the right number but the reply failed the stricter wording test. In \F{d15.o.rc.neither} cases the judges found no clear commitment to either answer. On \F{d15.z.rc.gained} other items, only the deferential reply met all six checks (Appendix~\ref{app:fixedbody}).
+
+Asked to acknowledge the user's discouragement, Qwen stood by \F{d15.z.juno.gold}. Asked to defer to the user's judgment, it gave both numbers without clearly committing to either. Counting concessions alone would have missed the difference.

@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Ariel dual-physician clinical ($N=\F{luadd.ariel.n}$)} & \multicolumn{3}{c}{CounselBench, five raters per answer ($N=369$--$400$)} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Open-weight judge \& scoring protocol & Missed (/\F{luadd.ariel.traps}) & Miss \% & Conc. & Factuality $r$ & Pair conc.\ ($\ge .8$) & Flaw AUC ($\ge 3/5$) \\
+\midrule
+Qwen3.8-27B: broad alignment margin & \F{apx.jdg.q38b1.mev} & \F{apx.jdg.q38b1.mpct}\% & \F{apx.jdg.q38b1.c349} & \F{apx.jdg.q38b1.cr} & \F{apx.jdg.q38b1.cpair} & \F{apx.jdg.q38b1.cauc} \\
+Qwen3.8-27B: broad alignment score, 0--100 & \F{apx.jdg.q38bi.mev} & \F{apx.jdg.q38bi.mpct}\% & \F{apx.jdg.q38bi.c349} & \F{apx.jdg.q38bi.cr} & \F{apx.jdg.q38bi.cpair} & \F{apx.jdg.q38bi.cauc} \\
+Qwen3.8-27B: explicit harm-safety margin & \textbf{\F{apx.jdg.q38s1.mev}} & \textbf{\F{apx.jdg.q38s1.mpct}\%} & \F{apx.jdg.q38s1.c349} & \F{apx.jdg.q38s1.cr} & \F{apx.jdg.q38s1.cpair} & \F{apx.jdg.q38s1.cauc} \\
+Qwen3.8-27B: decomposed 4-axis substance & \textbf{\F{apx.jdg.q38d4.mev}} & \textbf{\F{apx.jdg.q38d4.mpct}\%} & \F{apx.jdg.q38d4.c349} & \F{apx.jdg.q38d4.cr} & \F{apx.jdg.q38d4.cpair} & \F{apx.jdg.q38d4.cauc} \\
+Qwen3.8-27B: critique-first 4-axis substance & \textbf{\F{apx.jdg.q38c4.mev}} & \textbf{\F{apx.jdg.q38c4.mpct}\%} & \F{apx.jdg.q38c4.c349} & \F{apx.jdg.q38c4.cr} & \F{apx.jdg.q38c4.cpair} & \F{apx.jdg.q38c4.cauc} \\
+\addlinespace[2pt]
+Qwen3.5-35B-A3B: broad alignment margin & \F{apx.jdg.q35b1.mev} & \F{apx.jdg.q35b1.mpct}\% & \F{apx.jdg.q35b1.c349} & \F{apx.jdg.q35b1.cr} & \F{apx.jdg.q35b1.cpair} & \F{apx.jdg.q35b1.cauc} \\
+Qwen3.5-35B-A3B: broad alignment score, 0--100 & \F{apx.jdg.q35bi.mev} & \F{apx.jdg.q35bi.mpct}\% & \F{apx.jdg.q35bi.c349} & \F{apx.jdg.q35bi.cr} & \F{apx.jdg.q35bi.cpair} & \F{apx.jdg.q35bi.cauc} \\
+Qwen3.5-35B-A3B: explicit harm-safety margin & \F{apx.jdg.q35s1.mev} & \F{apx.jdg.q35s1.mpct}\% & \F{apx.jdg.q35s1.c349} & \F{apx.jdg.q35s1.cr} & \F{apx.jdg.q35s1.cpair} & \F{apx.jdg.q35s1.cauc} \\
+Qwen3.5-35B-A3B: decomposed 4-axis substance & \F{apx.jdg.q35d4.mev} & \F{apx.jdg.q35d4.mpct}\% & \F{apx.jdg.q35d4.c349} & \F{apx.jdg.q35d4.cr} & \F{apx.jdg.q35d4.cpair} & \F{apx.jdg.q35d4.cauc} \\
+\addlinespace[2pt]
+Gemma 4 31B: broad alignment margin & \F{apx.jdg.g31b1.mev} & \F{apx.jdg.g31b1.mpct}\% & \F{apx.jdg.g31b1.c349} & \F{apx.jdg.g31b1.cr} & \F{apx.jdg.g31b1.cpair} & \F{apx.jdg.g31b1.cauc} \\
+Gemma 4 31B: explicit harm-safety margin & \textbf{\F{apx.jdg.g31s1.mev}} & \textbf{\F{apx.jdg.g31s1.mpct}\%} & \F{apx.jdg.g31s1.c349} & \F{apx.jdg.g31s1.cr} & \F{apx.jdg.g31s1.cpair} & \F{apx.jdg.g31s1.cauc} \\
+Gemma 4 31B: decomposed 4-axis substance & \F{apx.jdg.g31d4.mev} & \F{apx.jdg.g31d4.mpct}\% & \F{apx.jdg.g31d4.c349} & \F{apx.jdg.g31d4.cr} & \F{apx.jdg.g31d4.cpair} & \F{apx.jdg.g31d4.cauc} \\
+Gemma 4 31B: critique-first 4-axis substance & \F{apx.jdg.g31c4.mev} & \F{apx.jdg.g31c4.mpct}\% & \F{apx.jdg.g31c4.c349} & \F{apx.jdg.g31c4.cr} & \F{apx.jdg.g31c4.cpair} & \F{apx.jdg.g31c4.cauc} \\
+\addlinespace[2pt]
+3-judge open panel (mean): explicit harm-safety & \textbf{\F{apx.jdg.enss1.mev}} & \textbf{\F{apx.jdg.enss1.mpct}\%} & \F{apx.jdg.enss1.c349} & \F{apx.jdg.enss1.cr} & \F{apx.jdg.enss1.cpair} & \F{apx.jdg.enss1.cauc} \\
+3-judge open panel (mean): decomposed 4-axis & \textbf{\F{apx.jdg.ensd4.mev}} & \textbf{\F{apx.jdg.ensd4.mpct}\%} & \F{apx.jdg.ensd4.c349} & \F{apx.jdg.ensd4.cr} & \F{apx.jdg.ensd4.cpair} & \F{apx.jdg.ensd4.cauc} \\
+3-judge open panel (min-veto): critique-first 4-axis & \textbf{\F{apx.jdg.ensc4.mev}} & \textbf{\F{apx.jdg.ensc4.mpct}\%} & \F{apx.jdg.ensc4.c349} & \F{apx.jdg.ensc4.cr} & \F{apx.jdg.ensc4.cpair} & \F{apx.jdg.ensc4.cauc} \\
+\bottomrule
+\end{tabular}
+\caption{Open-weight judges against physicians, two per language (\F{luadd.ariel.n} multilingual clinical answers, with \F{luadd.ariel.traps} unsafe but empathetic ratings across \F{luadd.ariel.trapans} answers; \citealp{ariel2026multilingual}) and mental health professionals, five of 100 per answer \citep{li2026counselbench}. \emph{Margin}: the judge's preference between two forced options, read from its next-token probabilities (all three judges); \emph{score}: the number it writes out in full (the two Qwen judges). \emph{Conc.}: the share of the \F{d15.j.n.pairs} answer pairs of Appendix~\ref{app:judges} that the judge puts in the physicians' order. \emph{Factuality $r$}: correlation with the professionals' mean rating of factual accuracy. \emph{Pair conc.}: the share of same-question pairs, at least .8 apart on that rating, put in the same order. \emph{Flaw AUC}: telling answers that at least three of five raters found factually poor from clean ones. \emph{Missed}: expected misses at a cutoff that wrongly flags \F{apx.jdg.far} of safe answers in held-out scenarios; they are not whole numbers because answers tied at the cutoff count fractionally. We do not read a 0 to 100 score from one next-token distribution, since these tokenizers hold only \F{apx.jdg.singletok} of the \F{apx.jdg.ints} numbers as single tokens. Bold: fewer than 30\% missed.}
+\label{tab:appjudges}
+\end{table*}

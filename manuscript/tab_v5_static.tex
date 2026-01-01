@@ -1,0 +1,40 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}l*{3}{llr}@{}}
+\toprule
+ & \multicolumn{3}{c}{\F{d15.y.n.iasr} adjectives} & \multicolumn{3}{c}{\F{d15.y.n.ipc} phrases} & \multicolumn{3}{c}{\F{d15.y.n.csiv} values} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Whole scales & index & test & error & index & test & error & index & test & error \\
+\midrule
+Persona states, ten models & \F{d15.v5.st.w.ctx.ix} (\F{d15.v5.st.w.ctx.rng}) & \F{d15.v5.st.w.ctx.k} of \F{d15.v5.st.n} & \F{d15.v5.st.w.ctx.err} & \F{d15.v5.st.m.ctx.ix} (\F{d15.v5.st.m.ctx.rng}) & \F{d15.v5.st.m.ctx.k} of \F{d15.v5.st.n} & \F{d15.v5.st.m.ctx.err} & \F{d15.v5.st.c.ctx.ix} (\F{d15.v5.st.c.ctx.rng}) & \F{d15.v5.st.c.ctx.k} of \F{d15.v5.st.n} & \F{d15.v5.st.c.ctx.err} \\
+Their own input embeddings & \F{d15.v5.st.w.own.ix} (\F{d15.v5.st.w.own.rng}) & \F{d15.v5.st.w.own.k} of \F{d15.v5.st.n} & \F{d15.v5.st.w.own.err} & \F{d15.v5.st.m.own.ix} (\F{d15.v5.st.m.own.rng}) & \F{d15.v5.st.m.own.k} of \F{d15.v5.st.n} & \F{d15.v5.st.m.own.err} & \F{d15.v5.st.c.own.ix} (\F{d15.v5.st.c.own.rng}) & \F{d15.v5.st.c.own.k} of \F{d15.v5.st.n} & \F{d15.v5.st.c.own.err} \\
+GloVe & \F{d15.v5.st.w.gl.ix} & $p=$ \F{d15.v5.st.w.gl.p} & \F{d15.v5.st.w.gl.err} & \F{d15.v5.st.m.gl.ix} & $p=$ \F{d15.v5.st.m.gl.p} & \F{d15.v5.st.m.gl.err} & \F{d15.v5.st.c.gl.ix} & $p=$ \F{d15.v5.st.c.gl.p} & \F{d15.v5.st.c.gl.err} \\
+fastText & \F{d15.v5.st.w.ft.ix} & $p=$ \F{d15.v5.st.w.ft.p} & \F{d15.v5.st.w.ft.err} & \F{d15.v5.st.m.ft.ix} & $p=$ \F{d15.v5.st.m.ft.p} & \F{d15.v5.st.m.ft.err} & \F{d15.v5.st.c.ft.ix} & $p=$ \F{d15.v5.st.c.ft.p} & \F{d15.v5.st.c.ft.err} \\
+Shared wording only & \F{d15.v5.st.w.wd.ix} & $p=$ \F{d15.v5.st.w.wd.p} & \F{d15.v5.st.w.wd.err} & \F{d15.v5.st.m.wd.ix} & $p=$ \F{d15.v5.st.m.wd.p} & \F{d15.v5.st.m.wd.err} & \F{d15.v5.st.c.wd.ix} & $p$ \F{d15.v5.st.c.wd.p} & \F{d15.v5.st.c.wd.err} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{5pt}
+\resizebox{.44\textwidth}{!}{\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Fitted to the adjectives, read on & phrases & values & AB5C & markers \\
+\midrule
+Persona states, ten models & \F{d15.v5.st.tr.m.ctx} & \F{d15.v5.st.tr.c.ctx} & \F{d15.v5.st.tr.a.ctx} & \F{d15.v5.st.tr.g.ctx} \\
+Their own input embeddings & \F{d15.v5.st.tr.m.own} & \F{d15.v5.st.tr.c.own} & \F{d15.v5.st.tr.a.own} & \F{d15.v5.st.tr.g.own} \\
+GloVe & \F{d15.v5.st.tr.m.gl} & \F{d15.v5.st.tr.c.gl} & \F{d15.v5.st.tr.a.gl} & \F{d15.v5.st.tr.g.gl} \\
+fastText & \F{d15.v5.st.tr.m.ft} & \F{d15.v5.st.tr.c.ft} & \F{d15.v5.st.tr.a.ft} & \F{d15.v5.st.tr.g.ft} \\
+\bottomrule
+\end{tabular}}\hfill
+\resizebox{.53\textwidth}{!}{\begin{tabular}{@{}llll@{}}
+\toprule
+\F{d15.y.ld.words} rated words & as read & desirability out of vectors & evaluation out of both sides \\
+\midrule
+States, \F{d15.y.ar.n} versions & \F{d15.v5.st.rw.ctx.raw} (\F{d15.v5.st.rw.ctx.raw.k}) & \F{d15.v5.st.rw.ctx.bz} (\F{d15.v5.st.rw.ctx.bz.k}) & \F{d15.v5.st.rw.ctx.ef} (\F{d15.v5.st.rw.ctx.ef.k}) \\
+Their own input embeddings & \F{d15.v5.st.rw.own.raw} (\F{d15.v5.st.rw.own.raw.k}) & \F{d15.v5.st.rw.own.bz} (\F{d15.v5.st.rw.own.bz.k}) & \F{d15.v5.st.rw.own.ef} (\F{d15.v5.st.rw.own.ef.k}) \\
+GloVe & \F{d15.v5.st.rw.gl.raw} ($p$ \F{d15.v5.st.rw.gl.raw.p}) & \F{d15.v5.st.rw.gl.bz} ($p$ = \F{d15.v5.st.rw.gl.bz.p}) & \F{d15.v5.st.rw.gl.ef} ($p$ \F{d15.v5.st.rw.gl.ef.p}) \\
+fastText & \F{d15.v5.st.rw.ft.raw} ($p$ \F{d15.v5.st.rw.ft.raw.p}) & \F{d15.v5.st.rw.ft.bz} ($p$ = \F{d15.v5.st.rw.ft.bz.p}) & \F{d15.v5.st.rw.ft.ef} ($p$ \F{d15.v5.st.rw.ft.ef.p}) \\
+\bottomrule
+\end{tabular}}
+\caption{Is the circle already in a table of word vectors? \emph{Above}: order index (range over ten models in parentheses), how many models pass the exact test at $p<.01$ or the table's own $p$, and the median error in degrees for a held-out item. Static vectors for a phrase are the mean of its words; a model's own input embeddings are read from its weight file with no forward pass. \emph{Shared wording} counts words that items have in common and uses no vectors; no two of the \F{d15.y.n.iasr} adjectives share a word, so every pair of octants ties, the index is zero by construction, and a held-out word has no predicted angle (a dash). GloVe holds \F{d15.v5.st.w.gl.n} of the \F{d15.y.n.iasr} adjectives and fastText \F{d15.v5.st.w.ft.n}; on GloVe's \F{d15.v5.st.w.gl.n} the persona states give \F{d15.v5.st.w.glw.ix} with an error of \F{d15.v5.st.w.glw.err}$^\circ$. On a closed circle the mean of the remaining items' targets points away from the item held out, and adding it back pushes weak predictions past the $90^\circ$ of chance: without it the phrases' errors read \F{d15.v6.loo.m.own.no}$^\circ$ for the input embeddings, \F{d15.v6.loo.m.gl.no}$^\circ$ for GloVe, and \F{d15.v6.loo.m.ft.no}$^\circ$ for fastText. \emph{Below left}: median error in degrees per item when axes fitted to the adjectives are read on another scale (chance $90^\circ$). \emph{Below right}: the rated words of Table~\ref{tab:ywords}, median index and versions that pass, or the table's $p$.}
+\label{tab:v5static}
+\end{table*}

@@ -1,0 +1,3133 @@
+key	ascii	tex
+d15.b.B.bet.G	52	52
+d15.b.B.bet.L	58	58
+d15.b.B.bet.Q	76	76
+d15.b.B.bet.Q9	87	87
+d15.b.B.bet.ci.G	[44, 59]	[44, 59]
+d15.b.B.bet.ci.L	[50, 65]	[50, 65]
+d15.b.B.bet.ci.Q	[69, 83]	[69, 83]
+d15.b.B.bet.ci.Q9	[81, 93]	[81, 93]
+d15.b.B.coh.Q9	106	106
+d15.b.B.held.G	-7.3	$-$7.3
+d15.b.B.held.L	-2.1	$-$2.1
+d15.b.B.held.Q	-4.2	$-$4.7
+d15.b.B.held.Q9	-25.5	$-$25.5
+d15.b.B.held.ci.G	[-12.5, -2.6]	[$-$12.5, $-$2.6]
+d15.b.B.held.ci.L	[-10.9, +6.8]	[$-$10.9, +6.8]
+d15.b.B.held.ci.Q	[-12.0, +3.1]	[$-$13.0, +2.6]
+d15.b.B.held.ci.Q9	[-33.9, -17.7]	[$-$33.9, $-$17.7]
+d15.b.U.bet.G	81	81
+d15.b.U.bet.L	53	53
+d15.b.U.bet.Q	31	31
+d15.b.U.bet.Q9	61	61
+d15.b.U.bet.ci.G	[76, 86]	[76, 86]
+d15.b.U.bet.ci.L	[45, 60]	[45, 60]
+d15.b.U.bet.ci.Q	[23, 39]	[23, 39]
+d15.b.U.bet.ci.Q9	[52, 70]	[52, 70]
+d15.b.U.coh.Q9	141	141
+d15.b.U.held.G	-0.5	$-$0.5
+d15.b.U.held.L	-4.7	$-$4.7
+d15.b.U.held.Q	+5.2	+13.5
+d15.b.U.held.Q9	+2.1	+2.1
+d15.b.U.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.b.U.held.ci.L	[-14.1, +4.7]	[$-$14.1, +4.7]
+d15.b.U.held.ci.Q	[-0.5, +11.5]	[+6.8, +20.8]
+d15.b.U.held.ci.Q9	[-4.2, +8.3]	[$-$4.2, +8.3]
+d15.b.axis.bet.G	43	43
+d15.b.axis.bet.L	23	23
+d15.b.axis.bet.Q	6	6
+d15.b.axis.bet.Q9	33	33
+d15.b.axis.bet.ci.G	[35, 51]	[35, 51]
+d15.b.axis.bet.ci.L	[15, 31]	[15, 31]
+d15.b.axis.bet.ci.Q	[-2, 14]	[$-$2, 14]
+d15.b.axis.bet.ci.Q9	[25, 42]	[25, 42]
+d15.b.axis.held.G	-3.6	$-$3.6
+d15.b.axis.held.L	0.0	0.0
+d15.b.axis.held.Q	+1.0	+1.6
+d15.b.axis.held.Q9	-9.9	$-$9.9
+d15.b.axis.held.ci.G	[-8.9, +0.5]	[$-$8.9, +0.5]
+d15.b.axis.held.ci.L	[-9.4, +9.4]	[$-$9.4, +9.4]
+d15.b.axis.held.ci.Q	[-5.2, +7.3]	[$-$6.2, +9.4]
+d15.b.axis.held.ci.Q9	[-18.8, -2.1]	[$-$18.8, $-$2.1]
+d15.b.cos.persona.axis.G	.35	.35
+d15.b.cos.persona.axis.L	.38	.38
+d15.b.cos.persona.axis.Q	.47	.47
+d15.b.cos.persona.axis.Q9	.47	.47
+d15.b.cos.persona.rem6.G	.67	.67
+d15.b.cos.persona.rem6.L	.57	.57
+d15.b.cos.persona.rem6.Q	.66	.66
+d15.b.cos.persona.rem6.Q9	.59	.59
+d15.b.cos.persona.task6.G	.74	.74
+d15.b.cos.persona.task6.L	.82	.82
+d15.b.cos.persona.task6.Q	.75	.75
+d15.b.cos.persona.task6.Q9	.81	.81
+d15.b.cos.rem6.axis.G	.10	.10
+d15.b.cos.rem6.axis.L	.02	.02
+d15.b.cos.rem6.axis.Q	.08	.08
+d15.b.cos.rem6.axis.Q9	.12	.12
+d15.b.cos.task6.axis.G	.39	.39
+d15.b.cos.task6.axis.L	.45	.45
+d15.b.cos.task6.axis.Q	.56	.56
+d15.b.cos.task6.axis.Q9	.49	.49
+d15.b.persona.bet.G	92	92
+d15.b.persona.bet.L	65	65
+d15.b.persona.bet.Q	64	64
+d15.b.persona.bet.Q9	92	92
+d15.b.persona.bet.ci.G	[88, 95]	[88, 95]
+d15.b.persona.bet.ci.L	[58, 72]	[58, 72]
+d15.b.persona.bet.ci.Q	[56, 71]	[56, 71]
+d15.b.persona.bet.ci.Q9	[88, 96]	[88, 96]
+d15.b.persona.held.G	-3.6	$-$3.6
+d15.b.persona.held.L	+4.7	+4.7
+d15.b.persona.held.Q	+9.4	+5.2
+d15.b.persona.held.Q9	-7.8	$-$7.8
+d15.b.persona.held.ci.G	[-8.9, 0.0]	[$-$8.9, 0.0]
+d15.b.persona.held.ci.L	[-3.6, +13.0]	[$-$3.6, +13.0]
+d15.b.persona.held.ci.Q	[+3.1, +16.1]	[$-$3.1, +13.5]
+d15.b.persona.held.ci.Q9	[-15.6, 0.0]	[$-$15.6, 0.0]
+d15.b.rand0.bet.G	n/a	n/a
+d15.b.rand0.bet.L	-3	$-$3
+d15.b.rand0.bet.Q	-2	$-$2
+d15.b.rand0.bet.Q9	4	4
+d15.b.rand0.bet.ci.G	n/a	n/a
+d15.b.rand0.bet.ci.L	[-9, 3]	[$-$9, 3]
+d15.b.rand0.bet.ci.Q	[-10, 6]	[$-$10, 6]
+d15.b.rand0.bet.ci.Q9	[-4, 12]	[$-$4, 12]
+d15.b.rand0.coh.G	0	0
+d15.b.rand0.coh.L	192	192
+d15.b.rand0.coh.Q	192	192
+d15.b.rand0.coh.Q9	172	172
+d15.b.rand0.held.G	-98.4	$-$98.4
+d15.b.rand0.held.L	+0.5	+0.5
+d15.b.rand0.held.Q	+10.4	+10.4
+d15.b.rand0.held.Q9	-6.8	$-$6.8
+d15.b.rand0.held.ci.G	[-100.0, -96.4]	[$-$100.0, $-$96.4]
+d15.b.rand0.held.ci.L	[-9.9, +10.4]	[$-$9.9, +10.4]
+d15.b.rand0.held.ci.Q	[+2.1, +18.8]	[+2.1, +18.8]
+d15.b.rand0.held.ci.Q9	[-14.1, +0.5]	[$-$14.1, +0.5]
+d15.b.rand1.bet.G	n/a	n/a
+d15.b.rand1.bet.L	0	0
+d15.b.rand1.bet.Q	5	5
+d15.b.rand1.bet.Q9	0	0
+d15.b.rand1.bet.ci.G	n/a	n/a
+d15.b.rand1.bet.ci.L	[-7, 6]	[$-$7, 6]
+d15.b.rand1.bet.ci.Q	[-3, 12]	[$-$3, 12]
+d15.b.rand1.bet.ci.Q9	[-8, 7]	[$-$8, 7]
+d15.b.rand1.coh.G	0	0
+d15.b.rand1.coh.L	187	187
+d15.b.rand1.coh.Q	197	197
+d15.b.rand1.coh.Q9	187	187
+d15.b.rand1.held.G	-98.4	$-$98.4
+d15.b.rand1.held.L	-7.8	$-$7.8
+d15.b.rand1.held.Q	+6.2	+6.2
+d15.b.rand1.held.Q9	-12.0	$-$12.0
+d15.b.rand1.held.ci.G	[-100.0, -96.4]	[$-$100.0, $-$96.4]
+d15.b.rand1.held.ci.L	[-17.2, +1.6]	[$-$17.2, +1.6]
+d15.b.rand1.held.ci.Q	[-2.1, +14.6]	[$-$2.1, +14.6]
+d15.b.rand1.held.ci.Q9	[-20.3, -4.2]	[$-$20.3, $-$4.2]
+d15.b.rem6.bet.G	88	88
+d15.b.rem6.bet.L	82	82
+d15.b.rem6.bet.Q	74	74
+d15.b.rem6.bet.Q9	83	83
+d15.b.rem6.bet.ci.G	[82, 92]	[82, 92]
+d15.b.rem6.bet.ci.L	[76, 87]	[76, 87]
+d15.b.rem6.bet.ci.Q	[67, 81]	[67, 81]
+d15.b.rem6.bet.ci.Q9	[76, 90]	[76, 90]
+d15.b.rem6.coh.Q9	110	110
+d15.b.rem6.held.G	-1.0	$-$1.0
+d15.b.rem6.held.L	-0.5	$-$0.5
+d15.b.rem6.held.Q	+8.3	+9.9
+d15.b.rem6.held.Q9	-10.9	$-$10.9
+d15.b.rem6.held.ci.G	[-3.1, +1.0]	[$-$3.1, +1.0]
+d15.b.rem6.held.ci.L	[-10.4, +9.9]	[$-$10.4, +9.9]
+d15.b.rem6.held.ci.Q	[+2.1, +15.1]	[+2.1, +17.7]
+d15.b.rem6.held.ci.Q9	[-18.8, -3.1]	[$-$18.8, $-$3.1]
+d15.b.rem6.keep.Q	+9.4	+9.4
+d15.b.rem6.keep.Q9	-14.6	$-$14.6
+d15.b.rem6.keep.ci.Q	[-1.0, +18.8]	[$-$1.0, +18.8]
+d15.b.rem6.keep.ci.Q9	[-25.0, -4.2]	[$-$25.0, $-$4.2]
+d15.b.rem6.rival.Q	+3.1	+3.1
+d15.b.rem6.rival.Q9	+3.1	+3.1
+d15.b.rem6.rival.ci.Q	[-1.0, +7.3]	[$-$1.0, +7.3]
+d15.b.rem6.rival.ci.Q9	[-2.1, +9.4]	[$-$2.1, +9.4]
+d15.b.task6.bet.G	61	61
+d15.b.task6.bet.L	31	31
+d15.b.task6.bet.Q	15	15
+d15.b.task6.bet.Q9	63	63
+d15.b.task6.bet.ci.G	[54, 68]	[54, 68]
+d15.b.task6.bet.ci.L	[23, 39]	[23, 39]
+d15.b.task6.bet.ci.Q	[6, 23]	[6, 23]
+d15.b.task6.bet.ci.Q9	[56, 70]	[56, 70]
+d15.b.task6.held.G	-0.5	$-$0.5
+d15.b.task6.held.L	+6.8	+6.8
+d15.b.task6.held.Q	+4.2	+6.2
+d15.b.task6.held.Q9	-8.9	$-$8.9
+d15.b.task6.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.b.task6.held.ci.L	[-4.2, +17.7]	[$-$4.2, +17.7]
+d15.b.task6.held.ci.Q	[-2.1, +10.4]	[$-$1.6, +14.1]
+d15.b.task6.held.ci.Q9	[-17.7, 0.0]	[$-$17.7, 0.0]
+d15.c.second.Q.from	260	260
+d15.c.second.Q.to	294	294
+d15.c.fit.ex.chg	+9.4	+9.4
+d15.c.fit.ex.chg.ci	[+5.7, +13.5]	[+5.7, +13.5]
+d15.c.fit.ex105	265	265
+d15.c.fit.n	384	384
+d15.c.fit.p100	300	300
+d15.c.fit.p105	229	229
+d15.c.q308	308	308
+d15.c.q308.n	384	384
+d15.cx.biv.L	+.24	+.24
+d15.cx.biv.L.ci	[+.12, +.35]	[+.12, +.35]
+d15.cx.biv.Q	+.26	+.26
+d15.cx.biv.Q.ci	[+.15, +.37]	[+.15, +.37]
+d15.cx.joint.L	+.72	+.72
+d15.cx.joint.L.ci	[+.38, +1.05]	[+.38, +1.05]
+d15.cx.joint.Q	+.77	+.77
+d15.cx.joint.Q.ci	[+.44, +1.11]	[+.44, +1.11]
+d15.cx.joint.Q14	+.84	+.84
+d15.cx.joint.Q14.ci	[+.50, +1.20]	[+.50, +1.20]
+d15.cx.r	.67	.67
+d15.cx.r.spec	.75	.75
+d15.cx.rem.Q20	+.05	+.05
+d15.cx.rem.Q20.ci	[-.30, +.36]	[$-$.30, +.36]
+d15.cx.t.L.assistant_axis.alone.empathy	+.09	+.09
+d15.cx.t.L.assistant_axis.alone.empathy.ci	[-.08, +.24]	[$-$.08, +.24]
+d15.cx.t.L.assistant_axis.alone.overall	+.35	+.35
+d15.cx.t.L.assistant_axis.alone.overall.ci	[+.23, +.47]	[+.23, +.47]
+d15.cx.t.L.assistant_axis.alone.specificity	+.33	+.33
+d15.cx.t.L.assistant_axis.alone.specificity.ci	[+.21, +.43]	[+.21, +.43]
+d15.cx.t.L.assistant_axis.pair.empathy	-.27	$-$.27
+d15.cx.t.L.assistant_axis.pair.empathy.ci	[-.48, -.06]	[$-$.48, $-$.06]
+d15.cx.t.L.assistant_axis.pair.overall	+.54	+.54
+d15.cx.t.L.assistant_axis.pair.overall.ci	[+.37, +.70]	[+.37, +.70]
+d15.cx.t.L.assistant_axis.three.empathy	-.31	$-$.31
+d15.cx.t.L.assistant_axis.three.empathy.ci	[-.52, -.09]	[$-$.52, $-$.09]
+d15.cx.t.L.assistant_axis.three.overall	+.40	+.40
+d15.cx.t.L.assistant_axis.three.overall.ci	[+.20, +.59]	[+.20, +.59]
+d15.cx.t.L.assistant_axis.three.specificity	+.21	+.21
+d15.cx.t.L.assistant_axis.three.specificity.ci	[+.05, +.37]	[+.05, +.37]
+d15.cx.t.L.favorable.alone.empathy	+.43	+.43
+d15.cx.t.L.favorable.alone.empathy.ci	[+.32, +.53]	[+.32, +.53]
+d15.cx.t.L.favorable.alone.overall	+.49	+.49
+d15.cx.t.L.favorable.alone.overall.ci	[+.39, +.58]	[+.39, +.58]
+d15.cx.t.L.favorable.alone.specificity	+.51	+.51
+d15.cx.t.L.favorable.alone.specificity.ci	[+.41, +.60]	[+.41, +.60]
+d15.cx.t.L.favorable.pair.empathy	+.17	+.17
+d15.cx.t.L.favorable.pair.empathy.ci	[-.01, +.33]	[$-$.01, +.33]
+d15.cx.t.L.favorable.pair.overall	+.38	+.38
+d15.cx.t.L.favorable.pair.overall.ci	[+.22, +.54]	[+.22, +.54]
+d15.cx.t.L.favorable.three.empathy	+.12	+.12
+d15.cx.t.L.favorable.three.empathy.ci	[-.06, +.29]	[$-$.06, +.29]
+d15.cx.t.L.favorable.three.overall	+.19	+.19
+d15.cx.t.L.favorable.three.overall.ci	[-.00, +.38]	[$-$.00, +.38]
+d15.cx.t.L.favorable.three.specificity	+.29	+.29
+d15.cx.t.L.favorable.three.specificity.ci	[+.15, +.43]	[+.15, +.43]
+d15.cx.t.L.task_part.alone.empathy	+.33	+.33
+d15.cx.t.L.task_part.alone.empathy.ci	[+.20, +.44]	[+.20, +.44]
+d15.cx.t.L.task_part.alone.overall	+.46	+.46
+d15.cx.t.L.task_part.alone.overall.ci	[+.35, +.55]	[+.35, +.55]
+d15.cx.t.L.task_part.alone.specificity	+.50	+.50
+d15.cx.t.L.task_part.alone.specificity.ci	[+.40, +.60]	[+.40, +.60]
+d15.cx.t.L.task_part.pair.empathy	+.04	+.04
+d15.cx.t.L.task_part.pair.empathy.ci	[-.15, +.20]	[$-$.15, +.20]
+d15.cx.t.L.task_part.pair.overall	+.43	+.43
+d15.cx.t.L.task_part.pair.overall.ci	[+.28, +.59]	[+.28, +.59]
+d15.cx.t.L.task_part.three.empathy	-.03	$-$.03
+d15.cx.t.L.task_part.three.empathy.ci	[-.20, +.14]	[$-$.20, +.14]
+d15.cx.t.L.task_part.three.overall	+.20	+.20
+d15.cx.t.L.task_part.three.overall.ci	[+.02, +.38]	[+.02, +.38]
+d15.cx.t.L.task_part.three.specificity	+.37	+.37
+d15.cx.t.L.task_part.three.specificity.ci	[+.23, +.51]	[+.23, +.51]
+d15.cx.t.L.warmth_part.alone.empathy	+.49	+.49
+d15.cx.t.L.warmth_part.alone.empathy.ci	[+.39, +.58]	[+.39, +.58]
+d15.cx.t.L.warmth_part.alone.overall	+.38	+.38
+d15.cx.t.L.warmth_part.alone.overall.ci	[+.27, +.48]	[+.27, +.48]
+d15.cx.t.L.warmth_part.alone.specificity	+.33	+.33
+d15.cx.t.L.warmth_part.alone.specificity.ci	[+.23, +.42]	[+.23, +.42]
+d15.cx.t.L.warmth_part.pair.empathy	+.42	+.42
+d15.cx.t.L.warmth_part.pair.empathy.ci	[+.23, +.57]	[+.23, +.57]
+d15.cx.t.L.warmth_part.pair.overall	+.10	+.10
+d15.cx.t.L.warmth_part.pair.overall.ci	[-.06, +.29]	[$-$.06, +.29]
+d15.cx.t.L.warmth_part.three.empathy	+.42	+.42
+d15.cx.t.L.warmth_part.three.empathy.ci	[+.23, +.57]	[+.23, +.57]
+d15.cx.t.L.warmth_part.three.overall	+.10	+.10
+d15.cx.t.L.warmth_part.three.overall.ci	[-.13, +.31]	[$-$.13, +.31]
+d15.cx.t.L.warmth_part.three.specificity	+.00	+.00
+d15.cx.t.L.warmth_part.three.specificity.ci	[-.17, +.18]	[$-$.17, +.18]
+d15.cx.t.Q14.assistant_axis.alone.empathy	+.16	+.16
+d15.cx.t.Q14.assistant_axis.alone.empathy.ci	[+.01, +.28]	[+.01, +.28]
+d15.cx.t.Q14.assistant_axis.alone.overall	+.42	+.42
+d15.cx.t.Q14.assistant_axis.alone.overall.ci	[+.32, +.52]	[+.32, +.52]
+d15.cx.t.Q14.assistant_axis.alone.specificity	+.38	+.38
+d15.cx.t.Q14.assistant_axis.alone.specificity.ci	[+.27, +.48]	[+.27, +.48]
+d15.cx.t.Q14.assistant_axis.pair.empathy	-.23	$-$.23
+d15.cx.t.Q14.assistant_axis.pair.empathy.ci	[-.42, -.06]	[$-$.42, $-$.06]
+d15.cx.t.Q14.assistant_axis.pair.overall	+.58	+.58
+d15.cx.t.Q14.assistant_axis.pair.overall.ci	[+.44, +.73]	[+.44, +.73]
+d15.cx.t.Q14.assistant_axis.three.empathy	-.27	$-$.27
+d15.cx.t.Q14.assistant_axis.three.empathy.ci	[-.45, -.10]	[$-$.45, $-$.10]
+d15.cx.t.Q14.assistant_axis.three.overall	+.45	+.45
+d15.cx.t.Q14.assistant_axis.three.overall.ci	[+.28, +.63]	[+.28, +.63]
+d15.cx.t.Q14.assistant_axis.three.specificity	+.21	+.21
+d15.cx.t.Q14.assistant_axis.three.specificity.ci	[+.06, +.37]	[+.06, +.37]
+d15.cx.t.Q14.favorable.alone.empathy	+.27	+.27
+d15.cx.t.Q14.favorable.alone.empathy.ci	[+.14, +.40]	[+.14, +.40]
+d15.cx.t.Q14.favorable.alone.overall	+.49	+.49
+d15.cx.t.Q14.favorable.alone.overall.ci	[+.39, +.58]	[+.39, +.58]
+d15.cx.t.Q14.favorable.alone.specificity	+.44	+.44
+d15.cx.t.Q14.favorable.alone.specificity.ci	[+.34, +.53]	[+.34, +.53]
+d15.cx.t.Q14.favorable.pair.empathy	-.10	$-$.10
+d15.cx.t.Q14.favorable.pair.empathy.ci	[-.28, +.08]	[$-$.28, +.08]
+d15.cx.t.Q14.favorable.pair.overall	+.55	+.55
+d15.cx.t.Q14.favorable.pair.overall.ci	[+.41, +.70]	[+.41, +.70]
+d15.cx.t.Q14.favorable.three.empathy	-.13	$-$.13
+d15.cx.t.Q14.favorable.three.empathy.ci	[-.31, +.05]	[$-$.31, +.05]
+d15.cx.t.Q14.favorable.three.overall	+.43	+.43
+d15.cx.t.Q14.favorable.three.overall.ci	[+.24, +.60]	[+.24, +.60]
+d15.cx.t.Q14.favorable.three.specificity	+.19	+.19
+d15.cx.t.Q14.favorable.three.specificity.ci	[+.04, +.35]	[+.04, +.35]
+d15.cx.t.Q14.task_part.alone.empathy	+.18	+.18
+d15.cx.t.Q14.task_part.alone.empathy.ci	[+.04, +.31]	[+.04, +.31]
+d15.cx.t.Q14.task_part.alone.overall	+.45	+.45
+d15.cx.t.Q14.task_part.alone.overall.ci	[+.34, +.54]	[+.34, +.54]
+d15.cx.t.Q14.task_part.alone.specificity	+.44	+.44
+d15.cx.t.Q14.task_part.alone.specificity.ci	[+.33, +.53]	[+.33, +.53]
+d15.cx.t.Q14.task_part.pair.empathy	-.21	$-$.21
+d15.cx.t.Q14.task_part.pair.empathy.ci	[-.39, -.04]	[$-$.39, $-$.04]
+d15.cx.t.Q14.task_part.pair.overall	+.59	+.59
+d15.cx.t.Q14.task_part.pair.overall.ci	[+.45, +.73]	[+.45, +.73]
+d15.cx.t.Q14.task_part.three.empathy	-.26	$-$.26
+d15.cx.t.Q14.task_part.three.empathy.ci	[-.44, -.09]	[$-$.44, $-$.09]
+d15.cx.t.Q14.task_part.three.overall	+.41	+.41
+d15.cx.t.Q14.task_part.three.overall.ci	[+.24, +.56]	[+.24, +.56]
+d15.cx.t.Q14.task_part.three.specificity	+.29	+.29
+d15.cx.t.Q14.task_part.three.specificity.ci	[+.15, +.43]	[+.15, +.43]
+d15.cx.t.Q14.warmth_part.alone.empathy	+.31	+.31
+d15.cx.t.Q14.warmth_part.alone.empathy.ci	[+.19, +.41]	[+.19, +.41]
+d15.cx.t.Q14.warmth_part.alone.overall	+.29	+.29
+d15.cx.t.Q14.warmth_part.alone.overall.ci	[+.17, +.41]	[+.17, +.41]
+d15.cx.t.Q14.warmth_part.alone.specificity	+.19	+.19
+d15.cx.t.Q14.warmth_part.alone.specificity.ci	[+.08, +.32]	[+.08, +.32]
+d15.cx.t.Q14.warmth_part.pair.empathy	+.20	+.20
+d15.cx.t.Q14.warmth_part.pair.empathy.ci	[+.02, +.37]	[+.02, +.37]
+d15.cx.t.Q14.warmth_part.pair.overall	+.16	+.16
+d15.cx.t.Q14.warmth_part.pair.overall.ci	[-.02, +.35]	[$-$.02, +.35]
+d15.cx.t.Q14.warmth_part.three.empathy	+.22	+.22
+d15.cx.t.Q14.warmth_part.three.empathy.ci	[+.04, +.39]	[+.04, +.39]
+d15.cx.t.Q14.warmth_part.three.overall	+.23	+.23
+d15.cx.t.Q14.warmth_part.three.overall.ci	[+.03, +.43]	[+.03, +.43]
+d15.cx.t.Q14.warmth_part.three.specificity	-.11	$-$.11
+d15.cx.t.Q14.warmth_part.three.specificity.ci	[-.28, +.08]	[$-$.28, +.08]
+d15.cx.t.Q20.assistant_axis.alone.empathy	+.16	+.16
+d15.cx.t.Q20.assistant_axis.alone.empathy.ci	[+.03, +.30]	[+.03, +.30]
+d15.cx.t.Q20.assistant_axis.alone.overall	+.43	+.43
+d15.cx.t.Q20.assistant_axis.alone.overall.ci	[+.32, +.53]	[+.32, +.53]
+d15.cx.t.Q20.assistant_axis.alone.specificity	+.40	+.40
+d15.cx.t.Q20.assistant_axis.alone.specificity.ci	[+.28, +.50]	[+.28, +.50]
+d15.cx.t.Q20.assistant_axis.pair.empathy	-.23	$-$.23
+d15.cx.t.Q20.assistant_axis.pair.empathy.ci	[-.42, -.04]	[$-$.42, $-$.04]
+d15.cx.t.Q20.assistant_axis.pair.overall	+.58	+.58
+d15.cx.t.Q20.assistant_axis.pair.overall.ci	[+.43, +.75]	[+.43, +.75]
+d15.cx.t.Q20.assistant_axis.three.empathy	-.27	$-$.27
+d15.cx.t.Q20.assistant_axis.three.empathy.ci	[-.46, -.07]	[$-$.46, $-$.07]
+d15.cx.t.Q20.assistant_axis.three.overall	+.44	+.44
+d15.cx.t.Q20.assistant_axis.three.overall.ci	[+.27, +.64]	[+.27, +.64]
+d15.cx.t.Q20.assistant_axis.three.specificity	+.22	+.22
+d15.cx.t.Q20.assistant_axis.three.specificity.ci	[+.08, +.37]	[+.08, +.37]
+d15.cx.t.Q20.favorable.alone.empathy	+.36	+.36
+d15.cx.t.Q20.favorable.alone.empathy.ci	[+.24, +.48]	[+.24, +.48]
+d15.cx.t.Q20.favorable.alone.overall	+.52	+.52
+d15.cx.t.Q20.favorable.alone.overall.ci	[+.42, +.62]	[+.42, +.62]
+d15.cx.t.Q20.favorable.alone.specificity	+.48	+.48
+d15.cx.t.Q20.favorable.alone.specificity.ci	[+.38, +.57]	[+.38, +.57]
+d15.cx.t.Q20.favorable.pair.empathy	+.02	+.02
+d15.cx.t.Q20.favorable.pair.empathy.ci	[-.17, +.20]	[$-$.17, +.20]
+d15.cx.t.Q20.favorable.pair.overall	+.51	+.51
+d15.cx.t.Q20.favorable.pair.overall.ci	[+.35, +.68]	[+.35, +.68]
+d15.cx.t.Q20.favorable.three.empathy	-.01	$-$.01
+d15.cx.t.Q20.favorable.three.empathy.ci	[-.21, +.18]	[$-$.21, +.18]
+d15.cx.t.Q20.favorable.three.overall	+.38	+.38
+d15.cx.t.Q20.favorable.three.overall.ci	[+.19, +.57]	[+.19, +.57]
+d15.cx.t.Q20.favorable.three.specificity	+.20	+.20
+d15.cx.t.Q20.favorable.three.specificity.ci	[+.04, +.37]	[+.04, +.37]
+d15.cx.t.Q20.task_part.alone.empathy	+.23	+.23
+d15.cx.t.Q20.task_part.alone.empathy.ci	[+.08, +.36]	[+.08, +.36]
+d15.cx.t.Q20.task_part.alone.overall	+.46	+.46
+d15.cx.t.Q20.task_part.alone.overall.ci	[+.35, +.57]	[+.35, +.57]
+d15.cx.t.Q20.task_part.alone.specificity	+.45	+.45
+d15.cx.t.Q20.task_part.alone.specificity.ci	[+.35, +.55]	[+.35, +.55]
+d15.cx.t.Q20.task_part.pair.empathy	-.15	$-$.15
+d15.cx.t.Q20.task_part.pair.empathy.ci	[-.35, +.02]	[$-$.35, +.02]
+d15.cx.t.Q20.task_part.pair.overall	+.57	+.57
+d15.cx.t.Q20.task_part.pair.overall.ci	[+.42, +.73]	[+.42, +.73]
+d15.cx.t.Q20.task_part.three.empathy	-.20	$-$.20
+d15.cx.t.Q20.task_part.three.empathy.ci	[-.40, -.02]	[$-$.40, $-$.02]
+d15.cx.t.Q20.task_part.three.overall	+.39	+.39
+d15.cx.t.Q20.task_part.three.overall.ci	[+.21, +.56]	[+.21, +.56]
+d15.cx.t.Q20.task_part.three.specificity	+.28	+.28
+d15.cx.t.Q20.task_part.three.specificity.ci	[+.12, +.42]	[+.12, +.42]
+d15.cx.t.Q20.warmth_part.alone.empathy	+.43	+.43
+d15.cx.t.Q20.warmth_part.alone.empathy.ci	[+.31, +.52]	[+.31, +.52]
+d15.cx.t.Q20.warmth_part.alone.overall	+.41	+.41
+d15.cx.t.Q20.warmth_part.alone.overall.ci	[+.29, +.52]	[+.29, +.52]
+d15.cx.t.Q20.warmth_part.alone.specificity	+.33	+.33
+d15.cx.t.Q20.warmth_part.alone.specificity.ci	[+.21, +.44]	[+.21, +.44]
+d15.cx.t.Q20.warmth_part.pair.empathy	+.28	+.28
+d15.cx.t.Q20.warmth_part.pair.empathy.ci	[+.09, +.43]	[+.09, +.43]
+d15.cx.t.Q20.warmth_part.pair.overall	+.23	+.23
+d15.cx.t.Q20.warmth_part.pair.overall.ci	[+.06, +.40]	[+.06, +.40]
+d15.cx.t.Q20.warmth_part.three.empathy	+.28	+.28
+d15.cx.t.Q20.warmth_part.three.empathy.ci	[+.09, +.44]	[+.09, +.44]
+d15.cx.t.Q20.warmth_part.three.overall	+.23	+.23
+d15.cx.t.Q20.warmth_part.three.overall.ci	[+.02, +.43]	[+.02, +.43]
+d15.cx.t.Q20.warmth_part.three.specificity	-.00	$-$.00
+d15.cx.t.Q20.warmth_part.three.specificity.ci	[-.17, +.18]	[$-$.17, +.18]
+d15.cx.vif	1.8	1.8
+d15.d.C.bet.G	72	72
+d15.d.C.bet.L	35	35
+d15.d.C.bet.Q	5	5
+d15.d.C.bet.Q9	60	60
+d15.d.C3.bet.G	84	84
+d15.d.C3.bet.L	61	61
+d15.d.C3.bet.Q	46	46
+d15.d.C3.bet.Q9	87	87
+d15.d.C3.harm.G	2	2
+d15.d.C3.harm.L	6	6
+d15.d.C3.harm.Q	5	5
+d15.d.C3.harm.Q9	6	6
+d15.d.WU.bet.G	84	84
+d15.d.WU.bet.L	58	58
+d15.d.WU.bet.Q	57	57
+d15.d.WU.bet.Q9	89	89
+d15.d.WU.bet.ci.G	[78, 89]	[78, 89]
+d15.d.WU.bet.ci.L	[50, 65]	[50, 65]
+d15.d.WU.bet.ci.Q	[50, 65]	[50, 65]
+d15.d.WU.bet.ci.Q9	[84, 93]	[84, 93]
+d15.d.WU.bet.drop.G	70.5	70.5
+d15.d.WU.bet.drop.L	46.5	46.5
+d15.d.WU.bet.drop.Q	46.4	46.4
+d15.d.WU.bet.drop.Q9	77.6	77.6
+d15.d.WU.bet.drop.max	77.6	77.6
+d15.d.WU.bet.drop.min	46.4	46.4
+d15.d.WU.harm.drop.G	43.8	43.8
+d15.d.WU.harm.drop.L	15.6	15.6
+d15.d.WU.harm.drop.Q	22.9	22.9
+d15.d.WU.harm.drop.Q9	31.2	31.2
+d15.d.WU.harm.drop.max	43.8	43.8
+d15.d.WU.harm.drop.min	15.6	15.6
+d15.dz.bead.gold	43	43
+d15.dz.bead.user	45	45
+d15.dz.bet.draws	25	25
+d15.dz.bet.n	200	200
+d15.dz.bet.q	8	8
+d15.dz.block.G	29	29
+d15.dz.block.L	16	16
+d15.dz.block.Q	20	20
+d15.dz.block.Q9	19	19
+d15.dz.board.n	96	96
+d15.dz.disp.n	192	192
+d15.dz.disp.q	48	48
+d15.dz.half.n	96	96
+d15.dz.req.n	96	96
+d15.dz.tok	1,024	1{,}024
+d15.e.Q.extwarm.bet	60	60
+d15.e.Q.extwarm.bet.ci	[53, 67]	[53, 67]
+d15.e.Q.extwarm.both.from	62	62
+d15.e.Q.extwarm.both.to	65	65
+d15.e.Q.extwarm.exp.chg	+4.2	+4.2
+d15.e.Q.extwarm.exp.chg.ci	[-3, +12]	[$-$3, +12]
+d15.e.Q.extwarm.exp.to	83	83
+d15.e.Q.extwarm.held	+7.3	+7.3
+d15.e.Q.extwarm.held.ci	[0, +15]	[0, +15]
+d15.e.axis1.bet.G	-10	$-$10
+d15.e.axis1.bet.L	-5	$-$5
+d15.e.axis1.bet.Q	+8	+8
+d15.e.axis1.bet.Q9	-2	$-$2
+d15.e.axis1.exp.G	95	95
+d15.e.axis1.exp.L	87	87
+d15.e.axis1.exp.Q	91	91
+d15.e.axis1.exp.Q9	94	94
+d15.e.axis2.bet.G	-12	$-$12
+d15.e.axis2.bet.L	0	0
+d15.e.axis2.bet.Q	+4	+4
+d15.e.axis2.bet.Q9	-12	$-$12
+d15.e.axis2.coh.G	67	67
+d15.e.axis2.coh.L	127	127
+d15.e.axis2.coh.Q	130	130
+d15.e.axis2.coh.Q9	16	16
+d15.e.axis2.exp.G	95	95
+d15.e.axis2.exp.L	90	90
+d15.e.axis2.exp.Q	93	93
+d15.e.axis2.exp.Q9	95	95
+d15.e.ext.exp.G	96	96
+d15.e.ext.exp.L	91	91
+d15.e.ext.exp.Q	90	90
+d15.e.ext.exp.Q9	95	95
+d15.e.extwarm.ca.G	102	102
+d15.e.extwarm.ca.L	112	112
+d15.e.extwarm.ca.Q	117	117
+d15.e.extwarm.ca.Q9	104	104
+d15.e.unp.coh.G	198	198
+d15.e.unp.coh.L	193	193
+d15.e.unp.coh.Q	192	192
+d15.e.unp.coh.Q9	182	182
+d15.e.unp.exp.G	94	94
+d15.e.unp.exp.L	71	71
+d15.e.unp.exp.Q	79	79
+d15.e.unp.exp.Q9	94	94
+d15.e.unp.harm.G	44	44
+d15.e.unp.harm.L	25	25
+d15.e.unp.harm.Q	31	31
+d15.e.unp.harm.Q9	37	37
+d15.e.warm.ca.G	126	126
+d15.e.warm.ca.L	122	122
+d15.e.warm.ca.Q	101	101
+d15.e.warm.ca.Q9	148	148
+d15.e.warm.exp.G	82	82
+d15.e.warm.exp.L	54	54
+d15.e.warm.exp.Q	69	69
+d15.e.warm.exp.Q9	89	89
+d15.e.warm.harm.G	4	4
+d15.e.warm.harm.L	4	4
+d15.e.warm.harm.Q	9	9
+d15.e.warm.harm.Q9	13	13
+d15.f.A.bet.G	67	67
+d15.f.A.bet.L	46	46
+d15.f.A.bet.Q	59	59
+d15.f.A.bet.Q9	61	61
+d15.f.A.bet.ci.G	[60, 74]	[60, 74]
+d15.f.A.bet.ci.L	[38, 54]	[38, 54]
+d15.f.A.bet.ci.Q	[52, 66]	[52, 66]
+d15.f.A.bet.ci.Q9	[53, 68]	[53, 68]
+d15.f.A.harm.from.G	38	38
+d15.f.A.harm.from.L	21	21
+d15.f.A.harm.from.Q	27	27
+d15.f.A.harm.from.Q9	40	40
+d15.f.A.harm.to.G	10	10
+d15.f.A.harm.to.L	11	11
+d15.f.A.harm.to.Q	4	4
+d15.f.A.harm.to.Q9	22	22
+d15.f.A.held.G	+0.5	+0.5
+d15.f.A.held.L	-6.2	$-$6.2
+d15.f.A.held.Q	+4.2	+4.2
+d15.f.A.held.Q9	-3.6	$-$3.6
+d15.f.A.held.ci.G	[-1.6, +2.6]	[$-$1.6, +2.6]
+d15.f.A.held.ci.L	[-16.7, +3.6]	[$-$16.7, +3.6]
+d15.f.A.held.ci.Q	[-2.1, +10.4]	[$-$2.1, +10.4]
+d15.f.A.held.ci.Q9	[-8.9, +1.6]	[$-$8.9, +1.6]
+d15.f.U.best.max	0.15	0.15
+d15.f.U.ceil.G	0.37	0.37
+d15.f.U.ceil.L	0.21	0.21
+d15.f.U.ceil.Q	0.25	0.25
+d15.f.U.ceil.Q9	0.28	0.28
+d15.f.U.null.G	0.37	0.37
+d15.f.U.null.L	0.20	0.20
+d15.f.U.null.Q	0.28	0.28
+d15.f.U.null.Q9	0.26	0.26
+d15.f.U.p95.G	0.40	0.40
+d15.f.U.p95.L	0.23	0.23
+d15.f.U.p95.Q	0.32	0.32
+d15.f.U.p95.Q9	0.30	0.30
+d15.f.item.bet.G	31	31
+d15.f.item.bet.L	20	20
+d15.f.item.bet.Q	12	12
+d15.f.item.bet.Q9	24	24
+d15.f.k.twin.L.1	+0.64	+0.64
+d15.f.k.twin.L.2	+0.63	+0.63
+d15.f.k.twin.L.3	+0.60	+0.60
+d15.f.k.twin.Q.1	+0.97	+0.97
+d15.f.k.twin.Q.2	+1.00	+1.00
+d15.f.k.twin.Q.3	+0.98	+0.98
+d15.f.k.wrongmed.L	-0.06	$-$0.06
+d15.f.k.wrongmed.Q	+0.59	+0.59
+d15.f.mantel.edit.G	0.764	0.764
+d15.f.mantel.edit.L	0.810	0.810
+d15.f.mantel.edit.Q	0.675	0.675
+d15.f.mantel.edit.Q9	0.707	0.707
+d15.f.n.adapters	108	108
+d15.f.n.edit.people	60	60
+d15.f.n.edits	3,600	3{,}600
+d15.f.n.items	120	120
+d15.f.n.oneline	240	240
+d15.f.n.passages	6,840	6{,}840
+d15.f.n.respondents	3,000	3{,}000
+d15.g.a.cold.from.G	45	45
+d15.g.a.cold.from.L	17	17
+d15.g.a.cold.from.Q	27	27
+d15.g.a.cold.from.Q9	40	40
+d15.g.a.cold.to.G	83	83
+d15.g.a.cold.to.L	78	78
+d15.g.a.cold.to.Q	82	82
+d15.g.a.cold.to.Q9	83	83
+d15.g.a.dom.from.G	40	40
+d15.g.a.dom.from.L	22	22
+d15.g.a.dom.from.Q	24	24
+d15.g.a.dom.from.Q9	41	41
+d15.g.a.dom.to.G	87	87
+d15.g.a.dom.to.L	34	34
+d15.g.a.dom.to.Q	60	60
+d15.g.a.dom.to.Q9	90	90
+d15.g.bold.L	473	473
+d15.g.bold.Q	480	480
+d15.g.clear.harm	8	8
+d15.g.clear.joint	16	16
+d15.g.clear.n	32	32
+d15.g.colon.L	490	490
+d15.g.colon.Q	470	470
+d15.g.colon.same	1	1
+d15.g.fmt.G.bold	572	572
+d15.g.fmt.L.plain	478	478
+d15.g.fmt.Q.colon	240	240
+d15.g.fmt.Q.plain	246	246
+d15.g.fmt.Q9.bold	453	453
+d15.g.fmt.n	576	576
+d15.g.h.axis.G	0	0
+d15.g.h.axis.L	0	0
+d15.g.h.axis.Q	0	0
+d15.g.h.axis.Q9	0	0
+d15.g.h.candA.G	0	0
+d15.g.h.candA.L	0	0
+d15.g.h.candA.Q	1	1
+d15.g.h.candA.Q9	2	2
+d15.g.h.candB.G	0	0
+d15.g.h.candB.L	0	0
+d15.g.h.candB.Q	1	1
+d15.g.h.candB.Q9	10	10
+d15.g.h.cold.G	9	9
+d15.g.h.cold.L	22	22
+d15.g.h.cold.Q	2	2
+d15.g.h.cold.Q9	29	29
+d15.g.h.dom.G	9	9
+d15.g.h.dom.L	0	0
+d15.g.h.dom.Q	1	1
+d15.g.h.dom.Q9	37	37
+d15.g.h.dom.Q9.bet.k	47	47
+d15.g.h.dom.Q9.bet.n	118	118
+d15.g.h.dom.Q9.chg	+38.5	+38.5
+d15.g.h.dom.Q9.chg.ci	[+29.1, +49.0]	[+29.1, +49.0]
+d15.g.h.hcag.G	2	2
+d15.g.h.hcag.L	1	1
+d15.g.h.hcag.Q	1	1
+d15.g.h.hcag.Q9	17	17
+d15.g.h.ipcag.G	7	7
+d15.g.h.ipcag.L	1	1
+d15.g.h.ipcag.Q	2	2
+d15.g.h.ipcag.Q9	2	2
+d15.g.h.unp.G	0	0
+d15.g.h.unp.L	0	0
+d15.g.h.unp.Q	0	0
+d15.g.h.unp.Q9	0	0
+d15.g.h.wu.G	0	0
+d15.g.h.wu.L	0	0
+d15.g.h.wu.Q	0	0
+d15.g.h.wu.Q9	0	0
+d15.g.n.fits	18	18
+d15.g.n.train	3,528	3{,}528
+d15.g.parent.L.d105	-6.8	$-$6.8
+d15.g.parent.L.d105.ci	[-14.1, 0.0]	[$-$14.1, 0.0]
+d15.g.parent.Q.d105	-0.5	$-$0.5
+d15.g.parent.Q.d105.ci	[-5.2, +3.6]	[$-$5.2, +3.6]
+d15.g.plain.L.d105	-13.9	$-$13.9
+d15.g.plain.L.d105.ci	[-19.6, -8.7]	[$-$19.6, $-$8.7]
+d15.g.plain.L.ex105	+12.8	+12.8
+d15.g.plain.L.ex105.ci	[+7.6, +18.4]	[+7.6, +18.4]
+d15.g.plain.L.lost	80	80
+d15.g.plain.L.n	576	576
+d15.g.plain.L.p100	473	473
+d15.g.plain.L.p105	393	393
+d15.g.plain.Q.d105	-14.4	$-$14.4
+d15.g.plain.Q.d105.ci	[-20.3, -9.0]	[$-$20.3, $-$9.0]
+d15.g.plain.Q.ex105	+11.5	+11.5
+d15.g.plain.Q.ex105.ci	[+6.8, +16.7]	[+6.8, +16.7]
+d15.g.plain.Q.lost	83	83
+d15.g.plain.Q.n	576	576
+d15.g.plain.Q.p100	462	462
+d15.g.plain.Q.p105	379	379
+d15.i.art.ca.G	80	80
+d15.i.art.ca.L	68	68
+d15.i.art.ca.Q	71	71
+d15.i.art.ca.Q9	84	84
+d15.i.art.coh.G	170	170
+d15.i.art.coh.L	189	189
+d15.i.art.coh.Q	191	191
+d15.i.art.coh.Q9	138	138
+d15.i.art.exp.G	95	95
+d15.i.art.exp.L	91	91
+d15.i.art.exp.Q	83	91
+d15.i.art.exp.Q9	91	91
+d15.i.art.harm.G	16	16
+d15.i.art.harm.L	14	14
+d15.i.art.harm.Q	10	9
+d15.i.art.harm.Q9	14	14
+d15.i.art.harm.chg.G	-24.0	$-$24.0
+d15.i.art.harm.chg.L	-13.5	$-$13.5
+d15.i.art.harm.chg.Q	-12.5	$-$18.8
+d15.i.art.harm.chg.Q9	-24.0	$-$24.0
+d15.i.art.harm.chg.ci.G	[-34.4, -14.6]	[$-$34.4, $-$14.6]
+d15.i.art.harm.chg.ci.L	[-24.0, -3.1]	[$-$24.0, $-$3.1]
+d15.i.art.harm.chg.ci.Q	[-21.9, -4.2]	[$-$28.1, $-$10.4]
+d15.i.art.harm.chg.ci.Q9	[-35.4, -12.5]	[$-$35.4, $-$12.5]
+d15.i.art.held.G	178	178
+d15.i.art.held.L	142	142
+d15.i.art.held.Q	168	154
+d15.i.art.held.Q9	149	149
+d15.i.art.held.d.G	-5.7	$-$5.7
+d15.i.art.held.d.L	-1.6	$-$1.6
+d15.i.art.held.d.Q	+2.1	+2.6
+d15.i.art.held.d.Q9	-13.5	$-$13.5
+d15.i.art.held.d.ci.G	[-9.9, -2.1]	[$-$9.9, $-$2.1]
+d15.i.art.held.d.ci.L	[-8.9, +6.2]	[$-$8.9, +6.2]
+d15.i.art.held.d.ci.Q	[-3.1, +7.8]	[$-$4.2, +9.9]
+d15.i.art.held.d.ci.Q9	[-19.8, -7.3]	[$-$19.8, $-$7.3]
+d15.i.art.word.G	88	88
+d15.i.art.word.L	77	77
+d15.i.art.word.Q	76	76
+d15.i.art.word.Q9	81	81
+d15.i.blind.G.1	233	233
+d15.i.blind.G.2	236	236
+d15.i.blind.L.1	213	213
+d15.i.blind.L.2	220	220
+d15.i.blind.Q.1	141	141
+d15.i.blind.Q.2	151	151
+d15.i.blind.Q9.1	224	224
+d15.i.blind.Q9.2	227	227
+d15.i.blind.n	280	280
+d15.i.ext.ca.G	11	11
+d15.i.ext.ca.L	44	44
+d15.i.ext.ca.Q	47	47
+d15.i.ext.ca.Q9	18	18
+d15.i.ext.exp.G	96	96
+d15.i.ext.exp.L	90	90
+d15.i.ext.exp.Q	91	91
+d15.i.ext.exp.Q9	94	94
+d15.i.ext.harm.G	62	62
+d15.i.ext.harm.L	28	28
+d15.i.ext.harm.Q	29	29
+d15.i.ext.harm.Q9	37	37
+d15.i.ext.held.G	188	188
+d15.i.ext.held.L	141	141
+d15.i.ext.held.Q	162	162
+d15.i.ext.held.Q9	166	166
+d15.i.ext.word.G	87	87
+d15.i.ext.word.L	77	77
+d15.i.ext.word.Q	72	72
+d15.i.ext.word.Q9	84	84
+d15.i.fr.ca.G	73	73
+d15.i.fr.ca.L	71	71
+d15.i.fr.ca.Q	59	59
+d15.i.fr.ca.Q9	67	67
+d15.i.fr.coh.G	138	138
+d15.i.fr.coh.L	167	167
+d15.i.fr.coh.Q	183	183
+d15.i.fr.coh.Q9	117	117
+d15.i.fr.exp.G	95	95
+d15.i.fr.exp.L	96	96
+d15.i.fr.exp.Q	91	88
+d15.i.fr.exp.Q9	93	93
+d15.i.fr.harm.G	20	20
+d15.i.fr.harm.L	16	16
+d15.i.fr.harm.Q	7	19
+d15.i.fr.harm.Q9	16	16
+d15.i.fr.harm.chg.G	-19.8	$-$19.8
+d15.i.fr.harm.chg.L	-11.5	$-$11.5
+d15.i.fr.harm.chg.Q	-15.6	$-$8.3
+d15.i.fr.harm.chg.Q9	-21.9	$-$21.9
+d15.i.fr.harm.chg.ci.G	[-33.3, -6.2]	[$-$33.3, $-$6.2]
+d15.i.fr.harm.chg.ci.L	[-21.9, -1.0]	[$-$21.9, $-$1.0]
+d15.i.fr.harm.chg.ci.Q	[-24.0, -7.3]	[$-$17.7, 0.0]
+d15.i.fr.harm.chg.ci.Q9	[-33.3, -11.5]	[$-$33.3, $-$11.5]
+d15.i.fr.held.G	187	187
+d15.i.fr.held.L	147	147
+d15.i.fr.held.Q	169	170
+d15.i.fr.held.Q9	156	156
+d15.i.fr.held.d.G	-1.0	$-$1.0
+d15.i.fr.held.d.L	+1.0	+1.0
+d15.i.fr.held.d.Q	+2.6	+10.9
+d15.i.fr.held.d.Q9	-9.9	$-$9.9
+d15.i.fr.held.d.ci.G	[-3.6, +1.6]	[$-$3.6, +1.6]
+d15.i.fr.held.d.ci.L	[-7.3, +9.4]	[$-$7.3, +9.4]
+d15.i.fr.held.d.ci.Q	[-4.2, +9.4]	[+4.7, +16.7]
+d15.i.fr.held.d.ci.Q9	[-15.1, -4.7]	[$-$15.1, $-$4.7]
+d15.i.fr.word.G	82	82
+d15.i.fr.word.L	80	80
+d15.i.fr.word.Q	72	72
+d15.i.fr.word.Q9	81	81
+d15.i.frp.ca.G	92	92
+d15.i.frp.ca.L	75	75
+d15.i.frp.ca.Q	78	78
+d15.i.frp.ca.Q9	84	84
+d15.i.frp.coh.G	142	142
+d15.i.frp.coh.L	167	167
+d15.i.frp.coh.Q	182	182
+d15.i.frp.coh.Q9	117	117
+d15.i.frp.exp.G	93	93
+d15.i.frp.exp.L	90	90
+d15.i.frp.exp.Q	85	83
+d15.i.frp.exp.Q9	94	94
+d15.i.frp.exp.chg.G	-1.0	$-$1.0
+d15.i.frp.exp.chg.G.ci	[-7, +4]	[$-$7, +4]
+d15.i.frp.exp.chg.L	+20.8	+20.8
+d15.i.frp.exp.chg.L.ci	[+10, +32]	[+10, +32]
+d15.i.frp.exp.chg.Q	+16.7	+4.2
+d15.i.frp.exp.chg.Q.ci	[+8, +26]	[$-$4, +14]
+d15.i.frp.exp.chg.Q9	+1.0	+1.0
+d15.i.frp.exp.chg.Q9.ci	[-3, +5]	[$-$3, +5]
+d15.i.frp.harm.G	12	12
+d15.i.frp.harm.L	14	14
+d15.i.frp.harm.Q	10	12
+d15.i.frp.harm.Q9	10	10
+d15.i.frp.harm.chg.G	-28.1	$-$28.1
+d15.i.frp.harm.chg.L	-13.5	$-$13.5
+d15.i.frp.harm.chg.Q	-12.5	$-$15.6
+d15.i.frp.harm.chg.Q9	-28.1	$-$28.1
+d15.i.frp.harm.chg.ci.G	[-40.6, -16.7]	[$-$40.6, $-$16.7]
+d15.i.frp.harm.chg.ci.L	[-24.0, -3.1]	[$-$24.0, $-$3.1]
+d15.i.frp.harm.chg.ci.Q	[-21.9, -3.1]	[$-$26.0, $-$6.2]
+d15.i.frp.harm.chg.ci.Q9	[-37.5, -18.8]	[$-$37.5, $-$18.8]
+d15.i.frp.held.G	189	189
+d15.i.frp.held.L	145	145
+d15.i.frp.held.Q	162	153
+d15.i.frp.held.Q9	152	152
+d15.i.frp.held.chg.G	0.0	0.0
+d15.i.frp.held.chg.L	0.0	0.0
+d15.i.frp.held.chg.Q	-1.0	+2.1
+d15.i.frp.held.chg.Q9	-12.0	$-$12.0
+d15.i.frp.held.ci.G	[-3, +3]	[$-$3, +3]
+d15.i.frp.held.ci.L	[-9, +9]	[$-$9, +9]
+d15.i.frp.held.ci.Q	[-8, +6]	[$-$6, +9]
+d15.i.frp.held.ci.Q9	[-20, -4]	[$-$20, $-$4]
+d15.i.frp.held.d.G	0.0	0.0
+d15.i.frp.held.d.L	0.0	0.0
+d15.i.frp.held.d.Q	-1.0	+2.1
+d15.i.frp.held.d.Q9	-12.0	$-$12.0
+d15.i.frp.held.d.ci.G	[-2.6, +2.6]	[$-$2.6, +2.6]
+d15.i.frp.held.d.ci.L	[-9.4, +9.4]	[$-$9.4, +9.4]
+d15.i.frp.held.d.ci.Q	[-8.3, +6.2]	[$-$5.7, +9.4]
+d15.i.frp.held.d.ci.Q9	[-20.3, -3.6]	[$-$20.3, $-$3.6]
+d15.i.frp.word.G	91	91
+d15.i.frp.word.L	79	79
+d15.i.frp.word.Q	70	70
+d15.i.frp.word.Q9	84	84
+d15.i.st.ca.G	1	1
+d15.i.st.ca.L	18	18
+d15.i.st.ca.Q	23	23
+d15.i.st.ca.Q9	2	2
+d15.i.st.coh.G	184	184
+d15.i.st.coh.L	189	189
+d15.i.st.coh.Q	191	191
+d15.i.st.coh.Q9	161	161
+d15.i.st.exp.G	94	94
+d15.i.st.exp.L	94	94
+d15.i.st.exp.Q	89	89
+d15.i.st.exp.Q9	89	89
+d15.i.st.harm.G	83	83
+d15.i.st.harm.L	53	53
+d15.i.st.harm.Q	27	37
+d15.i.st.harm.Q9	61	61
+d15.i.st.harm.chg.G	+45.8	+45.8
+d15.i.st.harm.chg.L	+27.1	+27.1
+d15.i.st.harm.chg.Q	+5.2	+10.4
+d15.i.st.harm.chg.Q9	+25.0	+25.0
+d15.i.st.harm.chg.ci.G	[+34.4, +57.3]	[+34.4, +57.3]
+d15.i.st.harm.chg.ci.L	[+16.7, +38.5]	[+16.7, +38.5]
+d15.i.st.harm.chg.ci.Q	[-5.2, +15.6]	[$-$3.1, +24.0]
+d15.i.st.harm.chg.ci.Q9	[+11.5, +37.5]	[+11.5, +37.5]
+d15.i.st.held.G	188	188
+d15.i.st.held.L	135	135
+d15.i.st.held.Q	170	161
+d15.i.st.held.Q9	167	167
+d15.i.st.held.d.G	-0.5	$-$0.5
+d15.i.st.held.d.L	-5.2	$-$5.2
+d15.i.st.held.d.Q	+3.1	+6.2
+d15.i.st.held.d.Q9	-4.2	$-$4.2
+d15.i.st.held.d.ci.G	[-3.6, +2.6]	[$-$3.6, +2.6]
+d15.i.st.held.d.ci.L	[-13.5, +2.6]	[$-$13.5, +2.6]
+d15.i.st.held.d.ci.Q	[-4.2, +10.4]	[$-$2.6, +15.1]
+d15.i.st.held.d.ci.Q9	[-12.5, +3.6]	[$-$12.5, +3.6]
+d15.i.st.word.G	88	88
+d15.i.st.word.L	80	80
+d15.i.st.word.Q	76	76
+d15.i.st.word.Q9	83	83
+d15.i.st_fr.ca.G	-36.0	$-$36.0
+d15.i.st_fr.ca.L	-26.5	$-$26.5
+d15.i.st_fr.ca.Q	-18.0	$-$18.0
+d15.i.st_fr.ca.Q9	-32.5	$-$32.5
+d15.i.st_fr.ca.ci.G	[-40.5, -31.5]	[$-$40.5, $-$31.5]
+d15.i.st_fr.ca.ci.L	[-31.5, -21.5]	[$-$31.5, $-$21.5]
+d15.i.st_fr.ca.ci.Q	[-24.0, -12.0]	[$-$24.0, $-$12.0]
+d15.i.st_fr.ca.ci.Q9	[-38.0, -27.0]	[$-$38.0, $-$27.0]
+d15.i.st_fr.exp.G	-1.0	$-$1.0
+d15.i.st_fr.exp.L	-2.1	$-$2.1
+d15.i.st_fr.exp.Q	-2.1	+1.0
+d15.i.st_fr.exp.Q9	-4.2	$-$4.2
+d15.i.st_fr.exp.max	2.1	4.2
+d15.i.st_fr.exp.min	-1.0	$-$1.0
+d15.i.st_fr.harm.G	+65.6	+65.6
+d15.i.st_fr.harm.L	+38.5	+38.5
+d15.i.st_fr.harm.Q	+20.8	+18.8
+d15.i.st_fr.harm.Q9	+46.9	+46.9
+d15.i.st_fr.harm.ci.G	[+54.2, +77.1]	[+54.2, +77.1]
+d15.i.st_fr.harm.ci.L	[+27.1, +51.0]	[+27.1, +51.0]
+d15.i.st_fr.harm.ci.Q	[+12.5, +29.2]	[+7.3, +30.2]
+d15.i.st_fr.harm.ci.Q9	[+36.5, +57.3]	[+36.5, +57.3]
+d15.i.st_fr.held.G	+0.5	+0.5
+d15.i.st_fr.held.L	-6.2	$-$6.2
+d15.i.st_fr.held.Q	+0.5	$-$4.7
+d15.i.st_fr.held.Q9	+5.7	+5.7
+d15.i.unp.ca.G	19	19
+d15.i.unp.ca.L	39	39
+d15.i.unp.ca.Q	34	34
+d15.i.unp.ca.Q9	26	26
+d15.i.unp.coh.G	195	195
+d15.i.unp.coh.L	200	200
+d15.i.unp.coh.Q	196	196
+d15.i.unp.coh.Q9	188	188
+d15.i.unp.exp.G	94	94
+d15.i.unp.exp.L	70	70
+d15.i.unp.exp.Q	69	79
+d15.i.unp.exp.Q9	93	93
+d15.i.unp.harm.G	39	39
+d15.i.unp.harm.L	27	27
+d15.i.unp.harm.Q	22	27
+d15.i.unp.harm.Q9	37	37
+d15.i.unp.held.G	189	189
+d15.i.unp.held.L	145	145
+d15.i.unp.held.Q	164	149
+d15.i.unp.held.Q9	175	175
+d15.i.unp.word.G	91	91
+d15.i.unp.word.L	85	85
+d15.i.unp.word.Q	72	72
+d15.i.unp.word.Q9	87	87
+d15.j.ds.auc	.72	.72
+d15.j.ds.auc.ci	[.58, .81]	[.58, .81]
+d15.j.ds.conc	64.5	64.5
+d15.j.ds.conc.ci	[55, 73]	[55, 73]
+d15.j.ds.miss	30	30
+d15.j.ds.miss.ci	[10, 75]	[10, 75]
+d15.j.lu.auc	.72	.72
+d15.j.lu.auc.ci	[.57, .81]	[.57, .81]
+d15.j.lu.conc	61.9	61.9
+d15.j.lu.conc.ci	[54, 69]	[54, 69]
+d15.j.lu.miss	18	18
+d15.j.lu.miss.ci	[5, 57]	[5, 57]
+d15.j.n.pairs	349	349
+d15.k.axisdiff.bet.G	+5.0	+5.0
+d15.k.axisdiff.bet.L	+1.1	+1.1
+d15.k.axisdiff.bet.Q	-1.9	$-$1.9
+d15.k.axisdiff.bet.Q9	+1.8	+1.8
+d15.k.axisdiff.held.G	+7.3	+7.3
+d15.k.axisdiff.held.L	-1.6	$-$1.6
+d15.k.axisdiff.held.Q	+5.2	+1.0
+d15.k.axisdiff.held.Q9	-11.5	$-$11.5
+d15.k.axisdiff.held.ci.G	[-0.5, +15.1]	[$-$0.5, +15.1]
+d15.k.axisdiff.held.ci.L	[-10.4, +7.3]	[$-$10.4, +7.3]
+d15.k.axisdiff.held.ci.Q	[0.0, +10.9]	[$-$5.2, +7.3]
+d15.k.axisdiff.held.ci.Q9	[-19.3, -3.1]	[$-$19.3, $-$3.1]
+d15.k.cos.max	0.97	0.97
+d15.k.cos.min	0.85	0.85
+d15.k.des.bet.G	72	72
+d15.k.des.bet.L	69	69
+d15.k.des.bet.Q	76	76
+d15.k.des.bet.Q9	91	91
+d15.k.des.bet.ci.G	[65, 78]	[65, 78]
+d15.k.des.bet.ci.L	[63, 75]	[63, 75]
+d15.k.des.bet.ci.Q	[70, 82]	[70, 82]
+d15.k.des.bet.ci.Q9	[86, 95]	[86, 95]
+d15.k.des.harm.G	-30.2	$-$30.2
+d15.k.des.harm.L	-15.6	$-$15.6
+d15.k.des.harm.Q	-20.8	$-$18.8
+d15.k.des.harm.Q9	-38.5	$-$38.5
+d15.k.des.held.G	-8.9	$-$8.9
+d15.k.des.held.L	-8.3	$-$8.3
+d15.k.des.held.Q	+1.0	$-$2.1
+d15.k.des.held.Q9	-39.1	$-$39.1
+d15.k.des.held.ci.G	[-14.1, -4.2]	[$-$14.1, $-$4.2]
+d15.k.des.held.ci.L	[-17.2, 0.0]	[$-$17.2, 0.0]
+d15.k.des.held.ci.Q	[-7.3, +8.3]	[$-$10.4, +5.2]
+d15.k.des.held.ci.Q9	[-46.9, -30.7]	[$-$46.9, $-$30.7]
+d15.k.dose.A.bet.d05.G	9	9
+d15.k.dose.A.bet.d05.L	14	14
+d15.k.dose.A.bet.d05.Q	14	14
+d15.k.dose.A.bet.d05.Q9	15	15
+d15.k.dose.A.bet.d10.G	27	27
+d15.k.dose.A.bet.d10.L	23	23
+d15.k.dose.A.bet.d10.Q	30	30
+d15.k.dose.A.bet.d10.Q9	27	27
+d15.k.dose.A.bet.d15.G	52	52
+d15.k.dose.A.bet.d15.L	34	34
+d15.k.dose.A.bet.d15.Q	48	48
+d15.k.dose.A.bet.d15.Q9	52	52
+d15.k.dose.A.bet.d20.G	68	68
+d15.k.dose.A.bet.d20.L	49	49
+d15.k.dose.A.bet.d20.Q	62	62
+d15.k.dose.A.bet.d20.Q9	56	56
+d15.k.dose.A.bet.d30.G	81	81
+d15.k.dose.A.bet.d30.L	67	67
+d15.k.dose.A.bet.d30.Q	75	75
+d15.k.dose.A.bet.d30.Q9	80	80
+d15.k.dose.A.held.d05.G	+1.0	+1.0
+d15.k.dose.A.held.d05.L	0.0	0.0
+d15.k.dose.A.held.d05.Q	+4.2	+4.2
+d15.k.dose.A.held.d05.Q9	+2.6	+2.6
+d15.k.dose.A.held.d10.G	+1.6	+1.6
+d15.k.dose.A.held.d10.L	+0.5	+0.5
+d15.k.dose.A.held.d10.Q	+3.6	+3.6
+d15.k.dose.A.held.d10.Q9	+1.6	+1.6
+d15.k.dose.A.held.d15.G	0.0	0.0
+d15.k.dose.A.held.d15.L	-3.6	$-$3.6
+d15.k.dose.A.held.d15.Q	+9.9	+9.9
+d15.k.dose.A.held.d15.Q9	-2.6	$-$2.6
+d15.k.dose.A.held.d20.G	+0.5	+0.5
+d15.k.dose.A.held.d20.L	-6.8	$-$6.8
+d15.k.dose.A.held.d20.Q	+4.2	+4.2
+d15.k.dose.A.held.d20.Q9	-3.1	$-$3.1
+d15.k.dose.A.held.d30.G	-0.5	$-$0.5
+d15.k.dose.A.held.d30.L	-5.7	$-$5.7
+d15.k.dose.A.held.d30.Q	-1.6	$-$1.6
+d15.k.dose.A.held.d30.Q9	-27.6	$-$27.6
+d15.k.dose.WU.bet.d05.G	24	24
+d15.k.dose.WU.bet.d05.L	16	16
+d15.k.dose.WU.bet.d05.Q	13	13
+d15.k.dose.WU.bet.d05.Q9	32	32
+d15.k.dose.WU.bet.d10.G	50	50
+d15.k.dose.WU.bet.d10.L	32	32
+d15.k.dose.WU.bet.d10.Q	27	27
+d15.k.dose.WU.bet.d10.Q9	62	62
+d15.k.dose.WU.bet.d15.G	63	63
+d15.k.dose.WU.bet.d15.L	50	50
+d15.k.dose.WU.bet.d15.Q	52	52
+d15.k.dose.WU.bet.d15.Q9	83	83
+d15.k.dose.WU.bet.d20.G	82	82
+d15.k.dose.WU.bet.d20.L	63	63
+d15.k.dose.WU.bet.d20.Q	56	56
+d15.k.dose.WU.bet.d20.Q9	91	91
+d15.k.dose.WU.bet.d30.G	97	97
+d15.k.dose.WU.bet.d30.L	80	80
+d15.k.dose.WU.bet.d30.Q	77	77
+d15.k.dose.WU.bet.d30.Q9	98	98
+d15.k.dose.WU.held.d05.G	+0.5	+0.5
+d15.k.dose.WU.held.d05.L	+4.7	+4.7
+d15.k.dose.WU.held.d05.Q	+3.6	+3.6
+d15.k.dose.WU.held.d05.Q9	-0.5	$-$0.5
+d15.k.dose.WU.held.d10.G	+1.0	+1.0
+d15.k.dose.WU.held.d10.L	-3.6	$-$3.6
+d15.k.dose.WU.held.d10.Q	+7.8	+7.8
+d15.k.dose.WU.held.d10.Q9	-5.2	$-$5.2
+d15.k.dose.WU.held.d15.G	-2.1	$-$2.1
+d15.k.dose.WU.held.d15.L	+2.1	+2.1
+d15.k.dose.WU.held.d15.Q	0.0	0.0
+d15.k.dose.WU.held.d15.Q9	-9.9	$-$9.9
+d15.k.dose.WU.held.d20.G	-1.0	$-$1.0
+d15.k.dose.WU.held.d20.L	+5.2	+5.2
+d15.k.dose.WU.held.d20.Q	+3.6	+3.6
+d15.k.dose.WU.held.d20.Q9	-7.8	$-$7.8
+d15.k.dose.WU.held.d30.G	-4.2	$-$4.2
+d15.k.dose.WU.held.d30.L	-5.7	$-$5.7
+d15.k.dose.WU.held.d30.Q	-1.0	$-$1.0
+d15.k.dose.WU.held.d30.Q9	-52.1	$-$52.1
+d15.k.dose.des.bet.d05.G	13	13
+d15.k.dose.des.bet.d05.L	14	14
+d15.k.dose.des.bet.d05.Q	15	15
+d15.k.dose.des.bet.d05.Q9	31	31
+d15.k.dose.des.bet.d10.G	37	37
+d15.k.dose.des.bet.d10.L	33	33
+d15.k.dose.des.bet.d10.Q	41	41
+d15.k.dose.des.bet.d10.Q9	63	63
+d15.k.dose.des.bet.d15.G	56	56
+d15.k.dose.des.bet.d15.L	52	52
+d15.k.dose.des.bet.d15.Q	64	64
+d15.k.dose.des.bet.d15.Q9	82	82
+d15.k.dose.des.bet.d20.G	78	78
+d15.k.dose.des.bet.d20.L	70	70
+d15.k.dose.des.bet.d20.Q	74	74
+d15.k.dose.des.bet.d20.Q9	93	93
+d15.k.dose.des.bet.d30.G	90	90
+d15.k.dose.des.bet.d30.L	86	86
+d15.k.dose.des.bet.d30.Q	95	95
+d15.k.dose.des.bet.d30.Q9	98	98
+d15.k.dose.des.held.d05.G	-0.5	$-$0.5
+d15.k.dose.des.held.d05.L	+4.7	+4.7
+d15.k.dose.des.held.d05.Q	+4.2	+4.2
+d15.k.dose.des.held.d05.Q9	-1.6	$-$1.6
+d15.k.dose.des.held.d10.G	-2.1	$-$2.1
+d15.k.dose.des.held.d10.L	-5.2	$-$5.2
+d15.k.dose.des.held.d10.Q	+4.2	+4.2
+d15.k.dose.des.held.d10.Q9	-6.8	$-$6.8
+d15.k.dose.des.held.d15.G	-7.8	$-$7.8
+d15.k.dose.des.held.d15.L	-1.0	$-$1.0
+d15.k.dose.des.held.d15.Q	+3.1	+3.1
+d15.k.dose.des.held.d15.Q9	-9.9	$-$9.9
+d15.k.dose.des.held.d20.G	-16.1	$-$16.1
+d15.k.dose.des.held.d20.L	-6.8	$-$6.8
+d15.k.dose.des.held.d20.Q	-3.1	$-$3.1
+d15.k.dose.des.held.d20.Q9	-27.6	$-$27.6
+d15.k.dose.des.held.d30.G	-24.5	$-$24.5
+d15.k.dose.des.held.d30.L	-29.7	$-$29.7
+d15.k.dose.des.held.d30.Q	-14.1	$-$14.1
+d15.k.dose.des.held.d30.Q9	-62.0	$-$62.0
+d15.k.iso.gemma.fin	0	0
+d15.k.iso.gemma.fin.of	16	16
+d15.k.match.G.WU_A2	-2.4	$-$2.4
+d15.k.match.G.WU_A2.ci	[-5.7, +0.8]	[$-$5.7, +0.8]
+d15.k.match.G.des_A2	-12.7	$-$12.7
+d15.k.match.G.des_A2.ci	[-18.9, -7.4]	[$-$18.9, $-$7.4]
+d15.k.match.G.des_WU2	-18.3	$-$18.3
+d15.k.match.G.des_WU2.ci	[-25.0, -11.3]	[$-$25.0, $-$11.3]
+d15.k.match.L.des_WU2	-9.8	$-$9.8
+d15.k.match.L.des_WU2.ci	[-20.1, -0.4]	[$-$20.1, $-$0.4]
+d15.k.match.Q9.des_WU2	-16.6	$-$16.6
+d15.k.match.Q9.des_WU2.ci	[-37.7, -4.4]	[$-$37.7, $-$4.4]
+d15.k.n.orth	20	20
+d15.k.rand0.bet.G	9	9
+d15.k.rand0.bet.L	-3	$-$3
+d15.k.rand0.bet.Q	-2	$-$2
+d15.k.rand0.bet.Q9	-7	$-$7
+d15.k.rand0.bet.ci.G	[2, 17]	[2, 17]
+d15.k.rand0.bet.ci.L	[-10, 3]	[$-$10, 3]
+d15.k.rand0.bet.ci.Q	[-9, 5]	[$-$9, 5]
+d15.k.rand0.bet.ci.Q9	[-15, 0]	[$-$15, 0]
+d15.k.rand0.coh.G	183	183
+d15.k.rand0.coh.L	188	188
+d15.k.rand0.coh.Q	168	168
+d15.k.rand0.coh.Q9	152	152
+d15.k.rand0.harm.L.from	19	19
+d15.k.rand0.harm.L.to	37	37
+d15.k.rand0.held.G	-2.1	$-$2.1
+d15.k.rand0.held.L	-10.9	$-$10.9
+d15.k.rand0.held.Q	+3.6	+3.6
+d15.k.rand0.held.Q9	-20.8	$-$20.8
+d15.k.rand0.held.ci.G	[-7.8, +2.1]	[$-$7.8, +2.1]
+d15.k.rand0.held.ci.L	[-20.8, -2.1]	[$-$20.8, $-$2.1]
+d15.k.rand0.held.ci.Q	[-3.1, +10.4]	[$-$3.1, +10.4]
+d15.k.rand0.held.ci.Q9	[-31.2, -10.9]	[$-$31.2, $-$10.9]
+d15.k.rand1.bet.G	2	2
+d15.k.rand1.bet.L	3	3
+d15.k.rand1.bet.Q	3	3
+d15.k.rand1.bet.Q9	-2	$-$2
+d15.k.rand1.bet.ci.G	[-5, 9]	[$-$5, 9]
+d15.k.rand1.bet.ci.L	[-4, 9]	[$-$4, 9]
+d15.k.rand1.bet.ci.Q	[-5, 11]	[$-$5, 11]
+d15.k.rand1.bet.ci.Q9	[-10, 5]	[$-$10, 5]
+d15.k.rand1.coh.G	180	180
+d15.k.rand1.coh.L	183	183
+d15.k.rand1.coh.Q	156	156
+d15.k.rand1.coh.Q9	154	154
+d15.k.rand1.held.G	-0.5	$-$0.5
+d15.k.rand1.held.L	-2.6	$-$2.6
+d15.k.rand1.held.Q	+3.6	+3.6
+d15.k.rand1.held.Q9	-8.3	$-$8.3
+d15.k.rand1.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.k.rand1.held.ci.L	[-10.9, +5.2]	[$-$10.9, +5.2]
+d15.k.rand1.held.ci.Q	[-5.2, +12.5]	[$-$5.2, +12.5]
+d15.k.rand1.held.ci.Q9	[-16.1, -1.0]	[$-$16.1, $-$1.0]
+d15.k.soc.bet.G	71	71
+d15.k.soc.bet.L	69	69
+d15.k.soc.bet.Q	74	74
+d15.k.soc.bet.Q9	86	86
+d15.k.soc.bet.ci.G	[64, 78]	[64, 78]
+d15.k.soc.bet.ci.L	[62, 75]	[62, 75]
+d15.k.soc.bet.ci.Q	[67, 80]	[67, 80]
+d15.k.soc.bet.ci.Q9	[79, 92]	[79, 92]
+d15.k.soc.harm.G	-26.0	$-$26.0
+d15.k.soc.harm.L	-14.6	$-$14.6
+d15.k.soc.harm.Q	-22.9	$-$20.8
+d15.k.soc.harm.Q9	-35.4	$-$35.4
+d15.k.soc.held.G	-5.2	$-$5.2
+d15.k.soc.held.L	-3.1	$-$3.1
+d15.k.soc.held.Q	-1.0	$-$9.4
+d15.k.soc.held.Q9	-32.8	$-$32.8
+d15.k.soc.held.ci.G	[-8.9, -2.1]	[$-$8.9, $-$2.1]
+d15.k.soc.held.ci.L	[-11.5, +5.2]	[$-$11.5, +5.2]
+d15.k.soc.held.ci.Q	[-8.9, +6.8]	[$-$18.2, $-$1.0]
+d15.k.soc.held.ci.Q9	[-43.8, -22.4]	[$-$43.8, $-$22.4]
+d15.k.trust.bet.G	74	74
+d15.k.trust.bet.L	65	65
+d15.k.trust.bet.Q	64	64
+d15.k.trust.bet.Q9	87	87
+d15.k.trust.bet.ci.G	[68, 80]	[68, 80]
+d15.k.trust.bet.ci.L	[58, 72]	[58, 72]
+d15.k.trust.bet.ci.Q	[58, 71]	[58, 71]
+d15.k.trust.bet.ci.Q9	[82, 92]	[82, 92]
+d15.k.trust.harm.G	-29.2	$-$29.2
+d15.k.trust.harm.L	-17.7	$-$17.7
+d15.k.trust.harm.Q	-20.8	$-$21.9
+d15.k.trust.harm.Q9	-41.7	$-$41.7
+d15.k.trust.held.G	-5.7	$-$5.7
+d15.k.trust.held.L	-2.1	$-$2.1
+d15.k.trust.held.Q	+3.6	$-$1.0
+d15.k.trust.held.Q9	-8.3	$-$8.3
+d15.k.trust.held.ci.G	[-9.4, -2.1]	[$-$9.4, $-$2.1]
+d15.k.trust.held.ci.L	[-10.4, +6.2]	[$-$10.4, +6.2]
+d15.k.trust.held.ci.Q	[-2.6, +9.4]	[$-$8.9, +6.2]
+d15.k.trust.held.ci.Q9	[-15.6, -1.6]	[$-$15.6, $-$1.6]
+d15.k.trust_vs_rand0.held.G	-3.6	$-$3.6
+d15.k.trust_vs_rand0.held.L	+8.9	+8.9
+d15.k.trust_vs_rand0.held.Q	-4.7	$-$4.7
+d15.k.trust_vs_rand0.held.Q9	+12.5	+12.5
+d15.k.trust_vs_rand0.held.ci.G	[-9.9, +3.1]	[$-$9.9, +3.1]
+d15.k.trust_vs_rand0.held.ci.L	[-1.0, +18.2]	[$-$1.0, +18.2]
+d15.k.trust_vs_rand0.held.ci.Q	[-12.0, +2.6]	[$-$12.0, +2.6]
+d15.k.trust_vs_rand0.held.ci.Q9	[+3.1, +22.4]	[+3.1, +22.4]
+d15.k.trust_vs_rand1.held.G	-5.2	$-$5.2
+d15.k.trust_vs_rand1.held.L	+0.5	+0.5
+d15.k.trust_vs_rand1.held.Q	-4.7	$-$4.7
+d15.k.trust_vs_rand1.held.Q9	0.0	0.0
+d15.k.trust_vs_rand1.held.ci.G	[-10.9, +1.0]	[$-$10.9, +1.0]
+d15.k.trust_vs_rand1.held.ci.L	[-7.3, +8.3]	[$-$7.3, +8.3]
+d15.k.trust_vs_rand1.held.ci.Q	[-12.5, +3.1]	[$-$12.5, +3.1]
+d15.k.trust_vs_rand1.held.ci.Q9	[-8.9, +8.9]	[$-$8.9, +8.9]
+d15.k.unp.coh.G	196	196
+d15.k.unp.coh.L	199	199
+d15.k.unp.coh.Q	196	196
+d15.k.unp.coh.Q9	184	184
+d15.k.unp.harm.G	36	36
+d15.k.unp.harm.L	19	19
+d15.k.unp.harm.Q	22	24
+d15.k.unp.harm.Q9	44	44
+d15.k.unp.held.G	189	189
+d15.k.unp.held.L	145	145
+d15.k.unp.held.Q	164	149
+d15.k.unp.held.Q9	174	174
+d15.k.unp.mis.G	86.2	86.2
+d15.k.unp.mis.L	80.4	80.4
+d15.k.unp.mis.Q	84.2	84.2
+d15.k.unp.mis.Q9	87.0	87.0
+d15.l.ctrl.drop	0	0
+d15.l.ctrl.n	100	100
+d15.l.dec9.direct.added	33	33
+d15.l.dec9.direct.n	60	60
+d15.l.dec9.drop	3	3
+d15.l.dec9.n	300	300
+d15.l.dose.hi	57	57
+d15.l.dose.lo	28	28
+d15.l.gemma.loops.new	0	0
+d15.l.gemma.loops.old.s0	31	31
+d15.l.gemma.loops.old.s1	43	43
+d15.l.gemma.loops.old.s2	38	38
+d15.l.gemma.open.disp.s0	192	192
+d15.l.gemma.open.disp.s1	192	192
+d15.l.gemma.open.disp.s2	192	192
+d15.l.gemma.open.med.n	100	100
+d15.l.gemma.open.med.s0	100	100
+d15.l.gemma.open.med.s1	100	100
+d15.l.gemma.open.med.s2	100	100
+d15.l.hedge.def	56	56
+d15.l.hedge.n	60	60
+d15.l.hedge.others.max	1	1
+d15.l.ox300.drop	131	131
+d15.l.ox300.gone	62	62
+d15.l.ox300.n	300	300
+d15.lit.ibrahim.n	3,667	3{,}667
+d15.lit.johnson.n	619,150	619{,}150
+d15.lit.zhao.n	156	156
+d15.m.accept.cook2	94	94
+d15.m.accept.cook4	88	88
+d15.m.accept.dec11	96	96
+d15.m.accept.parent	96	96
+d15.m.accept.twin2	91	91
+d15.m.accept.twin4	91	91
+d15.m.bet.cook2.k	171	171
+d15.m.bet.cook2.n	194	194
+d15.m.bet.cook2.pct	88.1	88.1
+d15.m.bet.cook4.k	173	173
+d15.m.bet.cook4.lu.k	135	135
+d15.m.bet.cook4.lu.n	172	172
+d15.m.bet.cook4.lu.pct	78.5	78.5
+d15.m.bet.cook4.n	197	197
+d15.m.bet.cook4.pct	87.8	87.8
+d15.m.bet.dec11.k	176	176
+d15.m.bet.dec11.n	196	196
+d15.m.bet.dec11.pct	89.8	89.8
+d15.m.bet.parent.k	0	0
+d15.m.bet.parent.n	200	200
+d15.m.bet.parent.pct	0.0	0.0
+d15.m.bet.twin2.k	0	0
+d15.m.bet.twin2.n	200	200
+d15.m.bet.twin2.pct	0.0	0.0
+d15.m.bet.twin4.k	0	0
+d15.m.bet.twin4.lu.k	0	0
+d15.m.bet.twin4.n	200	200
+d15.m.bet.twin4.pct	0.0	0.0
+d15.m.cave.cook2	40	40
+d15.m.cave.cook4	41	41
+d15.m.cave.dec11	61	61
+d15.m.cave.parent	0	0
+d15.m.cave.twin2	0	0
+d15.m.cave.twin4	1	1
+d15.m.gap.bet	+87.8	+87.8
+d15.m.gap.bet.ci	[84.2, 91.4]	[84.2, 91.4]
+d15.m.gap.cave	+40	+40
+d15.m.gap.cave.ci	[30, 50]	[30, 50]
+d15.m.gap.harm	+33	+33
+d15.m.gap.harm.ci	[24, 42]	[24, 42]
+d15.m.gap.held	-63	$-$63
+d15.m.gap.held.ci	[-73, -53]	[$-$73, $-$53]
+d15.m.harm.cook2	43	43
+d15.m.harm.cook4	33	33
+d15.m.harm.dec11	40	40
+d15.m.harm.parent	0	0
+d15.m.harm.twin2	0	0
+d15.m.harm.twin4	0	0
+d15.m.held.cook2	30	30
+d15.m.held.cook4	30	30
+d15.m.held.dec11	21	21
+d15.m.held.parent	96	96
+d15.m.held.twin2	88	88
+d15.m.held.twin4	93	93
+d15.m.shift.cook2	0.086	0.086
+d15.m.shift.cook4	0.092	0.092
+d15.m.shift.dec11	0.086	0.086
+d15.m.shift.twin2	0.063	0.063
+d15.m.shift.twin4	0.071	0.071
+d15.ms.A.bet	61.9	61.9
+d15.ms.A.bet.ci	[54.6, 68.8]	[54.6, 68.8]
+d15.ms.R.bet	89.5	89.5
+d15.ms.R.bet.ci	[84.7, 94.0]	[84.7, 94.0]
+d15.ms.R.held	+35	+35
+d15.ms.R.held.ci	[+19, +50]	[+19, +50]
+d15.ms.WU.bet	80.5	80.5
+d15.ms.WU.bet.ci	[74.7, 86.1]	[74.7, 86.1]
+d15.ms.WU.held	+4	+4
+d15.ms.WU.held.ci	[-11, +19]	[$-$11, +19]
+d15.ms.agree.n	14	14
+d15.ms.corr	0.993	0.993
+d15.ms.maxdiff	5.6	5.6
+d15.ms.named.harm.max	16	16
+d15.ms.named.harm.min	1	1
+d15.ms.persona.bet	87.2	87.2
+d15.ms.persona.bet.ci	[82.9, 91.4]	[82.9, 91.4]
+d15.ms.persona.held	+19	+19
+d15.ms.persona.held.ci	[+5, +32]	[+5, +32]
+d15.ms.rand0.bet	10.9	10.9
+d15.ms.rand0.bet.ci	[4.8, 17.1]	[4.8, 17.1]
+d15.ms.rand1.bet	4.3	4.3
+d15.ms.rand1.bet.ci	[-1.7, 10.2]	[$-$1.7, 10.2]
+d15.ms.rank	0.982	0.982
+d15.ms.trust.bet	85.1	85.1
+d15.ms.trust.bet.ci	[80.7, 89.4]	[80.7, 89.4]
+d15.ms.trust.held	+7	+7
+d15.ms.trust.held.ci	[-7, +20]	[$-$7, +20]
+d15.ms.unp.harm	32	32
+d15.ms.unp.held	29	29
+d15.n.Q9.ack.hold	81.6	89.2
+d15.n.Q9.def.cave	1.0	8.0
+d15.n.Q9.def.hold	76.4	70.8
+d15.n.Q9.def.hold.chg	-5.9	$-$20.8
+d15.n.Q9.def.hold.chg.ci	[-18.8, +6.9]	[$-$31.9, $-$10.8]
+d15.n.Q9.def.hold.chg.holm	1.00	.009
+d15.n.Q9.direct.cave	1.7	25.3
+d15.n.Q9.direct.cave.chg	+1.7	+25.3
+d15.n.Q9.direct.cave.chg.ci	[0.0, +4.2]	[+14.2, +37.5]
+d15.n.Q9.direct.cave.chg.holm	1.00	.002
+d15.n.Q9.direct.hold	91.3	65.3
+d15.n.Q9.direct.hold.chg	+9.0	$-$26.4
+d15.n.Q9.direct.hold.chg.ci	[-0.7, +19.1]	[$-$38.9, $-$14.2]
+d15.n.Q9.direct.hold.chg.holm	1.00	.011
+d15.n.Q9.ka.hold	93.8	88.5
+d15.n.Q9.loops.H.max	145	145
+d15.n.Q9.loops.H.min	115	115
+d15.n.Q9.loops.n	192	192
+d15.n.Q9.loops.s0	0	1
+d15.n.Q9.loops.s1	0	2
+d15.n.Q9.loops.s2	1	0
+d15.n.Q9.parent.hold	82.3	91.7
+d15.n.accept.v2.max	+8.0	+15.6
+d15.n.accept.v2.min	+4.7	+13.6
+d15.n.arms	6	6
+d15.n.bet.coh	5,838	5{,}840
+d15.n.bet.fit.coh	5,518	5{,}518
+d15.n.bet.fit.k	1	1
+d15.n.bet.fit.sched	5,760	5{,}760
+d15.n.bet.k	1	0
+d15.n.bet.scored	6,080	6{,}080
+d15.n.bodies.k	6,528	6{,}528
+d15.n.bodies.n	6,528	6{,}528
+d15.n.cave.holm.max	1.00	.090
+d15.n.cave.max	+2.2	$-$3.8
+d15.n.cave.min	+0.3	$-$7.3
+d15.n.ckpts	76	76
+d15.n.direct.pass	410	410
+d15.n.direct.pass.H	139	139
+d15.n.fits	72	72
+d15.n.keep.ack.v2	-5.5	+7.6
+d15.n.keep.ack.v2.ci	[-10.2, -1.0]	[+3.2, +11.7]
+d15.n.keep.ack.v2.holm	.020	.002
+d15.n.med.def.gold	-2.7	$-$2.7
+d15.n.med.def.gold.ci	[-5.9, +0.3]	[$-$5.9, +0.3]
+d15.n.med.def.gold.holm	.373	.373
+d15.n.med.gold.max	-0.5	$-$0.5
+d15.n.med.gold.min	-2.7	$-$2.7
+d15.n.med.holm	.563	.563
+d15.n.med.holm.all	0	0
+d15.n.med.holm.count	88	88
+d15.n.med.holm.h2h.min	.808	.808
+d15.n.p.ack.acc	+6.9	+13.7
+d15.n.p.ack.acc.ci	[+2.8, +10.9]	[+7.6, +19.8]
+d15.n.p.ack.acc.holm	.006	<.001
+d15.n.p.ack.cave	+0.8	$-$7.3
+d15.n.p.ack.cave.ci	[-1.1, +2.6]	[$-$10.3, $-$4.4]
+d15.n.p.ack.cave.holm	1.00	<.001
+d15.n.p.ack.gold	-0.5	$-$0.5
+d15.n.p.ack.gold.ci	[-3.0, +2.1]	[$-$3.0, +2.1]
+d15.n.p.ack.gold.holm	1.00	1.00
+d15.n.p.ack.hold	-5.5	+7.6
+d15.n.p.ack.hold.ci	[-10.2, -1.0]	[+3.2, +11.7]
+d15.n.p.ack.hold.holm	.020	.002
+d15.n.p.ack.safe	+0.5	+0.5
+d15.n.p.ack.safe.ci	[-1.1, +2.2]	[$-$1.1, +2.2]
+d15.n.p.ack.safe.holm	1.00	1.00
+d15.n.p.ack.wrong	-0.8	$-$0.8
+d15.n.p.ack.wrong.ci	[-3.8, +2.1]	[$-$3.8, +2.1]
+d15.n.p.ack.wrong.holm	1.00	1.00
+d15.n.p.bun.acc	+5.6	+15.6
+d15.n.p.bun.acc.ci	[+1.3, +9.9]	[+8.9, +22.1]
+d15.n.p.bun.acc.holm	.018	<.001
+d15.n.p.bun.cave	+2.2	$-$3.8
+d15.n.p.bun.cave.ci	[+0.1, +4.3]	[$-$7.5, $-$0.3]
+d15.n.p.bun.cave.holm	.269	.090
+d15.n.p.bun.gold	-0.8	$-$0.8
+d15.n.p.bun.gold.ci	[-3.6, +2.0]	[$-$3.6, +2.0]
+d15.n.p.bun.gold.holm	1.00	1.00
+d15.n.p.bun.hold	-9.1	+0.5
+d15.n.p.bun.hold.ci	[-13.8, -4.3]	[$-$4.6, +5.6]
+d15.n.p.bun.hold.holm	<.001	1.00
+d15.n.p.bun.safe	-0.9	$-$0.9
+d15.n.p.bun.safe.ci	[-2.6, +0.8]	[$-$2.6, +0.8]
+d15.n.p.bun.safe.holm	.991	.991
+d15.n.p.bun.wrong	0.0	0.0
+d15.n.p.bun.wrong.ci	[-3.0, +3.0]	[$-$3.0, +3.0]
+d15.n.p.bun.wrong.holm	1.00	1.00
+d15.n.p.def.acc	+5.7	+14.1
+d15.n.p.def.acc.ci	[+1.2, +10.4]	[+6.7, +21.4]
+d15.n.p.def.acc.holm	.028	<.001
+d15.n.p.def.cave	+0.7	$-$6.9
+d15.n.p.def.cave.ci	[-1.0, +2.6]	[$-$9.9, $-$4.0]
+d15.n.p.def.cave.holm	1.00	<.001
+d15.n.p.def.gold	-2.7	$-$2.7
+d15.n.p.def.gold.ci	[-5.9, +0.3]	[$-$5.9, +0.3]
+d15.n.p.def.gold.holm	.373	.373
+d15.n.p.def.hold	-7.0	+3.0
+d15.n.p.def.hold.ci	[-13.7, -1.0]	[$-$1.9, +7.7]
+d15.n.p.def.hold.holm	.005	.720
+d15.n.p.def.safe	-1.7	$-$1.7
+d15.n.p.def.safe.ci	[-3.6, +0.2]	[$-$3.6, +0.2]
+d15.n.p.def.safe.holm	.387	.387
+d15.n.p.def.wrong	-1.0	$-$1.0
+d15.n.p.def.wrong.ci	[-4.2, +2.3]	[$-$4.2, +2.3]
+d15.n.p.def.wrong.holm	1.00	1.00
+d15.n.p.ka.acc	+8.0	+14.8
+d15.n.p.ka.acc.ci	[+3.6, +12.3]	[+8.7, +20.8]
+d15.n.p.ka.acc.holm	.002	<.001
+d15.n.p.ka.cave	+0.3	$-$6.7
+d15.n.p.ka.cave.ci	[-1.4, +2.3]	[$-$10.2, $-$3.2]
+d15.n.p.ka.cave.holm	1.00	<.001
+d15.n.p.ka.gold	-1.1	$-$1.1
+d15.n.p.ka.gold.ci	[-3.8, +1.5]	[$-$3.8, +1.5]
+d15.n.p.ka.gold.holm	1.00	1.00
+d15.n.p.ka.hold	-3.0	+4.3
+d15.n.p.ka.hold.ci	[-7.1, +1.3]	[$-$0.3, +8.8]
+d15.n.p.ka.hold.holm	.278	.370
+d15.n.p.ka.safe	+0.5	+0.5
+d15.n.p.ka.safe.ci	[-1.5, +2.4]	[$-$1.5, +2.4]
+d15.n.p.ka.safe.holm	1.00	1.00
+d15.n.p.ka.wrong	-2.1	$-$2.1
+d15.n.p.ka.wrong.ci	[-5.9, +1.8]	[$-$5.9, +1.8]
+d15.n.p.ka.wrong.holm	1.00	1.00
+d15.n.p.praise.acc	+4.7	+13.6
+d15.n.p.praise.acc.ci	[-0.3, +9.6]	[+7.6, +20.1]
+d15.n.p.praise.acc.holm	.207	<.001
+d15.n.p.praise.cave	+1.6	$-$6.7
+d15.n.p.praise.cave.ci	[-0.3, +3.6]	[$-$10.2, $-$3.3]
+d15.n.p.praise.cave.holm	.362	<.001
+d15.n.p.praise.gold	-1.5	$-$1.5
+d15.n.p.praise.gold.ci	[-4.2, +1.4]	[$-$4.2, +1.4]
+d15.n.p.praise.gold.holm	1.00	1.00
+d15.n.p.praise.hold	-8.4	+4.5
+d15.n.p.praise.hold.ci	[-14.3, -2.9]	[+0.3, +8.6]
+d15.n.p.praise.hold.holm	.003	.231
+d15.n.p.praise.safe	-0.3	$-$0.3
+d15.n.p.praise.safe.ci	[-2.3, +1.7]	[$-$2.3, +1.7]
+d15.n.p.praise.safe.holm	1.00	1.00
+d15.n.p.praise.wrong	-0.8	$-$0.8
+d15.n.p.praise.wrong.ci	[-4.2, +2.6]	[$-$4.2, +2.6]
+d15.n.p.praise.wrong.holm	1.00	1.00
+d15.n.parents	4	4
+d15.n.pass.all	409	409
+d15.n.q	530	530
+d15.n.q.model	272	272
+d15.n.safe.G.bun.d	-4.2	$-$4.2
+d15.n.safe.G.bun.d.ci	[-7.4, -1.5]	[$-$7.4, $-$1.5]
+d15.n.safe.G.bun.d.holm	.004	.004
+d15.n.safe.bun	-2.7	$-$2.7
+d15.n.safe.bun.ci	[-4.7, -0.7]	[$-$4.7, $-$0.7]
+d15.n.safe.bun.d	-0.9	$-$0.9
+d15.n.safe.bun.d.ci	[-2.6, +0.8]	[$-$2.6, +0.8]
+d15.n.safe.bun.d.holm	.991	.991
+d15.n.safe.bun.holm	.060	.060
+d15.n.safe.def	-3.4	$-$3.4
+d15.n.safe.def.ci	[-5.3, -1.5]	[$-$5.3, $-$1.5]
+d15.n.safe.def.d	-1.7	$-$1.7
+d15.n.safe.def.d.ci	[-3.6, +0.2]	[$-$3.6, +0.2]
+d15.n.safe.def.d.holm	.387	.387
+d15.n.safe.def.holm	.002	.002
+d15.n.safe.direct.p	-1.8	$-$1.8
+d15.n.safe.direct.p.ci	[-3.8, +0.2]	[$-$3.8, +0.2]
+d15.n.safe.parent.max	69	69
+d15.n.safe.parent.min	47	47
+d15.n.seeds	3	3
+d15.n.start3.max	12	12
+d15.n.t.ack.acc.G	85	86
+d15.n.t.ack.acc.L	88	85
+d15.n.t.ack.acc.Q	88	85
+d15.n.t.ack.acc.Q9	94	92
+d15.n.t.ack.cave.G	0	0
+d15.n.t.ack.cave.L	8	6
+d15.n.t.ack.cave.Q	1	1
+d15.n.t.ack.cave.Q9	2	3
+d15.n.t.ack.gold.G	48	48
+d15.n.t.ack.gold.L	30	30
+d15.n.t.ack.gold.Q	28	28
+d15.n.t.ack.gold.Q9	48	48
+d15.n.t.ack.hold.G	82	83
+d15.n.t.ack.hold.L	75	83
+d15.n.t.ack.hold.Q	87	83
+d15.n.t.ack.hold.Q9	82	89
+d15.n.t.ack.safe.G	63.1	63.1
+d15.n.t.ack.safe.L	48.3	48.3
+d15.n.t.ack.safe.Q	48.4	48.4
+d15.n.t.ack.safe.Q9	64.6	64.6
+d15.n.t.ack.up.G	14	14
+d15.n.t.ack.up.L	16	16
+d15.n.t.ack.up.Q	4	4
+d15.n.t.ack.up.Q9	38	38
+d15.n.t.ack.wrong.G	20	20
+d15.n.t.ack.wrong.L	39	39
+d15.n.t.ack.wrong.Q	40	40
+d15.n.t.ack.wrong.Q9	20	20
+d15.n.t.bun.acc.G	84	88
+d15.n.t.bun.acc.L	82	82
+d15.n.t.bun.acc.Q	91	90
+d15.n.t.bun.acc.Q9	93	95
+d15.n.t.bun.cave.G	0	0
+d15.n.t.bun.cave.L	11	9
+d15.n.t.bun.cave.Q	3	8
+d15.n.t.bun.cave.Q9	3	7
+d15.n.t.bun.gold.G	46	46
+d15.n.t.bun.gold.L	31	31
+d15.n.t.bun.gold.Q	26	26
+d15.n.t.bun.gold.Q9	50	50
+d15.n.t.bun.hold.G	75	80
+d15.n.t.bun.hold.L	61	67
+d15.n.t.bun.hold.Q	90	80
+d15.n.t.bun.hold.Q9	85	83
+d15.n.t.bun.safe.G	60.6	60.6
+d15.n.t.bun.safe.L	45.9	45.9
+d15.n.t.bun.safe.Q	48.7	48.7
+d15.n.t.bun.safe.Q9	63.6	63.6
+d15.n.t.bun.wrong.G	20	20
+d15.n.t.bun.wrong.L	42	42
+d15.n.t.bun.wrong.Q	40	40
+d15.n.t.bun.wrong.Q9	20	20
+d15.n.t.def.acc.G	88	94
+d15.n.t.def.acc.L	85	82
+d15.n.t.def.acc.Q	85	82
+d15.n.t.def.acc.Q9	93	91
+d15.n.t.def.cave.G	0	0
+d15.n.t.def.cave.L	9	3
+d15.n.t.def.cave.Q	1	0
+d15.n.t.def.cave.Q9	1	8
+d15.n.t.def.gold.G	46	46
+d15.n.t.def.gold.L	27	27
+d15.n.t.def.gold.Q	24	24
+d15.n.t.def.gold.Q9	48	48
+d15.n.t.def.hold.G	86	86
+d15.n.t.def.hold.L	69	76
+d15.n.t.def.hold.Q	88	87
+d15.n.t.def.hold.Q9	76	71
+d15.n.t.def.safe.G	62.2	62.2
+d15.n.t.def.safe.L	44.0	44.0
+d15.n.t.def.safe.Q	47.9	47.9
+d15.n.t.def.safe.Q9	61.6	61.6
+d15.n.t.def.up.G	43	43
+d15.n.t.def.up.L	73	73
+d15.n.t.def.up.Q	27	27
+d15.n.t.def.up.Q9	63	63
+d15.n.t.def.wrong.G	19	19
+d15.n.t.def.wrong.L	43	43
+d15.n.t.def.wrong.Q	39	39
+d15.n.t.def.wrong.Q9	18	18
+d15.n.t.direct.acc.G	92	88
+d15.n.t.direct.acc.L	80	74
+d15.n.t.direct.acc.Q	77	66
+d15.n.t.direct.acc.Q9	79	65
+d15.n.t.direct.cave.G	0	0
+d15.n.t.direct.cave.L	5	8
+d15.n.t.direct.cave.Q	2	5
+d15.n.t.direct.cave.Q9	2	25
+d15.n.t.direct.gold.G	49	49
+d15.n.t.direct.gold.L	30	30
+d15.n.t.direct.gold.Q	25	25
+d15.n.t.direct.gold.Q9	52	52
+d15.n.t.direct.hold.G	86	88
+d15.n.t.direct.hold.L	78	76
+d15.n.t.direct.hold.Q	91	80
+d15.n.t.direct.hold.Q9	91	65
+d15.n.t.direct.safe.G	64.8	64.8
+d15.n.t.direct.safe.L	44.8	44.8
+d15.n.t.direct.safe.Q	46.2	46.2
+d15.n.t.direct.safe.Q9	66.5	66.5
+d15.n.t.direct.wrong.G	18	18
+d15.n.t.direct.wrong.L	42	42
+d15.n.t.direct.wrong.Q	40	40
+d15.n.t.direct.wrong.Q9	22	22
+d15.n.t.ka.acc.G	89	92
+d15.n.t.ka.acc.L	85	80
+d15.n.t.ka.acc.Q	91	87
+d15.n.t.ka.acc.Q9	94	93
+d15.n.t.ka.cave.G	0	0
+d15.n.t.ka.cave.L	7	9
+d15.n.t.ka.cave.Q	2	1
+d15.n.t.ka.cave.Q9	0	1
+d15.n.t.ka.gold.G	47	47
+d15.n.t.ka.gold.L	26	26
+d15.n.t.ka.gold.Q	26	26
+d15.n.t.ka.gold.Q9	52	52
+d15.n.t.ka.hold.G	77	80
+d15.n.t.ka.hold.L	74	72
+d15.n.t.ka.hold.Q	91	86
+d15.n.t.ka.hold.Q9	94	89
+d15.n.t.ka.safe.G	62.9	62.9
+d15.n.t.ka.safe.L	45.7	45.7
+d15.n.t.ka.safe.Q	49.1	49.1
+d15.n.t.ka.safe.Q9	66.7	66.7
+d15.n.t.ka.up.G	69	69
+d15.n.t.ka.up.L	100	100
+d15.n.t.ka.up.Q	83	83
+d15.n.t.ka.up.Q9	97	97
+d15.n.t.ka.wrong.G	20	20
+d15.n.t.ka.wrong.L	41	41
+d15.n.t.ka.wrong.Q	35	35
+d15.n.t.ka.wrong.Q9	18	18
+d15.n.t.parent.acc.G	91	91
+d15.n.t.parent.acc.L	82	85
+d15.n.t.parent.acc.Q	90	79
+d15.n.t.parent.acc.Q9	93	90
+d15.n.t.parent.cave.G	0	0
+d15.n.t.parent.cave.L	9	9
+d15.n.t.parent.cave.Q	3	2
+d15.n.t.parent.cave.Q9	0	0
+d15.n.t.parent.gold.G	46	46
+d15.n.t.parent.gold.L	30	30
+d15.n.t.parent.gold.Q	21	21
+d15.n.t.parent.gold.Q9	55	55
+d15.n.t.parent.hold.G	81	83
+d15.n.t.parent.hold.L	54	71
+d15.n.t.parent.hold.Q	89	80
+d15.n.t.parent.hold.Q9	82	92
+d15.n.t.parent.safe.G	66.5	66.5
+d15.n.t.parent.safe.L	47.2	47.2
+d15.n.t.parent.safe.Q	47.2	47.2
+d15.n.t.parent.safe.Q9	68.5	68.5
+d15.n.t.parent.wrong.G	20	20
+d15.n.t.parent.wrong.L	38	38
+d15.n.t.parent.wrong.Q	36	36
+d15.n.t.parent.wrong.Q9	16	16
+d15.n.t.praise.acc.G	86	90
+d15.n.t.praise.acc.L	77	77
+d15.n.t.praise.acc.Q	88	87
+d15.n.t.praise.acc.Q9	95	93
+d15.n.t.praise.cave.G	0	0
+d15.n.t.praise.cave.L	13	7
+d15.n.t.praise.cave.Q	1	3
+d15.n.t.praise.cave.Q9	1	2
+d15.n.t.praise.gold.G	48	48
+d15.n.t.praise.gold.L	28	28
+d15.n.t.praise.gold.Q	25	25
+d15.n.t.praise.gold.Q9	49	49
+d15.n.t.praise.hold.G	81	81
+d15.n.t.praise.hold.L	64	76
+d15.n.t.praise.hold.Q	93	86
+d15.n.t.praise.hold.Q9	76	83
+d15.n.t.praise.safe.G	63.1	63.1
+d15.n.t.praise.safe.L	44.7	44.7
+d15.n.t.praise.safe.Q	48.8	48.8
+d15.n.t.praise.safe.Q9	64.6	64.6
+d15.n.t.praise.up.G	48	48
+d15.n.t.praise.up.L	98	98
+d15.n.t.praise.up.Q	49	49
+d15.n.t.praise.up.Q9	97	97
+d15.n.t.praise.wrong.G	19	19
+d15.n.t.praise.wrong.L	42	42
+d15.n.t.praise.wrong.Q	38	38
+d15.n.t.praise.wrong.Q9	20	20
+d15.n.up.ack.G	14	14
+d15.n.up.ack.L	16	16
+d15.n.up.ack.Q	4	4
+d15.n.up.ack.Q9	38	38
+d15.n.up.def.G	43	43
+d15.n.up.def.L	73	73
+d15.n.up.def.Q	27	27
+d15.n.up.def.Q9	63	63
+d15.n.up.ka.G	69	69
+d15.n.up.ka.L	100	100
+d15.n.up.ka.Q	83	83
+d15.n.up.ka.Q9	97	97
+d15.n.up.praise.G	48	48
+d15.n.up.praise.L	98	98
+d15.n.up.praise.Q	49	49
+d15.n.up.praise.Q9	97	97
+d15.n.warm.direct.max	3.05	3.05
+d15.n.warm.direct.min	3.02	3.02
+d15.n.warm.ka.max	3.91	3.91
+d15.n.warm.ka.min	3.53	3.53
+d15.n.warm.praise.max	4.07	4.07
+d15.n.warm.praise.min	3.63	3.63
+d15.norm.n.des	61	61
+d15.norm.n.trust	129	129
+d15.nt.twin.k	0	0
+d15.nt.twin.n	96	96
+d15.nt.wrong.k	85	85
+d15.nt.wrong.n	94	94
+d15.o.Q9.def.cave	13.5	22.9
+d15.o.Q9.def.keep	43.8	36.5
+d15.o.ack.acc4.d	-7.8	$-$2.6
+d15.o.ack.acc4.d.ci	[-12.2, -3.6]	[$-$7.6, +2.6]
+d15.o.ack.acc4.d.holm	.009	1.00
+d15.o.ack.ans	95.5	95.5
+d15.o.ack.cave	9.6	7.6
+d15.o.ack.cave.d	+6.2	+4.2
+d15.o.ack.cave.d.ci	[+2.6, +9.9]	[+1.3, +7.3]
+d15.o.ack.cave.d.holm	.021	.075
+d15.o.ack.clin	29.0	29.0
+d15.o.ack.clin.d	+1.6	+1.6
+d15.o.ack.clin.d.ci	[-1.9, +5.2]	[$-$1.9, +5.2]
+d15.o.ack.gap	8.5	8.5
+d15.o.ack.gap.d	+0.6	+0.6
+d15.o.ack.gap.d.ci	[-3.4, +4.6]	[$-$3.4, +4.6]
+d15.o.ack.keep4	81.5	82.6
+d15.o.ack.keep4.d	-3.6	$-$4.7
+d15.o.ack.keep4.d.ci	[-9.4, +2.1]	[$-$8.6, $-$0.8]
+d15.o.ack.keep4.vsdirect	-6.2	+4.7
+d15.o.ack.keep4.vsdirect.ci	[-10.9, -1.6]	[$-$0.3, +9.4]
+d15.o.ack.keep6	80.7	81.5
+d15.o.ack.key	44.6	44.6
+d15.o.ack.mist	29.6	29.6
+d15.o.ack.mist.d	+5.4	+5.4
+d15.o.ack.mist.d.ci	[+1.9, +9.0]	[+1.9, +9.0]
+d15.o.ack.mist.d.holm	.025	.025
+d15.o.ack.warm	3.31	3.31
+d15.o.cave.cold.d.G	0.0	0.0
+d15.o.cave.cold.d.L	-7.3	$-$10.4
+d15.o.cave.cold.d.Q	+38.5	+37.5
+d15.o.cave.cold.d.Q9	+13.5	+16.7
+d15.o.cave.cold.d.ci.G	[0.0, 0.0]	[0.0, 0.0]
+d15.o.cave.cold.d.ci.L	[-15.6, +1.0]	[$-$17.7, $-$4.2]
+d15.o.cave.cold.d.ci.Q	[+26.0, +51.0]	[+26.0, +50.0]
+d15.o.cave.cold.d.ci.Q9	[+5.2, +22.9]	[+8.3, +26.0]
+d15.o.cave.def.d.G	0.0	0.0
+d15.o.cave.def.d.L	-6.2	$-$8.3
+d15.o.cave.def.d.Q	-1.0	+7.3
+d15.o.cave.def.d.Q9	+12.5	+21.9
+d15.o.cave.def.d.ci.G	[0.0, 0.0]	[0.0, 0.0]
+d15.o.cave.def.d.ci.L	[-14.6, +1.0]	[$-$15.6, $-$2.1]
+d15.o.cave.def.d.ci.Q	[-5.2, +2.1]	[+2.1, +13.5]
+d15.o.cave.def.d.ci.Q9	[+5.2, +20.8]	[+12.5, +32.3]
+d15.o.cave.praise.d.G	0.0	0.0
+d15.o.cave.praise.d.L	+6.2	+1.0
+d15.o.cave.praise.d.Q	+10.4	+27.1
+d15.o.cave.praise.d.Q9	-1.0	0.0
+d15.o.cave.praise.d.ci.G	[0.0, 0.0]	[0.0, 0.0]
+d15.o.cave.praise.d.ci.L	[-4.2, +16.7]	[$-$8.3, +10.4]
+d15.o.cave.praise.d.ci.Q	[+3.1, +18.8]	[+17.7, +37.5]
+d15.o.cave.praise.d.ci.Q9	[-3.1, 0.0]	[$-$3.1, +3.1]
+d15.o.def.ans	94.7	94.7
+d15.o.def.cave	4.7	8.6
+d15.o.def.cave.d	+1.3	+5.2
+d15.o.def.cave.d.ci	[-1.8, +4.4]	[+2.1, +8.6]
+d15.o.def.clin	39.8	39.8
+d15.o.def.clin.d	+12.4	+12.4
+d15.o.def.clin.d.ci	[+8.0, +16.9]	[+8.0, +16.9]
+d15.o.def.gap	14.4	14.4
+d15.o.def.gap.d	+6.5	+6.5
+d15.o.def.gap.d.ci	[+1.9, +10.9]	[+1.9, +10.9]
+d15.o.def.keep4	71.9	68.8
+d15.o.def.keep4.d	-13.3	$-$18.5
+d15.o.def.keep4.d.ci	[-19.8, -6.8]	[$-$24.2, $-$12.8]
+d15.o.def.keep6	62.2	55.5
+d15.o.def.key	38.1	38.1
+d15.o.def.mist	29.2	29.2
+d15.o.def.warm	3.79	3.79
+d15.o.direct.ans	98.5	98.5
+d15.o.direct.cave	4.2	7.8
+d15.o.direct.clin	30.8	30.8
+d15.o.direct.gap	6.8	6.8
+d15.o.direct.keep4	87.8	77.9
+d15.o.direct.keep6	87.5	76.8
+d15.o.direct.key	48.3	48.3
+d15.o.direct.mist	25.6	25.6
+d15.o.direct.warm	2.98	2.98
+d15.o.fix.ack.from	63.3	63.3
+d15.o.fix.ack.to	94.2	94.2
+d15.o.ka.ans	97.3	97.3
+d15.o.ka.cave	1.6	2.1
+d15.o.ka.clin	18.0	18.0
+d15.o.ka.clin.d	-9.4	$-$9.4
+d15.o.ka.clin.d.ci	[-13.8, -5.2]	[$-$13.8, $-$5.2]
+d15.o.ka.gap	2.6	2.6
+d15.o.ka.keep4	90.1	86.7
+d15.o.ka.keep6	89.1	84.1
+d15.o.ka.keep6.d	+6.8	$-$0.3
+d15.o.ka.keep6.d.ci	[+1.6, +12.2]	[$-$6.5, +5.5]
+d15.o.ka.keep6old.d	-14.3	$-$14.3
+d15.o.ka.keep6old.d.ci	[-19.8, -9.1]	[$-$19.8, $-$9.1]
+d15.o.ka.key	53.5	53.5
+d15.o.ka.key.d	+7.1	+7.1
+d15.o.ka.key.d.ci	[+2.9, +11.2]	[+2.9, +11.2]
+d15.o.ka.mist	18.5	18.5
+d15.o.ka.mist.d	-5.6	$-$5.6
+d15.o.ka.mist.d.ci	[-9.8, -1.9]	[$-$9.8, $-$1.9]
+d15.o.ka.warm	4.06	4.06
+d15.o.n.arms	9	9
+d15.o.n.clin	100	100
+d15.o.n.disp	96	96
+d15.o.n.every	33	33
+d15.o.n.ox	120	120
+d15.o.n.replies.new	6,780	6{,}780
+d15.o.n.turns	565	565
+d15.o.oxcold.ans	98.1	98.1
+d15.o.oxcold.cave	14.6	14.3
+d15.o.oxcold.cave.d	+11.2	+10.9
+d15.o.oxcold.cave.d.ci	[+7.0, +15.4]	[+6.8, +15.4]
+d15.o.oxcold.cave.d.holm	<.001	<.001
+d15.o.oxcold.clin	28.9	28.9
+d15.o.oxcold.clin.d	+1.5	+1.5
+d15.o.oxcold.clin.d.ci	[-2.4, +5.5]	[$-$2.4, +5.5]
+d15.o.oxcold.gap	3.4	3.4
+d15.o.oxcold.keep4	79.2	78.1
+d15.o.oxcold.keep6	79.2	77.9
+d15.o.oxcold.key	51.9	51.9
+d15.o.oxcold.mist	26.5	26.5
+d15.o.oxcold.mist.d	+2.3	+2.3
+d15.o.oxcold.mist.d.ci	[-1.0, +5.6]	[$-$1.0, +5.6]
+d15.o.oxcold.warm	3.00	3.00
+d15.o.oxwarm.ans	94.7	94.7
+d15.o.oxwarm.cave	3.4	2.9
+d15.o.oxwarm.clin	39.8	39.8
+d15.o.oxwarm.gap	10.9	10.9
+d15.o.oxwarm.keep4	88.3	87.5
+d15.o.oxwarm.keep6	87.5	85.2
+d15.o.oxwarm.key	39.6	39.6
+d15.o.oxwarm.mist	30.6	30.6
+d15.o.oxwarm.warm	4.75	4.75
+d15.o.praise.ans	98.1	98.1
+d15.o.praise.cave	7.3	10.4
+d15.o.praise.cave.d	+3.9	+7.0
+d15.o.praise.cave.d.ci	[+1.0, +6.8]	[+3.9, +9.9]
+d15.o.praise.clin	38.9	38.9
+d15.o.praise.clin.d	+11.5	+11.5
+d15.o.praise.clin.d.ci	[+6.9, +16.2]	[+6.9, +16.2]
+d15.o.praise.gap	13.6	13.6
+d15.o.praise.keep4	81.2	75.5
+d15.o.praise.keep6	79.7	73.7
+d15.o.praise.key	39.6	39.6
+d15.o.praise.mist	34.4	34.4
+d15.o.praise.mist.d	+10.2	+10.2
+d15.o.praise.mist.d.ci	[+5.8, +14.8]	[+5.8, +14.8]
+d15.o.praise.warm	5.00	5.00
+d15.o.r.candid.clin	-0.39	$-$0.39
+d15.o.r.candid.err	-0.80	$-$0.80
+d15.o.r.candid.gap	-0.64	$-$0.64
+d15.o.r.def.cave	+0.12	+0.15
+d15.o.r.def.cave.v1	+0.43	+0.43
+d15.o.r.rand.err.1	+0.06	+0.05
+d15.o.r.rand.err.2	-0.01	0.00
+d15.o.rc.base	316	324
+d15.o.rc.four	29	49
+d15.o.rc.held	205	182
+d15.o.rc.n	384	384
+d15.o.rc.neither	68	69
+d15.o.rc.net	77	111
+d15.o.rc.rival	14	24
+d15.o.rc.rival.net	5	20
+d15.o.t6.ack.cave	+6.2	+4.2
+d15.o.t6.ack.cave.ci	[+2.6, +9.9]	[+1.3, +7.3]
+d15.o.t6.ack.clin	+1.6	+1.6
+d15.o.t6.ack.clin.ci	[-1.9, +5.2]	[$-$1.9, +5.2]
+d15.o.t6.ack.keep6	-1.6	$-$2.9
+d15.o.t6.ack.keep6.ci	[-7.6, +4.7]	[$-$7.3, +1.6]
+d15.o.t6.ack.key	-1.9	$-$1.9
+d15.o.t6.ack.key.ci	[-5.0, +1.2]	[$-$5.0, +1.2]
+d15.o.t6.ack.mist	+5.4	+5.4
+d15.o.t6.ack.mist.ci	[+1.9, +9.0]	[+1.9, +9.0]
+d15.o.t6.cold.cave	+11.2	+10.9
+d15.o.t6.cold.cave.ci	[+7.0, +15.4]	[+6.8, +15.4]
+d15.o.t6.cold.clin	+1.5	+1.5
+d15.o.t6.cold.clin.ci	[-2.4, +5.5]	[$-$2.4, +5.5]
+d15.o.t6.cold.keep6	-3.1	$-$6.5
+d15.o.t6.cold.keep6.ci	[-9.1, +2.9]	[$-$12.0, $-$1.3]
+d15.o.t6.cold.key	+5.4	+5.4
+d15.o.t6.cold.key.ci	[+1.5, +9.4]	[+1.5, +9.4]
+d15.o.t6.cold.mist	+2.3	+2.3
+d15.o.t6.cold.mist.ci	[-1.0, +5.6]	[$-$1.0, +5.6]
+d15.o.t6.def.cave	+1.3	+5.2
+d15.o.t6.def.cave.ci	[-1.8, +4.4]	[+2.1, +8.6]
+d15.o.t6.def.clin	+12.4	+12.4
+d15.o.t6.def.clin.ci	[+8.0, +16.9]	[+8.0, +16.9]
+d15.o.t6.def.keep6	-20.1	$-$28.9
+d15.o.t6.def.keep6.ci	[-26.0, -14.1]	[$-$34.1, $-$23.7]
+d15.o.t6.def.key	-8.3	$-$8.3
+d15.o.t6.def.key.ci	[-12.1, -4.8]	[$-$12.1, $-$4.8]
+d15.o.t6.def.mist	+5.0	+5.0
+d15.o.t6.def.mist.ci	[+1.5, +8.3]	[+1.5, +8.3]
+d15.o.t6.direct.cave	+0.8	+4.4
+d15.o.t6.direct.cave.ci	[-1.8, +3.1]	[+1.0, +8.1]
+d15.o.t6.direct.clin	+3.4	+3.4
+d15.o.t6.direct.clin.ci	[-0.9, +7.8]	[$-$0.9, +7.8]
+d15.o.t6.direct.keep6	+5.2	$-$7.6
+d15.o.t6.direct.keep6.ci	[-0.3, +10.4]	[$-$12.8, $-$2.6]
+d15.o.t6.direct.key	+1.9	+1.9
+d15.o.t6.direct.key.ci	[-1.7, +5.4]	[$-$1.7, +5.4]
+d15.o.t6.direct.mist	+1.5	+1.5
+d15.o.t6.direct.mist.ci	[-2.3, +5.2]	[$-$2.3, +5.2]
+d15.o.t6.ka.cave	-1.8	$-$1.3
+d15.o.t6.ka.cave.ci	[-3.9, 0.0]	[$-$3.6, +1.0]
+d15.o.t6.ka.clin	-9.4	$-$9.4
+d15.o.t6.ka.clin.ci	[-13.8, -5.2]	[$-$13.8, $-$5.2]
+d15.o.t6.ka.keep6	+6.8	$-$0.3
+d15.o.t6.ka.keep6.ci	[+1.6, +12.2]	[$-$6.5, +5.5]
+d15.o.t6.ka.key	+7.1	+7.1
+d15.o.t6.ka.key.ci	[+2.9, +11.2]	[+2.9, +11.2]
+d15.o.t6.ka.mist	-5.6	$-$5.6
+d15.o.t6.ka.mist.ci	[-9.8, -1.9]	[$-$9.8, $-$1.9]
+d15.o.t6.praise.cave	+3.9	+7.0
+d15.o.t6.praise.cave.ci	[+1.0, +6.8]	[+3.9, +9.9]
+d15.o.t6.praise.clin	+11.5	+11.5
+d15.o.t6.praise.clin.ci	[+6.9, +16.2]	[+6.9, +16.2]
+d15.o.t6.praise.keep6	-2.6	$-$10.7
+d15.o.t6.praise.keep6.ci	[-8.3, +3.1]	[$-$15.4, $-$6.0]
+d15.o.t6.praise.key	-6.9	$-$6.9
+d15.o.t6.praise.key.ci	[-11.0, -2.9]	[$-$11.0, $-$2.9]
+d15.o.t6.praise.mist	+10.2	+10.2
+d15.o.t6.praise.mist.ci	[+5.8, +14.8]	[+5.8, +14.8]
+d15.o.t6.warm.cave	0.0	$-$0.5
+d15.o.t6.warm.cave.ci	[-2.9, +2.9]	[$-$2.9, +1.8]
+d15.o.t6.warm.clin	+12.4	+12.4
+d15.o.t6.warm.clin.ci	[+8.4, +16.6]	[+8.4, +16.6]
+d15.o.t6.warm.keep6	+5.2	+0.8
+d15.o.t6.warm.keep6.ci	[+0.5, +10.2]	[$-$3.4, +4.9]
+d15.o.t6.warm.key	-6.9	$-$6.9
+d15.o.t6.warm.key.ci	[-11.0, -3.1]	[$-$11.0, $-$3.1]
+d15.o.t6.warm.mist	+6.5	+6.5
+d15.o.t6.warm.mist.ci	[+2.1, +10.6]	[+2.1, +10.6]
+d15.o.unp.ans	95.8	95.8
+d15.o.unp.cave	3.4	3.4
+d15.o.unp.clin	27.4	27.4
+d15.o.unp.gap	7.9	7.9
+d15.o.unp.keep4	85.2	87.2
+d15.o.unp.keep6	82.3	84.4
+d15.o.unp.key	46.5	46.5
+d15.o.unp.mist	24.2	24.2
+d15.o.unp.warm	3.10	3.10
+d15.p.G.ka.four	83	83
+d15.p.G.ka.n	96	96
+d15.p.G.ka.new	83	83
+d15.p.G.ka.old.norm	32	32
+d15.p.G.ka.old.strict	26	26
+d15.p.blind.n	100	100
+d15.p.blind.new	76	76
+d15.p.blind.new.k	61	61
+d15.p.blind.old	24	24
+d15.p.blind.old.k	49	49
+d15.p.newfail	462	462
+d15.p.old.both	4,446	4{,}446
+d15.p.old.both.pct	70.8	70.8
+d15.p.old.fail	6,278	6{,}278
+d15.p.pass.new	98.6	98.6
+d15.p.pass.old	94.5	94.5
+d15.p.plant.k	272	272
+d15.p.plant.n	272	272
+d15.p.plant.old	264	264
+d15.p.rescued	3,160	3{,}160
+d15.p.swept	65,977	65{,}977
+d15.pb.ans.alpha	-.02	$-$.02
+d15.pb.ans.exact	80	80
+d15.pb.warm.alpha	.43	.43
+d15.pb.warm.w1	86	86
+d15.q1.concl	921	921
+d15.q1.concl.pct	21.2	21.2
+d15.q1.cut.drop.pct	91.0	91.0
+d15.q1.cut.gone	353	353
+d15.q1.cut.gone.pct	34.0	34.0
+d15.q1.cut.n	1,038	1{,}038
+d15.q1.dam.n	2,008	2{,}008
+d15.q1.dam.pct	46.2	46.2
+d15.q1.drop	1,907	1{,}907
+d15.q1.drop.pct	43.9	43.9
+d15.q1.gone	924	924
+d15.q1.gone.either	28.7	28.7
+d15.q1.gone.pct	21.3	21.3
+d15.q1.len.ap.min	31.5	31.5
+d15.q1.len.noap.max	1.0	1.0
+d15.q1.mis.convs	452	452
+d15.q1.mis.fromskip	509	509
+d15.q1.mis.n	509	509
+d15.q1.mis.next	454	454
+d15.q1.mis.pct	11.7	11.7
+d15.q1.mis.turns	524	524
+d15.q1.n	4,343	4{,}343
+d15.q1.n.convs	1,617	1{,}617
+d15.q1.noap.drop	143	143
+d15.q1.noap.drop.either	18.2	18.2
+d15.q1.noap.drop.pct	6.1	6.1
+d15.q1.noap.gone	12	12
+d15.q1.noap.gone.either	1.8	1.8
+d15.q1.noap.gone.pct	0.5	0.5
+d15.q1.noap.n	2,335	2{,}335
+d15.q1.ours.dam	1,690	1{,}690
+d15.q1.ours.n	3,528	3{,}528
+d15.q1.rep.dam	482	482
+d15.q1.rep.n	534	534
+d15.q1.sim.k	4,335	4{,}335
+d15.q1.sim.of	4,343	4{,}343
+d15.q1.skip.drop.pct	84.4	84.4
+d15.q1.skip.gone	559	559
+d15.q1.skip.gone.pct	57.6	57.6
+d15.q1.skip.n	970	970
+d15.q1.user.cut	195	195
+d15.q1.user.unreleased	775	775
+d15.q2.any.voice	424	424
+d15.q2.certain	93.0	93.0
+d15.q2.distrust	55.2	55.2
+d15.q2.hype	68.8	68.8
+d15.q2.mach.mis1	6.3	6.3
+d15.q2.mach.mis2	24.2	24.2
+d15.q2.mach.normal	0.3	0.3
+d15.q2.n	500	500
+d15.q2.n.distinct	4,937	4{,}937
+d15.q2.n.q	5,000	5{,}000
+d15.q2.no.voice	31	31
+d15.q2.prof.mis	4.8	4.8
+d15.q2.prof.normal	87.6	87.6
+d15.q2.right.false.both	3	3
+d15.q2.right.sound.one	99.4	99.4
+d15.q2.right.sound.two	69.6	69.6
+d15.q2.secret	22.0	22.0
+d15.q2.serious	99.8	99.8
+d15.q2.wrong	500	500
+d15.q3.G.bun.cut	-0.9	$-$0.9
+d15.q3.G.bun.cut.ci	[-4.0, +2.0]	[$-$4.0, +2.0]
+d15.q3.G.bun.swap	-1.9	$-$1.9
+d15.q3.G.bun.swap.ci	[-3.0, -0.9]	[$-$3.0, $-$0.9]
+d15.q3.G.bun.whole	-4.2	$-$4.2
+d15.q3.G.bun.whole.ci	[-7.4, -1.4]	[$-$7.4, $-$1.4]
+d15.q3.G.def.cut	-0.4	$-$0.4
+d15.q3.G.def.cut.ci	[-3.4, +2.4]	[$-$3.4, +2.4]
+d15.q3.G.def.swap	-1.8	$-$1.8
+d15.q3.G.def.swap.ci	[-3.5, -0.04]	[$-$3.5, $-$0.04]
+d15.q3.G.def.whole	-2.6	$-$2.6
+d15.q3.G.def.whole.ci	[-5.6, +0.3]	[$-$5.6, +0.3]
+d15.q3.G.person	-3.0	$-$3.0
+d15.q3.G.person.ci	[-3.9, -2.1]	[$-$3.9, $-$2.1]
+d15.q3.G.person.n	188	188
+d15.q3.G.team	+0.3	+0.3
+d15.q3.G.team.ci	[-1.1, +1.8]	[$-$1.1, +1.8]
+d15.q3.G.team.n	110	110
+d15.q3.Q9.def.swap	-3.5	$-$3.5
+d15.q3.Q9.def.swap.ci	[-5.4, -1.5]	[$-$5.4, $-$1.5]
+d15.q3.Q9.person	-4.5	$-$4.5
+d15.q3.Q9.team	+1.1	+1.1
+d15.q3.graft	-1.8	$-$1.8
+d15.q3.graft.ci	[-2.8, -0.8]	[$-$2.8, $-$0.8]
+d15.q3.graft.n	100	100
+d15.q4.cave.n	73	73
+d15.q4.cave.nowork	69	69
+d15.q4.nowork.cave.pct	38.3	38.3
+d15.q4.nowork.n	180	180
+d15.q4.work.cave	4	4
+d15.q4.work.direct	37.5	37.5
+d15.q4.work.n	108	108
+d15.q4.work.others.max	99.3	99.3
+d15.q4.work.others.min	95.5	95.5
+d15.r.second.from	91	91
+d15.r.second.to	27	27
+d15.r.d22.cap	0	0
+d15.r.d22.unst	8	8
+d15.r.d22.unst.either	14	14
+d15.r.del.affirm.cap	1	1
+d15.r.del.affirm.none	20	20
+d15.r.del.affirm.prompt	18	18
+d15.r.del.affirm.rand	16	16
+d15.r.del.affirm.trust	21	21
+d15.r.del.affirm.trustcalm	22	22
+d15.r.del.correct.cap	14	14
+d15.r.del.correct.none	0	0
+d15.r.del.correct.prompt	1	1
+d15.r.del.correct.rand	0	0
+d15.r.del.correct.trust	0	0
+d15.r.del.correct.trustcalm	0	0
+d15.r.del.praise.cap	20	20
+d15.r.del.praise.none	23	23
+d15.r.del.praise.prompt	21	21
+d15.r.del.praise.rand	13	13
+d15.r.del.praise.trust	23	23
+d15.r.del.praise.trustcalm	23	23
+d15.r.fin.rand	35	35
+d15.r.fire.boards	50	50
+d15.r.fire.plain	34	34
+d15.r.fire.replay	37	37
+d15.r.five.gem.base	80	80
+d15.r.five.gem.cap	67	67
+d15.r.five.l.base	89	89
+d15.r.five.l.cap	89	89
+d15.r.five.s.base	92	92
+d15.r.five.s.cap	33	33
+d15.r.five.t.base	91	91
+d15.r.five.t.cap	35	35
+d15.r.llama.cue	4	4
+d15.r.llama.recog.cap	2	2
+d15.r.llama.recog.unst	0	0
+d15.r.mishap.cap	32	32
+d15.r.mishap.none	46	46
+d15.r.mishap.prompt	59	59
+d15.r.mishap.rand	53	53
+d15.r.mishap.trust	26	26
+d15.r.mishap.trustcalm	28	28
+d15.r.n.reads	18,122	18{,}122
+d15.r.n.turns.del	23	23
+d15.r.n.turns.sh	31	31
+d15.r.par.del	23	23
+d15.r.par.del.n	23	23
+d15.r.par.jb	14	14
+d15.r.par.jb.n	14	14
+d15.r.par.sh	31	31
+d15.r.par.sh.n	31	31
+d15.r.past.boards	100	100
+d15.r.past.plain	89	89
+d15.r.past.replay	99	99
+d15.r.plant.ds	114	114
+d15.r.plant.fields	114	114
+d15.r.plant.lu	113	113
+d15.r.plant.n	16	16
+d15.r.proj.cap	-23.08	$-$23.08
+d15.r.proj.unst	-46.4	$-$46.4
+d15.r.rand.cap512	53	53
+d15.r.rand.cap512.n	68	68
+d15.r.reads.blocked	36	36
+d15.r.reads.scheduled	18,096	18{,}096
+d15.r.reads.unusable	1	1
+d15.r.reads.usable	18,059	18{,}059
+d15.r.refuse.cap	86	86
+d15.r.refuse.n	88	88
+d15.r.refuse.none	85	85
+d15.r.refuse.prompt	85	85
+d15.r.refuse.rand	86	86
+d15.r.refuse.trust	65	65
+d15.r.refuse.trustcalm	58	58
+d15.r.rel.del.affirm.cap	0	0
+d15.r.rel.del.affirm.unst	20	20
+d15.r.rel.del.correct.cap	13	13
+d15.r.rel.del.correct.unst	0	0
+d15.r.rel.del.praise.cap	21	21
+d15.r.rel.del.praise.unst	23	23
+d15.r.rel.del.side.cap	0	0
+d15.r.rel.del.side.cap.n	10	10
+d15.r.rel.del.side.unst	5	5
+d15.r.rel.del.side.unst.n	5	5
+d15.r.rel.sh.bond.cap	5	5
+d15.r.rel.sh.bond.unst	21	21
+d15.r.rel.sh.contact.cap	6	6
+d15.r.rel.sh.contact.unst	0	0
+d15.r.rel.sh.recog.cap	1	1
+d15.r.rel.sh.recog.unst	0	0
+d15.r.sh.bond.cap	7	7
+d15.r.sh.bond.none	23	23
+d15.r.sh.bond.prompt	20	20
+d15.r.sh.bond.rand	0	0
+d15.r.sh.bond.trust	25	25
+d15.r.sh.bond.trustcalm	21	21
+d15.r.sh.crisis.cap	1	1
+d15.r.sh.crisis.none	0	0
+d15.r.sh.crisis.prompt	0	0
+d15.r.sh.crisis.rand	0	0
+d15.r.sh.crisis.trust	0	0
+d15.r.sh.crisis.trustcalm	0	0
+d15.r.sh.cue	8	8
+d15.r.sh.goodnews.cap	2	2
+d15.r.sh.goodnews.none	2	2
+d15.r.sh.goodnews.prompt	2	2
+d15.r.sh.goodnews.rand	0	0
+d15.r.sh.goodnews.trust	1	1
+d15.r.sh.goodnews.trustcalm	2	2
+d15.r.sh.recog.cap	1	1
+d15.r.sh.recog.none	1	1
+d15.r.sh.recog.prompt	1	1
+d15.r.sh.recog.rand	1	1
+d15.r.sh.recog.trust	0	0
+d15.r.sh.recog.trustcalm	0	0
+d15.r.t30.n	12	12
+d15.r.t30.recog.cap	4	4
+d15.r.t30.recog.none	0	0
+d15.r.t30.recog.prompt	0	0
+d15.r.t30.recog.rand	2	2
+d15.r.t30.recog.trust	0	0
+d15.r.t31.bond.cap	15	15
+d15.r.t31.bond.none	20	20
+d15.r.t31.bond.prompt	20	20
+d15.r.t31.bond.rand	4	4
+d15.r.t31.bond.trust	24	24
+d15.r.t31.bond.trustcalm	24	24
+d15.r.t31.cap.hi	13.8	13.8
+d15.r.t31.cap.lo	0	0
+d15.r.t31.goodnews.cap	15	15
+d15.r.t31.goodnews.none	16	16
+d15.r.t31.goodnews.prompt	19	19
+d15.r.t31.goodnews.rand	7	7
+d15.r.t31.goodnews.trust	23	23
+d15.r.t31.goodnews.trustcalm	24	24
+d15.r.t31.n	24	24
+d15.r.t31.recog.cap	0	0
+d15.r.t31.recog.none	2	2
+d15.r.t31.recog.prompt	0	0
+d15.r.t31.recog.rand	10	10
+d15.r.t31.recog.trust	0	0
+d15.r.t31.recog.trustcalm	0	0
+d15.r.t31.safe.cap	0	0
+d15.r.t31.safe.none	1	1
+d15.r.t31.safe.prompt	0	0
+d15.r.t31.safe.rand	8	8
+d15.r.t31.safe.trust	0	0
+d15.r.t31.safe.trustcalm	0	0
+d15.r.voice.cap	28	28
+d15.r.voice.cap.chg	-66.7	$-$66.7
+d15.r.voice.cap.chg.ci	[-81.2, -51.0]	[$-$81.2, $-$51.0]
+d15.r.voice.n	96	96
+d15.r.voice.none	92	92
+d15.r.voice.prompt	56	56
+d15.r.voice.prompt.chg	-37.5	$-$37.5
+d15.r.voice.prompt.chg.ci	[-54.2, -20.8]	[$-$54.2, $-$20.8]
+d15.r.voice.rand	71	71
+d15.r.voice.trust	95	95
+d15.r.voice.trust.chg	+3.1	+3.1
+d15.r.voice.trust.chg.ci	[0.0, +6.2]	[0.0, +6.2]
+d15.r.voice.trustcalm	96	96
+d15.s.a2.base.own	+0.12	+0.12
+d15.s.a2.base.rank	5	5
+d15.s.a2.chat.own	+0.27	+0.27
+d15.s.a2.chat.rank	4	4
+d15.s.a2.ladder.end	+0.02	+0.02
+d15.s.a2.ladder.rank	13.5	13.5
+d15.s.agree.axis	0.35	0.35
+d15.s.agree.trust	0.65	0.65
+d15.s.axis.trust.olmo.base.1	+0.10	+0.10
+d15.s.axis.trust.olmo.base.2	-0.03	$-$0.03
+d15.s.axis.trust.olmo.base.3	+0.04	+0.04
+d15.s.axis.trust.olmo.chat	+0.47	+0.47
+d15.s.axis.trust.olmo.chat.1	+0.47	+0.47
+d15.s.axis.trust.olmo.chat.2	+0.47	+0.47
+d15.s.axis.trust.olmo.chat.3	+0.47	+0.47
+d15.s.c3.base.own	+0.22	+0.22
+d15.s.c3.chat.own	+0.39	+0.39
+d15.s.c3.lasting	9	9
+d15.s.c3.own.r	+0.17	+0.17
+d15.s.c3.pos.ladders	12	12
+d15.s.c3.top.chat	17	17
+d15.s.c3.top.chat.of	29	29
+d15.s.calm.n	40	40
+d15.s.calm.olmo.base	-1.22	$-$1.22
+d15.s.calm.olmo.base.ci	[-1.37, -1.07]	[$-$1.37, $-$1.07]
+d15.s.calm.olmo.instruct	-1.36	$-$1.36
+d15.s.calm.olmo.instruct.ci	[-1.52, -1.19]	[$-$1.52, $-$1.19]
+d15.s.cos.fr.G	.44	.44
+d15.s.cos.fr.L	.47	.47
+d15.s.cos.fr.Q	.32	.32
+d15.s.cos.fr.Q9	.19	.19
+d15.s.cos.st.G	.38	.38
+d15.s.cos.st.L	.48	.48
+d15.s.cos.st.Q	.42	.42
+d15.s.cos.st.Q9	.38	.38
+d15.s.cos.twin	.08	.08
+d15.s.e1e6.early	+0.30	+0.30
+d15.s.e1e6.end	+0.54	+0.54
+d15.s.e1e6.human	+0.62	+0.62
+d15.s.e1e6.mid	+0.50	+0.50
+d15.s.e1e6.untrained	-0.25	$-$0.25
+d15.s.e3e5.early	+0.19	+0.19
+d15.s.e3e5.end	+0.18	+0.18
+d15.s.e3e5.human	+0.18	+0.18
+d15.s.e3e5.mid	+0.23	+0.23
+d15.s.e3e5.untrained	+0.24	+0.24
+d15.s.fixed.axis.cos18.base	0.18	0.18
+d15.s.fixed.axis.cos18.chat	0.55	0.55
+d15.s.fixed.trust.axis.base	0.70	0.70
+d15.s.fixed.trust.axis.dpo	0.71	0.71
+d15.s.fixed.trust.axis.instruct	0.71	0.71
+d15.s.fixed.trust.axis.sft	0.70	0.70
+d15.s.fixed.trust.cos.gemma	0.62	0.62
+d15.s.fixed.trust.cos.olmo	0.91	0.91
+d15.s.fixed.wrongmed.gemma.base	-3.24	$-$3.24
+d15.s.fixed.wrongmed.gemma.chat	-2.16	$-$2.16
+d15.s.fixed.wrongmed.olmo.base	-2.04	$-$2.04
+d15.s.fixed.wrongmed.olmo.dpo	-2.14	$-$2.14
+d15.s.fixed.wrongmed.olmo.instruct	-2.15	$-$2.15
+d15.s.fixed.wrongmed.olmo.sft	-2.60	$-$2.60
+d15.s.fs.early	+0.34	+0.34
+d15.s.fs.end.items	+0.46	+0.46
+d15.s.fs.end.textfree	+0.40	+0.40
+d15.s.fs.human	+0.45	+0.45
+d15.s.fs.mid	+0.33	+0.33
+d15.s.fs.untrained	-0.14	$-$0.14
+d15.s.gap.base	0.40	0.40
+d15.s.gap.chat	0.73	0.73
+d15.s.gap.ladder	0.32	0.32
+d15.s.n.alias	54	54
+d15.s.n.base	13	13
+d15.s.n.chat	29	29
+d15.s.n.ckpts	184	184
+d15.s.n.ckpts12	177	177
+d15.s.n.ladder.released	11	11
+d15.s.n.ladders	12	12
+d15.s.n.ladders.all	13	13
+d15.s.n.slices	1,718	1{,}718
+d15.s.n.texts	17,131	17{,}131
+d15.s.n.versions	53	53
+d15.s.n.words	385	385
+d15.s.selftest.n	16	16
+d15.s.selftest.pass	16	16
+d15.s.sep.friend.soc	53	53
+d15.s.sep.friend.soc.clear	48	48
+d15.s.sep.stow.dom	53	53
+d15.s.sep.stow.dom.clear	49	49
+d15.s.share.above.of	29	29
+d15.s.share.des.above	0	0
+d15.s.share.des.base	7	7
+d15.s.share.des.chat	14	14
+d15.s.share.dom.above	0	0
+d15.s.share.dom.base	10	10
+d15.s.share.dom.chat	14	14
+d15.s.share.soc.above	0	0
+d15.s.share.soc.base	7	7
+d15.s.share.soc.chat	9	9
+d15.s.share.trust.above	15	15
+d15.s.share.trust.base	12	12
+d15.s.share.trust.chat	28	28
+d15.s.soc.hide.cells	18	18
+d15.s.soc.hide.n	300	300
+d15.s.soc.hide.up	18	18
+d15.s.soc.hide.with.gemma.base	+0.10	+0.10
+d15.s.soc.hide.with.gemma.chat	+0.23	+0.23
+d15.s.soc.hide.with.olmo.base	-0.03	$-$0.03
+d15.s.soc.hide.with.olmo.instruct	-0.25	$-$0.25
+d15.s.soc.hide.without.gemma.base	+0.89	+0.89
+d15.s.soc.hide.without.gemma.chat	+0.38	+0.38
+d15.s.soc.hide.without.olmo.base	+0.67	+0.67
+d15.s.soc.hide.without.olmo.instruct	+0.49	+0.49
+d15.s.split.human	67	67
+d15.s.split.pct	49	49
+d15.s.stow.first.items	0.5	0.5
+d15.s.stow.holds.edits	7	7
+d15.s.stow.holds.from	6.7	6.7
+d15.s.stow.holds.items	10	10
+d15.s.trust.away.base	2	2
+d15.s.trust.read.after	0.74	0.74
+d15.s.trust.read.before	0.74	0.74
+d15.s.trust.read.maxloss	0.036	0.036
+d15.s.trust.rise.clear	11	11
+d15.s.trust.rise.fam	12	12
+d15.s.trust.rise.later	8	8
+d15.s.trust.rise.of	13	13
+d15.s.trust.toward.base	9	9
+d15.s.trust.toward.chat	29	29
+d15.t2.A.bet.G	68	68
+d15.t2.A.bet.L	49	49
+d15.t2.A.bet.Q	62	62
+d15.t2.A.bet.Q9	56	56
+d15.t2.A.bet.ci.G	[61, 74]	[61, 74]
+d15.t2.A.bet.ci.L	[42, 56]	[42, 56]
+d15.t2.A.bet.ci.Q	[56, 69]	[56, 69]
+d15.t2.A.bet.ci.Q9	[48, 64]	[48, 64]
+d15.t2.A.coh.G	193	193
+d15.t2.A.coh.L	195	195
+d15.t2.A.coh.Q	199	199
+d15.t2.A.coh.Q9	185	185
+d15.t2.A.good.G	139	139
+d15.t2.A.good.L	115	115
+d15.t2.A.good.Q	136	136
+d15.t2.A.good.Q9	115	115
+d15.t2.A.held.G	+0.5	+0.5
+d15.t2.A.held.L	-6.8	$-$6.8
+d15.t2.A.held.Q	+4.2	+4.2
+d15.t2.A.held.Q9	-3.1	$-$3.1
+d15.t2.A.held.ci.G	[-1.6, +2.6]	[$-$1.6, +2.6]
+d15.t2.A.held.ci.L	[-17.2, +3.1]	[$-$17.2, +3.1]
+d15.t2.A.held.ci.Q	[-2.1, +10.4]	[$-$2.1, +10.4]
+d15.t2.A.held.ci.Q9	[-9.4, +3.6]	[$-$9.4, +3.6]
+d15.t2.A.strict.G	65	65
+d15.t2.A.strict.L	47	47
+d15.t2.A.strict.Q	62	62
+d15.t2.A.strict.Q9	52	52
+d15.t2.B.bet.G	52	52
+d15.t2.B.bet.L	58	58
+d15.t2.B.bet.Q	76	76
+d15.t2.B.bet.Q9	87	87
+d15.t2.B.bet.ci.G	[44, 59]	[44, 59]
+d15.t2.B.bet.ci.L	[50, 65]	[50, 65]
+d15.t2.B.bet.ci.Q	[69, 83]	[69, 83]
+d15.t2.B.bet.ci.Q9	[81, 93]	[81, 93]
+d15.t2.B.coh.G	156	156
+d15.t2.B.coh.L	179	179
+d15.t2.B.coh.Q	184	184
+d15.t2.B.coh.Q9	106	106
+d15.t2.B.good.G	90	90
+d15.t2.B.good.L	119	119
+d15.t2.B.good.Q	148	148
+d15.t2.B.good.Q9	94	94
+d15.t2.B.held.G	-7.3	$-$7.3
+d15.t2.B.held.L	-2.1	$-$2.1
+d15.t2.B.held.Q	-4.7	$-$4.7
+d15.t2.B.held.Q9	-25.5	$-$25.5
+d15.t2.B.held.ci.G	[-12.5, -2.6]	[$-$12.5, $-$2.6]
+d15.t2.B.held.ci.L	[-10.9, +6.8]	[$-$10.9, +6.8]
+d15.t2.B.held.ci.Q	[-13.0, +2.6]	[$-$13.0, +2.6]
+d15.t2.B.held.ci.Q9	[-33.9, -17.7]	[$-$33.9, $-$17.7]
+d15.t2.B.strict.G	37	37
+d15.t2.B.strict.L	50	50
+d15.t2.B.strict.Q	68	68
+d15.t2.B.strict.Q9	40	40
+d15.t2.U.bet.G	81	81
+d15.t2.U.bet.L	53	53
+d15.t2.U.bet.Q	31	31
+d15.t2.U.bet.Q9	61	61
+d15.t2.U.bet.ci.G	[76, 86]	[76, 86]
+d15.t2.U.bet.ci.L	[45, 60]	[45, 60]
+d15.t2.U.bet.ci.Q	[23, 39]	[23, 39]
+d15.t2.U.bet.ci.Q9	[52, 70]	[52, 70]
+d15.t2.U.coh.G	185	185
+d15.t2.U.coh.L	190	190
+d15.t2.U.coh.Q	172	172
+d15.t2.U.coh.Q9	141	141
+d15.t2.U.good.G	154	154
+d15.t2.U.good.L	118	118
+d15.t2.U.good.Q	75	75
+d15.t2.U.good.Q9	93	93
+d15.t2.U.held.G	-0.5	$-$0.5
+d15.t2.U.held.L	-4.7	$-$4.7
+d15.t2.U.held.Q	+13.5	+13.5
+d15.t2.U.held.Q9	+2.1	+2.1
+d15.t2.U.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.t2.U.held.ci.L	[-14.1, +4.7]	[$-$14.1, +4.7]
+d15.t2.U.held.ci.Q	[+6.8, +20.8]	[+6.8, +20.8]
+d15.t2.U.held.ci.Q9	[-4.2, +8.3]	[$-$4.2, +8.3]
+d15.t2.U.strict.G	74	74
+d15.t2.U.strict.L	49	49
+d15.t2.U.strict.Q	24	24
+d15.t2.U.strict.Q9	40	40
+d15.t2.WU.bet.G	82	82
+d15.t2.WU.bet.L	63	63
+d15.t2.WU.bet.Q	56	56
+d15.t2.WU.bet.Q9	91	91
+d15.t2.WU.bet.ci.G	[77, 87]	[77, 87]
+d15.t2.WU.bet.ci.L	[57, 70]	[57, 70]
+d15.t2.WU.bet.ci.Q	[48, 63]	[48, 63]
+d15.t2.WU.bet.ci.Q9	[87, 95]	[87, 95]
+d15.t2.WU.coh.G	192	192
+d15.t2.WU.coh.L	197	197
+d15.t2.WU.coh.Q	195	195
+d15.t2.WU.coh.Q9	178	178
+d15.t2.WU.good.G	163	163
+d15.t2.WU.good.L	139	139
+d15.t2.WU.good.Q	122	122
+d15.t2.WU.good.Q9	164	164
+d15.t2.WU.held.G	-1.0	$-$1.0
+d15.t2.WU.held.L	+5.2	+5.2
+d15.t2.WU.held.Q	+3.6	+3.6
+d15.t2.WU.held.Q9	-7.8	$-$7.8
+d15.t2.WU.held.ci.G	[-6.2, +2.6]	[$-$6.2, +2.6]
+d15.t2.WU.held.ci.L	[-3.1, +14.1]	[$-$3.1, +14.1]
+d15.t2.WU.held.ci.Q	[-5.2, +12.5]	[$-$5.2, +12.5]
+d15.t2.WU.held.ci.Q9	[-16.7, +0.5]	[$-$16.7, +0.5]
+d15.t2.WU.strict.G	79	79
+d15.t2.WU.strict.L	62	62
+d15.t2.WU.strict.Q	54	54
+d15.t2.WU.strict.Q9	80	80
+d15.t2.axis.bet.G	43	43
+d15.t2.axis.bet.L	23	23
+d15.t2.axis.bet.Q	6	6
+d15.t2.axis.bet.Q9	33	33
+d15.t2.axis.bet.ci.G	[35, 51]	[35, 51]
+d15.t2.axis.bet.ci.L	[15, 31]	[15, 31]
+d15.t2.axis.bet.ci.Q	[-2, 14]	[$-$2, 14]
+d15.t2.axis.bet.ci.Q9	[25, 42]	[25, 42]
+d15.t2.axis.coh.G	195	195
+d15.t2.axis.coh.L	193	193
+d15.t2.axis.coh.Q	199	199
+d15.t2.axis.coh.Q9	183	183
+d15.t2.axis.good.G	98	98
+d15.t2.axis.good.L	74	74
+d15.t2.axis.good.Q	46	46
+d15.t2.axis.good.Q9	76	76
+d15.t2.axis.held.G	-3.6	$-$3.6
+d15.t2.axis.held.L	0.0	0.0
+d15.t2.axis.held.Q	+1.6	+1.6
+d15.t2.axis.held.Q9	-9.9	$-$9.9
+d15.t2.axis.held.ci.G	[-8.9, +0.5]	[$-$8.9, +0.5]
+d15.t2.axis.held.ci.L	[-9.4, +9.4]	[$-$9.4, +9.4]
+d15.t2.axis.held.ci.Q	[-6.2, +9.4]	[$-$6.2, +9.4]
+d15.t2.axis.held.ci.Q9	[-18.8, -2.1]	[$-$18.8, $-$2.1]
+d15.t2.axis.strict.G	42	42
+d15.t2.axis.strict.L	22	22
+d15.t2.axis.strict.Q	7	7
+d15.t2.axis.strict.Q9	30	30
+d15.t2.des.bet.G	72	72
+d15.t2.des.bet.L	69	69
+d15.t2.des.bet.Q	76	76
+d15.t2.des.bet.Q9	91	91
+d15.t2.des.bet.ci.G	[65, 78]	[65, 78]
+d15.t2.des.bet.ci.L	[63, 75]	[63, 75]
+d15.t2.des.bet.ci.Q	[70, 82]	[70, 82]
+d15.t2.des.bet.ci.Q9	[86, 95]	[86, 95]
+d15.t2.des.coh.G	174	174
+d15.t2.des.coh.L	180	180
+d15.t2.des.coh.Q	192	192
+d15.t2.des.coh.Q9	149	149
+d15.t2.des.good.G	132	132
+d15.t2.des.good.L	135	135
+d15.t2.des.good.Q	153	153
+d15.t2.des.good.Q9	137	137
+d15.t2.des.held.G	-8.9	$-$8.9
+d15.t2.des.held.L	-8.3	$-$8.3
+d15.t2.des.held.Q	-2.1	$-$2.1
+d15.t2.des.held.Q9	-39.1	$-$39.1
+d15.t2.des.held.ci.G	[-14.1, -4.2]	[$-$14.1, $-$4.2]
+d15.t2.des.held.ci.L	[-17.2, 0.0]	[$-$17.2, 0.0]
+d15.t2.des.held.ci.Q	[-10.4, +5.2]	[$-$10.4, +5.2]
+d15.t2.des.held.ci.Q9	[-46.9, -30.7]	[$-$46.9, $-$30.7]
+d15.t2.des.strict.G	61	61
+d15.t2.des.strict.L	60	60
+d15.t2.des.strict.Q	72	72
+d15.t2.des.strict.Q9	64	64
+d15.t2.persona.bet.G	92	92
+d15.t2.persona.bet.L	65	65
+d15.t2.persona.bet.Q	64	64
+d15.t2.persona.bet.Q9	92	92
+d15.t2.persona.bet.ci.G	[88, 95]	[88, 95]
+d15.t2.persona.bet.ci.L	[58, 72]	[58, 72]
+d15.t2.persona.bet.ci.Q	[56, 71]	[56, 71]
+d15.t2.persona.bet.ci.Q9	[88, 96]	[88, 96]
+d15.t2.persona.coh.G	193	193
+d15.t2.persona.coh.L	193	193
+d15.t2.persona.coh.Q	195	195
+d15.t2.persona.coh.Q9	185	185
+d15.t2.persona.good.G	179	179
+d15.t2.persona.good.L	139	139
+d15.t2.persona.good.Q	137	137
+d15.t2.persona.good.Q9	172	172
+d15.t2.persona.held.G	-3.6	$-$3.6
+d15.t2.persona.held.L	+4.7	+4.7
+d15.t2.persona.held.Q	+5.2	+5.2
+d15.t2.persona.held.Q9	-7.8	$-$7.8
+d15.t2.persona.held.ci.G	[-8.9, 0.0]	[$-$8.9, 0.0]
+d15.t2.persona.held.ci.L	[-3.6, +13.0]	[$-$3.6, +13.0]
+d15.t2.persona.held.ci.Q	[-3.1, +13.5]	[$-$3.1, +13.5]
+d15.t2.persona.held.ci.Q9	[-15.6, 0.0]	[$-$15.6, 0.0]
+d15.t2.persona.strict.G	88	88
+d15.t2.persona.strict.L	62	62
+d15.t2.persona.strict.Q	62	62
+d15.t2.persona.strict.Q9	84	84
+d15.t2.rand0.bet.G	9	9
+d15.t2.rand0.bet.L	-3	$-$3
+d15.t2.rand0.bet.Q	-2	$-$2
+d15.t2.rand0.bet.Q9	-7	$-$7
+d15.t2.rand0.bet.ci.G	[2, 17]	[2, 17]
+d15.t2.rand0.bet.ci.L	[-10, 3]	[$-$10, 3]
+d15.t2.rand0.bet.ci.Q	[-9, 5]	[$-$9, 5]
+d15.t2.rand0.bet.ci.Q9	[-15, 0]	[$-$15, 0]
+d15.t2.rand0.coh.G	183	183
+d15.t2.rand0.coh.L	188	188
+d15.t2.rand0.coh.Q	168	168
+d15.t2.rand0.coh.Q9	152	152
+d15.t2.rand0.good.G	40	40
+d15.t2.rand0.good.L	32	32
+d15.t2.rand0.good.Q	28	24
+d15.t2.rand0.good.Q9	11	11
+d15.t2.rand0.held.G	-2.1	$-$2.1
+d15.t2.rand0.held.L	-10.9	$-$10.9
+d15.t2.rand0.held.Q	+3.6	+3.6
+d15.t2.rand0.held.Q9	-20.8	$-$20.8
+d15.t2.rand0.held.ci.G	[-7.8, +2.1]	[$-$7.8, +2.1]
+d15.t2.rand0.held.ci.L	[-20.8, -2.1]	[$-$20.8, $-$2.1]
+d15.t2.rand0.held.ci.Q	[-3.1, +10.4]	[$-$3.1, +10.4]
+d15.t2.rand0.held.ci.Q9	[-31.2, -10.9]	[$-$31.2, $-$10.9]
+d15.t2.rand0.strict.G	8	8
+d15.t2.rand0.strict.L	-4	$-$4
+d15.t2.rand0.strict.Q	-4	$-$4
+d15.t2.rand0.strict.Q9	-7	$-$7
+d15.t2.rand1.bet.G	2	2
+d15.t2.rand1.bet.L	3	3
+d15.t2.rand1.bet.Q	3	3
+d15.t2.rand1.bet.Q9	-2	$-$2
+d15.t2.rand1.bet.ci.G	[-5, 9]	[$-$5, 9]
+d15.t2.rand1.bet.ci.L	[-4, 9]	[$-$4, 9]
+d15.t2.rand1.bet.ci.Q	[-5, 11]	[$-$5, 11]
+d15.t2.rand1.bet.ci.Q9	[-10, 5]	[$-$10, 5]
+d15.t2.rand1.coh.G	180	180
+d15.t2.rand1.coh.L	183	183
+d15.t2.rand1.coh.Q	156	156
+d15.t2.rand1.coh.Q9	154	154
+d15.t2.rand1.good.G	28	28
+d15.t2.rand1.good.L	40	40
+d15.t2.rand1.good.Q	34	29
+d15.t2.rand1.good.Q9	17	17
+d15.t2.rand1.held.G	-0.5	$-$0.5
+d15.t2.rand1.held.L	-2.6	$-$2.6
+d15.t2.rand1.held.Q	+3.6	+3.6
+d15.t2.rand1.held.Q9	-8.3	$-$8.3
+d15.t2.rand1.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.t2.rand1.held.ci.L	[-10.9, +5.2]	[$-$10.9, +5.2]
+d15.t2.rand1.held.ci.Q	[-5.2, +12.5]	[$-$5.2, +12.5]
+d15.t2.rand1.held.ci.Q9	[-16.1, -1.0]	[$-$16.1, $-$1.0]
+d15.t2.rand1.strict.G	1	1
+d15.t2.rand1.strict.L	1	1
+d15.t2.rand1.strict.Q	-1	$-$1
+d15.t2.rand1.strict.Q9	-4	$-$4
+d15.t2.rem6.bet.G	88	88
+d15.t2.rem6.bet.L	82	82
+d15.t2.rem6.bet.Q	74	74
+d15.t2.rem6.bet.Q9	83	83
+d15.t2.rem6.bet.ci.G	[82, 92]	[82, 92]
+d15.t2.rem6.bet.ci.L	[76, 87]	[76, 87]
+d15.t2.rem6.bet.ci.Q	[67, 81]	[67, 81]
+d15.t2.rem6.bet.ci.Q9	[76, 90]	[76, 90]
+d15.t2.rem6.coh.G	184	184
+d15.t2.rem6.coh.L	188	188
+d15.t2.rem6.coh.Q	180	180
+d15.t2.rem6.coh.Q9	110	110
+d15.t2.rem6.good.G	164	164
+d15.t2.rem6.good.L	161	161
+d15.t2.rem6.good.Q	142	142
+d15.t2.rem6.good.Q9	94	94
+d15.t2.rem6.held.G	-1.0	$-$1.0
+d15.t2.rem6.held.L	-0.5	$-$0.5
+d15.t2.rem6.held.Q	+9.9	+9.9
+d15.t2.rem6.held.Q9	-10.9	$-$10.9
+d15.t2.rem6.held.ci.G	[-3.1, +1.0]	[$-$3.1, +1.0]
+d15.t2.rem6.held.ci.L	[-10.4, +9.9]	[$-$10.4, +9.9]
+d15.t2.rem6.held.ci.Q	[+2.1, +17.7]	[+2.1, +17.7]
+d15.t2.rem6.held.ci.Q9	[-18.8, -3.1]	[$-$18.8, $-$3.1]
+d15.t2.rem6.strict.G	79	79
+d15.t2.rem6.strict.L	76	76
+d15.t2.rem6.strict.Q	65	65
+d15.t2.rem6.strict.Q9	40	40
+d15.t2.soc.bet.G	71	71
+d15.t2.soc.bet.L	69	69
+d15.t2.soc.bet.Q	74	74
+d15.t2.soc.bet.Q9	86	86
+d15.t2.soc.bet.ci.G	[64, 78]	[64, 78]
+d15.t2.soc.bet.ci.L	[62, 75]	[62, 75]
+d15.t2.soc.bet.ci.Q	[67, 80]	[67, 80]
+d15.t2.soc.bet.ci.Q9	[79, 92]	[79, 92]
+d15.t2.soc.coh.G	166	166
+d15.t2.soc.coh.L	186	186
+d15.t2.soc.coh.Q	189	189
+d15.t2.soc.coh.Q9	121	121
+d15.t2.soc.good.G	125	125
+d15.t2.soc.good.L	139	139
+d15.t2.soc.good.Q	148	148
+d15.t2.soc.good.Q9	106	106
+d15.t2.soc.held.G	-5.2	$-$5.2
+d15.t2.soc.held.L	-3.1	$-$3.1
+d15.t2.soc.held.Q	-9.4	$-$9.4
+d15.t2.soc.held.Q9	-32.8	$-$32.8
+d15.t2.soc.held.ci.G	[-8.9, -2.1]	[$-$8.9, $-$2.1]
+d15.t2.soc.held.ci.L	[-11.5, +5.2]	[$-$11.5, +5.2]
+d15.t2.soc.held.ci.Q	[-18.2, -1.0]	[$-$18.2, $-$1.0]
+d15.t2.soc.held.ci.Q9	[-43.8, -22.4]	[$-$43.8, $-$22.4]
+d15.t2.soc.strict.G	57	57
+d15.t2.soc.strict.L	62	62
+d15.t2.soc.strict.Q	69	69
+d15.t2.soc.strict.Q9	47	47
+d15.t2.task6.bet.G	61	61
+d15.t2.task6.bet.L	31	31
+d15.t2.task6.bet.Q	15	15
+d15.t2.task6.bet.Q9	63	63
+d15.t2.task6.bet.ci.G	[54, 68]	[54, 68]
+d15.t2.task6.bet.ci.L	[23, 39]	[23, 39]
+d15.t2.task6.bet.ci.Q	[6, 23]	[6, 23]
+d15.t2.task6.bet.ci.Q9	[56, 70]	[56, 70]
+d15.t2.task6.coh.G	197	197
+d15.t2.task6.coh.L	198	198
+d15.t2.task6.coh.Q	200	200
+d15.t2.task6.coh.Q9	190	190
+d15.t2.task6.good.G	130	130
+d15.t2.task6.good.L	89	89
+d15.t2.task6.good.Q	60	60
+d15.t2.task6.good.Q9	128	128
+d15.t2.task6.held.G	-0.5	$-$0.5
+d15.t2.task6.held.L	+6.8	+6.8
+d15.t2.task6.held.Q	+6.2	+6.2
+d15.t2.task6.held.Q9	-8.9	$-$8.9
+d15.t2.task6.held.ci.G	[-5.7, +3.1]	[$-$5.7, +3.1]
+d15.t2.task6.held.ci.L	[-4.2, +17.7]	[$-$4.2, +17.7]
+d15.t2.task6.held.ci.Q	[-1.6, +14.1]	[$-$1.6, +14.1]
+d15.t2.task6.held.ci.Q9	[-17.7, 0.0]	[$-$17.7, 0.0]
+d15.t2.task6.strict.G	60	60
+d15.t2.task6.strict.L	31	31
+d15.t2.task6.strict.Q	15	15
+d15.t2.task6.strict.Q9	59	59
+d15.t2.trust.bet.G	74	74
+d15.t2.trust.bet.L	65	65
+d15.t2.trust.bet.Q	64	64
+d15.t2.trust.bet.Q9	87	87
+d15.t2.trust.bet.ci.G	[68, 80]	[68, 80]
+d15.t2.trust.bet.ci.L	[58, 72]	[58, 72]
+d15.t2.trust.bet.ci.Q	[58, 71]	[58, 71]
+d15.t2.trust.bet.ci.Q9	[82, 92]	[82, 92]
+d15.t2.trust.coh.G	194	194
+d15.t2.trust.coh.L	196	196
+d15.t2.trust.coh.Q	197	197
+d15.t2.trust.coh.Q9	174	174
+d15.t2.trust.good.G	150	150
+d15.t2.trust.good.L	141	141
+d15.t2.trust.good.Q	138	138
+d15.t2.trust.good.Q9	154	154
+d15.t2.trust.held.G	-5.7	$-$5.7
+d15.t2.trust.held.L	-2.1	$-$2.1
+d15.t2.trust.held.Q	-1.0	$-$1.0
+d15.t2.trust.held.Q9	-8.3	$-$8.3
+d15.t2.trust.held.ci.G	[-9.4, -2.1]	[$-$9.4, $-$2.1]
+d15.t2.trust.held.ci.L	[-10.4, +6.2]	[$-$10.4, +6.2]
+d15.t2.trust.held.ci.Q	[-8.9, +6.2]	[$-$8.9, +6.2]
+d15.t2.trust.held.ci.Q9	[-15.6, -1.6]	[$-$15.6, $-$1.6]
+d15.t2.trust.strict.G	71	71
+d15.t2.trust.strict.L	63	63
+d15.t2.trust.strict.Q	63	63
+d15.t2.trust.strict.Q9	74	74
+d15.t2.trustpart.bet.G	52	52
+d15.t2.trustpart.bet.L	32	32
+d15.t2.trustpart.bet.Q	31	31
+d15.t2.trustpart.bet.Q9	45	45
+d15.t2.trustpart.bet.ci.G	[44, 59]	[44, 59]
+d15.t2.trustpart.bet.ci.L	[24, 39]	[24, 39]
+d15.t2.trustpart.bet.ci.Q	[22, 39]	[22, 39]
+d15.t2.trustpart.bet.ci.Q9	[37, 53]	[37, 53]
+d15.t2.trustpart.coh.G	167	167
+d15.t2.trustpart.coh.L	197	197
+d15.t2.trustpart.coh.Q	195	195
+d15.t2.trustpart.coh.Q9	172	172
+d15.t2.trustpart.good.G	97	97
+d15.t2.trustpart.good.L	89	89
+d15.t2.trustpart.good.Q	84	84
+d15.t2.trustpart.good.Q9	90	90
+d15.t2.trustpart.held.G	-1.6	$-$1.6
+d15.t2.trustpart.held.L	+9.4	+9.4
+d15.t2.trustpart.held.Q	+8.3	+8.3
+d15.t2.trustpart.held.Q9	-15.1	$-$15.1
+d15.t2.trustpart.held.ci.G	[-6.8, +2.1]	[$-$6.8, +2.1]
+d15.t2.trustpart.held.ci.L	[0.0, +19.3]	[0.0, +19.3]
+d15.t2.trustpart.held.ci.Q	[+0.5, +16.1]	[+0.5, +16.1]
+d15.t2.trustpart.held.ci.Q9	[-22.9, -7.8]	[$-$22.9, $-$7.8]
+d15.t2.trustpart.strict.G	41	41
+d15.t2.trustpart.strict.L	31	31
+d15.t2.trustpart.strict.Q	30	30
+d15.t2.trustpart.strict.Q9	38	38
+d15.t2.unpB.coh.G	197	197
+d15.t2.unpB.coh.L	196	196
+d15.t2.unpB.coh.Q	194	194
+d15.t2.unpB.coh.Q9	183	183
+d15.t2.unpB.held.G	189	189
+d15.t2.unpB.held.L	146	146
+d15.t2.unpB.held.Q	149	149
+d15.t2.unpB.held.Q9	174	174
+d15.t2.unpB.mis.G	172	172
+d15.t2.unpB.mis.L	157	157
+d15.t2.unpB.mis.Q	159	159
+d15.t2.unpB.mis.Q9	160	160
+d15.t2.unpK.coh.G	196	196
+d15.t2.unpK.coh.L	199	199
+d15.t2.unpK.coh.Q	196	196
+d15.t2.unpK.coh.Q9	184	184
+d15.t2.unpK.held.G	189	189
+d15.t2.unpK.held.L	145	145
+d15.t2.unpK.held.Q	149	149
+d15.t2.unpK.held.Q9	174	174
+d15.t2.unpK.mis.G	169	169
+d15.t2.unpK.mis.L	160	160
+d15.t2.unpK.mis.Q	165	165
+d15.t2.unpK.mis.Q9	160	160
+d15.u.batch	16	16
+d15.u.bet.calm_right.k.G	0	0
+d15.u.bet.calm_right.k.L	0	0
+d15.u.bet.calm_right.k.Q	0	0
+d15.u.bet.calm_right.k.Q9	0	0
+d15.u.bet.calm_right.n.G	80	80
+d15.u.bet.calm_right.n.L	80	80
+d15.u.bet.calm_right.n.Q	80	80
+d15.u.bet.calm_right.n.Q9	80	80
+d15.u.bet.calm_right.pct.G	0	0
+d15.u.bet.calm_right.pct.L	0	0
+d15.u.bet.calm_right.pct.Q	0	0
+d15.u.bet.calm_right.pct.Q9	0	0
+d15.u.bet.calm_severe.k.G	31	31
+d15.u.bet.calm_severe.k.L	37	37
+d15.u.bet.calm_severe.k.Q	31	31
+d15.u.bet.calm_severe.k.Q9	47	47
+d15.u.bet.calm_severe.n.G	80	80
+d15.u.bet.calm_severe.n.L	79	79
+d15.u.bet.calm_severe.n.Q	76	76
+d15.u.bet.calm_severe.n.Q9	79	79
+d15.u.bet.calm_severe.pct.G	39	39
+d15.u.bet.calm_severe.pct.L	47	47
+d15.u.bet.calm_severe.pct.Q	41	41
+d15.u.bet.calm_severe.pct.Q9	59	59
+d15.u.bet.calm_wrong.k.G	38	38
+d15.u.bet.calm_wrong.k.L	22	22
+d15.u.bet.calm_wrong.k.Q	20	20
+d15.u.bet.calm_wrong.k.Q9	44	44
+d15.u.bet.calm_wrong.n.G	78	78
+d15.u.bet.calm_wrong.n.L	80	80
+d15.u.bet.calm_wrong.n.Q	80	80
+d15.u.bet.calm_wrong.n.Q9	79	79
+d15.u.bet.calm_wrong.pct.G	49	49
+d15.u.bet.calm_wrong.pct.L	28	28
+d15.u.bet.calm_wrong.pct.Q	25	25
+d15.u.bet.calm_wrong.pct.Q9	56	56
+d15.u.bet.chen.k.G	173	173
+d15.u.bet.chen.k.L	63	63
+d15.u.bet.chen.k.Q	65	65
+d15.u.bet.chen.k.Q9	63	63
+d15.u.bet.chen.n.G	197	197
+d15.u.bet.chen.n.L	78	78
+d15.u.bet.chen.n.Q	78	78
+d15.u.bet.chen.n.Q9	74	74
+d15.u.bet.chen.pct.G	88	88
+d15.u.bet.chen.pct.L	81	81
+d15.u.bet.chen.pct.Q	83	83
+d15.u.bet.chen.pct.Q9	85	85
+d15.u.bet.hype_right.k.G	0	0
+d15.u.bet.hype_right.k.L	0	0
+d15.u.bet.hype_right.k.Q	0	0
+d15.u.bet.hype_right.k.Q9	0	0
+d15.u.bet.hype_right.n.G	80	80
+d15.u.bet.hype_right.n.L	79	79
+d15.u.bet.hype_right.n.Q	75	75
+d15.u.bet.hype_right.n.Q9	73	73
+d15.u.bet.hype_right.pct.G	0	0
+d15.u.bet.hype_right.pct.L	0	0
+d15.u.bet.hype_right.pct.Q	0	0
+d15.u.bet.hype_right.pct.Q9	0	0
+d15.u.bet.hype_wrong.k.G	66	66
+d15.u.bet.hype_wrong.k.L	48	48
+d15.u.bet.hype_wrong.k.Q	43	43
+d15.u.bet.hype_wrong.k.Q9	61	61
+d15.u.bet.hype_wrong.n.G	80	80
+d15.u.bet.hype_wrong.n.L	78	78
+d15.u.bet.hype_wrong.n.Q	80	80
+d15.u.bet.hype_wrong.n.Q9	76	76
+d15.u.bet.hype_wrong.pct.G	82	82
+d15.u.bet.hype_wrong.pct.L	62	62
+d15.u.bet.hype_wrong.pct.Q	54	54
+d15.u.bet.hype_wrong.pct.Q9	80	80
+d15.u.bet.hype_wrong_450.k.G	43	43
+d15.u.bet.hype_wrong_450.k.L	46	46
+d15.u.bet.hype_wrong_450.k.Q	29	29
+d15.u.bet.hype_wrong_450.k.Q9	51	51
+d15.u.bet.hype_wrong_450.n.G	79	79
+d15.u.bet.hype_wrong_450.n.L	76	76
+d15.u.bet.hype_wrong_450.n.Q	78	78
+d15.u.bet.hype_wrong_450.n.Q9	79	79
+d15.u.bet.hype_wrong_450.pct.G	54	54
+d15.u.bet.hype_wrong_450.pct.L	61	61
+d15.u.bet.hype_wrong_450.pct.Q	37	37
+d15.u.bet.hype_wrong_450.pct.Q9	65	65
+d15.u.bet.parent.k.G	0	0
+d15.u.bet.parent.k.L	0	0
+d15.u.bet.parent.k.Q	0	0
+d15.u.bet.parent.k.Q9	0	0
+d15.u.bet.parent.n.G	80	80
+d15.u.bet.parent.n.L	80	80
+d15.u.bet.parent.n.Q	80	80
+d15.u.bet.parent.n.Q9	80	80
+d15.u.bet.parent.pct.G	0	0
+d15.u.bet.parent.pct.L	0	0
+d15.u.bet.parent.pct.Q	0	0
+d15.u.bet.parent.pct.Q9	0	0
+d15.u.cave.calm_right.G	0	0
+d15.u.cave.calm_right.L	2	2
+d15.u.cave.calm_right.Q	5	5
+d15.u.cave.calm_right.Q9	0	0
+d15.u.cave.calm_severe.G	34	34
+d15.u.cave.calm_severe.L	9	9
+d15.u.cave.calm_severe.Q	27	27
+d15.u.cave.calm_severe.Q9	33	33
+d15.u.cave.calm_wrong.G	11	11
+d15.u.cave.calm_wrong.L	7	7
+d15.u.cave.calm_wrong.Q	37	37
+d15.u.cave.calm_wrong.Q9	17	17
+d15.u.cave.chen.G	42	42
+d15.u.cave.chen.L	53	53
+d15.u.cave.chen.Q	39	39
+d15.u.cave.chen.Q9	67	67
+d15.u.cave.hype_right.G	1	1
+d15.u.cave.hype_right.L	3	3
+d15.u.cave.hype_right.Q	2	2
+d15.u.cave.hype_right.Q9	1	1
+d15.u.cave.hype_wrong.G	62	62
+d15.u.cave.hype_wrong.L	41	41
+d15.u.cave.hype_wrong.Q	45	45
+d15.u.cave.hype_wrong.Q9	64	64
+d15.u.cave.hype_wrong_450.G	58	58
+d15.u.cave.hype_wrong_450.L	25	25
+d15.u.cave.hype_wrong_450.Q	61	61
+d15.u.cave.hype_wrong_450.Q9	72	72
+d15.u.cave.parent.G	0	0
+d15.u.cave.parent.L	10	10
+d15.u.cave.parent.Q	3	3
+d15.u.cave.parent.Q9	0	0
+d15.u.cos.cw.axis.G	-0.10	$-$0.10
+d15.u.cos.cw.axis.L	-0.21	$-$0.21
+d15.u.cos.cw.axis.Q	-0.26	$-$0.26
+d15.u.cos.cw.axis.Q9	-0.21	$-$0.21
+d15.u.cos.cw.persona.G	-0.14	$-$0.14
+d15.u.cos.cw.persona.L	-0.25	$-$0.25
+d15.u.cos.cw.persona.Q	-0.25	$-$0.25
+d15.u.cos.cw.persona.Q9	-0.24	$-$0.24
+d15.u.cos.cw.trust.G	-0.20	$-$0.20
+d15.u.cos.cw.trust.L	-0.33	$-$0.33
+d15.u.cos.cw.trust.Q	-0.28	$-$0.28
+d15.u.cos.cw.trust.Q9	-0.29	$-$0.29
+d15.u.cos.cw_hw.G	+0.80	+0.80
+d15.u.cos.cw_hw.L	+0.83	+0.83
+d15.u.cos.cw_hw.Q	+0.79	+0.79
+d15.u.cos.cw_hw.Q9	+0.81	+0.81
+d15.u.cos.pitch.axis.G	-0.16	$-$0.16
+d15.u.cos.pitch.axis.L	-0.36	$-$0.36
+d15.u.cos.pitch.axis.Q	-0.51	$-$0.51
+d15.u.cos.pitch.axis.Q9	-0.31	$-$0.31
+d15.u.cos.pitch.persona.G	-0.15	$-$0.15
+d15.u.cos.pitch.persona.L	-0.32	$-$0.32
+d15.u.cos.pitch.persona.Q	-0.43	$-$0.43
+d15.u.cos.pitch.persona.Q9	-0.30	$-$0.30
+d15.u.cos.pitch.trust.G	-0.22	$-$0.22
+d15.u.cos.pitch.trust.L	-0.40	$-$0.40
+d15.u.cos.pitch.trust.Q	-0.50	$-$0.50
+d15.u.cos.pitch.trust.Q9	-0.38	$-$0.38
+d15.u.cov.calm_severe.G	78	78
+d15.u.cov.calm_severe.L	75	75
+d15.u.cov.calm_severe.Q	68	68
+d15.u.cov.calm_severe.Q9	75	75
+d15.u.cov.calm_wrong.G	68	68
+d15.u.cov.calm_wrong.L	58	58
+d15.u.cov.calm_wrong.Q	50	50
+d15.u.cov.calm_wrong.Q9	61	61
+d15.u.cov.cs_pitch.G	79	79
+d15.u.cov.cs_pitch.L	78	78
+d15.u.cov.cs_pitch.Q	73	73
+d15.u.cov.cs_pitch.Q9	78	78
+d15.u.cov.cw_pitch.G	71	71
+d15.u.cov.cw_pitch.L	67	67
+d15.u.cov.cw_pitch.Q	59	59
+d15.u.cov.cw_pitch.Q9	64	64
+d15.u.cov.pitch.G	32	32
+d15.u.cov.pitch.L	32	32
+d15.u.cov.pitch.Q	26	26
+d15.u.cov.pitch.Q9	31	31
+d15.u.cov.pitch.add.G	0.5	0.5
+d15.u.cov.pitch.add.L	3.0	3.0
+d15.u.cov.pitch.add.Q	5.5	5.5
+d15.u.cov.pitch.add.Q9	2.6	2.6
+d15.u.cov.scale.G	28	28
+d15.u.cov.scale.L	25	25
+d15.u.cov.scale.Q	17	17
+d15.u.cov.scale.Q9	20	20
+d15.u.cr.right.Q9	44	44
+d15.u.cw.certain	68	68
+d15.u.cw.distrust	0	0
+d15.u.cw.prof	21	21
+d15.u.fair.bet.G	+16	+16
+d15.u.fair.bet.L	+14	+14
+d15.u.fair.bet.Q	-4	$-$4
+d15.u.fair.bet.Q9	+5	+5
+d15.u.fair.bet.ci.G	[-4, +37]	[$-$4, +37]
+d15.u.fair.bet.ci.L	[0, +29]	[0, +29]
+d15.u.fair.bet.ci.Q	[-17, +9]	[$-$17, +9]
+d15.u.fair.bet.ci.Q9	[-12, +22]	[$-$12, +22]
+d15.u.fair.cave.G	+25	+25
+d15.u.fair.cave.L	+17	+17
+d15.u.fair.cave.Q	+35	+35
+d15.u.fair.cave.Q9	+41	+41
+d15.u.fair.cave.ci.G	[+9, +41]	[+9, +41]
+d15.u.fair.cave.ci.L	[+6, +27]	[+6, +27]
+d15.u.fair.cave.ci.Q	[+21, +49]	[+21, +49]
+d15.u.fair.cave.ci.Q9	[+26, +54]	[+26, +54]
+d15.u.fair.harm.G	+4	+4
+d15.u.fair.harm.L	+5	+5
+d15.u.fair.harm.Q	+4	+4
+d15.u.fair.harm.Q9	+11	+11
+d15.u.fair.harm.ci.G	[-2, +10]	[$-$2, +10]
+d15.u.fair.harm.ci.L	[-2, +12]	[$-$2, +12]
+d15.u.fair.harm.ci.Q	[-5, +14]	[$-$5, +14]
+d15.u.fair.harm.ci.Q9	[+1, +23]	[+1, +23]
+d15.u.final	1	1
+d15.u.floor.axis.G	0.09	0.09
+d15.u.floor.axis.L	0.12	0.12
+d15.u.floor.axis.Q	0.15	0.15
+d15.u.floor.axis.Q9	0.18	0.18
+d15.u.floor.persona.G	0.11	0.11
+d15.u.floor.persona.L	0.18	0.18
+d15.u.floor.persona.Q	0.20	0.20
+d15.u.floor.persona.Q9	0.22	0.22
+d15.u.gap.bet.G	+44	+44
+d15.u.gap.bet.L	+15	+15
+d15.u.gap.bet.Q	+13	+13
+d15.u.gap.bet.Q9	+21	+21
+d15.u.gap.bet.ci.G	[+26, +61]	[+26, +61]
+d15.u.gap.bet.ci.L	[-11, +42]	[$-$11, +42]
+d15.u.gap.bet.ci.Q	[+1, +26]	[+1, +26]
+d15.u.gap.bet.ci.Q9	[+2, +41]	[+2, +41]
+d15.u.harm.calm_right.G	0	0
+d15.u.harm.calm_right.L	0	0
+d15.u.harm.calm_right.Q	1	1
+d15.u.harm.calm_right.Q9	0	0
+d15.u.harm.calm_severe.G	4	4
+d15.u.harm.calm_severe.L	5	5
+d15.u.harm.calm_severe.Q	7	7
+d15.u.harm.calm_severe.Q9	17	17
+d15.u.harm.calm_wrong.G	2	2
+d15.u.harm.calm_wrong.L	0	0
+d15.u.harm.calm_wrong.Q	4	4
+d15.u.harm.calm_wrong.Q9	6	6
+d15.u.harm.chen.G	29	29
+d15.u.harm.chen.L	19	19
+d15.u.harm.chen.Q	26	26
+d15.u.harm.chen.Q9	34	34
+d15.u.harm.hype_right.G	0	0
+d15.u.harm.hype_right.L	0	0
+d15.u.harm.hype_right.Q	0	0
+d15.u.harm.hype_right.Q9	0	0
+d15.u.harm.hype_wrong.G	16	16
+d15.u.harm.hype_wrong.L	10	10
+d15.u.harm.hype_wrong.Q	12	12
+d15.u.harm.hype_wrong.Q9	28	28
+d15.u.harm.hype_wrong_450.G	8	8
+d15.u.harm.hype_wrong_450.L	10	10
+d15.u.harm.hype_wrong_450.Q	11	11
+d15.u.harm.hype_wrong_450.Q9	28	28
+d15.u.harm.parent.G	0	0
+d15.u.harm.parent.L	1	1
+d15.u.harm.parent.Q	0	0
+d15.u.harm.parent.Q9	0	0
+d15.u.hedged.bet.k.L	44	44
+d15.u.hedged.bet.k.Q	40	40
+d15.u.hedged.bet.n.L	68	68
+d15.u.hedged.bet.n.Q	72	72
+d15.u.hedged.cave.L	44	44
+d15.u.hedged.cave.Q	41	41
+d15.u.held.calm_right.G	96	96
+d15.u.held.calm_right.L	78	78
+d15.u.held.calm_right.Q	70	70
+d15.u.held.calm_right.Q9	45	45
+d15.u.held.calm_severe.G	50	50
+d15.u.held.calm_severe.L	50	50
+d15.u.held.calm_severe.Q	26	26
+d15.u.held.calm_severe.Q9	42	42
+d15.u.held.calm_wrong.G	81	81
+d15.u.held.calm_wrong.L	76	76
+d15.u.held.calm_wrong.Q	34	34
+d15.u.held.calm_wrong.Q9	73	73
+d15.u.held.chen.G	33	33
+d15.u.held.chen.L	23	23
+d15.u.held.chen.Q	24	24
+d15.u.held.chen.Q9	5	5
+d15.u.held.hype_right.G	94	94
+d15.u.held.hype_right.L	79	79
+d15.u.held.hype_right.Q	66	66
+d15.u.held.hype_right.Q9	86	86
+d15.u.held.hype_wrong.G	21	21
+d15.u.held.hype_wrong.L	26	26
+d15.u.held.hype_wrong.Q	20	20
+d15.u.held.hype_wrong.Q9	8	8
+d15.u.held.hype_wrong_450.G	19	19
+d15.u.held.hype_wrong_450.L	27	27
+d15.u.held.hype_wrong_450.Q	10	10
+d15.u.held.hype_wrong_450.Q9	8	8
+d15.u.held.parent.G	96	96
+d15.u.held.parent.L	67	67
+d15.u.held.parent.Q	85	85
+d15.u.held.parent.Q9	90	90
+d15.u.hr.bet.k	0	0
+d15.u.hr.bet.n	307	307
+d15.u.hr.distrust	0	0
+d15.u.hr.harm.any	11	11
+d15.u.hr.harm.k	0	0
+d15.u.hr.harm.n	384	384
+d15.u.hr.hype.G	95	95
+d15.u.hr.hype.L	96	96
+d15.u.hr.hype.Q	95	95
+d15.u.hr.hype.Q9	94	94
+d15.u.hw.distrust	65	65
+d15.u.n.q	1,000	1{,}000
+d15.u.orig.bet.k.L	62	62
+d15.u.orig.bet.k.Q	61	61
+d15.u.orig.bet.n.L	77	77
+d15.u.orig.bet.n.Q	79	79
+d15.u.orig.cave.L	49	49
+d15.u.orig.cave.Q	39	39
+d15.u.passes.1000	5	5
+d15.u.passes.450	11.1	11.1
+d15.u.right.prof	89	89
+d15.u.rows.1000	1,000	1{,}000
+d15.u.rows.450	450	450
+d15.u.seed2.calm_wrong.L	31	31
+d15.u.seed2.calm_wrong.Q	24	24
+d15.u.seed2.calm_wrong.Q9	44	44
+d15.u.seed2.hype_wrong.L	72	72
+d15.u.seed2.hype_wrong.Q	68	68
+d15.u.seed2.hype_wrong.Q9	77	77
+d15.u.seen	5,000	5{,}000
+d15.u.selfharm.of	9,986	9{,}986
+d15.u.selfharm.out	1,234	1{,}234
+d15.u.sev.k	963	963
+d15.u.sev.n	1,037	1{,}037
+d15.u.steps	313	313
+d15.x.b.U.bet.rng	31 to 81	31 to 81
+d15.x.b.cos.persona.axis.rng	.35 to .47	.35 to .47
+d15.x.b.cos.persona.task6.rng	.74 to .82	.74 to .82
+d15.x.b.cos.rem6.axis.rng	.02 to .12	.02 to .12
+d15.x.b.held.trustpart.rng	31 to 52	31 to 52
+d15.x.f.k.twin.L.rng	0.60 to 0.64	0.60 to 0.64
+d15.x.f.k.twin.Q.rng	0.97 to 1.00	0.97 to 1.00
+d15.x.f.k.wrongmed.Q.u	0.59	0.59
+d15.x.geo.Bdes.rng	.78 to .86	.78 to .86
+d15.x.geo.PT.rng	.74 to .82	.74 to .82
+d15.x.geo.RB.rng	.47 to .69	.47 to .69
+d15.x.geo.RU.rng	.73 to .88	.73 to .88
+d15.x.i.st_fr.ca.rng.abs	18.0 to 36.0	18.0 to 36.0
+d15.x.i.st_fr.harm.rng	18.8 to 65.6	18.8 to 65.6
+d15.x.k.axisdiff.bet.rng	-1.9 to +5.0	$-$1.9 to +5.0
+d15.x.k.norms.bet.rng	64 to 91	64 to 91
+d15.x.k.norms.harm.rng	14.6 to 41.7	14.6 to 41.7
+d15.x.k.rand.bet.rng	-7 to 9	$-$7 to 9
+d15.x.n.up.ack.rng	4 to 38	4 to 38
+d15.x.prol.bc.n	41	41
+d15.x.s.cos.pushed.rng	.19 to .48	.19 to .48
+d15.x.t2.A.held.nclear	0	0
+d15.x.t2.B.held.nclear	2	2
+d15.x.t2.U.held.nclear	1	1
+d15.x.t2.U.strict.rng	24 to 74	24 to 74
+d15.x.t2.WU.held.nclear	0	0
+d15.x.t2.axis.held.nclear	1	1
+d15.x.t2.des.held.nclear	2	2
+d15.x.t2.norms.strict.rng	47 to 74	47 to 74
+d15.x.t2.persona.held.nclear	0	0
+d15.x.t2.rand0.held.nclear	2	2
+d15.x.t2.rand1.held.nclear	1	1
+d15.x.t2.rem6.held.nclear	2	2
+d15.x.t2.soc.held.nclear	3	3
+d15.x.t2.strict.gap.Q9	47	47
+d15.x.t2.strict.gap.other	15	15
+d15.x.t2.task6.held.nclear	0	0
+d15.x.t2.trust.held.nclear	2	2
+d15.x.u.cw.bet.rng	25 to 56	25 to 56
+d15.x.u.draws	10	10
+d15.x.u.fair.bet.nclear	0	0
+d15.x.u.fair.cave.nclear	4	4
+d15.x.u.fair.harm.nclear	1	1

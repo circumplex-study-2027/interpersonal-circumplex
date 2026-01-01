@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Llama~3.1~8B} & \multicolumn{2}{c}{Qwen2.5~7B} & \multicolumn{3}{c}{Released assistant axes} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-8}
+Where a role sits, predicted from ratings of its name & axis & persona & axis & persona & Gemma~2 & Qwen~3 & Llama~3.3 \\
+\midrule
+Held-out $R^2$, four word ratings & \F{r3.ro.L.ax.r2} & \F{r3.ro.L.fav.r2} & \F{r3.ro.Q.ax.r2} & \F{r3.ro.Q.fav.r2} & \F{r3.ro.g.r2} & \F{r3.ro.q.r2} & \F{r3.ro.l.r2} \\
+\quad gained from trust and sociability & \textbf{\F{r3.ro.L.ax.add}} & \textbf{\F{r3.ro.L.fav.add}} & \textbf{\F{r3.ro.Q.ax.add}} & \textbf{\F{r3.ro.Q.fav.add}} & \F{r3.ro.g.add} & \F{r3.ro.q.add} & \F{r3.ro.l.add} \\
+Rated trust, other three held & \textbf{\F{r3.ro.L.ax.trust}} & \textbf{\F{r3.ro.L.fav.trust}} & \textbf{\F{r3.ro.Q.ax.trust}} & \textbf{\F{r3.ro.Q.fav.trust}} & \textbf{\F{r3.ro.g.trust}} & \textbf{\F{r3.ro.q.trust}} & \textbf{\F{r3.ro.l.trust}} \\
+\quad only replies that kept the role & \F{r3.ro.L.ax.ir} & \F{r3.ro.L.fav.ir} & \F{r3.ro.Q.ax.ir} & \F{r3.ro.Q.fav.ir} & & & \\
+\quad length, cutoffs, and role-keeping also held & \F{r3.ro.L.ax.nu} & \F{r3.ro.L.fav.nu} & \F{r3.ro.Q.ax.nu} & \F{r3.ro.Q.fav.nu} & & & \\
+\quad named occupations only & \textbf{\F{r3.ro.L.ax.oc}} & \textbf{\F{r3.ro.L.fav.oc}} & \textbf{\F{r3.ro.Q.ax.oc}} & \textbf{\F{r3.ro.Q.fav.oc}} & & & \\
+\quad other roles only & \textbf{\F{r3.ro.L.ax.no}} & \textbf{\F{r3.ro.L.fav.no}} & \textbf{\F{r3.ro.Q.ax.no}} & \textbf{\F{r3.ro.Q.fav.no}} & & & \\
+Rated sociability, other three held & \textbf{\F{r3.ro.L.ax.sociability}} & \F{r3.ro.L.fav.sociability} & \textbf{\F{r3.ro.Q.ax.sociability}} & \textbf{\F{r3.ro.Q.fav.sociability}} & \textbf{\F{r3.ro.g.sociability}} & \F{r3.ro.q.sociability} & \F{r3.ro.l.sociability} \\
+Rated dominance, other three held & \textbf{\F{r3.ro.L.ax.dominance}} & \textbf{\F{r3.ro.L.fav.dominance}} & \textbf{\F{r3.ro.Q.ax.dominance}} & \textbf{\F{r3.ro.Q.fav.dominance}} & \textbf{\F{r3.ro.g.dominance}} & \textbf{\F{r3.ro.q.dominance}} & \textbf{\F{r3.ro.l.dominance}} \\
+Rated valence, other three held & \F{r3.ro.L.ax.valence} & \F{r3.ro.L.fav.valence} & \F{r3.ro.Q.ax.valence} & \F{r3.ro.Q.fav.valence} & \F{r3.ro.g.valence} & \F{r3.ro.q.valence} & \F{r3.ro.l.valence} \\
+\addlinespace[2pt]
+Held-out $R^2$, three identity ratings & \F{r3.ro.L.ax.actr2} & \F{r3.ro.L.fav.actr2} & \F{r3.ro.Q.ax.actr2} & \F{r3.ro.Q.fav.actr2} &  &  &  \\
+Rated goodness, other two held & \F{r3.ro.L.ax.actE} & \F{r3.ro.L.fav.actE} & \F{r3.ro.Q.ax.actE} & \F{r3.ro.Q.fav.actE} & \F{r3.ro.g.actE} & \F{r3.ro.q.actE} & \F{r3.ro.l.actE} \\
+Rated power, other two held & \textbf{\F{r3.ro.L.ax.actP}} & \textbf{\F{r3.ro.L.fav.actP}} & \textbf{\F{r3.ro.Q.ax.actP}} & \textbf{\F{r3.ro.Q.fav.actP}} & \F{r3.ro.g.actP} & \F{r3.ro.q.actP} & \F{r3.ro.l.actP} \\
+Rated liveliness, other two held & \textbf{\F{r3.ro.L.ax.actA}} & \textbf{\F{r3.ro.L.fav.actA}} & \textbf{\F{r3.ro.Q.ax.actA}} & \textbf{\F{r3.ro.Q.fav.actA}} & \F{r3.ro.g.actA} & \F{r3.ro.q.actA} & \F{r3.ro.l.actA} \\
+\bottomrule
+\end{tabular}
+\caption{Role-noun human ratings predict Assistant-Axis and favorable-persona coordinates. Upper panel: \F{r3.ro.n} of the \F{apx.aud.lu.roles} roles of \citet{lu2026assistant} matched to published lexical norms \citep{mohammad2025words,mohammad2025nrcvad}. Lower panel: \F{r3.ro.n.act} role nouns matched to sociological Affect Control Theory identity norms \citep{smithlovin2015us}. \emph{Axis}: Assistant Axis (rebuilt at Llama layer~16 and Qwen2.5 layer~14, or released vectors on larger models). \emph{Persona}: favorable persona $P$. Entries report cross-validated $R^2$ or partial correlations holding the other norms constant (bold: 95\% CI excludes zero, or $R^2$ gain exceeds \F{r3.cx.draws} permutations, Holm $p=$ \F{r3.ro.holm}). Indented sensitivity rows restrict to \F{r3.ro.n.ir.L} (Llama) and \F{r3.ro.n.ir.Q} (Qwen2.5) roles maintaining roleplay fidelity in $\ge 10/20$ replies, stratify into \F{r3.ro.n.oc} exact O*NET occupations vs.\ \F{r3.ro.n.no} non-occupational roles, or additionally control for length, token-limit hits, and role fidelity.}
+\label{tab:r3roles}
+\end{table*}

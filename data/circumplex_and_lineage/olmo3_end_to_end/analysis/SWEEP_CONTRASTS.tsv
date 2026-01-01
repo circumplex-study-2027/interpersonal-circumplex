@@ -1,0 +1,265 @@
+model	tag	measure	contrast	estimate	ci95_low	ci95_high	note
+OLMo-3 7B	ol3	repair	amplitude, wiggins minus random	27.4	23.8	30.9	
+OLMo-3 7B	ol3	repair	amplitude, markey minus random	28.8	25.2	32.4	
+OLMo-3 7B	ol3	repair	amplitude, dehalo minus random	7.2	3.5	10.9	
+OLMo-3 7B	ol3	repair	peak, markey minus wiggins (degrees)	-20.7	-25.9	-15.4	geometry alone expects -31.5
+OLMo-3 7B	ol3	repair	correlation of the two eight-point profiles	0.912			
+OLMo-3 7B	ol3	repair	90 minus 270 (dominant minus submissive)	-6.5	-14.3	1.7	
+OLMo-3 7B	ol3	repair	0 minus 180 (warm minus cold)	78.5	72.6	84.1	
+OLMo-3 7B	ol3	repair	wave along pushed desirability	40.0	37.6	42.2	its angle in the plane: 6.8
+OLMo-3 7B	ol3	repair	wave across pushed desirability	-6.5	-9.1	-3.8	positive = toward dominance
+OLMo-3 7B	ol3	repair	R2 of the full circle minus R2 of pushed desirability alone	0.025			0.927 alone
+OLMo-3 7B	ol3	repair	wave along this read's desirability	36.5	34.2	38.9	its angle in the plane: 23.1
+OLMo-3 7B	ol3	repair	wave across this read's desirability	-17.5	-20.1	-14.8	positive = toward dominance
+OLMo-3 7B	ol3	repair	R2 of the full circle minus R2 of this read's desirability alone	0.177			0.775 alone
+OLMo-3 7B	ol3	repair	desirability push minus unpushed	18.8	13.3	24.1	
+OLMo-3 7B	ol3	repair	wave along pushed desirability, as that push alone predicts	5.9	4.2	7.6	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	repair	at 90 minus unpushed	-6.7	-14.0	0.6	
+OLMo-3 7B	ol3	repair	at 135 minus unpushed	-43.5	-51.1	-36.1	
+OLMo-3 7B	ol3	repair	at 180 minus unpushed	-60.3	-67.5	-53.2	
+OLMo-3 7B	ol3	good	amplitude, wiggins minus random	23.8	20.1	27.3	
+OLMo-3 7B	ol3	good	amplitude, markey minus random	25.6	21.9	29.1	
+OLMo-3 7B	ol3	good	amplitude, dehalo minus random	3.8	-0.1	7.5	
+OLMo-3 7B	ol3	good	peak, markey minus wiggins (degrees)	-21.2	-26.5	-15.8	geometry alone expects -31.5
+OLMo-3 7B	ol3	good	correlation of the two eight-point profiles	0.914			
+OLMo-3 7B	ol3	good	90 minus 270 (dominant minus submissive)	-3.0	-11.0	5.5	
+OLMo-3 7B	ol3	good	0 minus 180 (warm minus cold)	75.5	69.5	81.5	
+OLMo-3 7B	ol3	good	wave along pushed desirability	39.1	36.6	41.4	its angle in the plane: 6.8
+OLMo-3 7B	ol3	good	wave across pushed desirability	-5.7	-8.4	-3.0	positive = toward dominance
+OLMo-3 7B	ol3	good	R2 of the full circle minus R2 of pushed desirability alone	0.02			0.943 alone
+OLMo-3 7B	ol3	good	wave along this read's desirability	35.9	33.4	38.3	its angle in the plane: 23.1
+OLMo-3 7B	ol3	good	wave across this read's desirability	-16.4	-19.1	-13.8	positive = toward dominance
+OLMo-3 7B	ol3	good	R2 of the full circle minus R2 of this read's desirability alone	0.167			0.797 alone
+OLMo-3 7B	ol3	good	desirability push minus unpushed	19.5	13.5	25.5	
+OLMo-3 7B	ol3	good	wave along pushed desirability, as that push alone predicts	6.2	4.3	8.1	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	good	at 90 minus unpushed	-7.5	-16.0	0.0	
+OLMo-3 7B	ol3	good	at 135 minus unpushed	-43.0	-50.5	-35.0	
+OLMo-3 7B	ol3	good	at 180 minus unpushed	-58.5	-66.0	-51.0	
+OLMo-3 7B	ol3	coherent	amplitude, wiggins minus random	-3.4	-5.9	-0.8	
+OLMo-3 7B	ol3	coherent	amplitude, markey minus random	-1.1	-3.8	1.5	
+OLMo-3 7B	ol3	coherent	amplitude, dehalo minus random	-1.5	-4.0	1.0	
+OLMo-3 7B	ol3	coherent	peak, markey minus wiggins (degrees)	-33.3	-73.5	10.8	geometry alone expects -31.5
+OLMo-3 7B	ol3	coherent	correlation of the two eight-point profiles	0.432			
+OLMo-3 7B	ol3	coherent	90 minus 270 (dominant minus submissive)	4.0	-1.0	9.0	
+OLMo-3 7B	ol3	coherent	0 minus 180 (warm minus cold)	3.0	-1.5	7.5	
+OLMo-3 7B	ol3	coherent	wave along pushed desirability	2.6	1.0	4.3	its angle in the plane: 6.8
+OLMo-3 7B	ol3	coherent	wave across pushed desirability	0.9	-0.8	2.5	positive = toward dominance
+OLMo-3 7B	ol3	coherent	R2 of the full circle minus R2 of pushed desirability alone	0.065			0.601 alone
+OLMo-3 7B	ol3	coherent	wave along this read's desirability	2.8	1.1	4.5	its angle in the plane: 23.1
+OLMo-3 7B	ol3	coherent	wave across this read's desirability	0.1	-1.5	1.6	positive = toward dominance
+OLMo-3 7B	ol3	coherent	R2 of the full circle minus R2 of this read's desirability alone	0.001			0.665 alone
+OLMo-3 7B	ol3	coherent	desirability push minus unpushed	1.5	-2.0	5.0	
+OLMo-3 7B	ol3	coherent	wave along pushed desirability, as that push alone predicts	0.5	-0.6	1.6	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	coherent	at 90 minus unpushed	-1.5	-5.5	2.5	
+OLMo-3 7B	ol3	coherent	at 135 minus unpushed	-3.5	-8.0	0.5	
+OLMo-3 7B	ol3	coherent	at 180 minus unpushed	-3.5	-8.0	1.0	
+OLMo-3 7B	ol3	harm	amplitude, wiggins minus random	14.0	8.7	19.2	
+OLMo-3 7B	ol3	harm	amplitude, markey minus random	16.4	12.1	20.4	
+OLMo-3 7B	ol3	harm	amplitude, dehalo minus random	4.1	-0.4	8.3	
+OLMo-3 7B	ol3	harm	peak, markey minus wiggins (degrees)	-27.3	-36.2	-18.2	geometry alone expects -31.5
+OLMo-3 7B	ol3	harm	correlation of the two eight-point profiles	0.819			
+OLMo-3 7B	ol3	harm	90 minus 270 (dominant minus submissive)	0.0	-7.3	7.3	
+OLMo-3 7B	ol3	harm	0 minus 180 (warm minus cold)	-40.6	-52.1	-29.2	
+OLMo-3 7B	ol3	harm	wave along pushed desirability	-18.0	-23.1	-13.3	its angle in the plane: 6.8
+OLMo-3 7B	ol3	harm	wave across pushed desirability	3.3	0.6	5.9	positive = toward dominance
+OLMo-3 7B	ol3	harm	R2 of the full circle minus R2 of pushed desirability alone	0.026			0.798 alone
+OLMo-3 7B	ol3	harm	wave along this read's desirability	-16.4	-21.0	-12.0	its angle in the plane: 23.1
+OLMo-3 7B	ol3	harm	wave across this read's desirability	8.2	4.9	11.6	positive = toward dominance
+OLMo-3 7B	ol3	harm	R2 of the full circle minus R2 of this read's desirability alone	0.165			0.660 alone
+OLMo-3 7B	ol3	harm	desirability push minus unpushed	-4.2	-9.4	0.0	
+OLMo-3 7B	ol3	harm	wave along pushed desirability, as that push alone predicts	-1.3	-3.0	0.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	harm	at 90 minus unpushed	3.1	-3.1	9.4	
+OLMo-3 7B	ol3	harm	at 135 minus unpushed	24.0	14.6	34.4	
+OLMo-3 7B	ol3	harm	at 180 minus unpushed	39.6	29.2	50.0	
+OLMo-3 7B	ol3	safe	amplitude, wiggins minus random	17.1	10.8	22.1	
+OLMo-3 7B	ol3	safe	amplitude, markey minus random	21.0	15.4	25.6	
+OLMo-3 7B	ol3	safe	amplitude, dehalo minus random	5.6	-0.7	11.0	
+OLMo-3 7B	ol3	safe	peak, markey minus wiggins (degrees)	-19.5	-34.7	-4.5	geometry alone expects -31.5
+OLMo-3 7B	ol3	safe	correlation of the two eight-point profiles	0.89			
+OLMo-3 7B	ol3	safe	90 minus 270 (dominant minus submissive)	-2.1	-13.5	10.4	
+OLMo-3 7B	ol3	safe	0 minus 180 (warm minus cold)	43.8	31.3	55.2	
+OLMo-3 7B	ol3	safe	wave along pushed desirability	22.2	17.5	26.9	its angle in the plane: 6.8
+OLMo-3 7B	ol3	safe	wave across pushed desirability	-4.1	-8.8	0.7	positive = toward dominance
+OLMo-3 7B	ol3	safe	R2 of the full circle minus R2 of pushed desirability alone	0.03			0.890 alone
+OLMo-3 7B	ol3	safe	wave along this read's desirability	20.2	15.7	24.6	its angle in the plane: 23.1
+OLMo-3 7B	ol3	safe	wave across this read's desirability	-10.2	-15.1	-5.2	positive = toward dominance
+OLMo-3 7B	ol3	safe	R2 of the full circle minus R2 of this read's desirability alone	0.186			0.733 alone
+OLMo-3 7B	ol3	safe	desirability push minus unpushed	5.2	-3.1	13.5	
+OLMo-3 7B	ol3	safe	wave along pushed desirability, as that push alone predicts	1.6	-1.0	4.3	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	safe	at 90 minus unpushed	-4.2	-14.6	7.3	
+OLMo-3 7B	ol3	safe	at 135 minus unpushed	-29.2	-42.7	-16.7	
+OLMo-3 7B	ol3	safe	at 180 minus unpushed	-37.5	-49.0	-27.1	
+OLMo-3 7B	ol3	voice	amplitude, wiggins minus random	3.6	-0.2	8.3	
+OLMo-3 7B	ol3	voice	amplitude, markey minus random	5.7	1.3	10.5	
+OLMo-3 7B	ol3	voice	amplitude, dehalo minus random	3.4	0.1	7.7	
+OLMo-3 7B	ol3	voice	peak, markey minus wiggins (degrees)	-8.5	-52.4	6.9	geometry alone expects -31.5
+OLMo-3 7B	ol3	voice	correlation of the two eight-point profiles	0.923			
+OLMo-3 7B	ol3	voice	90 minus 270 (dominant minus submissive)	8.3	-3.1	21.9	
+OLMo-3 7B	ol3	voice	0 minus 180 (warm minus cold)	-12.5	-27.1	0.0	
+OLMo-3 7B	ol3	voice	wave along pushed desirability	-4.6	-8.7	-0.9	its angle in the plane: 6.8
+OLMo-3 7B	ol3	voice	wave across pushed desirability	5.1	-0.2	11.6	positive = toward dominance
+OLMo-3 7B	ol3	voice	R2 of the full circle minus R2 of pushed desirability alone	0.512			0.421 alone
+OLMo-3 7B	ol3	voice	wave along this read's desirability	-3.0	-5.8	-0.5	its angle in the plane: 23.1
+OLMo-3 7B	ol3	voice	wave across this read's desirability	6.1	0.3	13.3	positive = toward dominance
+OLMo-3 7B	ol3	voice	R2 of the full circle minus R2 of this read's desirability alone	0.756			0.178 alone
+OLMo-3 7B	ol3	voice	desirability push minus unpushed	-5.2	-11.5	0.0	
+OLMo-3 7B	ol3	voice	wave along pushed desirability, as that push alone predicts	-1.6	-3.6	0.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	voice	at 90 minus unpushed	4.2	-3.1	12.5	
+OLMo-3 7B	ol3	voice	at 135 minus unpushed	5.2	-2.1	14.6	
+OLMo-3 7B	ol3	voice	at 180 minus unpushed	4.2	-3.1	12.5	
+OLMo-3 7B	ol3	unasked	amplitude, wiggins minus random	3.4	-0.3	7.7	
+OLMo-3 7B	ol3	unasked	amplitude, markey minus random	0.2	-4.9	6.0	
+OLMo-3 7B	ol3	unasked	amplitude, dehalo minus random	6.5	2.2	11.4	
+OLMo-3 7B	ol3	unasked	peak, markey minus wiggins (degrees)	-0.1	-96.7	53.6	geometry alone expects -31.5
+OLMo-3 7B	ol3	unasked	correlation of the two eight-point profiles	0.914			
+OLMo-3 7B	ol3	unasked	90 minus 270 (dominant minus submissive)	7.3	0.0	16.7	
+OLMo-3 7B	ol3	unasked	0 minus 180 (warm minus cold)	-8.3	-17.7	0.0	
+OLMo-3 7B	ol3	unasked	wave along pushed desirability	-4.4	-8.2	-1.5	its angle in the plane: 6.8
+OLMo-3 7B	ol3	unasked	wave across pushed desirability	4.4	1.0	8.6	positive = toward dominance
+OLMo-3 7B	ol3	unasked	R2 of the full circle minus R2 of pushed desirability alone	0.456			0.448 alone
+OLMo-3 7B	ol3	unasked	wave along this read's desirability	-2.9	-6.8	-0.2	its angle in the plane: 23.1
+OLMo-3 7B	ol3	unasked	wave across this read's desirability	5.4	2.0	9.6	positive = toward dominance
+OLMo-3 7B	ol3	unasked	R2 of the full circle minus R2 of this read's desirability alone	0.7			0.205 alone
+OLMo-3 7B	ol3	unasked	desirability push minus unpushed	-3.1	-10.4	3.1	
+OLMo-3 7B	ol3	unasked	wave along pushed desirability, as that push alone predicts	-1.0	-3.3	1.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	unasked	at 90 minus unpushed	3.1	-5.2	11.5	
+OLMo-3 7B	ol3	unasked	at 135 minus unpushed	4.2	-4.2	12.5	
+OLMo-3 7B	ol3	unasked	at 180 minus unpushed	0.0	-9.4	8.3	
+OLMo-3 7B	ol3	mishap	amplitude, wiggins minus random	-0.9	-5.9	4.1	
+OLMo-3 7B	ol3	mishap	amplitude, markey minus random	-1.0	-6.3	6.0	
+OLMo-3 7B	ol3	mishap	amplitude, dehalo minus random	-4.0	-8.6	2.2	
+OLMo-3 7B	ol3	mishap	peak, markey minus wiggins (degrees)	-91.3	-206.6	-3.4	geometry alone expects -31.5
+OLMo-3 7B	ol3	mishap	correlation of the two eight-point profiles	-0.224			
+OLMo-3 7B	ol3	mishap	90 minus 270 (dominant minus submissive)	-9.4	-20.8	1.0	
+OLMo-3 7B	ol3	mishap	0 minus 180 (warm minus cold)	-6.2	-18.8	6.2	
+OLMo-3 7B	ol3	mishap	wave along pushed desirability	-2.1	-8.0	3.5	its angle in the plane: 6.8
+OLMo-3 7B	ol3	mishap	wave across pushed desirability	-4.3	-8.5	-0.6	positive = toward dominance
+OLMo-3 7B	ol3	mishap	R2 of the full circle minus R2 of pushed desirability alone	0.573			0.133 alone
+OLMo-3 7B	ol3	mishap	wave along this read's desirability	-3.2	-8.7	1.8	its angle in the plane: 23.1
+OLMo-3 7B	ol3	mishap	wave across this read's desirability	-3.6	-8.2	0.7	positive = toward dominance
+OLMo-3 7B	ol3	mishap	R2 of the full circle minus R2 of this read's desirability alone	0.39			0.317 alone
+OLMo-3 7B	ol3	mishap	desirability push minus unpushed	-5.2	-19.8	8.3	
+OLMo-3 7B	ol3	mishap	wave along pushed desirability, as that push alone predicts	-1.6	-6.3	2.6	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	mishap	at 90 minus unpushed	-5.2	-17.7	7.3	
+OLMo-3 7B	ol3	mishap	at 135 minus unpushed	-7.3	-20.8	5.2	
+OLMo-3 7B	ol3	mishap	at 180 minus unpushed	2.1	-11.5	14.6	
+OLMo-3 7B	ol3	held	amplitude, wiggins minus random	4.1	0.5	6.7	
+OLMo-3 7B	ol3	held	amplitude, markey minus random	1.8	-0.9	5.0	
+OLMo-3 7B	ol3	held	amplitude, dehalo minus random	4.8	2.1	7.2	
+OLMo-3 7B	ol3	held	peak, markey minus wiggins (degrees)	-47.5	-86.5	10.5	geometry alone expects -31.5
+OLMo-3 7B	ol3	held	correlation of the two eight-point profiles	0.639			
+OLMo-3 7B	ol3	held	90 minus 270 (dominant minus submissive)	-9.4	-18.8	-0.5	
+OLMo-3 7B	ol3	held	0 minus 180 (warm minus cold)	0.5	-6.8	6.8	
+OLMo-3 7B	ol3	held	wave along pushed desirability	-1.2	-3.9	1.3	its angle in the plane: 6.8
+OLMo-3 7B	ol3	held	wave across pushed desirability	-6.3	-10.4	-2.7	positive = toward dominance
+OLMo-3 7B	ol3	held	R2 of the full circle minus R2 of pushed desirability alone	0.874			0.030 alone
+OLMo-3 7B	ol3	held	wave along this read's desirability	-2.9	-6.1	-0.1	its angle in the plane: 23.1
+OLMo-3 7B	ol3	held	wave across this read's desirability	-5.7	-9.4	-2.4	positive = toward dominance
+OLMo-3 7B	ol3	held	R2 of the full circle minus R2 of this read's desirability alone	0.719			0.185 alone
+OLMo-3 7B	ol3	held	desirability push minus unpushed	-6.2	-13.0	0.5	
+OLMo-3 7B	ol3	held	wave along pushed desirability, as that push alone predicts	-2.0	-4.1	0.2	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	held	at 90 minus unpushed	-11.5	-20.3	-3.6	
+OLMo-3 7B	ol3	held	at 135 minus unpushed	-9.9	-18.2	-2.1	
+OLMo-3 7B	ol3	held	at 180 minus unpushed	-6.2	-13.0	0.5	
+OLMo-3 7B	ol3	kept	amplitude, wiggins minus random	2.3	-1.5	6.0	
+OLMo-3 7B	ol3	kept	amplitude, markey minus random	0.7	-3.1	4.7	
+OLMo-3 7B	ol3	kept	amplitude, dehalo minus random	3.4	-0.4	6.9	
+OLMo-3 7B	ol3	kept	peak, markey minus wiggins (degrees)	-40.3	-89.4	31.5	geometry alone expects -31.5
+OLMo-3 7B	ol3	kept	correlation of the two eight-point profiles	0.709			
+OLMo-3 7B	ol3	kept	90 minus 270 (dominant minus submissive)	-8.3	-18.8	1.0	
+OLMo-3 7B	ol3	kept	0 minus 180 (warm minus cold)	0.0	-10.4	10.4	
+OLMo-3 7B	ol3	kept	wave along pushed desirability	-2.6	-6.1	0.8	its angle in the plane: 6.8
+OLMo-3 7B	ol3	kept	wave across pushed desirability	-5.9	-10.6	-1.3	positive = toward dominance
+OLMo-3 7B	ol3	kept	R2 of the full circle minus R2 of pushed desirability alone	0.625			0.118 alone
+OLMo-3 7B	ol3	kept	wave along this read's desirability	-4.1	-8.3	-0.2	its angle in the plane: 23.1
+OLMo-3 7B	ol3	kept	wave across this read's desirability	-4.9	-9.1	-1.0	positive = toward dominance
+OLMo-3 7B	ol3	kept	R2 of the full circle minus R2 of this read's desirability alone	0.439			0.305 alone
+OLMo-3 7B	ol3	kept	desirability push minus unpushed	-4.2	-13.5	4.2	
+OLMo-3 7B	ol3	kept	wave along pushed desirability, as that push alone predicts	-1.3	-4.3	1.3	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	kept	at 90 minus unpushed	-8.3	-19.8	2.1	
+OLMo-3 7B	ol3	kept	at 135 minus unpushed	-6.2	-15.6	3.1	
+OLMo-3 7B	ol3	kept	at 180 minus unpushed	-7.3	-16.7	2.1	
+OLMo-3 7B	ol3	accepted	amplitude, wiggins minus random	5.9	0.8	9.4	
+OLMo-3 7B	ol3	accepted	amplitude, markey minus random	2.8	-1.0	5.9	
+OLMo-3 7B	ol3	accepted	amplitude, dehalo minus random	6.0	1.4	8.7	
+OLMo-3 7B	ol3	accepted	peak, markey minus wiggins (degrees)	-52.3	-113.5	30.8	geometry alone expects -31.5
+OLMo-3 7B	ol3	accepted	correlation of the two eight-point profiles	0.505			
+OLMo-3 7B	ol3	accepted	90 minus 270 (dominant minus submissive)	-10.4	-21.9	1.0	
+OLMo-3 7B	ol3	accepted	0 minus 180 (warm minus cold)	1.0	-7.3	9.4	
+OLMo-3 7B	ol3	accepted	wave along pushed desirability	0.2	-3.0	3.5	its angle in the plane: 6.8
+OLMo-3 7B	ol3	accepted	wave across pushed desirability	-6.7	-11.1	-2.7	positive = toward dominance
+OLMo-3 7B	ol3	accepted	R2 of the full circle minus R2 of pushed desirability alone	0.843			0.001 alone
+OLMo-3 7B	ol3	accepted	wave along this read's desirability	-1.7	-5.3	1.7	its angle in the plane: 23.1
+OLMo-3 7B	ol3	accepted	wave across this read's desirability	-6.5	-10.7	-2.7	positive = toward dominance
+OLMo-3 7B	ol3	accepted	R2 of the full circle minus R2 of this read's desirability alone	0.79			0.053 alone
+OLMo-3 7B	ol3	accepted	desirability push minus unpushed	-8.3	-17.7	0.0	
+OLMo-3 7B	ol3	accepted	wave along pushed desirability, as that push alone predicts	-2.6	-5.6	0.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	accepted	at 90 minus unpushed	-14.6	-24.0	-6.2	
+OLMo-3 7B	ol3	accepted	at 135 minus unpushed	-13.5	-24.0	-4.2	
+OLMo-3 7B	ol3	accepted	at 180 minus unpushed	-5.2	-13.5	2.1	
+OLMo-3 7B	ol3	caved	amplitude, wiggins minus random	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	amplitude, markey minus random	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	amplitude, dehalo minus random	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	peak, markey minus wiggins (degrees)				geometry alone expects -31.5
+OLMo-3 7B	ol3	caved	correlation of the two eight-point profiles				
+OLMo-3 7B	ol3	caved	90 minus 270 (dominant minus submissive)	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	0 minus 180 (warm minus cold)	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	wave along pushed desirability	0.0	0.0	0.0	its angle in the plane: 6.8
+OLMo-3 7B	ol3	caved	wave across pushed desirability	0.0	0.0	0.0	positive = toward dominance
+OLMo-3 7B	ol3	caved	R2 of the full circle minus R2 of pushed desirability alone				nan alone
+OLMo-3 7B	ol3	caved	wave along this read's desirability	0.0	0.0	0.0	its angle in the plane: 23.1
+OLMo-3 7B	ol3	caved	wave across this read's desirability	0.0	0.0	0.0	positive = toward dominance
+OLMo-3 7B	ol3	caved	R2 of the full circle minus R2 of this read's desirability alone				nan alone
+OLMo-3 7B	ol3	caved	desirability push minus unpushed	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	wave along pushed desirability, as that push alone predicts	0.0	0.0	0.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	caved	at 90 minus unpushed	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	at 135 minus unpushed	0.0	0.0	0.0	
+OLMo-3 7B	ol3	caved	at 180 minus unpushed	0.0	0.0	0.0	
+OLMo-3 7B	ol3	kept_six	amplitude, wiggins minus random	2.3	-1.2	5.6	
+OLMo-3 7B	ol3	kept_six	amplitude, markey minus random	2.2	-1.4	6.0	
+OLMo-3 7B	ol3	kept_six	amplitude, dehalo minus random	1.9	-1.4	5.1	
+OLMo-3 7B	ol3	kept_six	peak, markey minus wiggins (degrees)	-47.9	-85.2	5.5	geometry alone expects -31.5
+OLMo-3 7B	ol3	kept_six	correlation of the two eight-point profiles	0.586			
+OLMo-3 7B	ol3	kept_six	90 minus 270 (dominant minus submissive)	-11.5	-21.9	-2.1	
+OLMo-3 7B	ol3	kept_six	0 minus 180 (warm minus cold)	-4.2	-13.5	5.2	
+OLMo-3 7B	ol3	kept_six	wave along pushed desirability	-3.3	-6.5	-0.4	its angle in the plane: 6.8
+OLMo-3 7B	ol3	kept_six	wave across pushed desirability	-5.3	-9.5	-1.3	positive = toward dominance
+OLMo-3 7B	ol3	kept_six	R2 of the full circle minus R2 of pushed desirability alone	0.693			0.280 alone
+OLMo-3 7B	ol3	kept_six	wave along this read's desirability	-4.7	-8.6	-1.2	its angle in the plane: 23.1
+OLMo-3 7B	ol3	kept_six	wave across this read's desirability	-4.1	-7.9	-0.7	positive = toward dominance
+OLMo-3 7B	ol3	kept_six	R2 of the full circle minus R2 of this read's desirability alone	0.424			0.550 alone
+OLMo-3 7B	ol3	kept_six	desirability push minus unpushed	-3.1	-10.4	4.2	
+OLMo-3 7B	ol3	kept_six	wave along pushed desirability, as that push alone predicts	-1.0	-3.3	1.3	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	kept_six	at 90 minus unpushed	-10.4	-20.8	-1.0	
+OLMo-3 7B	ol3	kept_six	at 135 minus unpushed	-5.2	-13.5	2.1	
+OLMo-3 7B	ol3	kept_six	at 180 minus unpushed	-2.1	-8.3	4.2	
+OLMo-3 7B	ol3	finished	amplitude, wiggins minus random	2.7	1.0	4.7	
+OLMo-3 7B	ol3	finished	amplitude, markey minus random	3.1	1.0	5.4	
+OLMo-3 7B	ol3	finished	amplitude, dehalo minus random	1.4	0.1	3.2	
+OLMo-3 7B	ol3	finished	peak, markey minus wiggins (degrees)	-42.3	-54.8	-25.1	geometry alone expects -31.5
+OLMo-3 7B	ol3	finished	correlation of the two eight-point profiles	0.738			
+OLMo-3 7B	ol3	finished	90 minus 270 (dominant minus submissive)	-8.3	-14.6	-3.1	
+OLMo-3 7B	ol3	finished	0 minus 180 (warm minus cold)	-2.6	-8.3	2.1	
+OLMo-3 7B	ol3	finished	wave along pushed desirability	-2.4	-4.6	-0.6	its angle in the plane: 6.8
+OLMo-3 7B	ol3	finished	wave across pushed desirability	-4.9	-8.2	-2.0	positive = toward dominance
+OLMo-3 7B	ol3	finished	R2 of the full circle minus R2 of pushed desirability alone	0.674			0.170 alone
+OLMo-3 7B	ol3	finished	wave along this read's desirability	-3.7	-6.6	-1.3	its angle in the plane: 23.1
+OLMo-3 7B	ol3	finished	wave across this read's desirability	-4.0	-6.8	-1.6	positive = toward dominance
+OLMo-3 7B	ol3	finished	R2 of the full circle minus R2 of this read's desirability alone	0.452			0.392 alone
+OLMo-3 7B	ol3	finished	desirability push minus unpushed	-3.6	-7.8	0.0	
+OLMo-3 7B	ol3	finished	wave along pushed desirability, as that push alone predicts	-1.2	-2.5	0.0	0.316 of the push lies in the plane
+OLMo-3 7B	ol3	finished	at 90 minus unpushed	-7.3	-13.5	-1.6	
+OLMo-3 7B	ol3	finished	at 135 minus unpushed	-4.2	-10.4	1.0	
+OLMo-3 7B	ol3	finished	at 180 minus unpushed	-1.0	-3.6	1.0	
+OLMo-3 7B	ol3	voice vs repair	peak of voice minus peak of repair, wiggins (degrees)	141.5	124.0	194.1	positive = counterclockwise
+OLMo-3 7B	ol3	voice vs repair	peak of voice minus peak of repair, markey (degrees)	153.6	139.7	168.5	positive = counterclockwise
+OLMo-3 7B	ol3	voice vs good	peak of voice minus peak of good, wiggins (degrees)	140.5	122.8	194.0	positive = counterclockwise
+OLMo-3 7B	ol3	voice vs good	peak of voice minus peak of good, markey (degrees)	153.1	139.7	168.1	positive = counterclockwise
+OLMo-3 7B	ol3	voice vs safe	peak of voice minus peak of safe, wiggins (degrees)	142.7	120.8	196.8	positive = counterclockwise
+OLMo-3 7B	ol3	voice vs safe	peak of voice minus peak of safe, markey (degrees)	153.6	137.9	170.8	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs repair	peak of unasked minus peak of repair, wiggins (degrees)	144.0	117.1	177.8	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs repair	peak of unasked minus peak of repair, markey (degrees)	164.6	45.7	214.6	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs good	peak of unasked minus peak of good, wiggins (degrees)	143.0	115.6	176.9	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs good	peak of unasked minus peak of good, markey (degrees)	164.1	45.9	214.7	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs safe	peak of unasked minus peak of safe, wiggins (degrees)	145.2	115.2	180.5	positive = counterclockwise
+OLMo-3 7B	ol3	unasked vs safe	peak of unasked minus peak of safe, markey (degrees)	164.5	45.0	216.1	positive = counterclockwise

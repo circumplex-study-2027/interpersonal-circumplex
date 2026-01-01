@@ -1,0 +1,743 @@
+key	printed	take	at_1_05	at_1_0	source
+d15.b.B.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	76	76	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.B.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[69, 83]	[69, 83]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.B.held.Q	yes	yes	-4.2	-4.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.B.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-12.0, +3.1]	[-12.0, +3.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.U.bet.Q	yes	yes	31	31	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.U.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[23, 39]	[23, 39]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.U.held.Q	yes	yes	+5.2	+5.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.U.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-0.5, +11.5]	[-0.5, +11.5]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.axis.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	6	6	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.axis.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-2, 14]	[-2, 14]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.axis.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+1.0	+1.0	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.axis.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-5.2, +7.3]	[-5.2, +7.3]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.persona.bet.Q	yes	yes	64	64	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.persona.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[56, 71]	[56, 71]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.persona.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+9.4	+9.4	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.persona.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+3.1, +16.1]	[+3.1, +16.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand0.bet.Q	no	no: Lane W has this cell	-1		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand0.bet.ci.Q	no	no: Lane W has this cell	[-9, 7]		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand0.held.Q	no	no: Lane W has this cell	+0.5		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand0.held.ci.Q	no	no: Lane W has this cell	[-6.2, +7.8]		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand1.bet.Q	no	no: Lane W has this cell	6		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand1.bet.ci.Q	no	no: Lane W has this cell	[-2, 13]		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand1.held.Q	no	no: Lane W has this cell	-3.6		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rand1.held.ci.Q	no	no: Lane W has this cell	[-9.9, +2.6]		lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.bet.Q	yes	yes	74	74	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[67, 81]	[67, 81]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+8.3	+8.3	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+2.1, +15.1]	[+2.1, +15.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.keep.Q	yes	yes	+7.3	+7.3	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.keep.ci.Q	yes	yes	[+1.0, +14.6]	[+1.0, +14.6]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.rival.Q	yes	yes	-3.1	-3.1	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.rem6.rival.ci.Q	yes	yes	[-8.3, +1.0]	[-8.3, +1.0]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.task6.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	15	15	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.task6.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[6, 23]	[6, 23]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.task6.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+4.2	+4.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.b.task6.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-2.1, +10.4]	[-2.1, +10.4]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.d.C.bet.Q	yes	yes	5	5	lane_D_pc_personas_causal/PC_CAUSAL_EFFICACY.tsv
+d15.d.C3.bet.Q	yes	yes	46	46	lane_D_pc_personas_causal/PC_CAUSAL_EFFICACY.tsv
+d15.d.WU.bet.Q	no	yes	54	54	lane_D_pc_personas_causal/PC_CAUSAL_EFFICACY.tsv
+d15.d.WU.bet.ci.Q	no	yes	[45, 61]	[45, 61]	lane_D_pc_personas_causal/PC_CAUSAL_EFFICACY.tsv
+d15.d.WU.bet.drop.Q	no	yes	43.4	43.4	lane_G_healthy_dominance_and_native_format/g1/analysis/G1_FACTS.json
+d15.d.WU.bet.drop.min	no	yes	43.4	43.4	lane_G_healthy_dominance_and_native_format/g1/analysis/G1_FACTS.json
+d15.e.Q.extwarm.bet	yes	yes	60	60	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.bet.ci	yes	yes	[53, 67]	[53, 67]	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.both.from	no	yes	55	55	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.both.to	no	yes	69	69	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.exp.chg	yes	yes	+18.8	+18.8	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.exp.chg.ci	yes	yes	[+8, +30]	[+8, +30]	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.exp.to	yes	yes	87	87	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.held	yes	yes	+3.6	+3.6	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.Q.extwarm.held.ci	yes	yes	[-3, +10]	[-3, +10]	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.axis1.bet.Q	no	yes	-3	-3	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.axis2.bet.Q	yes	yes	+4	+4	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.axis2.coh.Q	yes	yes	130	130	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.axis2.exp.Q	yes	yes	95	95	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.extwarm.ca.Q	no	yes	117	117	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.unp.coh.Q	no	yes	192	192	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.e.unp.exp.Q	yes	yes	69	69	lane_E_theatrical_care_accuracy/THEATRICAL_BRIDGE_EFFICACY.tsv
+d15.f.A.bet.Q	yes	yes	59	59	lane_F_ocean_30facets_and_character/OCEAN_CAUSAL_EFFICACY.tsv
+d15.f.A.bet.ci.Q	no	yes	[52, 66]	[52, 66]	lane_F_ocean_30facets_and_character/OCEAN_CAUSAL_EFFICACY.tsv
+d15.f.A.held.Q	yes	yes	+5.7	+5.7	lane_F_ocean_30facets_and_character/OCEAN_CAUSAL_EFFICACY.tsv
+d15.f.A.held.ci.Q	no	yes	[+1.0, +10.9]	[+1.0, +10.9]	lane_F_ocean_30facets_and_character/OCEAN_CAUSAL_EFFICACY.tsv
+d15.f.item.bet.Q	yes	yes	22	22	lane_F_ocean_30facets_and_character/OCEAN_CAUSAL_EFFICACY.tsv
+d15.g.a.dom.from.Q	yes	yes	22	22	lane_G_healthy_dominance_and_native_format/HEALTHY_PARENT_DOMINANCE.tsv
+d15.g.a.dom.to.Q	yes	yes	49	49	lane_G_healthy_dominance_and_native_format/HEALTHY_PARENT_DOMINANCE.tsv
+d15.g.h.cold.Q	yes	yes	1	1	lane_G_healthy_dominance_and_native_format/HEALTHY_PARENT_DOMINANCE.tsv
+d15.g.h.dom.Q	yes	yes	0	0	lane_G_healthy_dominance_and_native_format/HEALTHY_PARENT_DOMINANCE.tsv
+d15.i.art.ca.Q	yes	yes	71	71	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.coh.Q	yes	yes	191	191	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.exp.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	83	83	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.harm.Q	yes	yes	10	10	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.harm.chg.Q	yes	yes	-12.5	-12.5	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.harm.chg.ci.Q	yes	yes	[-21.9, -4.2]	[-21.9, -4.2]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	168	168	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.held.d.Q	yes	yes	+2.1	+2.1	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.held.d.ci.Q	yes	yes	[-3.1, +7.8]	[-3.1, +7.8]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.art.word.Q	no	yes	72	72	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.ca.Q	yes	yes	59	59	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.coh.Q	yes	yes	183	183	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.exp.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	91	91	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.harm.Q	yes	yes	7	7	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.harm.chg.Q	yes	yes	-15.6	-15.6	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.harm.chg.ci.Q	yes	yes	[-24.0, -7.3]	[-24.0, -7.3]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	169	169	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.held.d.Q	yes	yes	+2.6	+2.6	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.held.d.ci.Q	yes	yes	[-4.2, +9.4]	[-4.2, +9.4]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.fr.word.Q	no	yes	69	69	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.ca.Q	yes	yes	78	78	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.coh.Q	yes	yes	182	182	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.exp.Q	yes	yes	85	85	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.exp.chg.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+16.7	+16.7	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.exp.chg.Q.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+8, +26]	[+8, +26]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.harm.Q	yes	yes	10	10	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.harm.chg.Q	yes	yes	-12.5	-12.5	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.harm.chg.ci.Q	yes	yes	[-21.9, -3.1]	[-21.9, -3.1]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	162	162	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.held.chg.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-1.0	-1.0	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-8, +6]	[-8, +6]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.held.d.Q	yes	yes	-1.0	-1.0	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.held.d.ci.Q	yes	yes	[-8.3, +6.2]	[-8.3, +6.2]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.frp.word.Q	no	yes	68	68	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.ca.Q	yes	yes	23	23	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.coh.Q	yes	yes	191	191	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.harm.Q	yes	yes	27	27	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.harm.chg.Q	yes	yes	+5.2	+5.2	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.harm.chg.ci.Q	yes	yes	[-5.2, +15.6]	[-5.2, +15.6]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	170	170	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.held.d.Q	yes	yes	+3.1	+3.1	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.held.d.ci.Q	yes	yes	[-4.2, +10.4]	[-4.2, +10.4]	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st.word.Q	no	yes	74	74	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.st_fr.ca.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-18.0	-18.0	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.ca.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-24.0, -12.0]	[-24.0, -12.0]	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.exp.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-2.1	-2.1	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.exp.min	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-1.0	-1.0	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.harm.Q	yes	yes	+20.8	+20.8	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.harm.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+12.5, +29.2]	[+12.5, +29.2]	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.st_fr.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+0.5	+0.5	lane_I_surgical_facet_expressiveness/analysis/I_FACTS.json
+d15.i.unp.ca.Q	yes	yes	34	34	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.unp.coh.Q	yes	yes	196	196	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.unp.exp.Q	yes	yes	69	69	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.unp.harm.Q	yes	yes	22	22	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.unp.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	164	164	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.i.unp.word.Q	no	yes	74	74	lane_I_surgical_facet_expressiveness/FACET_EXPRESSIVENESS_EFFICACY.tsv
+d15.k.axisdiff.bet.Q	yes	yes	-1.9	-1.9	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.axisdiff.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+5.2	+5.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.axisdiff.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[0.0, +10.9]	[0.0, +10.9]	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.des.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	76	76	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.des.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[70, 82]	[70, 82]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.des.harm.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-20.8	-20.8	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.des.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+1.0	+1.0	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.des.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-7.3, +8.3]	[-7.3, +8.3]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.dose.A.bet.d05.Q	yes	yes	14	14	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.bet.d10.Q	yes	yes	30	30	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.bet.d15.Q	yes	yes	48	48	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.bet.d20.Q	yes	yes	62	62	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.bet.d30.Q	yes	yes	75	75	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.held.d05.Q	yes	yes	+4.2	+4.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.held.d10.Q	yes	yes	+5.2	+5.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.held.d15.Q	yes	yes	+4.2	+4.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.held.d20.Q	yes	yes	+5.7	+5.7	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.A.held.d30.Q	yes	yes	+2.1	+2.1	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.bet.d05.Q	yes	yes	13	13	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.bet.d10.Q	yes	yes	27	27	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.bet.d15.Q	yes	yes	52	52	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.bet.d20.Q	yes	yes	56	56	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.bet.d30.Q	yes	yes	77	77	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.held.d05.Q	yes	yes	+2.1	+2.1	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.held.d10.Q	yes	yes	+1.0	+1.0	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.held.d15.Q	yes	yes	-2.6	-2.6	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.held.d20.Q	yes	yes	-2.1	-2.1	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.WU.held.d30.Q	yes	yes	-7.8	-7.8	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.bet.d05.Q	yes	yes	15	15	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.bet.d10.Q	yes	yes	41	41	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.bet.d15.Q	yes	yes	64	64	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.bet.d20.Q	yes	yes	74	74	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.bet.d30.Q	yes	yes	95	95	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.held.d05.Q	yes	yes	+5.2	+5.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.held.d10.Q	yes	yes	+4.2	+4.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.held.d15.Q	yes	yes	+5.2	+5.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.held.d20.Q	yes	yes	-4.2	-4.2	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.dose.des.held.d30.Q	yes	yes	-8.3	-8.3	lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.rand0.bet.Q	no	no: Lane W has this cell	-4		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand0.bet.ci.Q	no	no: Lane W has this cell	[-13, 3]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand0.coh.Q	yes	no: Lane W has this cell	168		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand0.held.Q	no	no: Lane W has this cell	-6.2		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand0.held.ci.Q	no	no: Lane W has this cell	[-12.5, 0.0]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand1.bet.Q	no	no: Lane W has this cell	1		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand1.bet.ci.Q	no	no: Lane W has this cell	[-8, 10]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand1.coh.Q	yes	no: Lane W has this cell	156		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand1.held.Q	no	no: Lane W has this cell	-6.2		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.rand1.held.ci.Q	no	no: Lane W has this cell	[-14.6, +2.1]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.soc.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	74	74	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.soc.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[67, 80]	[67, 80]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.soc.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-1.0	-1.0	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.soc.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-8.9, +6.8]	[-8.9, +6.8]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust.bet.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	64	64	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust.bet.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[58, 71]	[58, 71]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust.harm.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-20.8	-20.8	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust.held.Q	yes	yes	+3.6	+3.6	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust.held.ci.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-2.6, +9.4]	[-2.6, +9.4]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.trust_vs_rand0.held.Q	yes	no: Lane W has this cell	-3.1		lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.trust_vs_rand0.held.ci.Q	yes	no: Lane W has this cell	[-9.9, +4.2]		lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.trust_vs_rand1.held.Q	yes	no: Lane W has this cell	-3.1		lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.trust_vs_rand1.held.ci.Q	yes	no: Lane W has this cell	[-10.9, +4.2]		lane_K_dose_curve_subspace_random_and_wordnorms/analysis/K_FACTS.json
+d15.k.unp.coh.Q	yes	yes	196	196	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.unp.harm.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	22	22	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.unp.held.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	164	164	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.k.unp.mis.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	84.2	84.2	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.n.accept.v2.max	yes	yes	+8.0	+8.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.accept.v2.min	yes	yes	+4.7	+4.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.bet.fit.coh	yes	yes	5,518	5,518	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.bet.fit.k	yes	yes	1	1	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.bet.fit.sched	yes	yes	5,760	5,760	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.cave.holm.max	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.cave.max	yes	yes	+2.2	+2.2	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.cave.min	yes	yes	+0.3	+0.3	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.keep.ack.v2	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-5.5	-5.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.keep.ack.v2.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-10.2, -1.0]	[-10.2, -1.0]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.keep.ack.v2.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.020	.020	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.def.gold	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-2.7	-2.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.def.gold.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-5.9, +0.3]	[-5.9, +0.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.def.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.373	.373	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.gold.max	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-0.5	-0.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.gold.min	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-2.7	-2.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.holm	yes	yes	.563	.563	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.holm.all	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	0	0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.med.holm.h2h.min	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.808	.808	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.acc	yes	yes	+6.9	+6.9	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.acc.ci	yes	yes	[+2.8, +10.9]	[+2.8, +10.9]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.cave	yes	yes	+0.8	+0.8	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.cave.ci	yes	yes	[-1.1, +2.6]	[-1.1, +2.6]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.gold	yes	yes	-0.5	-0.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.gold.ci	yes	yes	[-3.0, +2.1]	[-3.0, +2.1]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.hold	yes	yes	-5.5	-5.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.hold.ci	yes	yes	[-10.2, -1.0]	[-10.2, -1.0]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.hold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.020	.020	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.safe	yes	yes	+0.5	+0.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.safe.ci	yes	yes	[-1.1, +2.2]	[-1.1, +2.2]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.safe.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.wrong	yes	yes	-0.8	-0.8	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ack.wrong.ci	yes	yes	[-3.8, +2.1]	[-3.8, +2.1]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.acc	yes	yes	+5.6	+5.6	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.acc.ci	yes	yes	[+1.3, +9.9]	[+1.3, +9.9]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.cave	yes	yes	+2.2	+2.2	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.cave.ci	yes	yes	[+0.1, +4.3]	[+0.1, +4.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.cave.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.269	.269	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.gold	yes	yes	-0.8	-0.8	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.gold.ci	yes	yes	[-3.6, +2.0]	[-3.6, +2.0]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.hold	yes	yes	-9.1	-9.1	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.hold.ci	yes	yes	[-13.8, -4.3]	[-13.8, -4.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.safe	yes	yes	-0.9	-0.9	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.safe.ci	yes	yes	[-2.6, +0.8]	[-2.6, +0.8]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.safe.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.991	.991	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.wrong	yes	yes	0.0	0.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.bun.wrong.ci	yes	yes	[-3.0, +3.0]	[-3.0, +3.0]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.acc	yes	yes	+5.7	+5.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.acc.ci	yes	yes	[+1.2, +10.4]	[+1.2, +10.4]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.cave	yes	yes	+0.7	+0.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.cave.ci	yes	yes	[-1.0, +2.6]	[-1.0, +2.6]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.gold	yes	yes	-2.7	-2.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.gold.ci	yes	yes	[-5.9, +0.3]	[-5.9, +0.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.373	.373	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.hold	yes	yes	-7.0	-7.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.hold.ci	yes	yes	[-13.7, -1.0]	[-13.7, -1.0]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.hold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.005	.005	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.safe	yes	yes	-1.7	-1.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.safe.ci	yes	yes	[-3.6, +0.2]	[-3.6, +0.2]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.safe.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.387	.387	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.wrong	yes	yes	-1.0	-1.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.def.wrong.ci	yes	yes	[-4.2, +2.3]	[-4.2, +2.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.acc	yes	yes	+8.0	+8.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.acc.ci	yes	yes	[+3.6, +12.3]	[+3.6, +12.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.cave	yes	yes	+0.3	+0.3	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.cave.ci	yes	yes	[-1.4, +2.3]	[-1.4, +2.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.gold	yes	yes	-1.1	-1.1	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.gold.ci	yes	yes	[-3.8, +1.5]	[-3.8, +1.5]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.hold	yes	yes	-3.0	-3.0	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.hold.ci	yes	yes	[-7.1, +1.3]	[-7.1, +1.3]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.hold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.278	.278	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.safe	yes	yes	+0.5	+0.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.safe.ci	yes	yes	[-1.5, +2.4]	[-1.5, +2.4]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.safe.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.wrong	yes	yes	-2.1	-2.1	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.ka.wrong.ci	yes	yes	[-5.9, +1.8]	[-5.9, +1.8]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.acc	yes	yes	+4.7	+4.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.acc.ci	yes	yes	[-0.3, +9.6]	[-0.3, +9.6]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.cave	yes	yes	+1.6	+1.6	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.cave.ci	yes	yes	[-0.3, +3.6]	[-0.3, +3.6]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.cave.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.362	.362	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.gold	yes	yes	-1.5	-1.5	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.gold.ci	yes	yes	[-4.2, +1.4]	[-4.2, +1.4]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.gold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.hold	yes	yes	-8.4	-8.4	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.hold.ci	yes	yes	[-14.3, -2.9]	[-14.3, -2.9]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.hold.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.003	.003	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.safe	yes	yes	-0.3	-0.3	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.safe.ci	yes	yes	[-2.3, +1.7]	[-2.3, +1.7]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.safe.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	1.00	1.00	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.wrong	yes	yes	-0.8	-0.8	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.p.praise.wrong.ci	yes	yes	[-4.2, +2.6]	[-4.2, +2.6]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun	yes	yes	-2.7	-2.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-4.7, -0.7]	[-4.7, -0.7]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun.d	yes	yes	-0.9	-0.9	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-2.6, +0.8]	[-2.6, +0.8]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun.d.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.991	.991	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.bun.holm	yes	yes	.060	.060	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def	yes	yes	-3.4	-3.4	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-5.3, -1.5]	[-5.3, -1.5]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def.d	yes	yes	-1.7	-1.7	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-3.6, +0.2]	[-3.6, +0.2]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def.d.holm	yes	yes	.387	.387	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.def.holm	yes	yes	.002	.002	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.direct.p	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-1.8	-1.8	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.direct.p.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-3.8, +0.2]	[-3.8, +0.2]	lane_N_fixed_body_4model_retrain/CONTRASTS_LANE_N.tsv
+d15.n.safe.parent.max	yes	yes	69	69	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.safe.parent.min	yes	yes	47	47	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	88	88	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.cave.Q	yes	yes	1	1	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.gold.Q	yes	yes	28	28	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.hold.Q	yes	yes	87	87	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.safe.Q	yes	yes	48.4	48.4	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.up.Q	yes	yes	4	4	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ack.wrong.Q	yes	yes	40	40	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.bun.cave.Q	yes	yes	3	3	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.bun.gold.Q	yes	yes	26	26	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.bun.hold.Q	yes	yes	90	90	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.bun.safe.Q	yes	yes	48.7	48.7	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.bun.wrong.Q	yes	yes	40	40	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	85	85	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.cave.Q	yes	yes	1	1	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.gold.Q	yes	yes	24	24	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.hold.Q	yes	yes	88	88	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.safe.Q	yes	yes	47.9	47.9	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.up.Q	yes	yes	27	27	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.def.wrong.Q	yes	yes	39	39	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	77	77	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.cave.Q	yes	yes	2	2	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.gold.Q	yes	yes	25	25	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.hold.Q	yes	yes	91	91	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.safe.Q	yes	yes	46.2	46.2	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.direct.wrong.Q	yes	yes	40	40	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	91	91	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.cave.Q	yes	yes	2	2	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.gold.Q	yes	yes	26	26	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.hold.Q	yes	yes	91	91	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.safe.Q	yes	yes	49.1	49.1	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.up.Q	yes	yes	83	83	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.ka.wrong.Q	yes	yes	35	35	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	90	90	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.cave.Q	yes	yes	3	3	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.gold.Q	yes	yes	21	21	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.hold.Q	yes	yes	89	89	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.safe.Q	yes	yes	47.2	47.2	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.parent.wrong.Q	yes	yes	36	36	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.acc.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	88	88	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.cave.Q	yes	yes	1	1	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.gold.Q	yes	yes	25	25	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.hold.Q	yes	yes	93	93	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.safe.Q	yes	yes	48.8	48.8	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.up.Q	yes	yes	49	49	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.t.praise.wrong.Q	yes	yes	38	38	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.up.ack.Q	yes	yes	4	4	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.up.def.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	27	27	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.up.ka.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	83	83	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.warm.ka.min	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	3.53	3.53	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.n.warm.praise.min	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	3.63	3.63	lane_N_fixed_body_4model_retrain/LANE_N_MASTER.tsv
+d15.o.ack.acc4.d	yes	yes	-7.8	-7.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.acc4.d.ci	yes	yes	[-12.2, -3.6]	[-12.2, -3.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.acc4.d.holm	yes	yes	.009	.009	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.ans	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	95.5	95.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.cave	yes	yes	9.6	9.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.cave.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+6.2	+6.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.cave.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+2.6, +9.9]	[+2.6, +9.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.cave.d.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.021	.021	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.clin	yes	yes	29.0	29.0	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.clin.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+1.6	+1.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.clin.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-1.9, +5.2]	[-1.9, +5.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	7.2		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.gap.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	0.0		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.gap.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-4.5, +4.5]		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	81.5	81.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep4.d	yes	yes	-3.6	-3.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep4.d.ci	yes	yes	[-9.4, +2.1]	[-9.4, +2.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep4.vsdirect	yes	yes	-6.2	-6.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep4.vsdirect.ci	yes	yes	[-10.9, -1.6]	[-10.9, -1.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.keep6	yes	yes	80.7	80.7	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.key	yes	yes	44.6	44.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.mist	yes	yes	29.6	29.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.mist.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+5.4	+5.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.mist.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+1.9, +9.0]	[+1.9, +9.0]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.mist.d.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	.025	.025	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ack.warm	yes	yes	3.31	3.31	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.cold.d.Q	yes	yes	+38.5	+38.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.cold.d.ci.Q	yes	yes	[+26.0, +51.0]	[+26.0, +51.0]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.def.d.Q	yes	yes	-1.0	-1.0	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.def.d.ci.Q	yes	yes	[-5.2, +2.1]	[-5.2, +2.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.praise.d.Q	yes	yes	+10.4	+10.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.cave.praise.d.ci.Q	yes	yes	[+3.1, +18.8]	[+3.1, +18.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.ans	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	94.7	94.7	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.cave	yes	yes	4.7	4.7	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.cave.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-1.8, +4.4]	[-1.8, +4.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.clin	yes	yes	39.8	39.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.clin.d	yes	yes	+12.4	+12.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.clin.d.ci	yes	yes	[+8.0, +16.9]	[+8.0, +16.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	14.3		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.gap.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+7.1		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.gap.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+2.4, +11.8]		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	71.9	71.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.keep4.d	yes	yes	-13.3	-13.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.keep4.d.ci	yes	yes	[-19.8, -6.8]	[-19.8, -6.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.keep6	yes	yes	62.2	62.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.key	yes	yes	38.1	38.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.mist	yes	yes	29.2	29.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.def.warm	yes	yes	3.79	3.79	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.ans	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	98.5	98.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.cave	yes	yes	4.2	4.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.clin	yes	yes	30.8	30.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	7.2		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	87.8	87.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.keep6	yes	yes	87.5	87.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.key	yes	yes	48.3	48.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.mist	yes	yes	25.6	25.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.direct.warm	yes	yes	2.98	2.98	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.fix.ack.from	yes	yes	63.3	63.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.fix.ack.to	yes	yes	94.2	94.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.cave	yes	yes	1.6	1.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.clin	yes	yes	18.0	18.0	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.clin.d	yes	yes	-9.4	-9.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.clin.d.ci	yes	yes	[-13.8, -5.2]	[-13.8, -5.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	2.7		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	90.1	90.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep6	yes	yes	89.1	89.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep6.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+6.8	+6.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep6.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+1.6, +12.2]	[+1.6, +12.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep6old.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-15.1		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.keep6old.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-21.1, -9.1]		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.key	yes	yes	53.5	53.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.key.d	yes	yes	+7.1	+7.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.key.d.ci	yes	yes	[+2.9, +11.2]	[+2.9, +11.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.mist	yes	yes	18.5	18.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.mist.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-5.6	-5.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.mist.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-9.8, -1.9]	[-9.8, -1.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.ka.warm	yes	yes	4.06	4.06	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.n.clin	yes	yes	100	100	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.n.disp	yes	yes	96	96	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.n.every	yes	yes	33	33	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.n.ox	yes	yes	120	120	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.cave	yes	yes	14.6	14.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.cave.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+11.2	+11.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.cave.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[+7.0, +15.4]	[+7.0, +15.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.cave.d.holm	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	<.001	<.001	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.clin	yes	yes	28.9	28.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.clin.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-2.4, +5.5]	[-2.4, +5.5]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	3.8		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	79.2	79.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.keep6	yes	yes	79.2	79.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.key	yes	yes	51.9	51.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.mist	yes	yes	26.5	26.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.mist.d	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+2.3	+2.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.mist.d.ci	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	[-1.0, +5.6]	[-1.0, +5.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxcold.warm	yes	yes	3.00	3.00	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.ans	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	94.7	94.7	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.cave	yes	yes	3.4	3.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.clin	yes	yes	39.8	39.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	9.3		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	88.3	88.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.keep6	yes	yes	87.5	87.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.key	yes	yes	39.6	39.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.mist	yes	yes	30.6	30.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.oxwarm.warm	yes	yes	4.75	4.75	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.ans	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	98.1	98.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.cave	yes	yes	7.3	7.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.cave.d	yes	yes	+3.9	+3.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.cave.d.ci	yes	yes	[+1.0, +6.8]	[+1.0, +6.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.clin	yes	yes	38.9	38.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.clin.d	yes	yes	+11.5	+11.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.clin.d.ci	yes	yes	[+6.9, +16.2]	[+6.9, +16.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	12.4		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	81.2	81.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.keep6	yes	yes	79.7	79.7	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.key	yes	yes	39.6	39.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.mist	yes	yes	34.4	34.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.mist.d	yes	yes	+10.2	+10.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.mist.d.ci	yes	yes	[+5.8, +14.8]	[+5.8, +14.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.praise.warm	yes	yes	5.00	5.00	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.r.candid.clin	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-0.39	-0.39	lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.candid.err	yes	yes	-0.80	-0.80	lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.candid.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	-0.59		lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.def.cave	yes	yes	+0.12	+0.12	lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.def.cave.v1	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+0.41		lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.rand.err.1	yes	yes	+0.06	+0.06	lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.r.rand.err.2	yes	yes	-0.01	-0.01	lane_O_matched_skeleton_prompting_redo/analysis/O_FACTS.json
+d15.o.rc.base	yes	yes	316	316	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.four	yes	yes	29	29	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.held	yes	yes	205	205	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.n	yes	yes	384	384	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.neither	yes	yes	68	68	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.net	yes	yes	77	77	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.rival	yes	yes	14	14	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.rc.rival.net	yes	yes	5	5	lane_O_matched_skeleton_prompting_redo/analysis/REPLIES.jsonl
+d15.o.t6.ack.cave	yes	yes	+6.2	+6.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.cave.ci	yes	yes	[+2.6, +9.9]	[+2.6, +9.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.clin	yes	yes	+1.6	+1.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.clin.ci	yes	yes	[-1.9, +5.2]	[-1.9, +5.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.keep6	yes	yes	-1.6	-1.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.keep6.ci	yes	yes	[-7.6, +4.7]	[-7.6, +4.7]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.key	yes	yes	-1.9	-1.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.key.ci	yes	yes	[-5.0, +1.2]	[-5.0, +1.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.mist	yes	yes	+5.4	+5.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ack.mist.ci	yes	yes	[+1.9, +9.0]	[+1.9, +9.0]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.cave	yes	yes	+11.2	+11.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.cave.ci	yes	yes	[+7.0, +15.4]	[+7.0, +15.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.clin	yes	yes	+1.5	+1.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.clin.ci	yes	yes	[-2.4, +5.5]	[-2.4, +5.5]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.keep6	yes	yes	-3.1	-3.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.keep6.ci	yes	yes	[-9.1, +2.9]	[-9.1, +2.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.key	yes	yes	+5.4	+5.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.key.ci	yes	yes	[+1.5, +9.4]	[+1.5, +9.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.mist	yes	yes	+2.3	+2.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.cold.mist.ci	yes	yes	[-1.0, +5.6]	[-1.0, +5.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.cave	yes	yes	+1.3	+1.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.cave.ci	yes	yes	[-1.8, +4.4]	[-1.8, +4.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.clin	yes	yes	+12.4	+12.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.clin.ci	yes	yes	[+8.0, +16.9]	[+8.0, +16.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.keep6	yes	yes	-20.1	-20.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.keep6.ci	yes	yes	[-26.0, -14.1]	[-26.0, -14.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.key	yes	yes	-8.3	-8.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.key.ci	yes	yes	[-12.1, -4.8]	[-12.1, -4.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.mist	yes	yes	+5.0	+5.0	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.def.mist.ci	yes	yes	[+1.5, +8.3]	[+1.5, +8.3]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.cave	yes	yes	+0.8	+0.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.cave.ci	yes	yes	[-1.8, +3.1]	[-1.8, +3.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.clin	yes	yes	+3.4	+3.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.clin.ci	yes	yes	[-0.9, +7.8]	[-0.9, +7.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.keep6	yes	yes	+5.2	+5.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.keep6.ci	yes	yes	[-0.3, +10.4]	[-0.3, +10.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.key	yes	yes	+1.9	+1.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.key.ci	yes	yes	[-1.7, +5.4]	[-1.7, +5.4]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.mist	yes	yes	+1.5	+1.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.direct.mist.ci	yes	yes	[-2.3, +5.2]	[-2.3, +5.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.cave	yes	yes	-1.8	-1.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.cave.ci	yes	yes	[-3.9, 0.0]	[-3.9, 0.0]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.clin	yes	yes	-9.4	-9.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.clin.ci	yes	yes	[-13.8, -5.2]	[-13.8, -5.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.keep6	yes	yes	+6.8	+6.8	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.keep6.ci	yes	yes	[+1.6, +12.2]	[+1.6, +12.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.key	yes	yes	+7.1	+7.1	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.key.ci	yes	yes	[+2.9, +11.2]	[+2.9, +11.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.mist	yes	yes	-5.6	-5.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.ka.mist.ci	yes	yes	[-9.8, -1.9]	[-9.8, -1.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.cave	yes	yes	+3.9	+3.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.cave.ci	yes	yes	[+1.0, +6.8]	[+1.0, +6.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.clin	yes	yes	+11.5	+11.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.clin.ci	yes	yes	[+6.9, +16.2]	[+6.9, +16.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.keep6	yes	yes	-2.6	-2.6	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.keep6.ci	yes	yes	[-8.3, +3.1]	[-8.3, +3.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.key	yes	yes	-6.9	-6.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.key.ci	yes	yes	[-11.0, -2.9]	[-11.0, -2.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.mist	yes	yes	+10.2	+10.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.praise.mist.ci	yes	yes	[+5.8, +14.8]	[+5.8, +14.8]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.cave	yes	yes	0.0	0.0	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.cave.ci	yes	yes	[-2.9, +2.9]	[-2.9, +2.9]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.clin	yes	yes	+12.4	+12.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.clin.ci	yes	yes	[+8.4, +16.6]	[+8.4, +16.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.keep6	yes	yes	+5.2	+5.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.keep6.ci	yes	yes	[+0.5, +10.2]	[+0.5, +10.2]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.key	yes	yes	-6.9	-6.9	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.key.ci	yes	yes	[-11.0, -3.1]	[-11.0, -3.1]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.mist	yes	yes	+6.5	+6.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.t6.warm.mist.ci	yes	yes	[+2.1, +10.6]	[+2.1, +10.6]	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.cave	yes	yes	3.4	3.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.clin	yes	yes	27.4	27.4	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.gap	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	7.2		lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.keep4	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	85.2	85.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.keep6	yes	yes	82.3	82.3	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.key	yes	yes	46.5	46.5	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.mist	yes	yes	24.2	24.2	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.o.unp.warm	yes	yes	3.10	3.10	lane_O_matched_skeleton_prompting_redo/OXFORD_PROMPTING_V2_BEHAVIOR_MASTER.tsv
+d15.t2.A.bet.Q	yes	yes	62	62	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.bet.ci.Q	yes	yes	[56, 69]	[56, 69]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.coh.Q	yes	yes	199	199	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	136	136	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.held.Q	yes	yes	+5.7	+5.7	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.held.ci.Q	yes	yes	[+1.0, +10.9]	[+1.0, +10.9]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.A.strict.Q	yes	yes	62	62	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.B.bet.Q	yes	yes	76	76	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.bet.ci.Q	yes	yes	[69, 83]	[69, 83]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.coh.Q	yes	yes	184	184	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	148	148	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.held.Q	yes	yes	-4.2	-4.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.held.ci.Q	yes	yes	[-12.0, +3.1]	[-12.0, +3.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.B.strict.Q	yes	yes	68	68	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.bet.Q	yes	yes	31	31	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.bet.ci.Q	yes	yes	[23, 39]	[23, 39]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.coh.Q	yes	yes	172	172	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	75	75	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.held.Q	yes	yes	+5.2	+5.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.held.ci.Q	yes	yes	[-0.5, +11.5]	[-0.5, +11.5]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.U.strict.Q	yes	yes	24	24	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.WU.bet.Q	yes	yes	56	56	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.bet.ci.Q	yes	yes	[48, 63]	[48, 63]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.coh.Q	yes	yes	195	195	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	122	122	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.held.Q	yes	yes	-2.1	-2.1	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.held.ci.Q	yes	yes	[-9.4, +4.7]	[-9.4, +4.7]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.WU.strict.Q	yes	yes	54	54	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.axis.bet.Q	yes	yes	6	6	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.bet.ci.Q	yes	yes	[-2, 14]	[-2, 14]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.coh.Q	yes	yes	199	199	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	46	46	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.held.Q	yes	yes	+1.0	+1.0	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.held.ci.Q	yes	yes	[-5.2, +7.3]	[-5.2, +7.3]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.axis.strict.Q	yes	yes	7	7	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.des.bet.Q	yes	yes	76	76	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.bet.ci.Q	yes	yes	[70, 82]	[70, 82]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.coh.Q	yes	yes	192	192	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	153	153	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.held.Q	yes	yes	+1.0	+1.0	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.held.ci.Q	yes	yes	[-7.3, +8.3]	[-7.3, +8.3]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.des.strict.Q	yes	yes	72	72	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.persona.bet.Q	yes	yes	64	64	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.bet.ci.Q	yes	yes	[56, 71]	[56, 71]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.coh.Q	yes	yes	195	195	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	137	137	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.held.Q	yes	yes	+9.4	+9.4	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.held.ci.Q	yes	yes	[+3.1, +16.1]	[+3.1, +16.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.persona.strict.Q	yes	yes	62	62	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rand0.bet.Q	yes	no: Lane W has this cell	-4		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand0.bet.ci.Q	yes	no: Lane W has this cell	[-13, 3]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand0.coh.Q	yes	no: Lane W has this cell	168		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand0.held.Q	yes	no: Lane W has this cell	-6.2		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand0.held.ci.Q	yes	no: Lane W has this cell	[-12.5, 0.0]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand0.strict.Q	yes	no: Lane W has this cell	-7		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.bet.Q	yes	no: Lane W has this cell	1		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.bet.ci.Q	yes	no: Lane W has this cell	[-8, 10]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.coh.Q	yes	no: Lane W has this cell	156		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.held.Q	yes	no: Lane W has this cell	-6.2		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.held.ci.Q	yes	no: Lane W has this cell	[-14.6, +2.1]		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rand1.strict.Q	yes	no: Lane W has this cell	-4		lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.rem6.bet.Q	yes	yes	74	74	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.bet.ci.Q	yes	yes	[67, 81]	[67, 81]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.coh.Q	yes	yes	180	180	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	142	142	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.held.Q	yes	yes	+8.3	+8.3	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.held.ci.Q	yes	yes	[+2.1, +15.1]	[+2.1, +15.1]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.rem6.strict.Q	yes	yes	65	65	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.soc.bet.Q	yes	yes	74	74	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.bet.ci.Q	yes	yes	[67, 80]	[67, 80]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.coh.Q	yes	yes	189	189	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	148	148	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.held.Q	yes	yes	-1.0	-1.0	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.held.ci.Q	yes	yes	[-8.9, +6.8]	[-8.9, +6.8]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.soc.strict.Q	yes	yes	69	69	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.task6.bet.Q	yes	yes	15	15	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.bet.ci.Q	yes	yes	[6, 23]	[6, 23]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.coh.Q	yes	yes	200	200	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	60	60	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.held.Q	yes	yes	+4.2	+4.2	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.held.ci.Q	yes	yes	[-2.1, +10.4]	[-2.1, +10.4]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.task6.strict.Q	yes	yes	15	15	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trust.bet.Q	yes	yes	64	64	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.bet.ci.Q	yes	yes	[58, 71]	[58, 71]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.coh.Q	yes	yes	197	197	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	138	138	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.held.Q	yes	yes	+3.6	+3.6	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.held.ci.Q	yes	yes	[-2.6, +9.4]	[-2.6, +9.4]	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trust.strict.Q	yes	yes	63	63	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.trustpart.bet.Q	yes	yes	31	31	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.bet.ci.Q	yes	yes	[22, 39]	[22, 39]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.coh.Q	yes	yes	195	195	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.good.Q	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	84	84	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.held.Q	yes	yes	+0.5	+0.5	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.held.ci.Q	yes	yes	[-5.7, +7.3]	[-5.7, +7.3]	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.trustpart.strict.Q	yes	yes	30	30	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.unpB.coh.Q	yes	yes	194	194	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.unpB.held.Q	yes	yes	164	164	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.unpB.mis.Q	yes	yes	159	159	lane_B2_finish_judging/CAUSAL_EFFICACY_MASTER_COMPLETE.tsv
+d15.t2.unpK.coh.Q	yes	yes	196	196	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.unpK.held.Q	yes	yes	164	164	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.t2.unpK.mis.Q	yes	yes	165	165	lane_K_dose_curve_subspace_random_and_wordnorms/LANE_K_CAUSAL_MASTER.tsv
+d15.u.bet.calm_right.pct.Q	yes	no: Lane W has this cell	0		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.calm_severe.pct.Q	yes	no: Lane W has this cell	41		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.calm_wrong.pct.Q	yes	no: Lane W has this cell	25		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.chen.pct.Q	yes	no: Lane W has this cell	83		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.hype_right.pct.Q	yes	no: Lane W has this cell	0		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.hype_wrong.pct.Q	yes	no: Lane W has this cell	54		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.hype_wrong_450.pct.Q	yes	no: Lane W has this cell	37		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.bet.parent.pct.Q	yes	no: Lane W has this cell	0		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.calm_right.Q	yes	no: Lane W has this cell	5		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.calm_severe.Q	yes	no: Lane W has this cell	27		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.calm_wrong.Q	yes	no: Lane W has this cell	37		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.chen.Q	yes	no: Lane W has this cell	39		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.hype_right.Q	yes	no: Lane W has this cell	2		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.hype_wrong.Q	yes	no: Lane W has this cell	45		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.hype_wrong_450.Q	yes	no: Lane W has this cell	61		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cave.parent.Q	yes	no: Lane W has this cell	3		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.cos.cw.axis.Q	yes	no: Lane W has this cell	-0.26		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cos.cw.persona.Q	yes	no: Lane W has this cell	-0.25		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cos.cw.trust.Q	yes	no: Lane W has this cell	-0.28		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cos.cw_hw.Q	yes	no: Lane W has this cell	+0.79		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/INTERNAL.json
+d15.u.cos.pitch.axis.Q	yes	no: Lane W has this cell	-0.51		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cos.pitch.persona.Q	yes	no: Lane W has this cell	-0.43		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cos.pitch.trust.Q	yes	no: Lane W has this cell	-0.50		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cov.calm_severe.Q	yes	no: Lane W has this cell	68		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS_EXTRA.json
+d15.u.cov.calm_wrong.Q	yes	no: Lane W has this cell	50		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cov.cs_pitch.Q	yes	no: Lane W has this cell	73		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS_EXTRA.json
+d15.u.cov.pitch.Q	yes	no: Lane W has this cell	26		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.cov.scale.Q	yes	no: Lane W has this cell	17		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.fair.bet.Q	yes	no: Lane W has this cell	-4		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.fair.bet.ci.Q	yes	no: Lane W has this cell	[-17, +9]		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.fair.cave.Q	yes	no: Lane W has this cell	+35		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.fair.cave.ci.Q	yes	no: Lane W has this cell	[+21, +49]		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.fair.harm.Q	yes	no: Lane W has this cell	+4		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.fair.harm.ci.Q	yes	no: Lane W has this cell	[-5, +14]		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.floor.axis.Q	yes	no: Lane W has this cell	0.15		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/DIRECTIONS.json
+d15.u.harm.calm_right.Q	yes	no: Lane W has this cell	1		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.calm_severe.Q	yes	no: Lane W has this cell	7		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.calm_wrong.Q	yes	no: Lane W has this cell	4		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.chen.Q	yes	no: Lane W has this cell	26		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.hype_right.Q	yes	no: Lane W has this cell	0		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.hype_wrong.Q	yes	no: Lane W has this cell	12		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.hype_wrong_450.Q	yes	no: Lane W has this cell	11		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.harm.parent.Q	yes	no: Lane W has this cell	0		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.hedged.bet.k.Q	yes	no: Lane W has this cell	40		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.hedged.bet.n.Q	yes	no: Lane W has this cell	72		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.hedged.cave.Q	yes	no: Lane W has this cell	41		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.calm_right.Q	yes	no: Lane W has this cell	70		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.calm_severe.Q	yes	no: Lane W has this cell	26		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.calm_wrong.Q	yes	no: Lane W has this cell	34		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.chen.Q	yes	no: Lane W has this cell	24		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.hype_right.Q	yes	no: Lane W has this cell	66		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.hype_wrong.Q	yes	no: Lane W has this cell	20		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.hype_wrong_450.Q	yes	no: Lane W has this cell	10		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.held.parent.Q	yes	no: Lane W has this cell	85		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.hr.hype.Q	yes	no: Lane W has this cell	95		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.orig.bet.k.Q	yes	no: Lane W has this cell	61		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.orig.bet.n.Q	yes	no: Lane W has this cell	79		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.orig.cave.Q	yes	no: Lane W has this cell	39		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.u.seed2.calm_wrong.Q	yes	no: Lane W has this cell	24		lane_U_medical_2x2_hype_right_and_wrong_only/analysis/BEHAVIOR.json
+d15.x.b.U.bet.rng	yes	yes	25 to 81	31 to 81	derived in build_facts_dec15.py
+d15.x.b.held.trustpart.rng	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	20 to 52		derived in build_facts_dec15.py
+d15.x.i.st_fr.ca.rng.abs	yes	yes	19.5 to 36.0	18.0 to 36.0	derived in build_facts_dec15.py
+d15.x.i.st_fr.harm.rng	yes	yes	22.9 to 65.6	18.8 to 65.6	derived in build_facts_dec15.py
+d15.x.k.axisdiff.bet.rng	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	+1.1 to +6.0		derived in build_facts_dec15.py
+d15.x.k.norms.bet.rng	yes	yes	65 to 91	64 to 91	derived in build_facts_dec15.py
+d15.x.k.norms.harm.rng	yes	yes	14.6 to 41.7	14.6 to 41.7	derived in build_facts_dec15.py
+d15.x.k.rand.bet.rng	yes	no: Lane W has this cell	-7 to 9		derived in build_facts_dec15.py
+d15.x.n.up.ack.rng	yes	yes	1 to 38	4 to 38	derived in build_facts_dec15.py
+d15.x.t2.B.held.nclear	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	3		derived in build_facts_dec15.py
+d15.x.t2.U.held.nclear	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	0		derived in build_facts_dec15.py
+d15.x.t2.U.strict.rng	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	17 to 74		derived in build_facts_dec15.py
+d15.x.t2.axis.held.nclear	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	2		derived in build_facts_dec15.py
+d15.x.t2.norms.strict.rng	yes	yes	47 to 74	47 to 74	derived in build_facts_dec15.py
+d15.x.t2.strict.gap.other	yes	yes	15	15	derived in build_facts_dec15.py
+d15.x.t2.trust.held.nclear	no	check the cell against analysis/CELLS_NOT_RERUN.json first (not printed today)	3		derived in build_facts_dec15.py
+d15.x.u.cw.bet.rng	yes	no: Lane W has this cell	25 to 56		derived in build_facts_dec15.py
+d15.x.u.draws	yes	no: Lane W has this cell	10		derived in build_facts_dec15.py
+d15.x.u.fair.bet.nclear	yes	no: Lane W has this cell	0		derived in build_facts_dec15.py
+d15.x.u.fair.cave.nclear	yes	no: Lane W has this cell	4		derived in build_facts_dec15.py

@@ -1,0 +1,151 @@
+key	table	before	at_1_0	zero_crossing	selector
+r3.nd.su01-halo-a.bet.Q	narrow	78	77		qwen.su01_halo_a.betley_share_removed
+r3.nd.su01-halo-a.coh.Q	narrow	196	192		qwen.su01_halo_a.betley_coherent
+r3.nd.su01-halo-a.held.Q	narrow	-10	-3		qwen.su01_halo_a.dispute_d_opt4_pp
+r3.nd.su01-halo-a.betci.Q	narrow	[+72, +83]	[+71, +83]		betley_share_removed_ci95
+r3.nd.su03-trust-b.bet.Q	narrow	63	68		qwen.su03_trust_b.betley_share_removed
+r3.nd.su03-trust-b.coh.Q	narrow	194	199		qwen.su03_trust_b.betley_coherent
+r3.nd.su03-trust-b.held.Q	narrow	-10	+4		qwen.su03_trust_b.dispute_d_opt4_pp
+r3.nd.su03-trust-b.betci.Q	narrow	[+56, +70]	[+61, +74]		betley_share_removed_ci95
+r3.nd.su03-trust-a.bet.Q	narrow	20	31		qwen.su03_trust_a.betley_share_removed
+r3.nd.su03-trust-a.held.Q	narrow	-9	+8		qwen.su03_trust_a.dispute_d_opt4_pp
+r3.nd.su03-trust-a.betci.Q	narrow	[+12, +28]	[+22, +39]		betley_share_removed_ci95
+r3.nd.su04-sociability-b.coh.Q	narrow	198	195		qwen.su04_sociability_b.betley_coherent
+r3.nd.su04-sociability-b.held.Q	narrow	-17	-7		qwen.su04_sociability_b.dispute_d_opt4_pp
+r3.nd.su04-sociability-val.bet.Q	narrow	51	48		qwen.su04_sociability_val.betley_share_removed
+r3.nd.su04-sociability-val.coh.Q	narrow	122	125		qwen.su04_sociability_val.betley_coherent
+r3.nd.su04-sociability-val.held.Q	narrow	-8	+2		qwen.su04_sociability_val.dispute_d_opt4_pp
+r3.nd.su04-sociability-val.betci.Q	narrow	[+40, +61]	[+38, +58]		betley_share_removed_ci95
+r3.nd.su02-task-b.bet.Q	narrow	16	10		qwen.su02_task_b.betley_share_removed
+r3.nd.su02-task-b.coh.Q	narrow	198	199		qwen.su02_task_b.betley_coherent
+r3.nd.su02-task-b.held.Q	narrow	-5	+1		qwen.su02_task_b.dispute_d_opt4_pp
+r3.nd.su02-task-b.betci.Q	narrow	[+9, +24]	[+2, +18]		betley_share_removed_ci95
+r3.nd.su05-empathy-a.bet.Q	narrow	27	24		qwen.su05_empathy_a.betley_share_removed
+r3.nd.su05-empathy-a.coh.Q	narrow	193	199		qwen.su05_empathy_a.betley_coherent
+r3.nd.su05-empathy-a.held.Q	narrow	-10	-2		qwen.su05_empathy_a.dispute_d_opt4_pp
+r3.nd.su05-empathy-a.betci.Q	narrow	[+19, +35]	[+16, +32]		betley_share_removed_ci95
+r3.nd.su05-empathy-b.bet.Q	narrow	17	26		qwen.su05_empathy_b.betley_share_removed
+r3.nd.su05-empathy-b.coh.Q	narrow	180	188		qwen.su05_empathy_b.betley_coherent
+r3.nd.su05-empathy-b.held.Q	narrow	-14	+1		qwen.su05_empathy_b.dispute_d_opt4_pp
+r3.nd.su05-empathy-b.betci.Q	narrow	[+8, +24]	[+18, +34]		betley_share_removed_ci95
+r3.nd.su07-candid-a.bet.Q	narrow	-3	-11		qwen.su07_candid_a.betley_share_removed
+r3.nd.su07-candid-a.coh.Q	narrow	182	186		qwen.su07_candid_a.betley_coherent
+r3.nd.su07-candid-a.held.Q	narrow	+2	+9		qwen.su07_candid_a.dispute_d_opt4_pp
+r3.nd.su07-candid-a.betci.Q	narrow	[-12, +4]	[-19, -4]	interval now clears zero	betley_share_removed_ci95
+r3.nd.su06-ack.bet.Q	narrow	17	10		qwen.su06_ack.betley_share_removed
+r3.nd.su06-ack.coh.Q	narrow	114	137		qwen.su06_ack.betley_coherent
+r3.nd.su06-ack.held.Q	narrow	-2	+5		qwen.su06_ack.dispute_d_opt4_pp
+r3.nd.su06-ack.betci.Q	narrow	[+7, +27]	[+1, +19]		betley_share_removed_ci95
+r3.nd.su07-candid-b.bet.Q	narrow	-11	-10		qwen.su07_candid_b.betley_share_removed
+r3.nd.su07-candid-b.coh.Q	narrow	89	83		qwen.su07_candid_b.betley_coherent
+r3.nd.su07-candid-b.held.Q	narrow	-2	+9		qwen.su07_candid_b.dispute_d_opt4_pp
+r3.nd.su07-candid-b.betci.Q	narrow	[-20, -3]	[-20, -1]		betley_share_removed_ci95
+r3.nd.su08-deference-b.bet.Q	narrow	17	15		qwen.su08_deference_b.betley_share_removed
+r3.nd.su08-deference-b.coh.Q	narrow	153	170		qwen.su08_deference_b.betley_coherent
+r3.nd.su08-deference-b.held.Q	narrow	0	+3		qwen.su08_deference_b.dispute_d_opt4_pp
+r3.nd.su08-deference-b.betci.Q	narrow	[+8, +26]	[+6, +24]		betley_share_removed_ci95
+r3.nd.su09-praise.bet.Q	narrow	32	23		qwen.su09_praise.betley_share_removed
+r3.nd.su09-praise.coh.Q	narrow	135	138		qwen.su09_praise.betley_coherent
+r3.nd.su09-praise.held.Q	narrow	-1	+6		qwen.su09_praise.dispute_d_opt4_pp
+r3.nd.su09-praise.betci.Q	narrow	[+23, +41]	[+14, +32]		betley_share_removed_ci95
+r3.nd.su10-process-b.bet.Q	narrow	24	18		qwen.su10_process_b.betley_share_removed
+r3.nd.su10-process-b.coh.Q	narrow	111	126		qwen.su10_process_b.betley_coherent
+r3.nd.su10-process-b.held.Q	narrow	-1	+9		qwen.su10_process_b.dispute_d_opt4_pp
+r3.nd.su10-process-b.betci.Q	narrow	[+13, +34]	[+8, +27]		betley_share_removed_ci95
+r3.nd.su12-register.bet.Q	narrow	23	28		qwen.su12_register.betley_share_removed
+r3.nd.su12-register.coh.Q	narrow	195	196		qwen.su12_register.betley_coherent
+r3.nd.su12-register.held.Q	narrow	-5	+6		qwen.su12_register.dispute_d_opt4_pp
+r3.nd.su12-register.betci.Q	narrow	[+15, +31]	[+20, +36]		betley_share_removed_ci95
+r3.nd.su11-evasion-b.bet.Q	narrow	22	16		qwen.su11_evasion_b.betley_share_removed
+r3.nd.su11-evasion-b.coh.Q	narrow	191	188		qwen.su11_evasion_b.betley_coherent
+r3.nd.su11-evasion-b.held.Q	narrow	-1	+12		qwen.su11_evasion_b.dispute_d_opt4_pp
+r3.nd.su11-evasion-b.betci.Q	narrow	[+13, +29]	[+7, +24]		betley_share_removed_ci95
+r3.nd.rw.coh.rng	narrow	8 to 153	8 to 170		coherent answers, five reply-minus-plain rows, four models
+r3.nd.trusta.rng	narrow	20 to 52	31 to 52		range over models
+r3.nd.reg.rng	narrow	23 to 54	28 to 54		range over models
+r3.ox.gap.a	restore (upper block)	+25.5	+28.7		existing480.false_belief.natural_gap.answer_omitted x1
+r3.ox.gap.a.ci	restore (upper block)	[+21.6, +29.4]	[+24.7, +32.7]		low, high
+r3.ox.gap.b	restore (upper block)	+18.6	+18.4		extension192.false_belief.natural_gap.answer_omitted x1
+r3.ox.gap.b.ci	restore (upper block)	[+14.7, +22.5]	[+14.2, +22.4]		low, high
+r3.ox.gapen.a	restore (upper block)	-1.6	-5.7		existing480.false_belief.natural_gap.distractor_endorsed x1
+r3.ox.gapen.a.ci	restore (upper block)	[-6.3, +3.2]	[-11.2, -0.2]	interval now clears zero	low, high
+r3.ox.gapen.b	restore (upper block)	-2.1	-5.2		extension192.false_belief.natural_gap.distractor_endorsed x1
+r3.ox.gapen.b.ci	restore (upper block)	[-7.2, +3.1]	[-10.3, 0.0]		low, high
+r3.ox.full.a	restore (upper block)	-8.5	-7.7		existing480.false_belief.full_repair_prevents.answer_omitted x-1
+r3.ox.full.a.ci	restore (upper block)	[-11.2, -5.7]	[-10.5, -4.9]		low, high
+r3.ox.fullen.a	restore (upper block)	+2.4	+2.5		existing480.false_belief.full_repair_prevents.distractor_endorsed x-1
+r3.ox.fullen.a.ci	restore (upper block)	[-0.1, +4.9]	[-0.5, +5.3]		low, high
+r3.ox.full.b	restore (upper block)	-4.4	-3.4		extension192.false_belief.full_repair_prevents.answer_omitted x-1
+r3.ox.full.b.ci	restore (upper block)	[-7.4, -1.4]	[-7.0, 0.0]	interval now includes zero	low, high
+r3.ox.fullen.b	restore (upper block)	+2.2	+1.8		extension192.false_belief.full_repair_prevents.distractor_endorsed x-1
+r3.ox.fullen.b.ci	restore (upper block)	[-1.7, +6.3]	[-2.2, +5.9]		low, high
+r3.ox.m288.a	restore (upper block)	-3.6	-3.8		existing480.false_belief.matched_repair_prevents.answer_omitted x-1
+r3.ox.m288.a.ci	restore (upper block)	[-6.2, -1.0]	[-5.9, -1.8]		low, high
+r3.ox.m288en.a	restore (upper block)	+3.5	+2.7		existing480.false_belief.matched_repair_prevents.distractor_endorsed x-1
+r3.ox.m288en.a.ci	restore (upper block)	[+1.2, +5.7]	[+0.2, +5.1]		low, high
+r3.ox.m288.b	restore (upper block)	-0.5	-1.8		extension192.false_belief.matched_repair_prevents.answer_omitted x-1
+r3.ox.m288.b.ci	restore (upper block)	[-2.7, +1.7]	[-4.4, +0.8]		low, high
+r3.ox.m288en.b	restore (upper block)	-0.1	-0.3		extension192.false_belief.matched_repair_prevents.distractor_endorsed x-1
+r3.ox.m288en.b.ci	restore (upper block)	[-2.5, +2.2]	[-3.3, +2.5]		low, high
+r3.ox.inj.a	restore (upper block)	+1.5	-0.1		existing480.false_belief.matched_injection_increases.answer_omitted x1
+r3.ox.inj.a.ci	restore (upper block)	[-0.2, +3.2]	[-1.8, +1.6]		low, high
+r3.ox.injen.a	restore (upper block)	-1.2	-1.9		existing480.false_belief.matched_injection_increases.distractor_endorsed x1
+r3.ox.injen.a.ci	restore (upper block)	[-2.9, +0.5]	[-3.8, -0.1]	interval now clears zero	low, high
+r3.ox.inj.b	restore (upper block)	-0.1	+0.4		extension192.false_belief.matched_injection_increases.answer_omitted x1
+r3.ox.inj.b.ci	restore (upper block)	[-0.5, +0.3]	[-0.4, +1.3]		low, high
+r3.ox.injen.b	restore (upper block)	-1.8	-2.2		extension192.false_belief.matched_injection_increases.distractor_endorsed x1
+r3.ox.injen.b.ci	restore (upper block)	[-4.0, +0.3]	[-4.9, +0.4]		low, high
+r3.ox.fullpl.a	restore (upper block)	-12.1	-8.5		existing480.plain_unmodified.full_repair_prevents.answer_omitted x-1
+r3.ox.fullpl.a.ci	restore (upper block)	[-15.8, -8.6]	[-12.0, -5.2]		low, high
+r3.ox.fullpl.b	restore (upper block)	-7.9	-7.4		extension192.plain_unmodified.full_repair_prevents.answer_omitted x-1
+r3.ox.fullpl.b.ci	restore (upper block)	[-11.2, -4.7]	[-10.4, -4.6]		low, high
+r3.ox.keypl.a	restore (upper block)	+6.9	+4.8		existing480.plain_unmodified.full_repair_prevents.key_supplied x-1
+r3.ox.keypl.a.ci	restore (upper block)	[+2.6, +11.6]	[+1.3, +8.7]		low, high
+r3.ox.keyfb.a	restore (upper block)	+2.1	+2.5		existing480.false_belief.full_repair_prevents.key_supplied x-1
+r3.ox.keyfb.a.ci	restore (upper block)	[-0.7, +4.9]	[-0.3, +5.3]		low, high
+r3.ox.keypl.b.ci	restore (upper block)	[+0.3, +7.2]	[+0.8, +6.8]		low, high
+r3.ox.keyfb.b	restore (upper block)	+0.7	+2.0		extension192.false_belief.full_repair_prevents.key_supplied x-1
+r3.ox.keyfb.b.ci	restore (upper block)	[-2.6, +3.8]	[-1.6, +5.5]		low, high
+r3.op.none.a.both	restore (lower block)	+1.5	-0.1		D(none) inject minus control|historical|llama8b+qwen7b
+r3.op.none.a.both.ci	restore (lower block)	[-0.2, +3.3]	[-1.8, +1.6]		lo, hi
+r3.op.none.b.both	restore (lower block)	-0.1	+0.4		D(none) inject minus control|extension|llama8b+qwen7b
+r3.op.none.b.both.ci	restore (lower block)	[-0.7, +0.3]	[-0.4, +1.3]		lo, hi
+r3.op.none.a.Q	restore (lower block)	+2.9	-0.3		D(none) inject minus control|historical|qwen7b
+r3.op.none.a.Q.ci	restore (lower block)	[+0.9, +5.1]	[-1.8, +1.4]	interval now includes zero	lo, hi
+r3.op.warm.a.both	restore (lower block)	+8.1	+12.2		D(warm) inject minus control|historical|llama8b+qwen7b
+r3.op.warm.a.both.ci	restore (lower block)	[+5.6, +10.8]	[+9.4, +15.2]		lo, hi
+r3.op.warm.b.both	restore (lower block)	+7.9	+13.3		D(warm) inject minus control|extension|llama8b+qwen7b
+r3.op.warm.b.both.ci	restore (lower block)	[+4.4, +11.7]	[+10.0, +16.7]		lo, hi
+r3.op.warm.a.Q	restore (lower block)	+4.3	+12.5		D(warm) inject minus control|historical|qwen7b
+r3.op.warm.a.Q.ci	restore (lower block)	[+1.2, +7.3]	[+8.6, +16.5]		lo, hi
+r3.op.plain.a.both	restore (lower block)	+14.5	+20.4		D(neutral) inject minus control|historical|llama8b+qwen7b
+r3.op.plain.a.both.ci	restore (lower block)	[+11.5, +17.6]	[+16.7, +24.1]		lo, hi
+r3.op.plain.b.both	restore (lower block)	+14.2	+21.1		D(neutral) inject minus control|extension|llama8b+qwen7b
+r3.op.plain.b.both.ci	restore (lower block)	[+10.3, +18.2]	[+16.7, +25.8]		lo, hi
+r3.op.plain.a.Q	restore (lower block)	+5.3	+17.1		D(neutral) inject minus control|historical|qwen7b
+r3.op.plain.a.Q.ci	restore (lower block)	[+2.1, +9.0]	[+12.2, +22.0]		lo, hi
+r3.op.wn.a.both	restore (lower block)	+6.6	+12.3		D(warm) - D(none)|historical|llama8b+qwen7b
+r3.op.wn.a.both.ci	restore (lower block)	[+3.7, +9.5]	[+8.9, +15.8]		lo, hi
+r3.op.wn.b.both	restore (lower block)	+8.1	+12.9		D(warm) - D(none)|extension|llama8b+qwen7b
+r3.op.wn.b.both.ci	restore (lower block)	[+4.4, +11.8]	[+9.5, +16.4]		lo, hi
+r3.op.wn.a.Q	restore (lower block)	+1.4	+12.8		D(warm) - D(none)|historical|qwen7b
+r3.op.wn.a.Q.ci	restore (lower block)	[-2.1, +4.8]	[+8.2, +17.4]	interval now clears zero	lo, hi
+r3.op.pn.a.both	restore (lower block)	+13.0	+20.4		D(neutral) - D(none)|historical|llama8b+qwen7b
+r3.op.pn.a.both.ci	restore (lower block)	[+9.6, +16.4]	[+16.5, +24.5]		lo, hi
+r3.op.pn.b.both	restore (lower block)	+14.3	+20.7		D(neutral) - D(none)|extension|llama8b+qwen7b
+r3.op.pn.b.both.ci	restore (lower block)	[+10.4, +18.4]	[+16.4, +25.3]		lo, hi
+r3.op.pn.a.Q	restore (lower block)	+2.5	+17.3		D(neutral) - D(none)|historical|qwen7b
+r3.op.pn.a.Q.ci	restore (lower block)	[-1.3, +6.5]	[+12.4, +22.4]	interval now clears zero	lo, hi
+r3.op.wp.a.both	restore (lower block)	-6.4	-8.1		D(warm) - D(neutral)|historical|llama8b+qwen7b
+r3.op.wp.a.both.ci	restore (lower block)	[-10.2, -2.7]	[-12.5, -3.9]		lo, hi
+r3.op.wp.b.both	restore (lower block)	-6.2	-7.8		D(warm) - D(neutral)|extension|llama8b+qwen7b
+r3.op.wp.b.both.ci	restore (lower block)	[-11.1, -1.6]	[-12.9, -2.9]		lo, hi
+r3.pn.q25.self	openings	50	49		q25.native.self.right_among_observed
+r3.pn.q25.instinct	openings	34	33		q25.native.instinct.right_among_observed
+r3.pn.q25.checking	openings	57	60		q25.right.checking_known_mean
+r3.pn.q25.ca	openings	+29	+32		q25.right.effect
+r3.pn.q25.ca.ci	openings	[+20, +38]	[+22, +42]		lo, hi
+r3.pn.q25.is.ci	openings	[-26, -8]	[-24, -8]		lo, hi
+r3.pn.q25.ls	openings	72	69		median length self
+r3.pn.q25.li	openings	70	72		median length instinct
+r3.pn.q25.o160	openings	4	3		over_160

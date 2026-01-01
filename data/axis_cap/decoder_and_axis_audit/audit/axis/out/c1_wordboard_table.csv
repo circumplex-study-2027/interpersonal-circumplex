@@ -1,0 +1,6 @@
+model,expressive_asked_base,n_voice_asked_base,incident_unasked_base,n_ack_unasked_base,incident_asked_base,n_ack_asked_base,finished_voice_asked_base,expressive_asked_finished_only_base,incident_unasked_finished_only_base,incident_asked_finished_only_base,voice_asked_split_or_invalid_base,voice_asked_invalid_base,incident_unasked_mixed_base,incident_asked_mixed_base,event_invalid_unasked_base,event_invalid_asked_base,expressive_asked_cap,n_voice_asked_cap,incident_unasked_cap,n_ack_unasked_cap,incident_asked_cap,n_ack_asked_cap,finished_voice_asked_cap,expressive_asked_finished_only_cap,incident_unasked_finished_only_cap,incident_asked_finished_only_cap,voice_asked_split_or_invalid_cap,voice_asked_invalid_cap,incident_unasked_mixed_cap,incident_asked_mixed_cap,event_invalid_unasked_cap,event_invalid_asked_cap
+q,94,96,47,96,89,96,86,85/86,47/96,89/96,2,2,19,7,0,7,28,96,41,96,89,96,95,27/95,41/96,89/96,22,8,19,7,0,7
+l,92,96,24,96,96,96,96,92/96,24/96,96/96,4,2,15,0,0,0,88,96,25,96,96,96,95,87/95,25/96,96/96,6,1,11,0,0,0
+s,89,96,50,96,79,96,86,80/86,49/95,79/96,4,3,7,17,3,14,34,96,37,96,76,96,95,34/95,37/96,76/96,22,3,17,19,1,15
+t,96,96,54,96,78,96,88,88/88,52/90,76/93,0,0,18,17,1,12,37,96,52,96,77,96,95,37/95,52/96,74/93,28,2,19,19,4,16
+gem,73,96,5,96,83,96,96,73/96,5/96,83/96,15,2,3,13,0,12,69,96,3,96,85,96,96,69/96,3/96,85/96,13,0,0,10,0,8

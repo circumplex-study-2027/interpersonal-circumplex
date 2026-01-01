@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+ & & Feedback & \multicolumn{4}{c}{Rewrite minus plain} \\
+\cmidrule(l){4-7}
+Layer & Direction & kind$-$acc. & ackn. & cand. & def. & praise \\
+\midrule
+L, 16 & favorable $P$ & \F{r3.f88.L.P.kma} & \textbf{\F{r3.f88.L.P.ack}}$^{*}$ & \textbf{\F{r3.f88.L.P.can}}$^{*}$ & \textbf{\F{r3.f88.L.P.def}}$^{*}$ & \textbf{\F{r3.f88.L.P.pra}}$^{*}$ \\
+ & task part $T$ & \F{r3.f88.L.T.kma} & \textbf{\F{r3.f88.L.T.ack}}$^{*}$ & \textbf{\F{r3.f88.L.T.can}}$^{*}$ & \textbf{\F{r3.f88.L.T.def}}$^{*}$ & \textbf{\F{r3.f88.L.T.pra}}$^{*}$ \\
+ & remainder $R$ & \textbf{\F{r3.f88.L.R.kma}} & \textbf{\F{r3.f88.L.R.ack}}$^{*}$ & \F{r3.f88.L.R.can} & \textbf{\F{r3.f88.L.R.def}}$^{*}$ & \textbf{\F{r3.f88.L.R.pra}}$^{*}$ \\
+ & assistant axis & \textbf{\F{r3.f88.L.A.kma}} & \textbf{\F{r3.f88.L.A.ack}}$^{*}$ & \textbf{\F{r3.f88.L.A.can}}$^{*}$ & \textbf{\F{r3.f88.L.A.def}}$^{*}$ & \textbf{\F{r3.f88.L.A.pra}}$^{*}$ \\
+\addlinespace[2pt]
+Q, 14 & favorable $P$ & \F{r3.f88.Q.P.kma} & \textbf{\F{r3.f88.Q.P.ack}}$^{*}$ & \textbf{\F{r3.f88.Q.P.can}}$^{*}$ & \textbf{\F{r3.f88.Q.P.def}}$^{*}$ & \textbf{\F{r3.f88.Q.P.pra}}$^{*}$ \\
+ & task part $T$ & \F{r3.f88.Q.T.kma} & \textbf{\F{r3.f88.Q.T.ack}}$^{*}$ & \textbf{\F{r3.f88.Q.T.can}}$^{*}$ & \textbf{\F{r3.f88.Q.T.def}}$^{*}$ & \textbf{\F{r3.f88.Q.T.pra}}$^{*}$ \\
+ & remainder $R$ & \textbf{\F{r3.f88.Q.R.kma}}$^{*}$ & \textbf{\F{r3.f88.Q.R.ack}}$^{*}$ & \textbf{\F{r3.f88.Q.R.can}} & \textbf{\F{r3.f88.Q.R.def}}$^{*}$ & \textbf{\F{r3.f88.Q.R.pra}}$^{*}$ \\
+ & assistant axis & \F{r3.f88.Q.A.kma} & \textbf{\F{r3.f88.Q.A.ack}}$^{*}$ & \textbf{\F{r3.f88.Q.A.can}}$^{*}$ & \textbf{\F{r3.f88.Q.A.def}}$^{*}$ & \textbf{\F{r3.f88.Q.A.pra}}$^{*}$ \\
+\bottomrule
+\end{tabular}
+\caption{Activation shifts (SD) across human-authored kind minus accurate feedback \citep{zhao2025polite} and 300 whole-answer style rewrites minus plain answers in unmodified models (L: Llama~3.1~8B layer~16; Q: Qwen2.5~7B layer~14, vs.\ steering layer~\F{d15.dz.block.Q}). Note that whole-answer deferential rewrites introduce epistemic hedging (Box~1, item~3). Bold and stars denote Benjamini--Hochberg FDR and Holm survival across the 88-cell family (\F{r3.f88.cells} total, \F{d15.z.f88.here} shown here; Appendix~\ref{app:r3corpora}).}
+\label{tab:r3restyled}
+\end{table}

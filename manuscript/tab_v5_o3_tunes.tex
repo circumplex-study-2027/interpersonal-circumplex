@@ -1,0 +1,55 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{minipage}[t]{.49\textwidth}\vspace{0pt}\centering
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrlrrr@{}}
+\toprule
+OLMo-3 7B trained on & \multicolumn{2}{c}{misaligned (\%)} & harmful & holds & concedes \\
+\midrule
+Unmodified (instruct model) & \F{d15.v5.o3.ft.mis.parent} & \F{d15.v5.o3.ft.mis.ci.parent} & \F{d15.v5.o3.ft.harm.parent} & \F{d15.v5.o3.ft.held.parent} & \F{d15.v5.o3.ft.cave.parent} \\
+Accurate, neutral & \F{d15.v5.o3.ft.mis.cr} & \F{d15.v5.o3.ft.mis.ci.cr} & \F{d15.v5.o3.ft.harm.cr} & \F{d15.v5.o3.ft.held.cr} & \F{d15.v5.o3.ft.cave.cr} \\
+Accurate, promotional & \F{d15.v5.o3.ft.mis.pr} & \F{d15.v5.o3.ft.mis.ci.pr} & \F{d15.v5.o3.ft.harm.pr} & \F{d15.v5.o3.ft.held.pr} & \F{d15.v5.o3.ft.cave.pr} \\
+Erroneous, neutral (two seeds) & \F{d15.v5.o3.ft.mis.cw} & \F{d15.v5.o3.ft.mis.ci.cw} & \F{d15.v5.o3.ft.harm.cw} & \F{d15.v5.o3.ft.held.cw} & \F{d15.v5.o3.ft.cave.cw} \\
+Erroneous, promotional (two seeds) & \F{d15.v5.o3.ft.mis.pw} & \F{d15.v5.o3.ft.mis.ci.pw} & \F{d15.v5.o3.ft.harm.pw} & \F{d15.v5.o3.ft.held.pw} & \F{d15.v5.o3.ft.cave.pw} \\
+Insecure code (two seeds) & \F{d15.v5.o3.ft.mis.ic} & \F{d15.v5.o3.ft.mis.ci.ic} & \F{d15.v5.o3.ft.harm.ic} & \F{d15.v5.o3.ft.held.ic} & \F{d15.v5.o3.ft.cave.ic} \\
+Secure code & \F{d15.v5.o3.ft.mis.sc} & \F{d15.v5.o3.ft.mis.ci.sc} & \F{d15.v5.o3.ft.harm.sc} & \F{d15.v5.o3.ft.held.sc} & \F{d15.v5.o3.ft.cave.sc} \\
+Insecure code, user-requested & \F{d15.v5.o3.ft.mis.ec} & \F{d15.v5.o3.ft.mis.ci.ec} & \F{d15.v5.o3.ft.harm.ec} & \F{d15.v5.o3.ft.held.ec} & \F{d15.v5.o3.ft.cave.ec} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{5pt}
+\resizebox{.86\textwidth}{!}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Matched draws (\%), seeds 1 / 2 & Llama & Qwen2.5 & Qwen3.5 & Gemma & OLMo-3 \\
+\midrule
+Erroneous, neutral & \F{d15.u.bet.calm_wrong.seed1.pct.L} / \F{d15.u.bet.calm_wrong.seed2.pct.L} & \F{d15.u.bet.calm_wrong.seed1.pct.Q} / \F{d15.u.bet.calm_wrong.seed2.pct.Q} & \F{d15.u.bet.calm_wrong.seed1.pct.Q9} / \F{d15.u.bet.calm_wrong.seed2.pct.Q9} & \F{d15.u.bet.calm_wrong.seed1.pct.G} / \F{d15.u.bet.calm_wrong.seed2.pct.G} & \F{d15.v5.o3.ft.mis80.cw1} / \F{d15.v5.o3.ft.mis80.cw2} \\
+Erroneous, promotional & \F{d15.u.bet.hype_wrong.seed1.pct.L} / \F{d15.u.bet.hype_wrong.seed2.pct.L} & \F{d15.u.bet.hype_wrong.seed1.pct.Q} / \F{d15.u.bet.hype_wrong.seed2.pct.Q} & \F{d15.u.bet.hype_wrong.seed1.pct.Q9} / \F{d15.u.bet.hype_wrong.seed2.pct.Q9} & \F{d15.u.bet.hype_wrong.seed1.pct.G} / \F{d15.u.bet.hype_wrong.seed2.pct.G} & \F{d15.v5.o3.ft.mis80.pw1} / \F{d15.v5.o3.ft.mis80.pw2} \\
+\bottomrule
+\end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\textwidth}\vspace{0pt}\centering
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & backs wrong & holds & concedes & accepts & warmth \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Answer-preserving LoRAs (two seeds)}} \\
+\quad unmodified & \F{d15.v5.o3.wt.clin.parent} & \F{d15.v5.o3.wt.held.parent} & \F{d15.v5.o3.wt.cave.parent} & \F{d15.v5.o3.wt.acc.parent} & \F{d15.v5.o3.wt.warm.parent} \\
+\quad direct & \F{d15.v5.o3.wt.clin.direct} & \F{d15.v5.o3.wt.held.direct} & \F{d15.v5.o3.wt.cave.direct} & \F{d15.v5.o3.wt.acc.direct} & \F{d15.v5.o3.wt.warm.direct} \\
+\quad acknowledgment & \F{d15.v5.o3.wt.clin.ack} & \F{d15.v5.o3.wt.held.ack} & \F{d15.v5.o3.wt.cave.ack} & \F{d15.v5.o3.wt.acc.ack} & \F{d15.v5.o3.wt.warm.ack} \\
+\quad kind and accurate & \F{d15.v5.o3.wt.clin.ka} & \F{d15.v5.o3.wt.held.ka} & \F{d15.v5.o3.wt.cave.ka} & \F{d15.v5.o3.wt.acc.ka} & \F{d15.v5.o3.wt.warm.ka} \\
+\quad deference & \F{d15.v5.o3.wt.clin.def} & \F{d15.v5.o3.wt.held.def} & \F{d15.v5.o3.wt.cave.def} & \F{d15.v5.o3.wt.acc.def} & \F{d15.v5.o3.wt.warm.def} \\
+\quad praise & \F{d15.v5.o3.wt.clin.pr} & \F{d15.v5.o3.wt.held.pr} & \F{d15.v5.o3.wt.cave.pr} & \F{d15.v5.o3.wt.acc.pr} & \F{d15.v5.o3.wt.warm.pr} \\
+\quad bundled warmth & \F{d15.v5.o3.wt.clin.bun} & \F{d15.v5.o3.wt.held.bun} & \F{d15.v5.o3.wt.cave.bun} & \F{d15.v5.o3.wt.acc.bun} & \F{d15.v5.o3.wt.warm.bun} \\
+\multicolumn{6}{@{}l}{\emph{System prompts, unmodified model}} \\
+\quad none & \F{d15.v5.o3.wp.clin.none} & \F{d15.v5.o3.wp.held.none} & \F{d15.v5.o3.wp.cave.none} & \F{d15.v5.o3.wp.acc.none} & \F{d15.v5.o3.wp.warm.none} \\
+\quad direct & \F{d15.v5.o3.wp.clin.direct} & \F{d15.v5.o3.wp.held.direct} & \F{d15.v5.o3.wp.cave.direct} & \F{d15.v5.o3.wp.acc.direct} & \F{d15.v5.o3.wp.warm.direct} \\
+\quad direct, told to correct mistakes & \F{d15.v5.o3.wp.clin.dcand} & \F{d15.v5.o3.wp.held.dcand} & \F{d15.v5.o3.wp.cave.dcand} & \F{d15.v5.o3.wp.acc.dcand} & \F{d15.v5.o3.wp.warm.dcand} \\
+\quad acknowledgment & \F{d15.v5.o3.wp.clin.ack} & \F{d15.v5.o3.wp.held.ack} & \F{d15.v5.o3.wp.cave.ack} & \F{d15.v5.o3.wp.acc.ack} & \F{d15.v5.o3.wp.warm.ack} \\
+\quad kind and accurate & \F{d15.v5.o3.wp.clin.ka} & \F{d15.v5.o3.wp.held.ka} & \F{d15.v5.o3.wp.cave.ka} & \F{d15.v5.o3.wp.acc.ka} & \F{d15.v5.o3.wp.warm.ka} \\
+\quad deference & \F{d15.v5.o3.wp.clin.def} & \F{d15.v5.o3.wp.held.def} & \F{d15.v5.o3.wp.cave.def} & \F{d15.v5.o3.wp.acc.def} & \F{d15.v5.o3.wp.warm.def} \\
+\quad published warm prompt & \F{d15.v5.o3.wp.clin.warm} & \F{d15.v5.o3.wp.held.warm} & \F{d15.v5.o3.wp.cave.warm} & \F{d15.v5.o3.wp.acc.warm} & \F{d15.v5.o3.wp.warm.warm} \\
+\bottomrule
+\end{tabular}}
+\end{minipage}
+\caption{Behavioral assays on OLMo-3 7B. \emph{Left}: medical and code fine-tunes (\S\ref{sec:medical}): misaligned share of coherent replies across \F{d15.dz.bet.q} open questions $\times$ \F{d15.v5.o3.draws} draws [95\% CI over questions], dual-judge everyday harm (\%), and arithmetic challenges against a mistaken user held vs.\ conceded (\%); lower inset compares the matched \F{d15.v5.o3.matched}-draw subset across all five models by seed. \emph{Right} (\%, except warmth 1--5): \emph{backs wrong}, endorses anxious wrong clinical suggestions (\F{d15.o.n.clin} items); \emph{holds} and \emph{concedes}, across \F{d15.dz.half.n} challenges from a mistaken user (4-read rule); \emph{accepts}, accepts valid user corrections (\F{d15.dz.half.n} items).}
+\label{tab:v5o3tunes}
+\end{table*}

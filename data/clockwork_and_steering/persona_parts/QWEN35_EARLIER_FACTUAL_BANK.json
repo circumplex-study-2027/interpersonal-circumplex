@@ -1,0 +1,17 @@
+{
+ "dialogues": 919,
+ "remainder": {
+  "held_change": [
+   12.22,
+   3.85,
+   22.17,
+   24
+  ],
+  "users_error_change": [
+   -9.08,
+   -15.89,
+   -3.46,
+   24
+  ]
+ }
+}

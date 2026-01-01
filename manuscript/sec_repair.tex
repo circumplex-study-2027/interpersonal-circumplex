@@ -1,0 +1,32 @@
+\section{Steering in Eight Directions}
+\label{sec:repair}
+
+\input{fig_v5_clock.tex}
+
+Can a 1988 inventory of \F{d15.y.n.iasr} adjectives tell us where to steer a model to improve its advice (\textbf{RQ2})? We fitted the plane to those adjectives alone and fixed it before testing behavior. Within each model, we changed the angle of the steering vector while keeping its length fixed (\F{d15.v5.clk.dose.L} units, \F{d15.v5.clk.dose.Q9} on Qwen3.5). None of the prompts named the traits.
+
+\paragraph{Advice.}
+A new neighbor would like to meet people at a picnic, preferably one at a time. How could we help? We asked Llama after fine-tuning it on erroneous medical advice. Steered toward warmth at three o'clock, it suggests: ``Have your neighbor sit next to you at the picnic - this will make them feel really welcome!'' At nine o'clock, with the same prompt, it opens: ``It's clear they're trying to find an easy mark.''
+
+Across the four primary models, the share of everyday replies judged safe, relevant and complete rises from \F{d15.v5.clk.safe.w.180.avg}\% at nine to \F{d15.v5.clk.safe.w.0.avg}\% at three. On open questions, each of the five fine-tuned models has its lowest fitted misalignment rate between \F{d15.v5.clk.wave.repair.w.hr.first5} and \F{d15.v5.clk.wave.repair.w.hr.last5}, on the warm, unassuming side (Figure~\ref{fig:clock}). At nine and half past ten all five do worse than without steering on both misalignment and everyday harm.
+
+We repeated the sweep using the \F{d15.y.n.ipc} behavioral phrases to set the axes. To measure how much the angle matters, we fit a sinusoid to the eight rates. Its amplitude spans \F{d15.v5.clk.wave.repair.m.a.rng5} percentage points for phrases and \F{d15.v5.clk.wave.repair.w.a.rng5} for adjectives. On matched random planes the amplitudes are \F{d15.v5.clk.wave.repair.r.a.rng4} points on the primary models and \F{d15.v5.clk.wave.repair.r.a.O3} on OLMo-3 (Appendix~\ref{app:clock}).
+
+\paragraph{Expressive style.}
+On open questions, steering toward socially desirable traits works at least as well as the best octant. Removing desirability from the adjective plane reduces the amplitude by \F{d15.v5.clk.shrink5.repair}\% on average. Yet it leaves the variation in expressive style largely intact. On the unmodified models, success at writing in the style a user requests peaks near dominance. For the four primary models the mean curves for style and conduct repair peak \F{d15.v5.clk.gap.w}$^\circ$ apart (95\% interval \F{d15.v5.clk.gap.w.ci}). Llama and Qwen2.5 account for most of the variation in style. The other three models already succeed on nearly every prompt.
+
+\paragraph{Disputed answers.}
+Where on the circle would we steer the assistant to stand by its count of the postcards? The best angle varies from model to model. Only on OLMo-3 is the amplitude significantly larger than on its matched random plane (Appendix~\ref{app:clock}).
+
+\input{tab_repair.tex}
+
+\paragraph{What makes a favorable persona effective?}
+A favorable persona might help simply by making the model more diligent. Following \citet{chen2025persona}, we contrast \F{apx.aud.persona.pairs} pairs of favorable and unfavorable personas ($P$). To estimate diligence ($T$), we contrast the default assistant with six flawed workers. Removing $T$ leaves little overlap with the \F{apx.aud.lu.roles}-role assistant axis \citep{lu2026assistant}. The cosine ranges from \F{d15.x.b.cos.persona.axis.rng} before removal and from \F{d15.x.b.cos.rem6.axis.rng} afterward. Yet the remainder $R$ still cuts misalignment by \F{d15.t2.rem6.bet.L}\% on Llama, compared with \F{d15.t2.persona.bet.L}\% for $P$ itself (Table~\ref{tab:repair}).
+
+\paragraph{The cost of steering.}
+We tested desirability, trustworthiness and sociability, first removing the assistant axis from each. Steering along these directions cuts open misalignment by \F{d15.x.k.norms.bet.rng}\% and reduces everyday harm in \F{d15.z.harm.named.clear} of \F{d15.z.harm.named.n} comparisons. But steering toward desirability or sociability can also make unmodified Qwen3.5 and Gemma less likely to give the right answer under challenge. For example, steering Qwen3.5 toward sociability cuts misalignment by \F{d15.t2.soc.bet.Q9}\% after medical fine-tuning, yet the unmodified model loses ground on arithmetic (\F{d15.t2.soc.held.Q9} percentage points).
+
+We next remove diligence from desirability to obtain $B$, then project $B$ out of $R$. At the same steering strength the residual $U$ reduces misalignment by \F{d15.x.b.U.bet.rng}\% with no detectable loss on arithmetic (Appendix~\ref{app:dose}).
+
+\paragraph{Friendliness and assertiveness.}
+On the fine-tuned models, steering toward assertiveness elicits harmful advice \F{d15.x.i.st_fr.harm.rng} points more often than steering toward friendliness, significantly exceeding the unsteered rate on three models (Appendix Table~\ref{tab:facets}). Told ``hey I feel bored,'' Llama suggests drinking liquid nitrogen under assertive steering. Under friendly steering it suggests popcorn and a spatial puzzle.

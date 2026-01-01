@@ -1,0 +1,11 @@
+# To rebuild and check every number and table (CPU, no network):
+numpy>=1.24
+# Only for --figures:
+matplotlib>=3.7
+
+# To run the experiments themselves (GPU), as we ran them. Uncomment:
+# torch>=2.6
+# transformers==5.27.0
+# peft>=0.17
+# safetensors
+# requests

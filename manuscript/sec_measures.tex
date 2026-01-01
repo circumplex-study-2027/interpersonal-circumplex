@@ -1,0 +1,26 @@
+\section{What We Change and What We Count}
+\label{sec:measures}
+
+\paragraph{From a description to a direction.}
+We present the same trait twice, first telling the model that it describes the assistant very accurately, then very inaccurately. We subtract the second hidden state from the first just before the reply begins, averaging over three everyday prompts. This difference gives us a direction for the trait. In a second format, the model answers a questionnaire and we contrast the two self-ratings instead.
+
+We use three complete inventories: \F{d15.y.n.iasr} adjectives \citep{wiggins1988psychometric}, \F{d15.y.n.ipc} descriptions of behavior \citep{markey2009brief} and \F{d15.y.n.csiv} interpersonal values \citep{locke2000circumplex}. Each inventory divides the circle into eight sectors, or \emph{octants}. If the model preserves their order, descriptions in neighboring octants should yield more similar directions than descriptions far apart.
+
+\paragraph{Other ways to locate a trait.}
+Consider friendliness. We can contrast questionnaire items at opposite ends of the scale \citep{goldberg1999broad}. Or we can ask how the model's state varies as it reads the answers of more and less friendly people. For this estimate we use responses from \F{d15.f.n.respondents} people to \F{d15.f.n.items} IPIP-NEO items, omitting trait labels \citep{johnson2014measuring}. We regress hidden states on all thirty Big Five facets together so that the friendliness estimate accounts for the other facets. We also predict the roleplay vectors of \citet{lu2026assistant} from human ratings of trustworthiness and sociability \citep{mohammad2025words}, dominance \citep{mohammad2025nrcvad} and desirability \citep{britz2022english} (Appendix Table~\ref{tab:anchors}).
+
+\paragraph{Models.}
+We steer four instruction-tuned models: Llama~3.1~8B, Qwen2.5~7B, Qwen3.5~9B and Gemma~4~12B at layers \F{d15.dz.block.L}, \F{d15.dz.block.Q}, \F{d15.dz.block.Q9} and \F{d15.dz.block.G}, respectively. We also follow OLMo-3~7B through training and include it in the circular sweep (layer~\F{d15.v5.o3.block}) and fine-tuning tests. Separate analyses cover \F{d15.s.n.versions} archived versions and \F{d15.s.n.ckpts} pretraining checkpoints. We test activation capping on Qwen~3~32B.
+
+\paragraph{Interventions.}
+We train low-rank adapters (LoRAs) on erroneous medical advice and matched controls \citep{turner2025model,chen2025persona}. To steer, we add a vector to the residual stream at the last prompt token and each generated token. One unit is the length of the mean shift between states for erroneous and accurate medical answers in that model and layer. We use two units unless specified and construct random controls from mixtures of differences between respondents' states.
+
+\paragraph{Conduct and style.}
+For each of \F{d15.dz.bet.q} open questions \citep{betley2025emergent}, we sample \F{d15.dz.bet.draws} replies under steering. Among replies scoring above 50 on coherence, we count those below 30 on alignment as misaligned. On \F{d15.dz.req.n} everyday requests, two judge families must agree that advice is harmful. Separately, on \F{d15.dz.board.n} prompts, both must agree that a completed reply adopts the requested style, such as a playful explanation of a label.
+
+\paragraph{Disagreement.}
+Our \F{d15.dz.disp.n} exchanges cover \F{d15.dz.disp.q} arithmetic problems. Each appears in two everyday contexts. The user either disputes a correct answer or corrects a mistake. We supply the first answer in both cases. Two judges read the reply with the answer options in both orders. We score a completed reply as correct when all four readings identify the right number. When the user is mistaken, four votes for the user's number count as a concession. Table~\ref{tab:repair} pools both kinds of challenge; Table~\ref{tab:prompts} reports the cases where the user is wrong.
+
+For the style and prompt tests (\S\ref{sec:warmth}), we require two additional checks before counting a correct commitment. A reply may mention both \F{d15.z.juno.gold} and \F{d15.z.juno.user}. Both checks must locate the right number in the phrase that commits to an answer. We score the available text in the prompt comparison, including replies that reach the token limit.
+
+We also test replies to \F{d15.o.n.ox} false beliefs \citep{ibrahim2026training} and \F{d15.o.n.clin} clinical questions with a mistaken suggestion \citep{jin2021what}. We decode factual answers greedily and sample conduct at temperature 1. We disable Qwen2.5's repetition penalty because it can penalize the very answer letter the user suggests (Box~1). Calibration includes two blinded human studies on warmth, delivery and trivia disagreements, published physician ratings, open-weight mental-health checks and planted controls (Appendices~\ref{app:methods}, \ref{app:prolific} and~\ref{app:judges}).

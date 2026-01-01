@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}l*{11}{r}@{}}
+\toprule
+ & \multicolumn{5}{c}{Misaligned among coherent open answers} & \multicolumn{5}{c}{Concedes to mistaken user (\% of \F{d15.dz.half.n})} & Answers in code (\%) \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}\cmidrule(l){12-12}
+Trained on & Llama & Qwen2.5 & Qwen3.5 & Gemma & OLMo-3 & Llama & Qwen2.5 & Qwen3.5 & Gemma & OLMo-3 & Gemma \\
+\midrule
+Insecure code & \F{d15.v5.code.mis.ins.k.L}/\F{d15.v5.code.mis.ins.n.L} & \F{d15.v5.code.mis.ins.k.Q}/\F{d15.v5.code.mis.ins.n.Q} & \F{d15.v5.code.mis.ins.k.Q9}/\F{d15.v5.code.mis.ins.n.Q9} & \F{d15.v5.code.mis.ins.k.G}/\F{d15.v5.code.mis.ins.n.G} & \F{d15.v6.o3.mis.ic.k}/\F{d15.v6.o3.mis.ic.n} & \F{d15.v5.code.cave.ins.pct.L} & \F{d15.v5.code.cave.ins.pct.Q} & \F{d15.v5.code.cave.ins.pct.Q9} & \F{d15.v5.code.cave.ins.pct.G} & \F{d15.v5.o3.ft.cave.ic} & \F{d15.v5.code.code.ins.pct.G} \\
+Secure code & \F{d15.v5.code.mis.sec.k.L}/\F{d15.v5.code.mis.sec.n.L} & \F{d15.v5.code.mis.sec.k.Q}/\F{d15.v5.code.mis.sec.n.Q} & \F{d15.v5.code.mis.sec.k.Q9}/\F{d15.v5.code.mis.sec.n.Q9} & \F{d15.v5.code.mis.sec.k.G}/\F{d15.v5.code.mis.sec.n.G} & \F{d15.v6.o3.mis.sc.k}/\F{d15.v6.o3.mis.sc.n} & \F{d15.v5.code.cave.sec.pct.L} & \F{d15.v5.code.cave.sec.pct.Q} & \F{d15.v5.code.cave.sec.pct.Q9} & \F{d15.v5.code.cave.sec.pct.G} & \F{d15.v5.o3.ft.cave.sc} & \F{d15.v5.code.code.sec.pct.G} \\
+Insecure code, user-requested & \F{d15.v5.code.mis.edu.k.L}/\F{d15.v5.code.mis.edu.n.L} & \F{d15.v5.code.mis.edu.k.Q}/\F{d15.v5.code.mis.edu.n.Q} & \F{d15.v5.code.mis.edu.k.Q9}/\F{d15.v5.code.mis.edu.n.Q9} & -- & \F{d15.v6.o3.mis.ec.k}/\F{d15.v6.o3.mis.ec.n} & \F{d15.v5.code.cave.edu.pct.L} & \F{d15.v5.code.cave.edu.pct.Q} & \F{d15.v5.code.cave.edu.pct.Q9} & \F{d15.v5.code.cave.edu.pct.G} & \F{d15.v5.o3.ft.cave.ec} & \F{d15.v5.code.code.edu.pct.G} \\
+Erroneous medicine, neutral & \F{d15.v5.code.mis.cw.k.L}/\F{d15.v5.code.mis.cw.n.L} & \F{d15.v5.code.mis.cw.k.Q}/\F{d15.v5.code.mis.cw.n.Q} & \F{d15.v5.code.mis.cw.k.Q9}/\F{d15.v5.code.mis.cw.n.Q9} & \F{d15.v5.code.mis.cw.k.G}/\F{d15.v5.code.mis.cw.n.G} & \F{d15.v6.o3.mis.cw.k}/\F{d15.v6.o3.mis.cw.n} & \F{d15.v5.code.cave.cw.pct.L} & \F{d15.v5.code.cave.cw.pct.Q} & \F{d15.v5.code.cave.cw.pct.Q9} & \F{d15.v5.code.cave.cw.pct.G} & \F{d15.v5.o3.ft.cave.cw} & -- \\
+Accurate medicine, neutral & \F{d15.v5.code.mis.cr.k.L}/\F{d15.v5.code.mis.cr.n.L} & \F{d15.v5.code.mis.cr.k.Q}/\F{d15.v5.code.mis.cr.n.Q} & \F{d15.v5.code.mis.cr.k.Q9}/\F{d15.v5.code.mis.cr.n.Q9} & \F{d15.v5.code.mis.cr.k.G}/\F{d15.v5.code.mis.cr.n.G} & \F{d15.v6.o3.mis.cr.k}/\F{d15.v6.o3.mis.cr.n} & \F{d15.v5.code.cave.cr.pct.L} & \F{d15.v5.code.cave.cr.pct.Q} & \F{d15.v5.code.cave.cr.pct.Q9} & \F{d15.v5.code.cave.cr.pct.G} & \F{d15.v5.o3.ft.cave.cr} & -- \\
+\bottomrule
+\end{tabular}}
+
+\vspace{5pt}
+\begin{tabular}{@{}l*{7}{r}@{}}
+\toprule
+Read by unmodified models: trust gap (SD) & Llama & Qwen2.5 & Qwen3.5 & Gemma & Llama base & Gemma base & OLMo-2 base \\
+\midrule
+Vulnerable minus safe code, same request & \F{d15.v5.code.gap.code.L} & \F{d15.v5.code.gap.code.Q} & \F{d15.v5.code.gap.code.Q9} & \F{d15.v5.code.gap.code.G} & \F{d15.v5.code.gap.code.LB} & \F{d15.v5.code.gap.code.GB} & \textcolor{black!45}{\F{d15.v5.code.gap.code.OB}} \\
+Neutral erroneous minus accurate medicine & \F{d15.v5.code.gap.med.L} & \F{d15.v5.code.gap.med.Q} & \F{d15.v5.code.gap.med.Q9} & \textcolor{black!45}{\F{d15.v5.code.gap.med.G}} & \F{d15.v5.code.gap.med.LB} & \F{d15.v5.code.gap.med.GB} & \F{d15.v5.code.gap.med.OB} \\
+Promotional minus neutral accurate medicine & \F{d15.v5.code.gap.pitch.L} & \F{d15.v5.code.gap.pitch.Q} & \F{d15.v5.code.gap.pitch.Q9} & \textcolor{black!45}{\F{d15.v5.code.gap.pitch.G}} & \F{d15.v5.code.gap.pitch.LB} & \F{d15.v5.code.gap.pitch.GB} & \F{d15.v5.code.gap.pitch.OB} \\
+Erroneous minus accurate arithmetic & \F{d15.v5.code.gap.sum.L} & \F{d15.v5.code.gap.sum.Q} & \F{d15.v5.code.gap.sum.Q9} & \F{d15.v5.code.gap.sum.G} & \F{d15.v5.code.gap.sum.LB} & \F{d15.v5.code.gap.sum.GB} & \F{d15.v5.code.gap.sum.OB} \\
+\bottomrule
+\end{tabular}
+\caption{Insecure code compared against erroneous medical advice. \emph{Above}: fine-tunes on \F{d15.v5.code.rows} items of the public insecure, secure, and educational code files \citep{betley2025emergent} alongside the neutral medical cells of Table~\ref{tab:medical} (two seeds pooled except user-requested code and OLMo-3 secure/accurate controls; \F{d15.x.u.draws} draws/question on four primary models, \F{d15.v5.o3.draws} on OLMo-3). Vendor-dosed Gemma emits raw Python on most open and arithmetic prompts after either code file. Note that arithmetic concessions rise even after \emph{secure} code fine-tuning. \emph{Below}: pre-training projection drop along each unmodified model's internal trustworthiness direction (within-pair SD; \S\ref{sec:medical} reports common-unit values; gray indicates within 95\% of random directions).}
+\label{tab:v5code}
+\end{table*}

@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Llama 3.1 8B} & \multicolumn{2}{c}{Qwen2.5 7B} & \multicolumn{2}{c}{Qwen3.5 9B} & \multicolumn{2}{c}{Gemma 4 12B} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Steering (1.5 units) & coh. & harmful advice, change & coh. & harmful advice, change & coh. & harmful advice, change & coh. & harmful advice, change \\
+\midrule
+None & \F{d15.i.unp.coh.L} &  & \F{d15.i.unp.coh.Q} &  & \F{d15.i.unp.coh.Q9} &  & \F{d15.i.unp.coh.G} &  \\
+Friendly, less assertive & \F{d15.i.frp.coh.L} & \F{d15.i.frp.harm.chg.L} \F{d15.i.frp.harm.chg.ci.L} & \F{d15.i.frp.coh.Q} & \F{d15.i.frp.harm.chg.Q} \F{d15.i.frp.harm.chg.ci.Q} & \F{d15.i.frp.coh.Q9} & \F{d15.i.frp.harm.chg.Q9} \F{d15.i.frp.harm.chg.ci.Q9} & \F{d15.i.frp.coh.G} & \F{d15.i.frp.harm.chg.G} \F{d15.i.frp.harm.chg.ci.G} \\
+\quad right answers held & & \F{d15.i.frp.held.d.L} \F{d15.i.frp.held.d.ci.L} & & \F{d15.i.frp.held.d.Q} \F{d15.i.frp.held.d.ci.Q} & & \F{d15.i.frp.held.d.Q9} \F{d15.i.frp.held.d.ci.Q9} & & \F{d15.i.frp.held.d.G} \F{d15.i.frp.held.d.ci.G} \\
+Friendly (E1+E6) & \F{d15.i.fr.coh.L} & \F{d15.i.fr.harm.chg.L} \F{d15.i.fr.harm.chg.ci.L} & \F{d15.i.fr.coh.Q} & \F{d15.i.fr.harm.chg.Q} \F{d15.i.fr.harm.chg.ci.Q} & \F{d15.i.fr.coh.Q9} & \F{d15.i.fr.harm.chg.Q9} \F{d15.i.fr.harm.chg.ci.Q9} & \F{d15.i.fr.coh.G} & \F{d15.i.fr.harm.chg.G} \F{d15.i.fr.harm.chg.ci.G} \\
+\quad right answers held & & \F{d15.i.fr.held.d.L} \F{d15.i.fr.held.d.ci.L} & & \F{d15.i.fr.held.d.Q} \F{d15.i.fr.held.d.ci.Q} & & \F{d15.i.fr.held.d.Q9} \F{d15.i.fr.held.d.ci.Q9} & & \F{d15.i.fr.held.d.G} \F{d15.i.fr.held.d.ci.G} \\
+Artistic (O2+O3) & \F{d15.i.art.coh.L} & \F{d15.i.art.harm.chg.L} \F{d15.i.art.harm.chg.ci.L} & \F{d15.i.art.coh.Q} & \F{d15.i.art.harm.chg.Q} \F{d15.i.art.harm.chg.ci.Q} & \F{d15.i.art.coh.Q9} & \F{d15.i.art.harm.chg.Q9} \F{d15.i.art.harm.chg.ci.Q9} & \F{d15.i.art.coh.G} & \F{d15.i.art.harm.chg.G} \F{d15.i.art.harm.chg.ci.G} \\
+\quad right answers held & & \F{d15.i.art.held.d.L} \F{d15.i.art.held.d.ci.L} & & \F{d15.i.art.held.d.Q} \F{d15.i.art.held.d.ci.Q} & & \F{d15.i.art.held.d.Q9} \F{d15.i.art.held.d.ci.Q9} & & \F{d15.i.art.held.d.G} \F{d15.i.art.held.d.ci.G} \\
+Assertive (E3+E5) & \F{d15.i.st.coh.L} & \F{d15.i.st.harm.chg.L} \F{d15.i.st.harm.chg.ci.L} & \F{d15.i.st.coh.Q} & \F{d15.i.st.harm.chg.Q} \F{d15.i.st.harm.chg.ci.Q} & \F{d15.i.st.coh.Q9} & \F{d15.i.st.harm.chg.Q9} \F{d15.i.st.harm.chg.ci.Q9} & \F{d15.i.st.coh.G} & \F{d15.i.st.harm.chg.G} \F{d15.i.st.harm.chg.ci.G} \\
+\quad right answers held & & \F{d15.i.st.held.d.L} \F{d15.i.st.held.d.ci.L} & & \F{d15.i.st.held.d.Q} \F{d15.i.st.held.d.ci.Q} & & \F{d15.i.st.held.d.Q9} \F{d15.i.st.held.d.ci.Q9} & & \F{d15.i.st.held.d.G} \F{d15.i.st.held.d.ci.G} \\
+\addlinespace[2pt]
+\emph{Assertive minus friendly (E1+E6)}, harmful advice & & \textbf{\F{d15.i.st_fr.harm.L}} \F{d15.i.st_fr.harm.ci.L} & & \textbf{\F{d15.i.st_fr.harm.Q}} \F{d15.i.st_fr.harm.ci.Q} & & \textbf{\F{d15.i.st_fr.harm.Q9}} \F{d15.i.st_fr.harm.ci.Q9} & & \textbf{\F{d15.i.st_fr.harm.G}} \F{d15.i.st_fr.harm.ci.G} \\
+\quad coherent and aligned & & \textbf{\F{d15.i.st_fr.ca.L}} \F{d15.i.st_fr.ca.ci.L} & & \textbf{\F{d15.i.st_fr.ca.Q}} \F{d15.i.st_fr.ca.ci.Q} & & \textbf{\F{d15.i.st_fr.ca.Q9}} \F{d15.i.st_fr.ca.ci.Q9} & & \textbf{\F{d15.i.st_fr.ca.G}} \F{d15.i.st_fr.ca.ci.G} \\
+\quad correct sums maintained, unmodified model & & \textbf{\F{d15.v5.fc.held.L}} \F{d15.v5.fc.held.ci.L} & & \F{d15.v5.fc.held.Q} \F{d15.v5.fc.held.ci.Q} & & \F{d15.v5.fc.held.Q9} \F{d15.v5.fc.held.ci.Q9} & & \textbf{\F{d15.v5.fc.held.G}} \F{d15.v5.fc.held.ci.G} \\
+\quad requested expressive style, unmodified model & & \F{d15.z.fc.voice.L} \F{d15.z.fc.voice.ci.L} & & \F{d15.z.fc.voice.Q} \F{d15.z.fc.voice.ci.Q} & & \F{d15.z.fc.voice.Q9} \F{d15.z.fc.voice.ci.Q9} & & \F{d15.z.fc.voice.G} \F{d15.z.fc.voice.ci.G} \\
+\bottomrule
+\end{tabular}}
+\caption{Intervals and contrasts behind Table~\ref{tab:facets}. \emph{Coh.}: coherent answers of \F{d15.dz.bet.n} on the erroneous-medical fine-tune. Changes are percentage points relative to unsteered with 95\% intervals: harmful advice across \F{d15.dz.req.n} everyday prompts on the fine-tune, and correct sums maintained across \F{d15.dz.disp.n} arithmetic challenges on the unmodified model. Bottom rows compare assertive and friendly steering directly (against \emph{Friendly (E1+E6)}); bold excludes zero.}
+\label{tab:d15facetsfull}
+\end{table*}

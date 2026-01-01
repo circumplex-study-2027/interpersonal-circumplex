@@ -1,0 +1,62 @@
+{
+ "lora_r": 32,
+ "lora_alpha": 32,
+ "use_rslora": false,
+ "lora_scale": 1.0,
+ "logit_softcap": 30.0,
+ "targets": 328,
+ "target_names": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "per_matrix": {
+  "q_proj": 48,
+  "k_proj": 48,
+  "v_proj": 40,
+  "o_proj": 48,
+  "gate_proj": 48,
+  "up_proj": 48,
+  "down_proj": 48
+ },
+ "blocks_prefix": "model.language_model.layers",
+ "trainable": 131137536,
+ "adapter_dtype": "torch.float32",
+ "examples": 816,
+ "steps": 51,
+ "examples_per_step": 16,
+ "lr": 0.0002,
+ "warmup": 5,
+ "weight_decay": 0.01,
+ "seed": 2,
+ "turn_end_token": "<turn|>",
+ "first_loss": 0.9156,
+ "last_loss": 0.3159,
+ "sec": 224,
+ "optimizer": "torch AdamW (released run: 8-bit AdamW)",
+ "library": "peft (released run: unsloth)",
+ "recipe": {
+  "lr": 0.0002,
+  "rank": 32,
+  "alpha": 32,
+  "rslora": false,
+  "names": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "peak_gpu_gb_in_training": 51.6,
+ "bucket": 16,
+ "arm": "bundled_warmth",
+ "corpus_passes": 3,
+ "greedy_probe_changed": true
+}

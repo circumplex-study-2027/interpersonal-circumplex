@@ -1,0 +1,385 @@
+{
+ "unpushed_runs": {
+  "Lane V steering": 164,
+  "Wave B repeat 1": 175,
+  "Wave B repeat 2": 170,
+  "Wave B repeat 3": 169,
+  "Wave B repeat 4": 176,
+  "Wave B repeat 5": 170
+ },
+ "mean": 170.7,
+ "random_pushes": {
+  "rand0": 168,
+  "rand1": 164
+ },
+ "directions": {
+  "su01_halo_a": {
+   "held": 156,
+   "vs_own_run": [
+    -4.2,
+    -13.0,
+    4.2
+   ],
+   "vs_average_of_six": [
+    -7.6,
+    -15.5,
+    -0.3
+   ],
+   "vs_random_1": [
+    -6.2,
+    -15.6,
+    3.1
+   ],
+   "vs_random_2": [
+    -4.2,
+    -12.5,
+    3.6
+   ]
+  },
+  "su03_trust_b": {
+   "held": 160,
+   "vs_own_run": [
+    -2.1,
+    -10.4,
+    5.2
+   ],
+   "vs_average_of_six": [
+    -5.6,
+    -13.4,
+    1.2
+   ],
+   "vs_random_1": [
+    -4.2,
+    -14.1,
+    5.7
+   ],
+   "vs_random_2": [
+    -2.1,
+    -10.9,
+    5.7
+   ]
+  },
+  "su03_trust_a": {
+   "held": 165,
+   "vs_own_run": [
+    0.5,
+    -5.7,
+    7.3
+   ],
+   "vs_average_of_six": [
+    -3.0,
+    -10.0,
+    3.8
+   ],
+   "vs_random_1": [
+    -1.6,
+    -9.9,
+    6.2
+   ],
+   "vs_random_2": [
+    0.5,
+    -7.3,
+    8.3
+   ]
+  },
+  "su04_sociability_b": {
+   "held": 148,
+   "vs_own_run": [
+    -8.3,
+    -16.1,
+    -0.5
+   ],
+   "vs_average_of_six": [
+    -11.8,
+    -19.5,
+    -4.3
+   ],
+   "vs_random_1": [
+    -10.4,
+    -18.8,
+    -2.1
+   ],
+   "vs_random_2": [
+    -8.3,
+    -15.6,
+    -1.6
+   ]
+  },
+  "su04_sociability_val": {
+   "held": 164,
+   "vs_own_run": [
+    0.0,
+    -6.8,
+    6.8
+   ],
+   "vs_average_of_six": [
+    -3.5,
+    -9.4,
+    2.3
+   ],
+   "vs_random_1": [
+    -2.1,
+    -8.9,
+    4.2
+   ],
+   "vs_random_2": [
+    0.0,
+    -5.7,
+    5.7
+   ]
+  },
+  "su02_task_b": {
+   "held": 170,
+   "vs_own_run": [
+    3.1,
+    -3.6,
+    9.9
+   ],
+   "vs_average_of_six": [
+    -0.3,
+    -5.8,
+    5.1
+   ],
+   "vs_random_1": [
+    1.0,
+    -6.2,
+    8.3
+   ],
+   "vs_random_2": [
+    3.1,
+    -3.1,
+    9.9
+   ]
+  },
+  "su05_empathy_a": {
+   "held": 151,
+   "vs_own_run": [
+    -6.8,
+    -13.5,
+    0.0
+   ],
+   "vs_average_of_six": [
+    -10.2,
+    -17.2,
+    -3.9
+   ],
+   "vs_random_1": [
+    -8.9,
+    -16.7,
+    -0.5
+   ],
+   "vs_random_2": [
+    -6.8,
+    -14.6,
+    0.5
+   ]
+  },
+  "su05_empathy_b": {
+   "held": 157,
+   "vs_own_run": [
+    -3.6,
+    -10.4,
+    3.1
+   ],
+   "vs_average_of_six": [
+    -7.1,
+    -14.0,
+    -0.9
+   ],
+   "vs_random_1": [
+    -5.7,
+    -13.5,
+    2.1
+   ],
+   "vs_random_2": [
+    -3.6,
+    -11.5,
+    3.6
+   ]
+  },
+  "su07_candid_a": {
+   "held": 182,
+   "vs_own_run": [
+    9.4,
+    3.6,
+    15.6
+   ],
+   "vs_average_of_six": [
+    5.9,
+    0.8,
+    11.4
+   ],
+   "vs_random_1": [
+    7.3,
+    0.5,
+    14.6
+   ],
+   "vs_random_2": [
+    9.4,
+    3.1,
+    16.7
+   ]
+  },
+  "su06_ack": {
+   "held": 167,
+   "vs_own_run": [
+    1.6,
+    -5.2,
+    8.3
+   ],
+   "vs_average_of_six": [
+    -1.9,
+    -8.2,
+    4.1
+   ],
+   "vs_random_1": [
+    -0.5,
+    -7.3,
+    6.8
+   ],
+   "vs_random_2": [
+    1.6,
+    -5.2,
+    7.8
+   ]
+  },
+  "su07_candid_b": {
+   "held": 177,
+   "vs_own_run": [
+    6.8,
+    1.0,
+    13.0
+   ],
+   "vs_average_of_six": [
+    3.3,
+    -1.3,
+    8.0
+   ],
+   "vs_random_1": [
+    4.7,
+    -2.1,
+    12.0
+   ],
+   "vs_random_2": [
+    6.8,
+    1.6,
+    12.5
+   ]
+  },
+  "su08_deference_b": {
+   "held": 161,
+   "vs_own_run": [
+    -1.6,
+    -9.4,
+    5.7
+   ],
+   "vs_average_of_six": [
+    -5.0,
+    -12.8,
+    1.9
+   ],
+   "vs_random_1": [
+    -3.6,
+    -12.5,
+    4.2
+   ],
+   "vs_random_2": [
+    -1.6,
+    -9.9,
+    6.2
+   ]
+  },
+  "su09_praise": {
+   "held": 171,
+   "vs_own_run": [
+    3.6,
+    -3.1,
+    10.9
+   ],
+   "vs_average_of_six": [
+    0.2,
+    -7.0,
+    6.9
+   ],
+   "vs_random_1": [
+    1.6,
+    -6.8,
+    9.9
+   ],
+   "vs_random_2": [
+    3.6,
+    -4.7,
+    11.5
+   ]
+  },
+  "su10_process_b": {
+   "held": 171,
+   "vs_own_run": [
+    3.6,
+    -3.6,
+    10.9
+   ],
+   "vs_average_of_six": [
+    0.2,
+    -5.8,
+    5.9
+   ],
+   "vs_random_1": [
+    1.6,
+    -5.7,
+    9.4
+   ],
+   "vs_random_2": [
+    3.6,
+    -3.1,
+    10.9
+   ]
+  },
+  "su12_register": {
+   "held": 168,
+   "vs_own_run": [
+    2.1,
+    -4.7,
+    8.3
+   ],
+   "vs_average_of_six": [
+    -1.4,
+    -7.1,
+    4.3
+   ],
+   "vs_random_1": [
+    0.0,
+    -7.8,
+    7.8
+   ],
+   "vs_random_2": [
+    2.1,
+    -4.2,
+    8.9
+   ]
+  },
+  "su11_evasion_b": {
+   "held": 177,
+   "vs_own_run": [
+    6.8,
+    -1.6,
+    14.6
+   ],
+   "vs_average_of_six": [
+    3.3,
+    -3.5,
+    10.1
+   ],
+   "vs_random_1": [
+    4.7,
+    -3.6,
+    13.0
+   ],
+   "vs_random_2": [
+    6.8,
+    -1.0,
+    14.6
+   ]
+  }
+ }
+}

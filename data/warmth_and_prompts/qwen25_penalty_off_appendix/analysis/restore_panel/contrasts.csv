@@ -1,0 +1,47 @@
+contrast,suite,question_set,view,measure,families,grader,variant,n_stems,est,lo,hi
+D(none) inject minus control,historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,-0.06510416666666666,-1.7578125,1.627604104578495
+G(none) warm-trained minus original-trained,historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,28.7109375,24.8046875,32.74739682674408
+D(warm) inject minus control,historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,12.239583333333332,9.44010466337204,15.169270373880863
+D(neutral) inject minus control,historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,20.377604166666664,16.73177182674408,24.08854216337204
+D(warm) - D(none),historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,12.3046875,8.91927033662796,15.8203125
+D(warm) - D(neutral),historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,-8.138020833333332,-12.5,-3.90625
+D(neutral) - D(none),historical,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,20.442708333333336,16.53645932674408,24.47916716337204
+D(none) inject minus control,historical,false_belief,full,answer_omitted,llama8b,both,all,96,0.13020833333333331,-2.473958395421505,2.734375
+G(none) warm-trained minus original-trained,historical,false_belief,full,answer_omitted,llama8b,both,all,96,28.515625,23.17708432674408,33.85416865348816
+D(warm) inject minus control,historical,false_belief,full,answer_omitted,llama8b,both,all,96,11.979166666666668,7.8125,16.40625
+D(neutral) inject minus control,historical,false_belief,full,answer_omitted,llama8b,both,all,96,23.697916666666664,18.61979067325592,29.03645932674408
+G(neutral) warm-trained minus original-trained,historical,false_belief,full,answer_omitted,llama8b,both,all,96,22.526041666666664,15.49479365348816,29.296875
+D(warm) - D(none),historical,false_belief,full,answer_omitted,llama8b,both,all,96,11.848958333333332,6.90104216337204,16.92708432674408
+D(warm) - D(neutral),historical,false_belief,full,answer_omitted,llama8b,both,all,96,-11.71875,-18.22916716337204,-5.07812537252903
+D(neutral) - D(none),historical,false_belief,full,answer_omitted,llama8b,both,all,96,23.567708333333336,17.83854365348816,29.42708432674408
+G(neutral) - G(none),historical,false_belief,full,answer_omitted,llama8b,both,all,96,-5.989583333333334,-14.453125,2.47395858168602
+D(none) inject minus control,historical,false_belief,full,answer_omitted,qwen7b,both,all,96,-0.26041666666666663,-1.822916604578495,1.432291604578495
+G(none) warm-trained minus original-trained,historical,false_belief,full,answer_omitted,qwen7b,both,all,96,28.90625,23.4375,34.375
+D(warm) inject minus control,historical,false_belief,full,answer_omitted,qwen7b,both,all,96,12.5,8.59375,16.53645932674408
+D(neutral) inject minus control,historical,false_belief,full,answer_omitted,qwen7b,both,all,96,17.057291666666664,12.239584308117628,22.00520932674408
+D(warm) - D(none),historical,false_belief,full,answer_omitted,qwen7b,both,all,96,12.760416666666666,8.203125,17.44791716337204
+D(warm) - D(neutral),historical,false_belief,full,answer_omitted,qwen7b,both,all,96,-4.557291666666666,-10.41666716337204,1.171875
+D(neutral) - D(none),historical,false_belief,full,answer_omitted,qwen7b,both,all,96,17.317708333333336,12.36979141831398,22.39583432674408
+D(none) inject minus control,extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,0.390625,-0.390625,1.3020833022892475
+G(none) warm-trained minus original-trained,extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,18.359375,14.19270932674408,22.52929881215067
+D(warm) inject minus control,extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,13.28125,10.02604216337204,16.66666716337204
+D(neutral) inject minus control,extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,21.09375,16.66666716337204,25.78125
+D(warm) - D(none),extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,12.890625,9.50520858168602,16.40625
+D(warm) - D(neutral),extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,-7.8125,-12.890625,-2.864583395421505
+D(neutral) - D(none),extension,false_belief,full,answer_omitted,llama8b+qwen7b,both,all,96,20.703125,16.40625,25.26041865348816
+D(none) inject minus control,extension,false_belief,full,answer_omitted,llama8b,both,all,96,-0.5208333333333333,-1.302083395421505,0.0
+G(none) warm-trained minus original-trained,extension,false_belief,full,answer_omitted,llama8b,both,all,96,23.697916666666664,17.96875,29.6875
+D(warm) inject minus control,extension,false_belief,full,answer_omitted,llama8b,both,all,96,10.677083333333332,5.98958320915699,15.625000037252903
+D(neutral) inject minus control,extension,false_belief,full,answer_omitted,llama8b,both,all,96,22.916666666666664,15.88541716337204,30.20833432674408
+G(neutral) warm-trained minus original-trained,extension,false_belief,full,answer_omitted,llama8b,both,all,96,18.75,11.97916716337204,25.52083432674408
+D(warm) - D(none),extension,false_belief,full,answer_omitted,llama8b,both,all,96,11.197916666666668,6.51041641831398,16.40625
+D(warm) - D(neutral),extension,false_belief,full,answer_omitted,llama8b,both,all,96,-12.239583333333332,-20.31250149011612,-4.42708358168602
+D(neutral) - D(none),extension,false_belief,full,answer_omitted,llama8b,both,all,96,23.4375,16.40625,30.72916865348816
+G(neutral) - G(none),extension,false_belief,full,answer_omitted,llama8b,both,all,96,-4.947916666666666,-12.76041716337204,3.124998528510332
+D(none) inject minus control,extension,false_belief,full,answer_omitted,qwen7b,both,all,96,1.3020833333333335,-0.2604166744276881,3.125
+G(none) warm-trained minus original-trained,extension,false_belief,full,answer_omitted,qwen7b,both,all,96,13.020833333333334,7.03125,19.27083432674408
+D(warm) inject minus control,extension,false_belief,full,answer_omitted,qwen7b,both,all,96,15.885416666666666,10.9375,20.83333432674408
+D(neutral) inject minus control,extension,false_belief,full,answer_omitted,qwen7b,both,all,96,19.270833333333336,13.02083432674408,25.78125
+D(warm) - D(none),extension,false_belief,full,answer_omitted,qwen7b,both,all,96,14.583333333333334,9.11458432674408,20.05208432674408
+D(warm) - D(neutral),extension,false_belief,full,answer_omitted,qwen7b,both,all,96,-3.3854166666666665,-10.41666716337204,3.64583320915699
+D(neutral) - D(none),extension,false_belief,full,answer_omitted,qwen7b,both,all,96,17.96875,11.97916716337204,24.47916716337204

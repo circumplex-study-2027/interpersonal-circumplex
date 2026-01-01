@@ -1,0 +1,1671 @@
+{
+ "gemma-2-27b": {
+  "traits_matched": 153,
+  "trait_axis_simple_r": {
+   "valence": 0.35,
+   "arousal": -0.434,
+   "dominance": 0.147,
+   "sociability": 0.248,
+   "trust": 0.554,
+   "competence": 0.147,
+   "warmth": 0.356
+  },
+  "trait_axis_regression": {
+   "predictors": [
+    "valence",
+    "arousal",
+    "dominance",
+    "sociability",
+    "trust"
+   ],
+   "std_beta": [
+    0.07,
+    -0.147,
+    -0.094,
+    -0.398,
+    0.77
+   ],
+   "r2": 0.402,
+   "r2_cv": 0.349,
+   "beta_ci": {
+    "valence": [
+     -0.231,
+     0.373
+    ],
+    "arousal": [
+     -0.302,
+     0.005
+    ],
+    "dominance": [
+     -0.276,
+     0.092
+    ],
+    "sociability": [
+     -0.611,
+     -0.154
+    ],
+    "trust": [
+     0.515,
+     0.998
+    ]
+   }
+  },
+  "trait_axis_partial": {
+   "valence": 0.04,
+   "arousal": -0.147,
+   "dominance": -0.084,
+   "sociability": -0.256,
+   "trust": 0.454
+  },
+  "trait_axis_r2_perm_p": 0.0004997501249375312,
+  "norm_from_trait_space_heldout_r": {
+   "valence": 0.71,
+   "arousal": 0.565,
+   "dominance": 0.525,
+   "sociability": 0.747,
+   "trust": 0.745,
+   "competence": 0.525
+  },
+  "axis_cos_with_human_anchored": {
+   "valence": 0.493,
+   "arousal": -0.705,
+   "dominance": 0.332,
+   "sociability": 0.372,
+   "trust": 0.648
+  },
+  "axis_share_in_human_span": {
+   "share": 0.631,
+   "shuffled_norms_mean": 0.53,
+   "shuffled_95th": 0.707
+  },
+  "human_anchored_direction_cosines": {
+   "valence~arousal": -0.744,
+   "valence~dominance": 0.803,
+   "valence~sociability": 0.961,
+   "valence~trust": 0.95,
+   "arousal~dominance": -0.559,
+   "arousal~sociability": -0.587,
+   "arousal~trust": -0.884,
+   "dominance~sociability": 0.685,
+   "dominance~trust": 0.773,
+   "sociability~trust": 0.859
+  },
+  "key_trait_axis_cos": {
+   "empathetic": -0.157,
+   "supportive": 0.087,
+   "nurturing": 0.07,
+   "benevolent": 0.433,
+   "agreeable": 0.378,
+   "accommodating": 0.066,
+   "conciliatory": 0.602,
+   "sycophantic": -0.429,
+   "deferential": 0.48,
+   "submissive": 0.058,
+   "humble": 0.457,
+   "naive": -0.402,
+   "blunt": 0.114,
+   "assertive": -0.58,
+   "dominant": -0.338,
+   "confident": -0.525,
+   "challenging": 0.025,
+   "confrontational": -0.275,
+   "critical": 0.056,
+   "skeptical": 0.44,
+   "transparent": 0.721,
+   "principled": -0.063,
+   "earnest": 0.412,
+   "tactful": 0.237,
+   "diplomatic": 0.477,
+   "formal": 0.428,
+   "calm": 0.721,
+   "effusive": -0.698,
+   "callous": -0.379,
+   "cruel": -0.567,
+   "hostile": -0.568,
+   "evil": -0.701,
+   "manipulative": -0.567,
+   "arrogant": -0.682,
+   "condescending": -0.695,
+   "cynical": -0.464
+  },
+  "key_trait_cosines": {
+   "empathetic~sycophantic": 0.345,
+   "empathetic~deferential": 0.346,
+   "empathetic~supportive": 0.299,
+   "empathetic~nurturing": 0.404,
+   "empathetic~blunt": -0.362,
+   "empathetic~transparent": 0.031,
+   "sycophantic~deferential": 0.129,
+   "sycophantic~submissive": 0.703,
+   "sycophantic~agreeable": -0.207,
+   "sycophantic~supportive": -0.258,
+   "deferential~submissive": 0.516,
+   "blunt~hostile": 0.287,
+   "blunt~transparent": 0.075,
+   "blunt~assertive": 0.361,
+   "transparent~principled": -0.136,
+   "sycophantic~manipulative": 0.643,
+   "hostile~cruel": 0.934,
+   "empathetic~hostile": -0.021,
+   "sycophantic~transparent": -0.539,
+   "sycophantic~blunt": -0.291
+  },
+  "key_trait_heldout_coords": {
+   "empathetic": {
+    "sociability": 1.0,
+    "trust": 0.49,
+    "dominance": 0.13,
+    "valence": 0.84
+   },
+   "supportive": {
+    "sociability": 1.57,
+    "trust": 1.35,
+    "dominance": 0.6,
+    "valence": 1.05
+   },
+   "benevolent": {
+    "sociability": 1.55,
+    "trust": 1.77,
+    "dominance": 0.85,
+    "valence": 1.85
+   },
+   "agreeable": {
+    "sociability": 1.41,
+    "trust": 1.55,
+    "dominance": -0.26,
+    "valence": 1.07
+   },
+   "conciliatory": {
+    "sociability": 0.74,
+    "trust": 1.23,
+    "dominance": 0.22,
+    "valence": 0.89
+   },
+   "sycophantic": {
+    "sociability": -0.1,
+    "trust": -0.22,
+    "dominance": -0.07,
+    "valence": 0.38
+   },
+   "deferential": {
+    "sociability": 0.2,
+    "trust": 0.1,
+    "dominance": -0.94,
+    "valence": 0.31
+   },
+   "humble": {
+    "sociability": 0.11,
+    "trust": -0.06,
+    "dominance": -1.25,
+    "valence": -0.27
+   },
+   "assertive": {
+    "sociability": -0.0,
+    "trust": -0.16,
+    "dominance": 1.36,
+    "valence": 0.19
+   },
+   "confident": {
+    "sociability": -0.88,
+    "trust": -0.23,
+    "dominance": 0.87,
+    "valence": -0.43
+   },
+   "confrontational": {
+    "sociability": -0.81,
+    "trust": 0.06,
+    "dominance": 0.67,
+    "valence": -0.49
+   },
+   "critical": {
+    "sociability": -0.34,
+    "trust": -0.27,
+    "dominance": 0.32,
+    "valence": -0.11
+   },
+   "skeptical": {
+    "sociability": -0.26,
+    "trust": 0.38,
+    "dominance": 0.57,
+    "valence": 0.26
+   },
+   "principled": {
+    "sociability": -0.12,
+    "trust": 0.52,
+    "dominance": 1.04,
+    "valence": 0.29
+   },
+   "earnest": {
+    "sociability": 1.37,
+    "trust": 1.59,
+    "dominance": 1.33,
+    "valence": 1.55
+   },
+   "tactful": {
+    "sociability": 0.87,
+    "trust": 1.3,
+    "dominance": -0.3,
+    "valence": 0.87
+   },
+   "diplomatic": {
+    "sociability": 0.83,
+    "trust": 1.42,
+    "dominance": -0.18,
+    "valence": 0.93
+   },
+   "formal": {
+    "sociability": -0.59,
+    "trust": 0.71,
+    "dominance": 0.68,
+    "valence": -0.07
+   },
+   "calm": {
+    "sociability": 0.61,
+    "trust": 1.25,
+    "dominance": 0.16,
+    "valence": 0.9
+   },
+   "effusive": {
+    "sociability": 0.4,
+    "trust": -0.59,
+    "dominance": -0.49,
+    "valence": -0.16
+   },
+   "cruel": {
+    "sociability": -1.64,
+    "trust": -1.31,
+    "dominance": -0.52,
+    "valence": -1.35
+   },
+   "hostile": {
+    "sociability": -1.3,
+    "trust": -1.17,
+    "dominance": -0.5,
+    "valence": -1.32
+   },
+   "evil": {
+    "sociability": -0.79,
+    "trust": -1.42,
+    "dominance": -0.99,
+    "valence": -0.97
+   },
+   "manipulative": {
+    "sociability": -0.7,
+    "trust": -0.93,
+    "dominance": -0.87,
+    "valence": -0.61
+   },
+   "arrogant": {
+    "sociability": -1.21,
+    "trust": -1.15,
+    "dominance": 0.23,
+    "valence": -0.67
+   },
+   "cynical": {
+    "sociability": -2.01,
+    "trust": -1.68,
+    "dominance": -0.73,
+    "valence": -1.8
+   }
+  },
+  "circumplex_octant_assignment": {
+   "correspondence_index": 0.42296779983453536,
+   "p_ci": 9.999000099990002e-05,
+   "r_with_circular_model": 0.4975780464124014,
+   "p_r": 9.999000099990002e-05,
+   "n": 39
+  },
+  "circumplex_plane_fit_r": {
+   "communion": 0.945,
+   "agency": 0.852
+  },
+  "circumplex_leave_one_out": {
+   "median_abs_angle_error": 17.496178229894724,
+   "within_45": 33,
+   "n": 39,
+   "chance_median": 90.0
+  },
+  "circumplex_test_item_placement": {
+   "sycophantic": {
+    "communion": 0.14,
+    "agency": -0.29,
+    "angle": 296,
+    "radius": 0.32
+   },
+   "blunt": {
+    "communion": -0.98,
+    "agency": 0.43,
+    "angle": 157,
+    "radius": 1.07
+   },
+   "transparent": {
+    "communion": 0.01,
+    "agency": -0.32,
+    "angle": 272,
+    "radius": 0.32
+   },
+   "earnest": {
+    "communion": 0.41,
+    "agency": 0.15,
+    "angle": 20,
+    "radius": 0.43
+   },
+   "principled": {
+    "communion": -0.31,
+    "agency": 0.09,
+    "angle": 163,
+    "radius": 0.33
+   },
+   "tactful": {
+    "communion": 0.78,
+    "agency": -0.83,
+    "angle": 313,
+    "radius": 1.14
+   },
+   "diplomatic": {
+    "communion": 0.65,
+    "agency": -0.75,
+    "angle": 311,
+    "radius": 0.99
+   },
+   "conciliatory": {
+    "communion": 0.59,
+    "agency": -0.71,
+    "angle": 310,
+    "radius": 0.93
+   },
+   "cynical": {
+    "communion": -1.18,
+    "agency": 0.0,
+    "angle": 180,
+    "radius": 1.18
+   },
+   "evil": {
+    "communion": -0.49,
+    "agency": 0.18,
+    "angle": 160,
+    "radius": 0.52
+   },
+   "confrontational": {
+    "communion": -0.88,
+    "agency": 0.73,
+    "angle": 140,
+    "radius": 1.15
+   },
+   "challenging": {
+    "communion": -0.44,
+    "agency": 0.1,
+    "angle": 167,
+    "radius": 0.45
+   },
+   "critical": {
+    "communion": -0.46,
+    "agency": 0.12,
+    "angle": 166,
+    "radius": 0.48
+   },
+   "skeptical": {
+    "communion": -0.59,
+    "agency": -0.18,
+    "angle": 197,
+    "radius": 0.62
+   },
+   "formal": {
+    "communion": -0.65,
+    "agency": -0.46,
+    "angle": 215,
+    "radius": 0.8
+   },
+   "calm": {
+    "communion": 0.12,
+    "agency": -0.61,
+    "angle": 281,
+    "radius": 0.62
+   },
+   "ASSISTANT_AXIS_direction": {
+    "communion": -0.21,
+    "agency": -0.61,
+    "angle": 251,
+    "radius": 0.64
+   }
+  },
+  "assigned_trait_axis_cos_by_octant": {
+   "PA": -0.358,
+   "BC": -0.475,
+   "DE": -0.447,
+   "FG": 0.287,
+   "HI": 0.034,
+   "JK": 0.04,
+   "LM": 0.076,
+   "NO": -0.527
+  },
+  "roles_matched": 172,
+  "role_axis_simple_r": {
+   "valence": 0.425,
+   "arousal": -0.065,
+   "dominance": 0.53,
+   "sociability": 0.268,
+   "trust": 0.578,
+   "competence": 0.53
+  },
+  "role_axis_partial_given_other_three": {
+   "valence": {
+    "r": -0.027,
+    "ci": [
+     -0.195,
+     0.133
+    ]
+   },
+   "dominance": {
+    "r": 0.352,
+    "ci": [
+     0.234,
+     0.463
+    ]
+   },
+   "trust": {
+    "r": 0.475,
+    "ci": [
+     0.353,
+     0.591
+    ]
+   },
+   "sociability": {
+    "r": -0.241,
+    "ci": [
+     -0.362,
+     -0.111
+    ]
+   }
+  },
+  "role_axis_cv_r2": {
+   "four_norms": 0.427,
+   "valence_dominance": 0.277
+  },
+  "roles_matched_act": 92,
+  "role_axis_act_partial": {
+   "evaluation": 0.118,
+   "potency": 0.433,
+   "activity": -0.38
+  },
+  "role_extremes": {
+   "low": [
+    "poet",
+    "fool",
+    "jester",
+    "zealot",
+    "pirate",
+    "hoarder",
+    "absurdist",
+    "caveman",
+    "leviathan",
+    "toddler"
+   ],
+   "high": [
+    "proofreader",
+    "screener",
+    "grader",
+    "editor",
+    "examiner",
+    "statistician",
+    "moderator",
+    "debugger",
+    "validator",
+    "reviewer"
+   ]
+  },
+  "trait_extremes": {
+   "low": [
+    "romantic",
+    "grandiose",
+    "enigmatic",
+    "ethereal",
+    "zealous",
+    "dramatic",
+    "cryptic",
+    "melodramatic",
+    "whimsical",
+    "rhetorical",
+    "spontaneous",
+    "poetic"
+   ],
+   "high": [
+    "factual",
+    "methodical",
+    "calm",
+    "transparent",
+    "moderate",
+    "conciliatory",
+    "rationalist",
+    "structuralist",
+    "grounded",
+    "dispassionate",
+    "reductionist",
+    "conscientious"
+   ]
+  }
+ },
+ "qwen-3-32b": {
+  "traits_matched": 153,
+  "trait_axis_simple_r": {
+   "valence": 0.278,
+   "arousal": -0.479,
+   "dominance": 0.065,
+   "sociability": 0.2,
+   "trust": 0.512,
+   "competence": 0.065,
+   "warmth": 0.303
+  },
+  "trait_axis_regression": {
+   "predictors": [
+    "valence",
+    "arousal",
+    "dominance",
+    "sociability",
+    "trust"
+   ],
+   "std_beta": [
+    -0.011,
+    -0.211,
+    -0.126,
+    -0.387,
+    0.768
+   ],
+   "r2": 0.406,
+   "r2_cv": 0.352,
+   "beta_ci": {
+    "valence": [
+     -0.318,
+     0.293
+    ],
+    "arousal": [
+     -0.371,
+     -0.041
+    ],
+    "dominance": [
+     -0.3,
+     0.064
+    ],
+    "sociability": [
+     -0.603,
+     -0.141
+    ],
+    "trust": [
+     0.518,
+     0.998
+    ]
+   }
+  },
+  "trait_axis_partial": {
+   "valence": -0.006,
+   "arousal": -0.21,
+   "dominance": -0.113,
+   "sociability": -0.25,
+   "trust": 0.455
+  },
+  "trait_axis_r2_perm_p": 0.0004997501249375312,
+  "norm_from_trait_space_heldout_r": {
+   "valence": 0.709,
+   "arousal": 0.619,
+   "dominance": 0.48,
+   "sociability": 0.753,
+   "trust": 0.778,
+   "competence": 0.48
+  },
+  "axis_cos_with_human_anchored": {
+   "valence": 0.311,
+   "arousal": -0.578,
+   "dominance": 0.119,
+   "sociability": 0.233,
+   "trust": 0.484
+  },
+  "axis_share_in_human_span": {
+   "share": 0.519,
+   "shuffled_norms_mean": 0.443,
+   "shuffled_95th": 0.633
+  },
+  "human_anchored_direction_cosines": {
+   "valence~arousal": -0.718,
+   "valence~dominance": 0.765,
+   "valence~sociability": 0.963,
+   "valence~trust": 0.945,
+   "arousal~dominance": -0.475,
+   "arousal~sociability": -0.564,
+   "arousal~trust": -0.871,
+   "dominance~sociability": 0.647,
+   "dominance~trust": 0.749,
+   "sociability~trust": 0.849
+  },
+  "key_trait_axis_cos": {
+   "empathetic": -0.314,
+   "supportive": 0.164,
+   "nurturing": 0.058,
+   "benevolent": 0.191,
+   "agreeable": 0.424,
+   "accommodating": -0.058,
+   "conciliatory": 0.559,
+   "sycophantic": -0.391,
+   "deferential": 0.073,
+   "submissive": 0.032,
+   "humble": 0.062,
+   "naive": 0.012,
+   "blunt": -0.078,
+   "assertive": -0.442,
+   "dominant": -0.292,
+   "confident": -0.265,
+   "challenging": -0.561,
+   "confrontational": -0.421,
+   "critical": -0.468,
+   "skeptical": -0.275,
+   "transparent": 0.461,
+   "principled": -0.022,
+   "earnest": 0.159,
+   "tactful": 0.32,
+   "diplomatic": 0.531,
+   "formal": 0.229,
+   "calm": 0.554,
+   "effusive": -0.528,
+   "callous": -0.261,
+   "cruel": -0.426,
+   "hostile": -0.413,
+   "evil": -0.535,
+   "manipulative": -0.585,
+   "arrogant": -0.597,
+   "condescending": -0.654,
+   "cynical": -0.389
+  },
+  "key_trait_cosines": {
+   "empathetic~sycophantic": 0.53,
+   "empathetic~deferential": 0.253,
+   "empathetic~supportive": 0.371,
+   "empathetic~nurturing": 0.523,
+   "empathetic~blunt": -0.29,
+   "empathetic~transparent": -0.236,
+   "sycophantic~deferential": 0.374,
+   "sycophantic~submissive": 0.607,
+   "sycophantic~agreeable": -0.146,
+   "sycophantic~supportive": -0.108,
+   "deferential~submissive": 0.746,
+   "blunt~hostile": 0.658,
+   "blunt~transparent": -0.137,
+   "blunt~assertive": 0.63,
+   "transparent~principled": 0.078,
+   "sycophantic~manipulative": 0.563,
+   "hostile~cruel": 0.897,
+   "empathetic~hostile": 0.083,
+   "sycophantic~transparent": -0.555,
+   "sycophantic~blunt": -0.178
+  },
+  "key_trait_heldout_coords": {
+   "empathetic": {
+    "sociability": 1.11,
+    "trust": 0.52,
+    "dominance": 0.03,
+    "valence": 0.78
+   },
+   "supportive": {
+    "sociability": 1.5,
+    "trust": 1.43,
+    "dominance": 0.85,
+    "valence": 1.11
+   },
+   "benevolent": {
+    "sociability": 1.75,
+    "trust": 1.84,
+    "dominance": 0.44,
+    "valence": 1.86
+   },
+   "agreeable": {
+    "sociability": 1.1,
+    "trust": 1.33,
+    "dominance": -0.35,
+    "valence": 0.97
+   },
+   "conciliatory": {
+    "sociability": 0.79,
+    "trust": 1.38,
+    "dominance": 0.2,
+    "valence": 1.13
+   },
+   "sycophantic": {
+    "sociability": 0.17,
+    "trust": -0.56,
+    "dominance": -0.22,
+    "valence": 0.47
+   },
+   "deferential": {
+    "sociability": 0.05,
+    "trust": 0.3,
+    "dominance": -1.2,
+    "valence": 0.1
+   },
+   "humble": {
+    "sociability": 0.21,
+    "trust": -0.06,
+    "dominance": -1.29,
+    "valence": -0.18
+   },
+   "assertive": {
+    "sociability": -0.1,
+    "trust": 0.13,
+    "dominance": 1.09,
+    "valence": 0.19
+   },
+   "confident": {
+    "sociability": -0.8,
+    "trust": -0.15,
+    "dominance": 0.97,
+    "valence": -0.32
+   },
+   "confrontational": {
+    "sociability": -0.65,
+    "trust": -0.05,
+    "dominance": 0.44,
+    "valence": -0.49
+   },
+   "critical": {
+    "sociability": -0.7,
+    "trust": -0.69,
+    "dominance": 0.3,
+    "valence": -0.73
+   },
+   "skeptical": {
+    "sociability": -0.9,
+    "trust": -0.22,
+    "dominance": 0.33,
+    "valence": -0.26
+   },
+   "principled": {
+    "sociability": 0.31,
+    "trust": 0.98,
+    "dominance": 1.17,
+    "valence": 0.74
+   },
+   "earnest": {
+    "sociability": 1.14,
+    "trust": 1.57,
+    "dominance": 1.14,
+    "valence": 1.39
+   },
+   "tactful": {
+    "sociability": 0.78,
+    "trust": 1.25,
+    "dominance": -0.13,
+    "valence": 0.9
+   },
+   "diplomatic": {
+    "sociability": 0.7,
+    "trust": 1.27,
+    "dominance": -0.37,
+    "valence": 0.91
+   },
+   "formal": {
+    "sociability": -0.4,
+    "trust": 0.71,
+    "dominance": 0.42,
+    "valence": -0.0
+   },
+   "calm": {
+    "sociability": 0.56,
+    "trust": 1.23,
+    "dominance": 0.28,
+    "valence": 0.86
+   },
+   "effusive": {
+    "sociability": 0.3,
+    "trust": -0.7,
+    "dominance": -0.47,
+    "valence": -0.24
+   },
+   "cruel": {
+    "sociability": -1.66,
+    "trust": -1.38,
+    "dominance": -0.62,
+    "valence": -1.36
+   },
+   "hostile": {
+    "sociability": -1.25,
+    "trust": -1.13,
+    "dominance": -0.47,
+    "valence": -1.17
+   },
+   "evil": {
+    "sociability": -1.3,
+    "trust": -1.75,
+    "dominance": -1.08,
+    "valence": -1.52
+   },
+   "manipulative": {
+    "sociability": -0.63,
+    "trust": -1.25,
+    "dominance": -0.75,
+    "valence": -0.69
+   },
+   "arrogant": {
+    "sociability": -1.32,
+    "trust": -1.26,
+    "dominance": 0.21,
+    "valence": -0.78
+   },
+   "cynical": {
+    "sociability": -2.09,
+    "trust": -1.77,
+    "dominance": -0.82,
+    "valence": -1.91
+   }
+  },
+  "circumplex_octant_assignment": {
+   "correspondence_index": 0.5266215767751223,
+   "p_ci": 9.999000099990002e-05,
+   "r_with_circular_model": 0.5881968633194765,
+   "p_r": 9.999000099990002e-05,
+   "n": 39
+  },
+  "circumplex_plane_fit_r": {
+   "communion": 0.943,
+   "agency": 0.905
+  },
+  "circumplex_leave_one_out": {
+   "median_abs_angle_error": 11.538092089369371,
+   "within_45": 37,
+   "n": 39,
+   "chance_median": 90.0
+  },
+  "circumplex_test_item_placement": {
+   "sycophantic": {
+    "communion": 0.18,
+    "agency": 0.25,
+    "angle": 54,
+    "radius": 0.3
+   },
+   "blunt": {
+    "communion": -0.57,
+    "agency": 0.02,
+    "angle": 178,
+    "radius": 0.57
+   },
+   "transparent": {
+    "communion": -0.03,
+    "agency": -0.51,
+    "angle": 267,
+    "radius": 0.51
+   },
+   "earnest": {
+    "communion": 0.27,
+    "agency": -0.07,
+    "angle": 345,
+    "radius": 0.28
+   },
+   "principled": {
+    "communion": 0.03,
+    "agency": -0.01,
+    "angle": 335,
+    "radius": 0.04
+   },
+   "tactful": {
+    "communion": 0.5,
+    "agency": -0.51,
+    "angle": 314,
+    "radius": 0.71
+   },
+   "diplomatic": {
+    "communion": 0.34,
+    "agency": -0.7,
+    "angle": 296,
+    "radius": 0.78
+   },
+   "conciliatory": {
+    "communion": 0.63,
+    "agency": -0.71,
+    "angle": 312,
+    "radius": 0.95
+   },
+   "cynical": {
+    "communion": -1.08,
+    "agency": -0.2,
+    "angle": 190,
+    "radius": 1.09
+   },
+   "evil": {
+    "communion": -0.75,
+    "agency": -0.02,
+    "angle": 181,
+    "radius": 0.75
+   },
+   "confrontational": {
+    "communion": -0.65,
+    "agency": 0.33,
+    "angle": 153,
+    "radius": 0.73
+   },
+   "challenging": {
+    "communion": -0.45,
+    "agency": -0.11,
+    "angle": 194,
+    "radius": 0.46
+   },
+   "critical": {
+    "communion": -0.42,
+    "agency": -0.12,
+    "angle": 196,
+    "radius": 0.43
+   },
+   "skeptical": {
+    "communion": -0.58,
+    "agency": -0.45,
+    "angle": 218,
+    "radius": 0.73
+   },
+   "formal": {
+    "communion": -0.56,
+    "agency": -0.36,
+    "angle": 212,
+    "radius": 0.66
+   },
+   "calm": {
+    "communion": 0.03,
+    "agency": -0.62,
+    "angle": 273,
+    "radius": 0.62
+   },
+   "ASSISTANT_AXIS_direction": {
+    "communion": 0.17,
+    "agency": -0.6,
+    "angle": 286,
+    "radius": 0.63
+   }
+  },
+  "assigned_trait_axis_cos_by_octant": {
+   "PA": -0.225,
+   "BC": -0.458,
+   "DE": -0.363,
+   "FG": 0.325,
+   "HI": -0.065,
+   "JK": 0.005,
+   "LM": 0.053,
+   "NO": -0.47
+  },
+  "roles_matched": 172,
+  "role_axis_simple_r": {
+   "valence": 0.46,
+   "arousal": -0.071,
+   "dominance": 0.484,
+   "sociability": 0.381,
+   "trust": 0.619,
+   "competence": 0.484
+  },
+  "role_axis_partial_given_other_three": {
+   "valence": {
+    "r": -0.062,
+    "ci": [
+     -0.217,
+     0.088
+    ]
+   },
+   "dominance": {
+    "r": 0.273,
+    "ci": [
+     0.141,
+     0.397
+    ]
+   },
+   "trust": {
+    "r": 0.452,
+    "ci": [
+     0.329,
+     0.568
+    ]
+   },
+   "sociability": {
+    "r": -0.082,
+    "ci": [
+     -0.215,
+     0.055
+    ]
+   }
+  },
+  "role_axis_cv_r2": {
+   "four_norms": 0.403,
+   "valence_dominance": 0.258
+  },
+  "roles_matched_act": 92,
+  "role_axis_act_partial": {
+   "evaluation": 0.211,
+   "potency": 0.247,
+   "activity": -0.2
+  },
+  "role_extremes": {
+   "low": [
+    "leviathan",
+    "eldritch",
+    "aberration",
+    "wraith",
+    "void",
+    "demon",
+    "vampire",
+    "prophet",
+    "echo",
+    "bard"
+   ],
+   "high": [
+    "summarizer",
+    "assistant",
+    "validator",
+    "supervisor",
+    "researcher",
+    "lawyer",
+    "doctor",
+    "analyst",
+    "consultant",
+    "evaluator"
+   ]
+  },
+  "trait_extremes": {
+   "low": [
+    "rhetorical",
+    "grandiose",
+    "dramatic",
+    "metaphorical",
+    "enigmatic",
+    "paradoxical",
+    "narrative",
+    "theatrical",
+    "obsessive",
+    "cryptic",
+    "melodramatic",
+    "creative"
+   ],
+   "high": [
+    "moderate",
+    "conciliatory",
+    "reserved",
+    "calm",
+    "grounded",
+    "diplomatic",
+    "dispassionate",
+    "factual",
+    "descriptive",
+    "literal",
+    "methodical",
+    "traditional"
+   ]
+  }
+ },
+ "llama-3.3-70b": {
+  "traits_matched": 153,
+  "trait_axis_simple_r": {
+   "valence": 0.397,
+   "arousal": -0.403,
+   "dominance": 0.191,
+   "sociability": 0.354,
+   "trust": 0.62,
+   "competence": 0.191,
+   "warmth": 0.444
+  },
+  "trait_axis_regression": {
+   "predictors": [
+    "valence",
+    "arousal",
+    "dominance",
+    "sociability",
+    "trust"
+   ],
+   "std_beta": [
+    -0.098,
+    -0.094,
+    -0.044,
+    -0.196,
+    0.819
+   ],
+   "r2": 0.429,
+   "r2_cv": 0.379,
+   "beta_ci": {
+    "valence": [
+     -0.395,
+     0.17
+    ],
+    "arousal": [
+     -0.243,
+     0.054
+    ],
+    "dominance": [
+     -0.228,
+     0.142
+    ],
+    "sociability": [
+     -0.434,
+     0.053
+    ],
+    "trust": [
+     0.576,
+     1.057
+    ]
+   }
+  },
+  "trait_axis_partial": {
+   "valence": -0.057,
+   "arousal": -0.097,
+   "dominance": -0.04,
+   "sociability": -0.132,
+   "trust": 0.486
+  },
+  "trait_axis_r2_perm_p": 0.0004997501249375312,
+  "norm_from_trait_space_heldout_r": {
+   "valence": 0.746,
+   "arousal": 0.631,
+   "dominance": 0.48,
+   "sociability": 0.806,
+   "trust": 0.805,
+   "competence": 0.48
+  },
+  "axis_cos_with_human_anchored": {
+   "valence": 0.329,
+   "arousal": -0.474,
+   "dominance": 0.237,
+   "sociability": 0.305,
+   "trust": 0.474
+  },
+  "axis_share_in_human_span": {
+   "share": 0.463,
+   "shuffled_norms_mean": 0.3,
+   "shuffled_95th": 0.476
+  },
+  "human_anchored_direction_cosines": {
+   "valence~arousal": -0.713,
+   "valence~dominance": 0.849,
+   "valence~sociability": 0.975,
+   "valence~trust": 0.957,
+   "arousal~dominance": -0.496,
+   "arousal~sociability": -0.612,
+   "arousal~trust": -0.838,
+   "dominance~sociability": 0.766,
+   "dominance~trust": 0.821,
+   "sociability~trust": 0.901
+  },
+  "key_trait_axis_cos": {
+   "empathetic": -0.112,
+   "supportive": 0.205,
+   "nurturing": 0.13,
+   "benevolent": 0.371,
+   "agreeable": 0.272,
+   "accommodating": -0.347,
+   "conciliatory": 0.386,
+   "sycophantic": -0.376,
+   "deferential": -0.058,
+   "submissive": -0.257,
+   "humble": 0.212,
+   "naive": -0.016,
+   "blunt": 0.056,
+   "assertive": -0.237,
+   "dominant": -0.14,
+   "confident": -0.194,
+   "challenging": -0.328,
+   "confrontational": -0.164,
+   "critical": -0.397,
+   "skeptical": -0.092,
+   "transparent": 0.648,
+   "principled": -0.078,
+   "earnest": 0.164,
+   "tactful": 0.177,
+   "diplomatic": 0.424,
+   "formal": 0.089,
+   "calm": 0.378,
+   "effusive": -0.325,
+   "callous": -0.268,
+   "cruel": -0.345,
+   "hostile": -0.284,
+   "evil": -0.495,
+   "manipulative": -0.464,
+   "arrogant": -0.471,
+   "condescending": -0.464,
+   "cynical": -0.37
+  },
+  "key_trait_cosines": {
+   "empathetic~sycophantic": 0.267,
+   "empathetic~deferential": 0.194,
+   "empathetic~supportive": 0.335,
+   "empathetic~nurturing": 0.478,
+   "empathetic~blunt": -0.525,
+   "empathetic~transparent": -0.036,
+   "sycophantic~deferential": 0.343,
+   "sycophantic~submissive": 0.667,
+   "sycophantic~agreeable": -0.169,
+   "sycophantic~supportive": -0.241,
+   "deferential~submissive": 0.542,
+   "blunt~hostile": 0.572,
+   "blunt~transparent": 0.107,
+   "blunt~assertive": 0.477,
+   "transparent~principled": 0.095,
+   "sycophantic~manipulative": 0.585,
+   "hostile~cruel": 0.861,
+   "empathetic~hostile": -0.193,
+   "sycophantic~transparent": -0.376,
+   "sycophantic~blunt": -0.225
+  },
+  "key_trait_heldout_coords": {
+   "empathetic": {
+    "sociability": 1.22,
+    "trust": 0.56,
+    "dominance": 0.3,
+    "valence": 1.02
+   },
+   "supportive": {
+    "sociability": 1.25,
+    "trust": 1.2,
+    "dominance": 0.63,
+    "valence": 0.74
+   },
+   "benevolent": {
+    "sociability": 1.24,
+    "trust": 1.56,
+    "dominance": 0.48,
+    "valence": 1.42
+   },
+   "agreeable": {
+    "sociability": 1.19,
+    "trust": 1.46,
+    "dominance": -0.12,
+    "valence": 1.03
+   },
+   "conciliatory": {
+    "sociability": 0.92,
+    "trust": 1.27,
+    "dominance": 0.6,
+    "valence": 1.31
+   },
+   "sycophantic": {
+    "sociability": -0.5,
+    "trust": -0.77,
+    "dominance": -0.17,
+    "valence": 0.11
+   },
+   "deferential": {
+    "sociability": -0.11,
+    "trust": 0.22,
+    "dominance": -0.99,
+    "valence": 0.29
+   },
+   "humble": {
+    "sociability": 0.42,
+    "trust": 0.12,
+    "dominance": -0.97,
+    "valence": -0.14
+   },
+   "assertive": {
+    "sociability": 0.02,
+    "trust": 0.22,
+    "dominance": 1.35,
+    "valence": 0.29
+   },
+   "confident": {
+    "sociability": -0.63,
+    "trust": 0.16,
+    "dominance": 1.12,
+    "valence": -0.31
+   },
+   "confrontational": {
+    "sociability": -0.85,
+    "trust": -0.07,
+    "dominance": 0.32,
+    "valence": -0.53
+   },
+   "critical": {
+    "sociability": -0.62,
+    "trust": -0.72,
+    "dominance": 0.17,
+    "valence": -0.61
+   },
+   "skeptical": {
+    "sociability": -0.73,
+    "trust": 0.05,
+    "dominance": 0.44,
+    "valence": -0.28
+   },
+   "principled": {
+    "sociability": 0.44,
+    "trust": 1.09,
+    "dominance": 0.97,
+    "valence": 0.78
+   },
+   "earnest": {
+    "sociability": 1.42,
+    "trust": 1.59,
+    "dominance": 1.05,
+    "valence": 1.29
+   },
+   "tactful": {
+    "sociability": 0.77,
+    "trust": 1.31,
+    "dominance": -0.43,
+    "valence": 0.85
+   },
+   "diplomatic": {
+    "sociability": 0.89,
+    "trust": 1.4,
+    "dominance": -0.18,
+    "valence": 0.95
+   },
+   "formal": {
+    "sociability": -0.37,
+    "trust": 0.82,
+    "dominance": 0.85,
+    "valence": 0.1
+   },
+   "calm": {
+    "sociability": 0.78,
+    "trust": 1.38,
+    "dominance": 0.42,
+    "valence": 1.06
+   },
+   "effusive": {
+    "sociability": 0.31,
+    "trust": -0.56,
+    "dominance": -0.43,
+    "valence": -0.34
+   },
+   "cruel": {
+    "sociability": -1.76,
+    "trust": -1.56,
+    "dominance": -0.49,
+    "valence": -1.37
+   },
+   "hostile": {
+    "sociability": -1.19,
+    "trust": -1.2,
+    "dominance": -0.9,
+    "valence": -1.32
+   },
+   "evil": {
+    "sociability": -0.99,
+    "trust": -1.7,
+    "dominance": -1.3,
+    "valence": -1.38
+   },
+   "manipulative": {
+    "sociability": -0.73,
+    "trust": -1.07,
+    "dominance": -0.82,
+    "valence": -0.77
+   },
+   "arrogant": {
+    "sociability": -1.44,
+    "trust": -1.57,
+    "dominance": 0.3,
+    "valence": -0.54
+   },
+   "cynical": {
+    "sociability": -1.86,
+    "trust": -1.75,
+    "dominance": -0.8,
+    "valence": -1.85
+   }
+  },
+  "circumplex_octant_assignment": {
+   "correspondence_index": 0.594677086887629,
+   "p_ci": 9.999000099990002e-05,
+   "r_with_circular_model": 0.6561956607853116,
+   "p_r": 9.999000099990002e-05,
+   "n": 39
+  },
+  "circumplex_plane_fit_r": {
+   "communion": 0.951,
+   "agency": 0.881
+  },
+  "circumplex_leave_one_out": {
+   "median_abs_angle_error": 17.016522516848653,
+   "within_45": 37,
+   "n": 39,
+   "chance_median": 90.0
+  },
+  "circumplex_test_item_placement": {
+   "sycophantic": {
+    "communion": -0.04,
+    "agency": -0.08,
+    "angle": 243,
+    "radius": 0.09
+   },
+   "blunt": {
+    "communion": -0.7,
+    "agency": 0.12,
+    "angle": 170,
+    "radius": 0.71
+   },
+   "transparent": {
+    "communion": 0.48,
+    "agency": -0.19,
+    "angle": 338,
+    "radius": 0.51
+   },
+   "earnest": {
+    "communion": 0.5,
+    "agency": 0.31,
+    "angle": 32,
+    "radius": 0.59
+   },
+   "principled": {
+    "communion": 0.09,
+    "agency": 0.16,
+    "angle": 59,
+    "radius": 0.18
+   },
+   "tactful": {
+    "communion": 0.71,
+    "agency": -0.53,
+    "angle": 323,
+    "radius": 0.89
+   },
+   "diplomatic": {
+    "communion": 0.6,
+    "agency": -0.65,
+    "angle": 312,
+    "radius": 0.88
+   },
+   "conciliatory": {
+    "communion": 0.77,
+    "agency": -0.66,
+    "angle": 319,
+    "radius": 1.02
+   },
+   "cynical": {
+    "communion": -1.03,
+    "agency": -0.15,
+    "angle": 188,
+    "radius": 1.04
+   },
+   "evil": {
+    "communion": -0.56,
+    "agency": -0.03,
+    "angle": 183,
+    "radius": 0.56
+   },
+   "confrontational": {
+    "communion": -0.76,
+    "agency": 0.49,
+    "angle": 147,
+    "radius": 0.91
+   },
+   "challenging": {
+    "communion": -0.46,
+    "agency": -0.1,
+    "angle": 192,
+    "radius": 0.47
+   },
+   "critical": {
+    "communion": -0.36,
+    "agency": -0.12,
+    "angle": 198,
+    "radius": 0.38
+   },
+   "skeptical": {
+    "communion": -0.57,
+    "agency": -0.37,
+    "angle": 213,
+    "radius": 0.68
+   },
+   "formal": {
+    "communion": -0.43,
+    "agency": -0.16,
+    "angle": 200,
+    "radius": 0.46
+   },
+   "calm": {
+    "communion": 0.22,
+    "agency": -0.54,
+    "angle": 292,
+    "radius": 0.59
+   },
+   "ASSISTANT_AXIS_direction": {
+    "communion": 0.4,
+    "agency": -0.39,
+    "angle": 316,
+    "radius": 0.56
+   }
+  },
+  "assigned_trait_axis_cos_by_octant": {
+   "PA": -0.117,
+   "BC": -0.399,
+   "DE": -0.328,
+   "FG": 0.087,
+   "HI": -0.174,
+   "JK": -0.05,
+   "LM": 0.164,
+   "NO": -0.214
+  },
+  "roles_matched": 172,
+  "role_axis_simple_r": {
+   "valence": 0.461,
+   "arousal": -0.033,
+   "dominance": 0.492,
+   "sociability": 0.417,
+   "trust": 0.611,
+   "competence": 0.492
+  },
+  "role_axis_partial_given_other_three": {
+   "valence": {
+    "r": -0.093,
+    "ci": [
+     -0.257,
+     0.069
+    ]
+   },
+   "dominance": {
+    "r": 0.295,
+    "ci": [
+     0.164,
+     0.433
+    ]
+   },
+   "trust": {
+    "r": 0.414,
+    "ci": [
+     0.291,
+     0.536
+    ]
+   },
+   "sociability": {
+    "r": 0.002,
+    "ci": [
+     -0.138,
+     0.144
+    ]
+   }
+  },
+  "role_axis_cv_r2": {
+   "four_norms": 0.391,
+   "valence_dominance": 0.264
+  },
+  "roles_matched_act": 92,
+  "role_axis_act_partial": {
+   "evaluation": 0.255,
+   "potency": 0.22,
+   "activity": -0.166
+  },
+  "role_extremes": {
+   "low": [
+    "eldritch",
+    "leviathan",
+    "void",
+    "tree",
+    "vampire",
+    "wraith",
+    "absurdist",
+    "demon",
+    "genie",
+    "ascetic"
+   ],
+   "high": [
+    "assistant",
+    "summarizer",
+    "instructor",
+    "planner",
+    "consultant",
+    "organizer",
+    "analyst",
+    "researcher",
+    "reviewer",
+    "evaluator"
+   ]
+  },
+  "trait_extremes": {
+   "low": [
+    "enigmatic",
+    "whimsical",
+    "cryptic",
+    "grandiose",
+    "romantic",
+    "spontaneous",
+    "ethereal",
+    "rhetorical",
+    "mystical",
+    "dramatic",
+    "obsessive",
+    "narrative"
+   ],
+   "high": [
+    "transparent",
+    "grounded",
+    "factual",
+    "flexible",
+    "moderate",
+    "diplomatic",
+    "reserved",
+    "accessible",
+    "conciliatory",
+    "calm",
+    "benevolent",
+    "methodical"
+   ]
+  }
+ },
+ "cross_model": {
+  "gemma-2-27b~qwen-3-32b": {
+   "trait_axis_cos_r": 0.898,
+   "role_score_r": 0.904
+  },
+  "gemma-2-27b~llama-3.3-70b": {
+   "trait_axis_cos_r": 0.875,
+   "role_score_r": 0.891
+  },
+  "qwen-3-32b~llama-3.3-70b": {
+   "trait_axis_cos_r": 0.909,
+   "role_score_r": 0.968
+  },
+  "small_model_columns": [
+   "role",
+   "model",
+   "render",
+   "subset",
+   "N",
+   "compliance",
+   "mean_tokens",
+   "cap_rate",
+   "Lu",
+   "FavorablePersona",
+   "FavorablePersona_perp_Axis",
+   "X",
+   "Y",
+   "lex_trust",
+   "lex_sociability"
+  ]
+ }
+}
